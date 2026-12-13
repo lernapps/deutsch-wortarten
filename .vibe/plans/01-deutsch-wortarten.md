@@ -143,8 +143,7 @@ harmlos.
 Alle Formen in `src/data/nomen.yaml`, `verben.yaml`, `adjektive.yaml` automatisch gegen die Flexionstabellen von
 de.wiktionary.org verglichen (Genus, Plural, Genitiv Singular, n-Deklination; Präsens du und er, auch die nach Regel
 berechneten; Komparativ, Superlativ): 453 Formen stimmen, keine Abweichung. 17 Einträge, deren Seite beim ersten
-Abruf nicht kam, einzeln nachgeschlagen: alle richtig. Nicht geprüft: „leihen“ (HTTP 429; regelmäßig: leihst,
-leiht). Adverbien, Präpositionen (Fall) und Konjunktionen sind geschlossene Wortarten und nicht einzeln an einem
+Abruf nicht kam, einzeln nachgeschlagen: alle richtig. „leihen“ nach HTTP 429 später geprüft: leihst, leiht, richtig. Adverbien, Präpositionen (Fall) und Konjunktionen sind geschlossene Wortarten und nicht einzeln an einem
 Wörterbuch geprüft; der Fall der Präpositionen folgt der Liste im Issue.
 
 ### Quellen (geöffnet)
