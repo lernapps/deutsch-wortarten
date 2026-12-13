@@ -11,21 +11,21 @@
 - { id: wortart.praeposition, text: Präposition }
 - { id: wortart.konjunktion, text: Konjunktion }
 - { id: wortart.rest, text: Noch kein Fach }
-- { id: kapitel.nomen, text: Kapitel 1 }
-- { id: kapitel.artikel, text: Kapitel 1 }
-- { id: kapitel.praeposition, text: Kapitel 2 }
-- { id: kapitel.verb, text: Kapitel 3 }
-- { id: kapitel.adjektiv, text: Kapitel 4 }
-- { id: kapitel.adverb, text: Kapitel 4 }
-- { id: kapitel.konjunktion, text: Kapitel 5 }
-- { id: kapitel.pronomen, text: Kapitel 6 }
+- { id: kapitel.nomen, text: kommt in Kapitel 1 }
+- { id: kapitel.artikel, text: kommt auf der nächsten Seite }
+- { id: kapitel.praeposition, text: kommt in Kapitel 2 }
+- { id: kapitel.verb, text: kommt in Kapitel 3 }
+- { id: kapitel.adjektiv, text: kommt in Kapitel 4 }
+- { id: kapitel.adverb, text: kommt in Kapitel 4 }
+- { id: kapitel.konjunktion, text: kommt in Kapitel 5 }
+- { id: kapitel.pronomen, text: kommt in Kapitel 6 }
 # Regal
 - { id: regal.name, text: Wortarten-Regal }
 - { id: regal.links, text: ändern ihre Form }
 - { id: regal.rechts, text: bleiben immer gleich }
-- { id: regal.geschlossen, text: "kommt in {fach}" }
 - { id: regal.karten, text: Wortkarten des Satzes }
 - { id: regal.zu-sortieren, text: "zu sortieren, liegt in: {fach}" }
+- { id: regal.liegt, text: "→ {fach}" }
 - { id: regal.kein-fach, text: noch keinem Fach }
 - { id: regal.gewaehlt, text: "Gewählt: {wort}. Wähl jetzt ein Fach." }
 - { id: regal.waehlen, text: Wähl eine markierte Wortkarte. }

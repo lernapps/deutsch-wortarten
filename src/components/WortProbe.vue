@@ -15,6 +15,8 @@ const props = defineProps<{
   woerter?: string[];
   /** Die Schlüsse zur Wahl (Wortarten). @verbatim */
   schluesse?: string[];
+  /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
+  klein?: boolean;
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
   nomen: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
   verben: {
@@ -92,6 +94,7 @@ const ergebnis = ref("");
 const schluss = ref("");
 const id = useId();
 const t = (key: string) => props.texte.find((x) => x.id === key)?.text ?? key;
+const zeige = (s: string) => (props.klein ? s.toLowerCase() : s);
 const nach = computed(() => new Map(task.value.satz.luecken.map((l) => [l.nach, l.muss])));
 
 function melde(): void {
@@ -105,8 +108,8 @@ function melde(): void {
     <p class="wortprobe-satz">
       <template v-for="w in task.satz.woerter" :key="w.i">
         <span v-if="task.markiert.includes(w.i)" class="wortprobe-befragt"
-          ><span class="wortprobe-sr">{{ t("probe.befragt") }}: </span>{{ w.text }}</span
-        ><span v-else>{{ w.text }}</span
+          ><span class="wortprobe-sr">{{ t("probe.befragt") }}: </span>{{ zeige(w.text) }}</span
+        ><span v-else>{{ zeige(w.text) }}</span
         >{{ nach.get(w.i) ?? "" }}{{ " " }}
       </template>
     </p>

@@ -27,6 +27,8 @@ export interface Props extends Daten {
   woerter?: string[] | undefined;
   /** Die Schlüsse zur Wahl (Wortarten); ohne: je nach Probe. */
   schluesse?: string[] | undefined;
+  /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
+  klein?: boolean | undefined;
 }
 export type Option = { id: string; text: string };
 export interface Task {
@@ -43,6 +45,8 @@ export interface Task {
   schluss: string;
   /** Die richtig ausgeführte Probe mit dem Schluss, als Text. */
   erklaerung: string;
+  /** Der Satz wird klein geschrieben gezeigt. */
+  klein?: boolean;
   /** Sonderfall: Die Steigerungsprobe gelingt, das Wort ist trotzdem ein Adverb. */
   adverbSteigerbar?: boolean;
 }
@@ -74,6 +78,17 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
     return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv";
   }
   if (probe === "steigerung" && w.wortart === "adjektiv") return w.merkmale.stufe === "positiv";
+  if (probe === "artikel") {
+    // Nomen: nur in der Grundform oder im Plural (Nominativ, Akkusativ), damit der Artikel eindeutig ist
+    if (w.wortart === "nomen")
+      return w.merkmale.numerus === "pl"
+        ? w.merkmale.kasus === "nom" || w.merkmale.kasus === "akk"
+        : w.text === w.grund;
+    // andere Wörter: nie direkt hinter einem Begleiter („die kalten Suppen“) und nie großgeschrieben am Satzanfang
+    const vorher = satz.woerter[w.i - 1];
+    if (vorher && (vorher.wortart === "artikel" || vorher.merkmale.begleiter)) return false;
+    return w.i !== 0;
+  }
   return true;
 }
 
@@ -105,7 +120,8 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
   const lex = lexikon(d);
   const t = (id: string, werte: Record<string, string> = {}) => text(d, id, werte);
   const wort = w.text;
-  const klein = w.wortart === "nomen" ? wort : wort.toLowerCase();
+  const anzeige = (s: string) => (d.klein ? s.toLowerCase() : s);
+  const klein = w.wortart === "nomen" ? anzeige(wort) : wort.toLowerCase();
   const nein: Option = { id: "nein", text: t("geht-nicht") };
   let markiert = [w.i];
   let ergebnisse: Option[] = [];
@@ -119,8 +135,8 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     ergebnisse = ["der", "die", "das"].map((a) => ({ id: a, text: a }));
     ergebnisse.push({ id: "nein", text: t("keiner") });
     if (w.wortart === "nomen") {
-      ergebnis = artikelVon(lex, w);
-      erklaerung = t("ergebnis.artikel.ja", { wort: w.grund, artikel: ergebnis });
+      ergebnis = w.merkmale.numerus === "pl" ? "die" : artikelVon(lex, w);
+      erklaerung = t("ergebnis.artikel.ja", { wort: anzeige(w.text), artikel: ergebnis });
     } else erklaerung = t("ergebnis.artikel.nein", { wort: klein });
   } else if (d.probe === "konjugation") {
     if (w.wortart === "verb") {
@@ -215,6 +231,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     schluss,
     erklaerung,
     ...(adverbSteigerbar ? { adverbSteigerbar } : {}),
+    ...(d.klein ? { klein: true } : {}),
   };
 }
 
@@ -235,8 +252,8 @@ export function wrong(task: Task): Answer {
 /** Die Meldung zu einer falschen Antwort: die richtig ausgeführte Probe, oder „Die Probe stimmt …“. */
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (!answer?.ergebnis) return text(props, "probe.fehlt");
-  if (answer.ergebnis !== task.ergebnis) return task.erklaerung;
   if (!answer.schluss) return text(props, "schluss.fehlt");
+  if (answer.ergebnis !== task.ergebnis) return task.erklaerung;
   if (answer.schluss !== task.schluss) {
     if (task.adverbSteigerbar && answer.schluss === "adjektiv") return task.erklaerung;
     return text(props, "schluss.falsch");
@@ -253,7 +270,10 @@ export function unanswered(props: Props, _lang?: string): string {
 export function satzMitMarke(task: Task): string {
   const nach = new Map(task.satz.luecken.map((l) => [l.nach, l.muss]));
   return task.satz.woerter
-    .map((w) => (task.markiert.includes(w.i) ? `**${w.text}**` : w.text) + (nach.get(w.i) ?? ""))
+    .map((w) => {
+      const t = task.klein ? w.text.toLowerCase() : w.text;
+      return (task.markiert.includes(w.i) ? `**${t}**` : t) + (nach.get(w.i) ?? "");
+    })
     .join(" ");
 }
 

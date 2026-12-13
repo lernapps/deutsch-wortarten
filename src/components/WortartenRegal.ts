@@ -38,13 +38,17 @@ export interface Props extends Daten {
   markieren?: string[] | undefined;
   /** Merkmal oder Form (Modus merkmal und bilden). */
   frage?: string | undefined;
-  /** Höchstens so viele markierte Wörter. */
+  /** Höchstens so viele markierte Wörter (im Modus wortart: alle Wörter der offenen Fächer und so viele andere). */
   anzahl?: number | undefined;
+  /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
+  klein?: boolean | undefined;
 }
 export type Option = { id: string; text: string };
 export type Fach = { id: string; text: string; offen: boolean; hinweis: string; seite: "links" | "rechts" | "rest" };
 export interface Task {
   modus: string;
+  /** Der Satz wird klein geschrieben gezeigt. */
+  klein: boolean;
   frage: string;
   satz: Satz;
   markiert: number[];
@@ -170,7 +174,7 @@ function faecherFuer(d: Props): Fach[] {
     id: w,
     text: text(d, `wortart.${w}`),
     offen: d.faecher.includes(w),
-    hinweis: d.faecher.includes(w) ? "" : text(d, "regal.geschlossen", { fach: text(d, `kapitel.${w}`) }),
+    hinweis: d.faecher.includes(w) ? "" : text(d, `kapitel.${w}`),
     seite: LINKS.includes(w) ? "links" : "rechts",
   }));
   if (!alleOffen) r.push({ id: "rest", text: text(d, "wortart.rest"), offen: true, hinweis: "", seite: "rest" });
@@ -208,6 +212,7 @@ export function generate(seed: number, d: Props): Task {
 function basis(satz: Satz, d: Props, auftrag: string): Task {
   return {
     modus: d.modus,
+    klein: d.klein === true,
     frage: d.frage ?? "",
     satz,
     markiert: [],
@@ -225,8 +230,16 @@ function wortartAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   const markieren = d.markieren ?? WORTARTEN;
   const ws = satz.woerter.filter((w) => fragbar(w) && markieren.includes(w.wortart));
   if (!ws.some((w) => d.faecher.includes(w.wortart))) return undefined;
-  const gewaehlt = auswaehlen(ws, d.anzahl ?? 4, seed, (w) => w.wortart);
-  if (!gewaehlt.some((w) => d.faecher.includes(w.wortart))) return undefined;
+  // alle Wörter der offenen Fächer, dazu andere, bis `anzahl` erreicht ist
+  const offen = ws.filter((w) => d.faecher.includes(w.wortart));
+  const andere = auswaehlen(
+    ws.filter((w) => !d.faecher.includes(w.wortart)),
+    Math.max(1, (d.anzahl ?? 4) - offen.length),
+    seed,
+    (w) => w.wortart,
+  );
+  const gewaehlt = [...offen, ...andere].sort((a, b) => a.i - b.i);
+  if (offen.length > 6) return undefined;
   const t = basis(satz, d, text(d, "auftrag.wortart"));
   t.markiert = gewaehlt.map((w) => w.i);
   t.loesung = gewaehlt.map((w) => (d.faecher.includes(w.wortart) ? w.wortart : "rest"));
@@ -413,13 +426,18 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   }
   if (!Array.isArray(answer) || task.loesung.some((_, i) => !answer[i]))
     return text(props, task.modus === "wortart" ? "fehlt.wortart" : "fehlt.merkmal");
-  const i = task.loesung.findIndex((l, j) => answer[j] !== l);
-  if (i < 0) return undefined;
-  const w = task.satz.woerter[task.markiert[i] ?? -1];
-  if (!w) return undefined;
-  const klein = w.wortart === "nomen" ? w.text : w.text.toLowerCase();
-  if (task.modus === "wortart") return text(props, `nicht.${answer[i]}`, { wort: klein });
-  return task.proben[i];
+  // jede falsche Karte mit ihrer Meldung
+  const meldungen: string[] = [];
+  task.loesung.forEach((l, i) => {
+    if (answer[i] === l) return;
+    const w = task.satz.woerter[task.markiert[i] ?? -1];
+    if (!w) return;
+    const klein = w.wortart === "nomen" && !task.klein ? w.text : w.text.toLowerCase();
+    meldungen.push(
+      task.modus === "wortart" ? text(props, `nicht.${answer[i]}`, { wort: klein }) : (task.proben[i] ?? ""),
+    );
+  });
+  return meldungen.length > 0 ? meldungen.join(" ") : undefined;
 }
 
 /** Die Meldung, wenn das Kind ohne Antwort prüft. */
@@ -439,7 +457,8 @@ export function satzText(task: Task): string {
       if (w.i === task.luecke[0]) teile.push(`___${nach.get(task.luecke[task.luecke.length - 1] ?? -1) ?? ""}`);
       continue;
     }
-    teile.push((task.markiert.includes(w.i) ? `**${w.text}**` : w.text) + (nach.get(w.i) ?? ""));
+    const t = task.klein ? w.text.toLowerCase() : w.text;
+    teile.push((task.markiert.includes(w.i) ? `**${t}**` : t) + (nach.get(w.i) ?? ""));
   }
   return teile.join(" ");
 }

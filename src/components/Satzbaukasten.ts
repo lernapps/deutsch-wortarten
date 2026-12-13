@@ -526,7 +526,9 @@ class Bauer {
       numerus === "sg"
     )
       begleiter = "unbestimmt";
-    if (begleiter === "unbestimmt" && numerus === "pl" && (kasus === "gen" || opt.praep)) begleiter = "bestimmt";
+    // Plural ohne Artikel nur im Nominativ und Akkusativ („Giraffen putzen Klaviere“), nie im Dativ oder Genitiv
+    if (begleiter === "unbestimmt" && numerus === "pl" && (kasus === "gen" || kasus === "dat" || opt.praep))
+      begleiter = "bestimmt";
     const woerter: Entwurf[] = [];
     let beugung: Beugung = "stark";
     if (begleiter === "bestimmt" || (begleiter === "unbestimmt" && numerus === "sg")) {

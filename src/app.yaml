@@ -3,11 +3,11 @@ format: 2
 strand: deutsch/sprache
 title: Wortarten
 intro: |
-  Zu welcher Wortart gehört ein Wort? Du musst nicht raten. Du kannst das Wort befragen: Passt ein Artikel davor?
-  Kann ich es konjugieren, steigern oder beugen? Oder bleibt es immer gleich? Jede Antwort ist eine **Probe**.
-  Mit den Proben sortierst du Wörter in ein **Wortarten-Regal**. Jedes Kapitel öffnet ein neues Fach, bis das
-  Regal voll ist. Die Sätze baut die App immer neu. Manche sind ein bisschen verrückt: „Eine Giraffe putzt das
-  Klavier.“ Das ist Absicht. Die Wortart hängt am Bau des Satzes, nicht am Sinn.
+  Zu welcher Wortart gehört ein Wort? Du musst nicht raten. Du kannst das Wort befragen, zum Beispiel: Passt
+  „der“, „die“ oder „das“ davor? Jede solche Frage heißt **Probe**. Mit den Proben sortierst du Wörter in ein
+  **Wortarten-Regal**. Jedes Kapitel öffnet ein neues Fach, bis das Regal voll ist. Die Sätze baut die App immer
+  neu. Manche sind ein bisschen verrückt: „Eine Giraffe putzt das Klavier.“ Das ist Absicht. Die Wortart hängt am
+  Bau des Satzes, nicht am Sinn.
 languages: [de]
 chapters: [nomen]
 tutor:

@@ -17,6 +17,8 @@ const props = defineProps<{
   frage?: string;
   /** Höchstens so viele markierte Wörter. */
   anzahl?: number;
+  /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
+  klein?: boolean;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -103,22 +105,31 @@ const form = ref("");
 const gewaehlt = ref(-1);
 const fachName = (f: string) => task.value.faecher.find((x) => x.id === f)?.text ?? t("regal.kein-fach");
 
+const zeige = (s: string) => (task.value.klein ? s.toLowerCase() : s);
+// eine Antwort erst, wenn jede markierte Karte ein Fach oder einen Wert hat
 function melde(): void {
   if (task.value.modus === "bilden") emit("answer", form.value || undefined);
-  else emit("answer", platz.value.some(Boolean) ? [...platz.value] : undefined);
+  else emit("answer", platz.value.every(Boolean) ? [...platz.value] : undefined);
 }
 function waehle(j: number): void {
   gewaehlt.value = gewaehlt.value === j ? -1 : j;
 }
+// die Knöpfe der markierten Karten, für den Fokus nach dem Einsortieren
+const karten: (HTMLElement | null)[] = [];
+const merke = (j: number, el: unknown) => {
+  karten[j] = el instanceof HTMLElement ? el : null;
+};
 function lege(fach: string): void {
   if (gewaehlt.value < 0) return;
   platz.value[gewaehlt.value] = fach;
   gewaehlt.value = -1;
   melde();
+  // weiter mit der nächsten Karte ohne Fach
+  const naechste = platz.value.findIndex((p) => !p);
+  if (naechste >= 0) karten[naechste]?.focus();
 }
 function zurueck(j: number): void {
   platz.value[j] = "";
-  gewaehlt.value = j;
   melde();
 }
 const seite = (s: string) => task.value.faecher.filter((f) => f.seite === s);
@@ -136,22 +147,26 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
         </li>
         <li v-else-if="markiertIndex(w.i) >= 0 && task.modus === 'wortart'">
           <button
+            :ref="(el) => merke(markiertIndex(w.i), el)"
             type="button"
             class="regal-karte regal-markiert"
             :aria-pressed="gewaehlt === markiertIndex(w.i)"
             @click="waehle(markiertIndex(w.i))"
           >
-            {{ w.text }}
-            <span class="regal-ort">{{
+            {{ zeige(w.text) }}
+            <span class="regal-sr">{{
               t("regal.zu-sortieren", { fach: fachName(platz[markiertIndex(w.i)] ?? "") })
+            }}</span>
+            <span v-if="platz[markiertIndex(w.i)]" class="regal-ort" aria-hidden="true">{{
+              t("regal.liegt", { fach: fachName(platz[markiertIndex(w.i)] ?? "") })
             }}</span></button
           >{{ nach.get(w.i) ?? "" }}
         </li>
         <li v-else-if="markiertIndex(w.i) >= 0" class="regal-merkmal">
-          <span class="regal-karte regal-markiert">{{ w.text }}</span
+          <span class="regal-karte regal-markiert">{{ zeige(w.text) }}</span
           >{{ nach.get(w.i) ?? "" }}
           <fieldset v-if="task.modus === 'merkmal'" class="regal-schublade">
-            <legend class="regal-sr">{{ w.text }}</legend>
+            <legend class="regal-sr">{{ zeige(w.text) }}</legend>
             <label v-for="o in task.optionen" :key="o.id" class="regal-option">
               <input
                 v-model="platz[markiertIndex(w.i)]"
@@ -164,7 +179,7 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
             </label>
           </fieldset>
         </li>
-        <li v-else class="regal-wort">{{ w.text }}{{ nach.get(w.i) ?? "" }}</li>
+        <li v-else class="regal-wort">{{ zeige(w.text) }}{{ nach.get(w.i) ?? "" }}</li>
       </template>
     </ul>
 
@@ -172,7 +187,7 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
       <p class="regal-hinweis" aria-live="polite">
         {{
           gewaehlt >= 0
-            ? t("regal.gewaehlt", { wort: task.satz.woerter[task.markiert[gewaehlt] ?? -1]?.text ?? "" })
+            ? t("regal.gewaehlt", { wort: zeige(task.satz.woerter[task.markiert[gewaehlt] ?? -1]?.text ?? "") })
             : t("regal.waehlen")
         }}
       </p>
@@ -195,10 +210,12 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
                     <button
                       type="button"
                       class="regal-karte"
-                      :aria-label="t('regal.zurueck', { wort: task.satz.woerter[task.markiert[j] ?? -1]?.text ?? '' })"
+                      :aria-label="
+                        t('regal.zurueck', { wort: zeige(task.satz.woerter[task.markiert[j] ?? -1]?.text ?? '') })
+                      "
                       @click="zurueck(j)"
                     >
-                      {{ task.satz.woerter[task.markiert[j] ?? -1]?.text }}
+                      {{ zeige(task.satz.woerter[task.markiert[j] ?? -1]?.text ?? "") }}
                     </button>
                   </li>
                 </template>
@@ -256,7 +273,7 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
   outline-offset: 2px;
 }
 .regal-karte[aria-pressed="true"]::before {
-  content: "✓ ";
+  content: "➜ ";
 }
 .regal-ort {
   font-size: 0.75rem;
