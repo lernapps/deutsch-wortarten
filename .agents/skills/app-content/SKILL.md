@@ -58,17 +58,26 @@ Kapitel 5 an Kapitel 3.
 
 ## Exercise patterns
 
-- **Regal einsortieren** (`WortartenRegal`, Modus `wortart`): Satz aus dem Satzbaukasten, markierte Wörter in die
-  offenen Fächer. Props `faecher`, `auswahl` (Bauplan-ids), `markieren`.
-- **Merkmal bestimmen** (`WortartenRegal`, Modus `merkmal`, Prop `frage`): genus, numerus, kasus, artikelart,
-  person, finit, stufe, regiert, lage, pronomenart, konjart.
-- **Form bilden** (`WortartenRegal`, Modus `bilden`, Prop `frage`): plural, fall, personalform, steigerung,
-  ersatz, konjunktion. Ablenker aus `falsch`.
-- **Probe ausführen** (`WortProbe`, Props `probe`, `plaene`, `woerter`): artikel, konjugation, steigerung, beugen,
-  fall. Antwort `{ ergebnis, schluss }`.
-- **Pflichtfrage** je Seite: eine feste Frage zur Probe oder zum typischen Fehler, jede Option mit `info`; die Art
-  wechselt von Seite zu Seite (single-choice, multiple-choice, true-false, matching, ordering).
-- Rückmeldung nennt Wort, Probe und Ergebnis der Probe, nie nur „falsch“. Texte aus `src/data/meldungen.yaml`.
+Jeder Komponentenblock nennt die Daten als Props: `nomen: { data: nomen }`, `verben`, `adjektive`, `adverbien`,
+`praepositionen`, `konjunktionen`, `bauplaene: { data: bauplaene }`, `texte: { data: meldungen }`. Dazu `plaene`
+(ids der Baupläne aus `src/data/bauplaene.yaml`) und die Props des Musters. `klein: true` zeigt den Satz klein, wo die
+Großschreibung ein Nomen verraten würde (Orchestrator, 2026-12-13). Beispiele (`examples`) für Seed 1: `accepted` =
+`solution`, `rejected` = `wrong`.
+
+- **Regal einsortieren** (`WortartenRegal`, `modus: wortart`): `faecher` (offene Fächer), `markieren` (Wortarten, die
+  markiert werden dürfen), `anzahl`. Alle Wörter offener Fächer sind markiert (bei mehr als `anzahl` eine Auswahl),
+  dazu andere bis `anzahl`. Beispiel: `nomen/nomen-finden`, `regal-einstieg`.
+- **Merkmal bestimmen** (`modus: merkmal`, `frage`): genus, numerus, kasus, artikelart, person, finit, stufe,
+  regiert, lage, pronomenart, konjart, das. Beispiel: `faelle/frageprobe`, `kasus`.
+- **Form bilden** (`modus: bilden`, `frage`): plural, fall, praepfall, ersatz, personalform, steigerung,
+  konjunktion, artikel. Beispiel: `faelle/deklinieren`, `fall-bilden`.
+- **Probe ausführen** (`WortProbe`, `probe`, `plaene`, `woerter`, `schluesse`; Schluss `rest` = „eine andere
+  Wortart“): artikel, konjugation, steigerung, beugen, fall. Beispiel: `nomen/nomen-finden`, `probe-artikel`.
+- **Pflichtfrage** je Seite: feste Frage zur Probe oder zum typischen Fehler, jede Option mit `info`; die Art wechselt
+  (single-choice, multiple-choice, true-false, matching).
+- **Rückmeldung**: nennt Wort und Probe, aber nie das Ergebnis oder die Lösung (Regel `quiz-feedback-explains`, K-03
+  geändert am 2026-12-13). Die ausgeführte Probe mit Schluss zeigt „Lösung zeigen“. Alle Texte stehen in
+  `src/data/meldungen.yaml`.
 
 ## Figures
 
@@ -86,10 +95,15 @@ Kapitel 5 an Kapitel 3.
 
 1. Baustein-id aus der Karte, Seite `src/<kapitel>/<seite>.yaml` mit `competencies: [<id>]`, in `chapter.yaml`.
 2. Fehlende Wörter in `src/data/<liste>.yaml` mit allen Feldern ergänzen, am Wörterbuch prüfen.
-3. Neuen Bauplan in `src/data/bauplaene.yaml`; der Test `Satzbaukasten.test.ts` läuft ihn mit 1000 Seeds.
+3. Neuen Bauplan in `src/data/bauplaene.yaml`; der Test `Satzbaukasten.test.ts` baut jeden Bauplan (außer Teilen
+   wie `*-teil`, `einfach`) mit 1000 Seeds.
 4. Neue Meldungen in `src/data/meldungen.yaml`. Blöcke nach den Mustern oben, dazu eine feste Pflichtfrage.
 5. `npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes
 
-None yet.
+- Artikelprobe nur an Nomen in Grundform oder im Plural (Nom., Akk.) und nie an einem Wort direkt hinter einem
+  Begleiter: sonst bewertet die App „die Kakteen“ oder „die kalten Suppen“ falsch (Fachprüfung der Musterseite).
+- Großschreibung verrät das Nomen: Übungen, die Nomen erkennen lassen, mit `klein: true`.
+- Kein Dativ Plural ohne Artikel („schenkt Mädchen die Banane“): mehrdeutig für Kinder.
+- `reason` nennt die Probe, nie ihr Ergebnis.
