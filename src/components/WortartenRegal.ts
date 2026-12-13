@@ -1,0 +1,479 @@
+// Die Logik von WortartenRegal.vue (eigene Komponente von E01 Wortarten, lernapps/deutsch-wortarten).
+// Ein Satz aus dem Satzbaukasten (K-15) liegt als Reihe von Wortkarten vor dem Regal. Modus `wortart`: markierte
+// Karten in die offenen Fächer legen. Modus `merkmal`: für markierte Wörter ein Merkmal bestimmen. Modus `bilden`:
+// die Form wählen, die in eine Lücke passt. check vergleicht mit den Lösungsangaben des Satzes.
+import {
+  falsch,
+  gruppeInFall,
+  haupt,
+  type Kasus,
+  praesens,
+  type Satz,
+  varianten,
+  type Wort,
+  WORTARTEN,
+  zufall,
+} from "./Satzbaukasten.ts";
+import {
+  artikelVon,
+  type Daten,
+  finitVon,
+  fragbar,
+  gruppenIndizes,
+  gruppeVon,
+  ichDu,
+  lexikon,
+  mische,
+  satzFuer,
+  subjektVon,
+  text,
+} from "./Wortarten.ts";
+
+export interface Props extends Daten {
+  /** wortart, merkmal oder bilden. */
+  modus: string;
+  /** Die offenen Fächer (Wortarten). */
+  faecher: string[];
+  /** Welche Wortarten markiert werden dürfen; ohne: alle. */
+  markieren?: string[] | undefined;
+  /** Merkmal oder Form (Modus merkmal und bilden). */
+  frage?: string | undefined;
+  /** Höchstens so viele markierte Wörter. */
+  anzahl?: number | undefined;
+}
+export type Option = { id: string; text: string };
+export type Fach = { id: string; text: string; offen: boolean; hinweis: string; seite: "links" | "rechts" | "rest" };
+export interface Task {
+  modus: string;
+  frage: string;
+  satz: Satz;
+  markiert: number[];
+  /** Modus bilden: die Wörter, an deren Stelle die Lücke steht. */
+  luecke: number[];
+  auftrag: string;
+  faecher: Fach[];
+  optionen: Option[];
+  /** Je markiertem Wort das Fach oder der Wert; im Modus bilden die erlaubten Formen. */
+  loesung: string[];
+  /** Modus merkmal: je markiertem Wort die Probe als Text. Modus bilden: je Option, warum sie nicht passt. */
+  proben: string[];
+  gruende: Record<string, string>;
+}
+/** wortart und merkmal: je markiertem Wort ein Fach oder Wert ("" = noch keins); bilden: die gewählte Form. */
+export type Answer = string[] | string;
+
+const LINKS = ["nomen", "artikel", "verb", "adjektiv", "pronomen"];
+const WERTE: Record<string, string[]> = {
+  genus: ["m", "f", "n"],
+  numerus: ["sg", "pl"],
+  kasus: ["nom", "gen", "dat", "akk"],
+  artikelart: ["bestimmt", "unbestimmt"],
+  person: ["1.sg", "2.sg", "3.sg", "1.pl", "2.pl", "3.pl"],
+  finit: ["finit", "infinit"],
+  stufe: ["positiv", "komparativ", "superlativ"],
+  regiert: ["akk", "dat", "gen"],
+  lage: ["wo", "wohin"],
+  pronomenart: ["personal", "possessiv", "demonstrativ", "relativ"],
+  konjart: ["nebenordnend", "unterordnend"],
+  das: ["artikel", "demonstrativ", "relativ"],
+};
+const FRAGE: Record<string, string> = { nom: "Wer oder was", dat: "Wem", akk: "Wen oder was", gen: "Wessen" };
+
+/** Der Wert eines Merkmals an einem Wort, oder undefined, wenn das Merkmal an ihm nichts entscheidet. */
+function wert(frage: string, w: Wort, satz: Satz, d: Props): string | undefined {
+  const m = w.merkmale;
+  if (!fragbar(w)) return undefined;
+  const lex = lexikon(d);
+  switch (frage) {
+    case "genus":
+      return w.wortart === "nomen" ? lex.nomen.find((n) => n.id === w.lex)?.genus : undefined;
+    case "numerus":
+      return w.wortart === "nomen" ? m.numerus : undefined;
+    case "kasus":
+      return w.wortart === "nomen" ? m.kasus : undefined;
+    case "artikelart":
+      return w.wortart === "artikel" ? m.artikelart : undefined;
+    case "person":
+      return w.wortart === "verb" && m.finit ? `${m.person}.${m.numerus}` : undefined;
+    case "finit":
+      return w.wortart === "verb" ? (m.finit ? "finit" : "infinit") : undefined;
+    case "stufe":
+      return w.wortart === "adjektiv" ? m.stufe : undefined;
+    case "regiert":
+      return w.wortart === "praeposition" ? m.regiert : undefined;
+    case "lage":
+      return w.wortart === "praeposition" ? m.lage : undefined;
+    case "pronomenart":
+      return w.wortart === "pronomen" ? m.pronomenart : undefined;
+    case "konjart":
+      return w.wortart === "konjunktion" ? m.konjart : undefined;
+    case "das": {
+      if (!["das", "die", "der"].includes(w.text.toLowerCase())) return undefined;
+      if (w.wortart === "artikel") return "artikel";
+      return w.wortart === "pronomen" && m.pronomenart !== "personal" ? m.pronomenart : undefined;
+    }
+  }
+  void satz;
+  return undefined;
+}
+
+/** Die Probe für ein Wort und ein Merkmal, als Text. */
+function probe(frage: string, w: Wort, satz: Satz, d: Props): string {
+  const lex = lexikon(d);
+  const werte: Record<string, string> = { wort: w.text, grund: w.grund };
+  if (frage === "genus") werte["artikel"] = artikelVon(lex, w);
+  if (frage === "numerus") {
+    const n = lex.nomen.find((x) => x.id === w.lex);
+    werte["artikel"] = w.merkmale.numerus === "pl" ? artikelVon(lex, w) : "die";
+    werte["form"] = (w.merkmale.numerus === "pl" ? n?.grund : n?.plural) ?? w.text;
+  }
+  if (frage === "kasus") {
+    const k = satz.karten[w.karte];
+    werte["gruppe"] = gruppeVon(satz, w);
+    const praep = k?.woerter.map((i) => satz.woerter[i]).find((x) => x?.wortart === "praeposition");
+    if (
+      praep &&
+      !praep.extra?.["ohneFach"] &&
+      k?.woerter[0] === praep.i &&
+      w === satz.woerter[k.woerter.find((i) => satz.woerter[i]?.wortart === "nomen") ?? -1]
+    ) {
+      werte["praep"] = praep.text;
+      return text(d, "probe.kasus-praep", werte);
+    }
+    const erstesNomen = k?.woerter.map((i) => satz.woerter[i]).find((x) => x?.wortart === "nomen");
+    if (erstesNomen && erstesNomen !== w) return text(d, "probe.kasus-gen", werte);
+    werte["frage"] = FRAGE[w.merkmale.kasus ?? "nom"] ?? "";
+    werte["verb"] = finitVon(satz, w)?.text.toLowerCase() ?? "";
+    return text(d, "probe.kasus", werte);
+  }
+  if (frage === "person") werte["gruppe"] = subjektVon(satz, w);
+  if (frage === "stufe") {
+    const a = lex.adjektive.find((x) => x.id === w.lex);
+    werte["komp"] = haupt(a?.komp ?? "");
+    werte["sup"] = haupt(a?.sup ?? "");
+  }
+  if (frage === "regiert") {
+    const nomen = satz.woerter.find((x) => x.karte === w.karte && x.wortart === "nomen");
+    werte["gruppe"] = nomen ? gruppeVon(satz, nomen) : "";
+  }
+  if (frage === "konjart") {
+    const k = satz.karten[w.karte];
+    const t = satz.teilsaetze[k?.teilsatz ?? 0];
+    werte["verb"] = t ? (satz.woerter[t.finit]?.text ?? "") : "";
+  }
+  return text(d, `probe.${frage}`, werte);
+}
+
+function faecherFuer(d: Props): Fach[] {
+  const alleOffen = WORTARTEN.every((w) => d.faecher.includes(w));
+  const r: Fach[] = WORTARTEN.map((w) => ({
+    id: w,
+    text: text(d, `wortart.${w}`),
+    offen: d.faecher.includes(w),
+    hinweis: d.faecher.includes(w) ? "" : text(d, "regal.geschlossen", { fach: text(d, `kapitel.${w}`) }),
+    seite: LINKS.includes(w) ? "links" : "rechts",
+  }));
+  if (!alleOffen) r.push({ id: "rest", text: text(d, "wortart.rest"), offen: true, hinweis: "", seite: "rest" });
+  return r;
+}
+
+/** Wählt bis zu `anzahl` Wörter, möglichst verschiedener Arten (nach `art`). */
+function auswaehlen(ws: Wort[], anzahl: number, seed: number, art: (w: Wort) => string): Wort[] {
+  const gemischt = mische(ws, seed);
+  const r: Wort[] = [];
+  const arten = new Set<string>();
+  for (const w of gemischt)
+    if (r.length < anzahl && !arten.has(art(w))) {
+      r.push(w);
+      arten.add(art(w));
+    }
+  for (const w of gemischt) if (r.length < anzahl && !r.includes(w)) r.push(w);
+  return r.sort((a, b) => a.i - b.i);
+}
+
+export function generate(seed: number, d: Props): Task {
+  for (let versuch = 0; versuch < 60; versuch++) {
+    const satz = satzFuer(seed + versuch * 1013, d);
+    const task =
+      d.modus === "wortart"
+        ? wortartAufgabe(satz, seed, d)
+        : d.modus === "merkmal"
+          ? merkmalAufgabe(satz, seed, d)
+          : bildenAufgabe(satz, seed, d);
+    if (task) return task;
+  }
+  throw new Error(`WortartenRegal: keine Aufgabe für ${d.modus} ${d.frage ?? ""}`);
+}
+
+function basis(satz: Satz, d: Props, auftrag: string): Task {
+  return {
+    modus: d.modus,
+    frage: d.frage ?? "",
+    satz,
+    markiert: [],
+    luecke: [],
+    auftrag,
+    faecher: faecherFuer(d),
+    optionen: [],
+    loesung: [],
+    proben: [],
+    gruende: {},
+  };
+}
+
+function wortartAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
+  const markieren = d.markieren ?? WORTARTEN;
+  const ws = satz.woerter.filter((w) => fragbar(w) && markieren.includes(w.wortart));
+  if (!ws.some((w) => d.faecher.includes(w.wortart))) return undefined;
+  const gewaehlt = auswaehlen(ws, d.anzahl ?? 4, seed, (w) => w.wortart);
+  if (!gewaehlt.some((w) => d.faecher.includes(w.wortart))) return undefined;
+  const t = basis(satz, d, text(d, "auftrag.wortart"));
+  t.markiert = gewaehlt.map((w) => w.i);
+  t.loesung = gewaehlt.map((w) => (d.faecher.includes(w.wortart) ? w.wortart : "rest"));
+  return t;
+}
+
+function merkmalAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
+  const frage = d.frage ?? "genus";
+  const ws = satz.woerter.filter((w) => wert(frage, w, satz, d) !== undefined);
+  if (ws.length === 0) return undefined;
+  const gewaehlt = auswaehlen(ws, d.anzahl ?? 3, seed, (w) => wert(frage, w, satz, d) ?? "");
+  const t = basis(satz, d, text(d, `auftrag.${frage}`));
+  t.markiert = gewaehlt.map((w) => w.i);
+  t.loesung = gewaehlt.map((w) => wert(frage, w, satz, d) ?? "");
+  t.optionen = (WERTE[frage] ?? []).map((v) => ({ id: v, text: text(d, `wert.${v}`) }));
+  t.proben = gewaehlt.map((w) => probe(frage, w, satz, d));
+  return t;
+}
+
+/** Eine Aufgabe „Form bilden“: Lücke, Angebote (richtig und Ablenker aus `falsch`), erlaubte Formen. */
+function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
+  const frage = d.frage ?? "plural";
+  const lex = lexikon(d);
+  const z = zufall(seed * 7 + 1);
+  const t = basis(satz, d, "");
+  const optionen: { text: string; grund: string }[] = [];
+  let richtig: string[] = [];
+  const falschGrund = (id: string, werte: Record<string, string>) => text(d, id, werte);
+
+  if (frage === "plural") {
+    const ws = satz.woerter.filter(
+      (w) =>
+        w.wortart === "nomen" &&
+        w.merkmale.numerus === "pl" &&
+        w.merkmale.kasus !== "dat" &&
+        w.merkmale.kasus !== "gen",
+    );
+    const n = ws.length > 0 ? z.wahl(ws) : undefined;
+    const e = lex.nomen.find((x) => x.id === n?.lex);
+    if (!n || !e?.plural || e.plural === e.grund) return undefined;
+    t.luecke = [n.i];
+    richtig = [n.text];
+    const nomen = `${artikelVon(lex, n)} ${e.grund}`;
+    t.auftrag = text(d, "bilden.plural", { nomen });
+    for (const f of falsch(satz, "plural", seed, lex).filter((f) => f.wort === n.i))
+      optionen.push({ text: f.text, grund: falschGrund("grund.plural", { nomen, grund: e.grund }) });
+  } else if (frage === "fall" || frage === "ersatz") {
+    const ws = satz.woerter.filter((w) => {
+      const k = satz.karten[w.karte];
+      return (
+        w.wortart === "nomen" &&
+        k?.rolle === "objekt" &&
+        k.form === "nominalgruppe" &&
+        satz.woerter[k.woerter[0] ?? -1] !== undefined &&
+        gruppenIndizes(satz, w)[0] === k.woerter[0]
+      );
+    });
+    const n = ws.length > 0 ? z.wahl(ws) : undefined;
+    if (!n) return undefined;
+    const kasus = n.merkmale.kasus as Kasus;
+    t.luecke = gruppenIndizes(satz, n);
+    const gruppe = gruppeVon(satz, n);
+    const nom = gruppeInFall(satz, n.karte, "nom", lex);
+    if (frage === "fall") {
+      richtig = [gruppe];
+      t.auftrag = text(d, "bilden.fall", { gruppe: nom });
+      for (const f of falsch(satz, "kasus", seed, lex).filter((f) => f.wort === n.i && f.wert !== "gen"))
+        optionen.push({ text: f.text, grund: falschGrund("grund.fall", { wert: text(d, `wert.${f.wert}`) }) });
+    } else {
+      const g = (lex.nomen.find((x) => x.id === n.lex)?.genus ?? "m") as "m" | "f" | "n";
+      const pl = n.merkmale.numerus === "pl";
+      const formen: Record<string, Record<Kasus, string>> = {
+        m: { nom: "er", gen: "seiner", dat: "ihm", akk: "ihn" },
+        f: { nom: "sie", gen: "ihrer", dat: "ihr", akk: "sie" },
+        n: { nom: "es", gen: "seiner", dat: "ihm", akk: "es" },
+        pl: { nom: "sie", gen: "ihrer", dat: "ihnen", akk: "sie" },
+      };
+      const ziel = formen[pl ? "pl" : g]?.[kasus] ?? "";
+      richtig = [ziel];
+      t.auftrag = text(d, "bilden.ersatz", { gruppe });
+      const andere = new Set<string>();
+      for (const key of ["m", "f", "n", "pl"])
+        for (const k of ["dat", "akk"] as Kasus[]) andere.add(formen[key]?.[k] ?? "");
+      for (const a of andere)
+        if (a && a !== ziel) optionen.push({ text: a, grund: falschGrund("grund.ersatz", { gruppe }) });
+    }
+  } else if (frage === "personalform") {
+    const ws = satz.woerter.filter((w) => w.wortart === "verb" && w.merkmale.finit);
+    const v = ws.length > 0 ? z.wahl(ws) : undefined;
+    const e = lex.verben.find((x) => x.id === v?.lex);
+    if (!v || !e) return undefined;
+    t.luecke = [v.i];
+    // alle erlaubten Formen der Person, die Form im Satz zuerst
+    const erlaubt = varianten(praesens(e, v.merkmale.person ?? 3, v.merkmale.numerus ?? "sg"));
+    richtig = [v.text, ...erlaubt.filter((x) => x !== v.text)];
+    const alle = falsch(satz, "person", seed, lex).filter((f) => f.wort === v.i);
+    const { du } = ichDu(lex, v);
+    for (const f of falsch(satz, "vokalwechsel", seed, lex).filter((f) => f.wort === v.i))
+      optionen.push({ text: f.text, grund: falschGrund("grund.vokalwechsel", { grund: e.inf, du }) });
+    for (const f of alle)
+      optionen.push({
+        text: f.text,
+        grund: falschGrund("grund.personalform", { wert: text(d, `wert.${f.wert}`), gruppe: subjektVon(satz, v) }),
+      });
+    t.auftrag = text(d, "bilden.personalform", { grund: e.inf });
+  } else if (frage === "steigerung") {
+    const ws = satz.woerter.filter((w) => w.wortart === "adjektiv" && w.merkmale.stufe !== "positiv");
+    const a = ws.length > 0 ? z.wahl(ws) : undefined;
+    const e = lex.adjektive.find((x) => x.id === a?.lex);
+    if (!a || !e) return undefined;
+    const am = satz.woerter[a.i - 1];
+    t.luecke = a.merkmale.stufe === "superlativ" && am?.extra?.["ohneFach"] ? [a.i - 1, a.i] : [a.i];
+    richtig = varianten(a.merkmale.stufe === "superlativ" ? e.sup : e.komp);
+    t.auftrag = text(d, "bilden.steigerung", { grund: e.grund, wert: text(d, `wert.${a.merkmale.stufe}`) });
+    for (const f of falsch(satz, "stufe", seed, lex).filter((f) => f.wort === a.i && f.wert === a.merkmale.stufe))
+      optionen.push({ text: f.text, grund: falschGrund("grund.steigerung", { grund: e.grund }) });
+    const andere = a.merkmale.stufe === "superlativ" ? haupt(e.komp) : haupt(e.sup);
+    optionen.push({ text: andere, grund: falschGrund("grund.steigerung", { grund: e.grund }) });
+  } else if (frage === "konjunktion") {
+    const k = satz.woerter.find((w) => w.wortart === "konjunktion" && fragbar(w));
+    const e = lex.konjunktionen.find((x) => x.id === k?.lex);
+    if (!k || !e) return undefined;
+    t.luecke = [k.i];
+    richtig = lex.konjunktionen
+      .filter(
+        (x) => x.art === e.art && x.bedeutung === e.bedeutung && (x.braucht ?? "") === (e.braucht ?? "") && !x.meiden,
+      )
+      .map((x) => x.wort);
+    t.auftrag = text(d, "bilden.konjunktion", { wert: text(d, `bedeutung.${e.bedeutung}`) });
+    for (const x of lex.konjunktionen)
+      if (!x.meiden && !richtig.includes(x.wort) && !x.braucht)
+        optionen.push({
+          text: x.wort,
+          grund: falschGrund("grund.konjunktion", { wert: text(d, `bedeutung.${e.bedeutung}`) }),
+        });
+  } else if (frage === "artikel") {
+    const ws = satz.woerter.filter((w) => w.wortart === "nomen");
+    const n = ws.length > 0 ? z.wahl(ws) : undefined;
+    if (!n) return undefined;
+    t.markiert = [n.i];
+    richtig = [artikelVon(lex, n)];
+    t.auftrag = text(d, "bilden.artikel", { grund: n.grund });
+    for (const a of ["der", "die", "das"])
+      if (a !== richtig[0]) optionen.push({ text: a, grund: falschGrund("grund.artikel", {}) });
+  } else return undefined;
+
+  // Angebote: die Hauptform und bis zu drei Ablenker, gemischt; nie eine erlaubte Form als Ablenker
+  const ablenker: { text: string; grund: string }[] = [];
+  for (const o of mische(optionen, seed))
+    if (!richtig.includes(o.text) && !ablenker.some((a) => a.text === o.text) && ablenker.length < 3) ablenker.push(o);
+  if (ablenker.length === 0) return undefined;
+  const haupttext = richtig[0] ?? "";
+  t.optionen = mische([haupttext, ...ablenker.map((a) => a.text)], seed + 1).map((x) => ({ id: x, text: x }));
+  if (frage === "artikel") t.optionen = ["der", "die", "das"].map((x) => ({ id: x, text: x }));
+  t.loesung = richtig;
+  for (const a of ablenker) t.gruende[a.text] = text(d, "falsch.form", { form: a.text, grund: a.grund });
+  return t;
+}
+
+export function check(task: Task, answer: Answer | undefined): boolean {
+  if (answer === undefined) return false;
+  if (task.modus === "bilden") return typeof answer === "string" && task.loesung.includes(answer.trim());
+  return Array.isArray(answer) && task.loesung.every((l, i) => answer[i] === l);
+}
+
+export function solution(task: Task): Answer {
+  return task.modus === "bilden" ? (task.loesung[0] ?? "") : [...task.loesung];
+}
+
+export function wrong(task: Task): Answer {
+  if (task.modus === "bilden") return task.optionen.find((o) => !task.loesung.includes(o.id))?.id ?? "";
+  const r = [...task.loesung];
+  const andere =
+    task.modus === "wortart" ? task.faecher.filter((f) => f.offen).map((f) => f.id) : task.optionen.map((o) => o.id);
+  r[0] = andere.find((x) => x !== r[0]) ?? "";
+  return r;
+}
+
+/** Die Meldung: was am gewählten Fach nicht passt, die Probe für das Wort, oder warum die Form nicht passt. */
+export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
+  if (task.modus === "bilden") {
+    if (typeof answer !== "string" || !answer) return text(props, "fehlt.bilden");
+    return task.gruende[answer.trim()];
+  }
+  if (!Array.isArray(answer) || task.loesung.some((_, i) => !answer[i]))
+    return text(props, task.modus === "wortart" ? "fehlt.wortart" : "fehlt.merkmal");
+  const i = task.loesung.findIndex((l, j) => answer[j] !== l);
+  if (i < 0) return undefined;
+  const w = task.satz.woerter[task.markiert[i] ?? -1];
+  if (!w) return undefined;
+  const klein = w.wortart === "nomen" ? w.text : w.text.toLowerCase();
+  if (task.modus === "wortart") return text(props, `nicht.${answer[i]}`, { wort: klein });
+  return task.proben[i];
+}
+
+/** Die Meldung, wenn das Kind ohne Antwort prüft. */
+export function unanswered(props: Props, _lang?: string): string {
+  return text(
+    props,
+    props.modus === "wortart" ? "fehlt.wortart" : props.modus === "merkmal" ? "fehlt.merkmal" : "fehlt.bilden",
+  );
+}
+
+/** Der Satz als Text: markierte Wörter fett, die Lücke als ___. */
+export function satzText(task: Task): string {
+  const nach = new Map(task.satz.luecken.map((l) => [l.nach, l.muss]));
+  const teile: string[] = [];
+  for (const w of task.satz.woerter) {
+    if (task.luecke.includes(w.i)) {
+      if (w.i === task.luecke[0]) teile.push(`___${nach.get(task.luecke[task.luecke.length - 1] ?? -1) ?? ""}`);
+      continue;
+    }
+    teile.push((task.markiert.includes(w.i) ? `**${w.text}**` : w.text) + (nach.get(w.i) ?? ""));
+  }
+  return teile.join(" ");
+}
+
+export function describe(task: Task, _props: Props, _lang: string): { task: string; solution: string } {
+  const satz = satzText(task);
+  if (task.modus === "bilden")
+    return {
+      task: `${task.auftrag}\n\n${satz}\n\nAngebote: ${task.optionen.map((o) => o.text).join(" · ")}`,
+      solution: `In die Lücke passt „${task.loesung[0] ?? ""}“.`,
+    };
+  const namen = (id: string) =>
+    task.modus === "wortart"
+      ? (task.faecher.find((f) => f.id === id)?.text ?? id)
+      : (task.optionen.find((o) => o.id === id)?.text ?? id);
+  const offen =
+    task.modus === "wortart"
+      ? task.faecher.filter((f) => f.offen).map((f) => f.text)
+      : task.optionen.map((o) => o.text);
+  return {
+    task: `${task.auftrag}\n\n${satz}\n\nZur Wahl: ${offen.join(" · ")}`,
+    solution: task.markiert
+      .map((i, j) => `„${task.satz.woerter[i]?.text ?? ""}“: ${namen(task.loesung[j] ?? "")}`)
+      .join("; "),
+  };
+}
+
+export const about = {
+  task: "Ein Satz liegt als Reihe von Wortkarten vor dem Wortarten-Regal. Je nach Aufgabe legt das Kind die markierten Karten in die offenen Fächer (Nomen, Artikel, Verb, Adjektiv, Pronomen links; Adverb, Präposition, Konjunktion rechts; „Noch kein Fach“ für Wörter, deren Fach noch zu ist), bestimmt ein Merkmal (Genus, Numerus, Fall, Person, Steigerungsstufe …) oder wählt die Form, die in eine Lücke passt. Danach drückt es „Prüfen“.",
+  answer: "Je markierter Karte ein Fach oder ein Merkmal, oder eine Form für die Lücke.",
+  correct:
+    "Richtig, wenn jede Karte im Fach ihrer Wortart liegt, jedes Merkmal stimmt oder die Form in die Lücke passt.",
+  mistakes: [
+    "Die Wortart nach dem Sinn bestimmt statt mit der Probe (zum Beispiel „Freude“ nicht als Nomen erkannt).",
+    "Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.",
+  ],
+};

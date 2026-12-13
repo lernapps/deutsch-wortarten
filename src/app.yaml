@@ -1,10 +1,18 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/sprache
+title: Wortarten
+intro: |
+  Zu welcher Wortart gehört ein Wort? Du musst nicht raten. Du kannst das Wort befragen: Passt ein Artikel davor?
+  Kann ich es konjugieren, steigern oder beugen? Oder bleibt es immer gleich? Jede Antwort ist eine **Probe**.
+  Mit den Proben sortierst du Wörter in ein **Wortarten-Regal**. Jedes Kapitel öffnet ein neues Fach, bis das
+  Regal voll ist. Die Sätze baut die App immer neu. Manche sind ein bisschen verrückt: „Eine Giraffe putzt das
+  Klavier.“ Das ist Absicht. Die Wortart hängt am Bau des Satzes, nicht am Sinn.
 languages: [de]
-chapters: [thema]
+chapters: [nomen]
+tutor:
+  rules: |
+    Die App übt Wortarten mit Proben (Artikelprobe, Konjugationsprobe, Steigerungsprobe, Beugeprobe, Frageprobe
+    nach dem Fall, Ersatzprobe). Hilf dem Kind, die Probe selbst auszuführen, statt die Wortart zu nennen. Die
+    Fachwörter sind Nomen (nicht Substantiv), Artikel, Verb, Adjektiv, Pronomen, Präposition, Konjunktion, Adverb.
+    „mein“ und „dieser“ vor einem Nomen heißen hier Pronomen (Begleiter); manche Bücher nennen sie Artikel.

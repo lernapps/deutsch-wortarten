@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nomen finden
+description: "Mit der Artikelprobe Nomen im Satz finden: das erste Fach im Wortarten-Regal."
+competencies: [nomen-und-artikel]
+blocks:
+  - type: section
+    id: einstieg
+    title: Das erste Fach
+    blocks:
+      - type: text
+        text: |
+          Unten steht ein Satz als Reihe von Wortkarten. Darunter steht das Wortarten-Regal. Heute ist nur ein Fach
+          offen: **Nomen**. Wähl eine markierte Karte und leg sie ins Fach Nomen oder in „Noch kein Fach“. Am Ende
+          dieser Seite kannst du jedes Nomen sicher finden.
+      - type: vue-component
+        id: regal-einstieg
+        component: WortartenRegal
+        props:
+          modus: wortart
+          faecher: [nomen]
+          markieren: [nomen, verb, adjektiv]
+          anzahl: 3
+          plaene: [nominal]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["nomen", "rest", "nomen"], seed: 1 }
+          rejected:
+            - { answer: ["rest", "rest", "nomen"], seed: 1 }
+            - { answer: ["nomen", "nomen", "nomen"], seed: 1 }
+  - type: section
+    id: probe
+    title: Die Artikelprobe
+    blocks:
+      - type: text
+        text: |
+          Hast du nach dem Sinn sortiert? „Dinge, die man anfassen kann“? Das klappt nicht immer. Sicherer ist eine
+          **Probe**: Du fragst das Wort, wie es gebaut ist.
+
+          Die Frage an ein Nomen heißt: Passt „der“, „die“ oder „das“ davor? Wenn ja, ist das Wort ein Nomen.
+      - type: definition
+        term: Nomen
+        explanation: |
+          Ein Nomen ist ein Wort, vor das ein Artikel passt: der Hund, die Freude, das Klavier. Nomen schreibst du
+          groß.
+      - type: definition
+        term: Artikelprobe
+        explanation: |
+          Die Artikelprobe prüft, ob ein Wort ein Nomen ist: Du setzt „der“, „die“ oder „das“ davor. Passt einer
+          davon, ist es ein Nomen.
+      - type: example
+        title: Die Artikelprobe am Satz „Eine Giraffe putzt das Klavier.“
+        blocks:
+          - type: table
+            caption: Passt „der“, „die“ oder „das“ davor?
+            header: [Wort, Probe, Schluss]
+            rows:
+              - [Giraffe, die Giraffe ✓, Nomen]
+              - [putzt, der putzt? die putzt? ✗, kein Nomen]
+              - [Klavier, das Klavier ✓, Nomen]
+  - type: section
+    id: merke
+    title: Nicht nach dem Sinn
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nomen sind nicht nur Dinge, die man anfassen kann. Auch Gefühle, Ideen und Zeiten sind Nomen: die
+              Freude, die Idee, der Montag. Die Artikelprobe findet sie alle.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: probe-artikel
+        component: WortProbe
+        props:
+          probe: artikel
+          plaene: [nominal, adjektiv-attribut]
+          woerter: [nomen, verb, adjektiv]
+          schluesse: [nomen, rest]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: { ergebnis: "nein", schluss: "rest" }, seed: 1 }
+          rejected:
+            - { answer: { ergebnis: "nein", schluss: "nomen" }, seed: 1 }
+      - type: single-choice
+        id: freude
+        text: Ist „Freude“ ein Nomen?
+        options:
+          - text: Ja, denn „die Freude“ passt.
+            correct: true
+            info: Richtig. Vor „Freude“ passt „die“. Die Artikelprobe entscheidet, nicht der Sinn.
+          - text: Nein, denn Freude kann man nicht anfassen.
+            correct: false
+            info: "Das ist ein Urteil nach dem Sinn. Mach die Artikelprobe: „die Freude“ passt."
+          - text: Nein, denn es ist ein Gefühl.
+            correct: false
+            info: "Auch Gefühle können Nomen sein. Mach die Artikelprobe: „die Freude“ passt."
+        explanation: Vor „Freude“ passt der Artikel „die“. Also ist „Freude“ ein Nomen.
+      - type: multiple-choice
+        id: welche-nomen
+        text: Welche dieser Wörter sind Nomen? Mach bei jedem die Artikelprobe.
+        options:
+          - text: Montag
+            correct: true
+            info: „der Montag“ passt. Montag ist ein Nomen.
+          - text: lachen
+            correct: false
+            info: „der lachen“, „die lachen“, „das lachen“ passt nicht. Es ist kein Nomen.
+          - text: Idee
+            correct: true
+            info: „die Idee“ passt. Idee ist ein Nomen.
+          - text: leise
+            correct: false
+            info: "„die leise“ allein passt nicht. Dann fehlt ein Nomen: „die leise Maus“. Es ist kein Nomen."
+          - text: Mut
+            correct: true
+            info: „der Mut“ passt. Mut ist ein Nomen.
+        explanation: Montag, Idee und Mut sind Nomen. Vor sie passt ein Artikel. Vor „lachen“ und „leise“ passt keiner.
+      - type: vue-component
+        id: regal-satz
+        component: WortartenRegal
+        props:
+          modus: wortart
+          faecher: [nomen]
+          markieren: [nomen, verb, adjektiv]
+          anzahl: 5
+          plaene: [nominal, adjektiv-attribut]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["nomen", "rest", "nomen", "nomen"], seed: 1 }
+          rejected:
+            - { answer: ["rest", "rest", "rest", "rest"], seed: 1 }
+      - type: text
+        text: |
+          Geschafft: Das Fach Nomen steht. Auf der nächsten Seite öffnet sich das Fach daneben: die Artikel, die
+          vor dem Nomen stehen.

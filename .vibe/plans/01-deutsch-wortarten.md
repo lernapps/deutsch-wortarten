@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-wortarten, first version
@@ -31,6 +31,13 @@ Merkmale (Genus, Numerus, Kasus, Person, Steigerungsstufe) und bilden verlangte 
 - Die „Wiederholung (recap)“ des Issues innerhalb der App (Kap. 1 in Kap. 2 und 5, Kap. 3 in Kap. 6) wird keine
   Recap-Seite, weil die App diese Bausteine selbst übt (structure.md: „A competency the app practises on a page of its
   own gets no recap page“). Stattdessen ein kurzer Erinnerungsabsatz am Anfang des Kapitels.
+- Kein `scope`: Die App hat keine offene Aufgabe (`open-task`) und folgt keinem Material des Creators; alle Aufgaben
+  prüft die App selbst.
+- Daten statt Code (Nachtrag 3): Wortlisten, Baupläne und alle Texte für Kinder stehen in `src/data/` und gehen als
+  Props in die Komponenten. Data-Props heißen `nomen`, `verben`, `adjektive`, `adverbien`, `praepositionen`,
+  `konjunktionen`, `bauplaene`, `texte`; `plaene` sind die ids der Baupläne eines Blocks.
+- WortProbe-Rückmeldung zeigt die richtig ausgeführte Probe (K-03). Das Tooling (quiz-feedback-explains, Hinweis) will
+  in `reason` nie die Lösung; beim Orchestrator gemeldet.
 
 ## Notes
 
@@ -290,14 +297,14 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Satzbaukasten: Kern (Satzbaukasten.ts nach den bestätigten Kerntypen), erste Wortlisten (Nomen, Verben) und Bauplan 'nominal', Test mit 1000 Seeds; Größe gzip messen und melden
-- [ ] WortartenRegal (Modus wortart) und WortProbe (Probe artikel) mit Logikmodul und Tests
-- [ ] Musterseite nomen/nomen-finden: Text, Artikelprobe, Regal mit Fach Nomen, WortProbe, feste Frage; als Lernender prüfen
+- [x] Satzbaukasten: Kern (Satzbaukasten.ts nach den bestätigten Kerntypen), erste Wortlisten (Nomen, Verben) und Bauplan 'nominal', Test mit 1000 Seeds; Größe gzip messen und melden
+- [x] WortartenRegal (Modus wortart) und WortProbe (Probe artikel) mit Logikmodul und Tests
+- [x] Musterseite nomen/nomen-finden: Text, Artikelprobe, Regal mit Fach Nomen, WortProbe, feste Frage; als Lernender prüfen
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

@@ -62,70 +62,70 @@ export type NomenEintrag = {
   id: string;
   grund: string;
   genus: string;
-  plural?: string;
+  plural?: string | undefined;
   genSg: string;
-  obl?: string;
+  obl?: string | undefined;
   gruppe: string;
-  erstglied?: string;
-  extra?: Record<string, unknown>;
+  erstglied?: string | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 export type VerbEintrag = {
   id: string;
   inf: string;
-  du?: string;
-  er?: string;
-  praesens?: string[];
+  du?: string | undefined;
+  er?: string | undefined;
+  praesens?: string[] | undefined;
   valenz: string[];
   subjekt: string[];
-  akk?: string[];
-  dat?: string[];
-  lage?: string;
-  satz?: string;
-  praet?: string;
-  partizip2?: string;
-  hilfsverb?: string;
-  klasse?: string;
-  trennbar?: string;
-  konj1?: string;
-  konj2?: string;
-  extra?: Record<string, unknown>;
+  akk?: string[] | undefined;
+  dat?: string[] | undefined;
+  lage?: string | undefined;
+  satz?: string | undefined;
+  praet?: string | undefined;
+  partizip2?: string | undefined;
+  hilfsverb?: string | undefined;
+  klasse?: string | undefined;
+  trennbar?: string | undefined;
+  konj1?: string | undefined;
+  konj2?: string | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 export type AdjektivEintrag = {
   id: string;
   grund: string;
   komp: string;
   sup: string;
-  attr?: string;
-  attributiv?: boolean;
+  attr?: string | undefined;
+  attributiv?: boolean | undefined;
   gruppen: string[];
-  extra?: Record<string, unknown>;
+  extra?: Record<string, unknown> | undefined;
 };
 export type AdverbEintrag = {
   id: string;
   wort: string;
   art: string;
-  komp?: string;
-  sup?: string;
-  verwandt?: boolean;
-  extra?: Record<string, unknown>;
+  komp?: string | undefined;
+  sup?: string | undefined;
+  verwandt?: boolean | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 export type PraepEintrag = {
   id: string;
   wort: string;
   fall: string;
   gruppen: string[];
-  verschmilzt?: string[];
-  plural?: boolean;
-  extra?: Record<string, unknown>;
+  verschmilzt?: string[] | undefined;
+  plural?: boolean | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 export type KonjEintrag = {
   id: string;
   wort: string;
   art: string;
   bedeutung: string;
-  meiden?: boolean;
-  braucht?: string;
-  extra?: Record<string, unknown>;
+  meiden?: boolean | undefined;
+  braucht?: string | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 export type Lexikon = {
   nomen: NomenEintrag[];
@@ -141,32 +141,32 @@ export type Glied = {
   rolle: string;
   /** Auswahl der Formen; der Seed entscheidet. */
   form: string[];
-  fall?: string;
+  fall?: string | undefined;
   /** Präpositionalgruppe: Auswahl aus akk, dat, gen, wechsel. */
-  praep?: string[];
+  praep?: string[] | undefined;
   /** Wahrscheinlichkeit für ein Genitivattribut nach dem Nomen („das Klavier der Tante“). */
-  genitiv?: number;
+  genitiv?: number | undefined;
   /** Erlaubte Begleiter des Nomens: bestimmt, unbestimmt, possessiv, demonstrativ, ohne. */
-  begleiter?: string[];
+  begleiter?: string[] | undefined;
   /** Wahrscheinlichkeit für ein Adjektiv vor dem Nomen. */
-  adjektiv?: number;
-  numerus?: string[];
-  person?: number[];
-  gruppe?: string[];
-  adverbart?: string[];
+  adjektiv?: number | undefined;
+  numerus?: string[] | undefined;
+  person?: number[] | undefined;
+  gruppe?: string[] | undefined;
+  adverbart?: string[] | undefined;
   /** Freies Glied: Wahrscheinlichkeit, dass es vorkommt. */
-  vielleicht?: number;
+  vielleicht?: number | undefined;
   /** Prädikativ: erlaubte Steigerungsstufen. */
-  stufe?: string[];
+  stufe?: string[] | undefined;
   /** Prädikativ im Komparativ: Wahrscheinlichkeit für einen Vergleich mit „als“. */
-  vergleich?: number;
+  vergleich?: number | undefined;
   /** Pronomen: personal, demonstrativ, relativ. */
-  pronomen?: string;
+  pronomen?: string | undefined;
   /** Pronomen im zweiten Satz: steht für das Nomen der Karte mit dieser Rolle im ersten Satz. */
-  bezug?: string;
+  bezug?: string | undefined;
   /** Prädikat: Wahrscheinlichkeit für „gehen“ mit einem zweiten Verb im Infinitiv. */
-  infinitiv?: number;
-  extra?: Record<string, unknown>;
+  infinitiv?: number | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 export type Bauplan = {
   id: string;
@@ -174,14 +174,14 @@ export type Bauplan = {
   verbstellung: string;
   zeitform: string;
   glieder: Glied[];
-  verb?: { ids?: string[]; lage?: string; satz?: string };
+  verb?: { ids?: string[] | undefined; lage?: string | undefined; satz?: string | undefined } | undefined;
   /** Zwei Teilsätze: mit Konjunktion (art, bedeutung) oder als zwei Sätze (art: punkt). */
-  verbunden?: { art: string; bedeutung?: string[]; teile: string[] };
+  verbunden?: { art: string; bedeutung?: string[] | undefined; teile: string[] } | undefined;
   /** Relativsatz an das Nomen der Karte mit der Rolle `an` (die letzte Karte des Hauptsatzes). */
-  relativ?: { an: string; teil: string };
+  relativ?: { an: string; teil: string } | undefined;
   /** Anteil absurder Sätze, Standard 0.15. */
-  absurd?: number;
-  extra?: Record<string, unknown>;
+  absurd?: number | undefined;
+  extra?: Record<string, unknown> | undefined;
 };
 
 // ---------- Ergebnis ----------
@@ -296,6 +296,8 @@ const tabelle = (zeilen: string[]): Tabelle => {
 const endung = (e: string) => (e === "-" ? "" : e);
 
 // ---------- Tabellen der Kernlogik ----------
+/** Der bestimmte Artikel im Nominativ Singular je Genus. */
+export const BESTIMMT_NOM: Record<Genus, string> = { m: "der", f: "die", n: "das" };
 const BESTIMMT = tabelle(["der die das die", "des der des der", "dem der dem den", "den die das die"]);
 const EIN = tabelle(["- e - e", "es er es er", "em er em en", "en e - e"]);
 const DIES = tabelle(["er e es e", "es er es er", "em er em en", "en e es e"]);

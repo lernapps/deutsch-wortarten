@@ -1,0 +1,215 @@
+# Texte und Meldungen für WortProbe und WortartenRegal (Regeln #488, Nachtrag 3: Texte für Kinder kommen über
+# Props). Platzhalter in geschweiften Klammern füllt die Komponente: {wort}, {grund}, {artikel}, {nomen}, {ich},
+# {du}, {komp}, {sup}, {gebeugt}, {frage}, {verb}, {gruppe}, {fall}, {fach}, {wert}, {form}.
+# Namen der Wortarten und Fächer
+- { id: wortart.nomen, text: Nomen }
+- { id: wortart.artikel, text: Artikel }
+- { id: wortart.verb, text: Verb }
+- { id: wortart.adjektiv, text: Adjektiv }
+- { id: wortart.pronomen, text: Pronomen }
+- { id: wortart.adverb, text: Adverb }
+- { id: wortart.praeposition, text: Präposition }
+- { id: wortart.konjunktion, text: Konjunktion }
+- { id: wortart.rest, text: Noch kein Fach }
+- { id: kapitel.nomen, text: Kapitel 1 }
+- { id: kapitel.artikel, text: Kapitel 1 }
+- { id: kapitel.praeposition, text: Kapitel 2 }
+- { id: kapitel.verb, text: Kapitel 3 }
+- { id: kapitel.adjektiv, text: Kapitel 4 }
+- { id: kapitel.adverb, text: Kapitel 4 }
+- { id: kapitel.konjunktion, text: Kapitel 5 }
+- { id: kapitel.pronomen, text: Kapitel 6 }
+# Regal
+- { id: regal.name, text: Wortarten-Regal }
+- { id: regal.links, text: ändern ihre Form }
+- { id: regal.rechts, text: bleiben immer gleich }
+- { id: regal.geschlossen, text: "kommt in {fach}" }
+- { id: regal.karten, text: Wortkarten des Satzes }
+- { id: regal.zu-sortieren, text: "zu sortieren, liegt in: {fach}" }
+- { id: regal.kein-fach, text: noch keinem Fach }
+- { id: regal.gewaehlt, text: "Gewählt: {wort}. Wähl jetzt ein Fach." }
+- { id: regal.waehlen, text: Wähl eine markierte Wortkarte. }
+- { id: regal.zurueck, text: "{wort} zurücklegen" }
+- { id: regal.im-fach, text: "Im Fach {fach}:" }
+- { id: auftrag.wortart, text: Leg jede markierte Wortkarte in ihr Fach. }
+# Merkmale: Auftrag, Werte
+- { id: auftrag.genus, text: "Bestimme das Genus jedes markierten Nomens." }
+- { id: auftrag.numerus, text: "Bestimme den Numerus jedes markierten Nomens." }
+- { id: auftrag.kasus, text: "In welchem Fall steht jedes markierte Nomen?" }
+- { id: auftrag.artikelart, text: "Ist der markierte Artikel bestimmt oder unbestimmt?" }
+- { id: auftrag.person, text: "Bestimme Person und Numerus jeder markierten Personalform." }
+- { id: auftrag.finit, text: "Ist das markierte Verb eine Personalform oder ein Infinitiv?" }
+- { id: auftrag.stufe, text: "In welcher Steigerungsstufe steht das markierte Adjektiv?" }
+- { id: auftrag.regiert, text: "Welchen Fall verlangt die markierte Präposition hier?" }
+- { id: auftrag.lage, text: "Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“?" }
+- { id: auftrag.pronomenart, text: "Welche Art von Pronomen ist das markierte Wort?" }
+- { id: auftrag.konjart, text: "Ist die markierte Konjunktion nebenordnend oder unterordnend?" }
+- { id: auftrag.das, text: "Was ist das markierte „das“ oder „die“ hier?" }
+- { id: wert.m, text: Maskulinum }
+- { id: wert.f, text: Femininum }
+- { id: wert.n, text: Neutrum }
+- { id: wert.sg, text: Singular }
+- { id: wert.pl, text: Plural }
+- { id: wert.nom, text: Nominativ }
+- { id: wert.gen, text: Genitiv }
+- { id: wert.dat, text: Dativ }
+- { id: wert.akk, text: Akkusativ }
+- { id: wert.bestimmt, text: bestimmt }
+- { id: wert.unbestimmt, text: unbestimmt }
+- { id: wert.1.sg, text: 1. Person Singular }
+- { id: wert.2.sg, text: 2. Person Singular }
+- { id: wert.3.sg, text: 3. Person Singular }
+- { id: wert.1.pl, text: 1. Person Plural }
+- { id: wert.2.pl, text: 2. Person Plural }
+- { id: wert.3.pl, text: 3. Person Plural }
+- { id: wert.finit, text: Personalform }
+- { id: wert.infinit, text: Infinitiv }
+- { id: wert.positiv, text: Positiv }
+- { id: wert.komparativ, text: Komparativ }
+- { id: wert.superlativ, text: Superlativ }
+- { id: wert.wo, text: Wo? }
+- { id: wert.wohin, text: Wohin? }
+- { id: wert.personal, text: Personalpronomen }
+- { id: wert.possessiv, text: Possessivpronomen }
+- { id: wert.demonstrativ, text: Demonstrativpronomen }
+- { id: wert.relativ, text: Relativpronomen }
+- { id: wert.artikel, text: Artikel }
+- { id: wert.nebenordnend, text: nebenordnend }
+- { id: wert.unterordnend, text: unterordnend }
+- { id: wert.keine, text: noch nichts gewählt }
+# Bilden: Auftrag
+- { id: bilden.plural, text: "Bilde den Plural: Welche Form passt in die Lücke? ({nomen})" }
+- { id: bilden.fall, text: "Setz „{gruppe}“ in den passenden Fall. Welche Form passt in die Lücke?" }
+- { id: bilden.personalform, text: "Welche Form von „{grund}“ passt in die Lücke?" }
+- { id: bilden.steigerung, text: "Welche Form von „{grund}“ passt in die Lücke? Gesucht ist der {wert}." }
+- { id: bilden.ersatz, text: "Ersetze „{gruppe}“ durch ein Personalpronomen. Welches passt in die Lücke?" }
+- { id: bilden.konjunktion, text: "Welche Konjunktion passt in die Lücke? Gesucht: {wert}." }
+- { id: bilden.artikel, text: "Welcher Artikel gehört zu „{grund}“ im Nominativ Singular?" }
+- { id: bilden.feld, text: Deine Form }
+- { id: bilden.luecke, text: Lücke }
+- { id: bedeutung.grund, text: ein Grund }
+- { id: bedeutung.gegensatz, text: ein Gegensatz }
+- { id: bedeutung.bedingung, text: eine Bedingung }
+- { id: bedeutung.zeit, text: eine Zeit }
+- { id: bedeutung.reihe, text: eine Aufzählung }
+- { id: bedeutung.alternative, text: eine Wahl }
+- { id: bedeutung.inhalt, text: ein Inhalt }
+# Rückmeldungen im Regal: was am gewählten Fach nicht passt
+- { id: nicht.nomen, text: "„{wort}“ ist kein Nomen: Vor „{wort}“ passt kein Artikel wie „der“, „die“ oder „das“." }
+- {
+    id: nicht.artikel,
+    text: "„{wort}“ ist kein Artikel: Artikel sind nur „der“, „die“, „das“ und „ein“, „eine“ in ihren Formen.",
+  }
+- {
+    id: nicht.verb,
+    text: "„{wort}“ ist kein Verb: „ich {wort}“, „du {wort}“ geht nicht. Es lässt sich nicht konjugieren.",
+  }
+- {
+    id: nicht.adjektiv,
+    text: "„{wort}“ ist kein Adjektiv: Es lässt sich nicht zwischen Artikel und Nomen stellen und beugen.",
+  }
+- {
+    id: nicht.pronomen,
+    text: "„{wort}“ ist kein Pronomen: Es steht nicht für ein Nomen und begleitet keins wie „mein“ oder „dieser“.",
+  }
+- {
+    id: nicht.adverb,
+    text: "„{wort}“ ist kein Adverb: Ein Adverb bleibt immer gleich. Prüf, ob „{wort}“ seine Form ändern kann.",
+  }
+- {
+    id: nicht.praeposition,
+    text: "„{wort}“ ist keine Präposition: Eine Präposition steht vor einer Nominalgruppe und bestimmt ihren Fall.",
+  }
+- { id: nicht.konjunktion, text: "„{wort}“ ist keine Konjunktion: Es verbindet keine zwei Sätze." }
+- { id: nicht.rest, text: "„{wort}“ hat schon ein offenes Fach. Mach mit „{wort}“ die Proben der offenen Fächer." }
+- { id: fehlt.wortart, text: Leg zuerst jede markierte Wortkarte in ein Fach. }
+- { id: fehlt.merkmal, text: Wähl zuerst für jedes markierte Wort etwas aus. }
+- { id: fehlt.bilden, text: Wähl zuerst eine Form. }
+# Rückmeldungen zu Merkmalen und Formen: die Probe für dieses Wort
+- {
+    id: probe.genus,
+    text: "„{wort}“: Setz das Nomen in den Nominativ Singular: „{artikel} {grund}“. Der Artikel zeigt das Genus.",
+  }
+- { id: probe.numerus, text: "„{wort}“: Vergleiche mit der anderen Form: „{artikel} {form}“." }
+- { id: probe.kasus, text: "„{gruppe}“: Frag mit dem Verb: {frage} {verb} …? Die Antwort ist „{gruppe}“." }
+- { id: probe.kasus-praep, text: "„{gruppe}“: Hier entscheidet die Präposition „{praep}“ über den Fall." }
+- { id: probe.kasus-gen, text: "„{gruppe}“: Frag: Wessen …? Die Antwort ist „{gruppe}“." }
+- { id: probe.artikelart, text: "„{wort}“: „der“, „die“, „das“ sind bestimmt, „ein“, „eine“ sind unbestimmt." }
+- {
+    id: probe.person,
+    text: "„{wort}“: Schau aufs Subjekt „{gruppe}“. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.",
+  }
+- {
+    id: probe.finit,
+    text: "„{wort}“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.",
+  }
+- { id: probe.stufe, text: "„{wort}“: Die Formen heißen „{grund}“, „{komp}“, „{sup}“." }
+- { id: probe.regiert, text: "„{wort}“ verlangt hier den Fall, in dem „{gruppe}“ steht." }
+- {
+    id: probe.lage,
+    text: "„{wort}“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?) oder bewegt es sich dorthin (Wohin?)?",
+  }
+- {
+    id: probe.pronomenart,
+    text: "„{wort}“: Steht es für ein Nomen? Zeigt es einen Besitzer? Zeigt es auf etwas? Leitet es einen Nebensatz ein?",
+  }
+- {
+    id: probe.konjart,
+    text: "„{wort}“: Schau, wo das gebeugte Verb „{verb}“ steht. Am Ende des Teilsatzes heißt: unterordnend.",
+  }
+- {
+    id: probe.das,
+    text: "„{wort}“: Folgt ein Nomen, ist es ein Artikel. Kannst du „dieses“ einsetzen, ist es ein Demonstrativpronomen. Kannst du „welches“ einsetzen, ist es ein Relativpronomen.",
+  }
+- { id: falsch.form, text: "„{form}“ passt nicht: {grund}" }
+- { id: grund.plural, text: "Das ist nicht der Plural von „{nomen}“. Sag „ein {grund}, zwei …“." }
+- { id: grund.fall, text: "Das ist der {wert}. Frag mit dem Verb nach der Lücke." }
+- { id: grund.personalform, text: "Diese Form passt zu „{wert}“, nicht zum Subjekt „{gruppe}“." }
+- { id: grund.vokalwechsel, text: "Bei „{grund}“ ändert sich bei „du“ und „er, sie, es“ der Vokal: „{du}“." }
+- { id: grund.steigerung, text: "So wird „{grund}“ nicht gesteigert. Achte auf Umlaut und unregelmäßige Formen." }
+- { id: grund.ersatz, text: "Das Pronomen muss im selben Fall stehen wie „{gruppe}“ und Genus und Numerus übernehmen." }
+- { id: grund.konjunktion, text: "Diese Konjunktion drückt {wert} aus oder stellt das Verb an eine andere Stelle." }
+- { id: grund.artikel, text: "Sag das Nomen im Nominativ Singular laut: Welcher Artikel klingt richtig?" }
+# WortProbe (K-03)
+- { id: probe.titel, text: 1 · Probe }
+- { id: schluss.titel, text: 2 · Schluss }
+- { id: probe.befragt, text: befragtes Wort }
+- { id: geht-nicht, text: geht nicht }
+- { id: keiner, text: keiner passt }
+- { id: auftrag.probe.artikel, text: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? }
+- { id: auftrag.probe.konjugation, text: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? }
+- { id: auftrag.probe.steigerung, text: Mach die Steigerungsprobe. Welche Wortart ist das markierte Wort? }
+- { id: auftrag.probe.beugen, text: Mach die Beugeprobe. Adjektiv oder Adverb? }
+- { id: auftrag.probe.fall, text: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? }
+- { id: frage.probe.artikel, text: "Welcher Artikel passt vor „{wort}“?" }
+- { id: frage.probe.konjugation, text: "Setz „ich“ davor. Was passt?" }
+- { id: frage.probe.steigerung, text: "Lässt sich „{wort}“ steigern?" }
+- { id: frage.probe.beugen, text: "Passt „{wort}“ gebeugt zwischen „{artikel}“ und „{nomen}“?" }
+- { id: frage.probe.fall, text: "Welche Frage führt zu „{gruppe}“?" }
+- { id: frage.nom, text: Wer oder was? }
+- { id: frage.gen, text: Wessen? }
+- { id: frage.dat, text: Wem? }
+- { id: frage.akk, text: Wen oder was? }
+- { id: ergebnis.artikel.ja, text: "Vor „{wort}“ passt „{artikel}“. Es ist ein Nomen." }
+- { id: ergebnis.artikel.nein, text: "Vor „{wort}“ passt kein Artikel. Es ist kein Nomen." }
+- { id: ergebnis.konjugation.ja, text: "„ich {ich}, du {du}“: „{wort}“ lässt sich konjugieren. Es ist ein Verb." }
+- {
+    id: ergebnis.konjugation.nein,
+    text: "„ich {wort}“ geht nicht. „{wort}“ lässt sich nicht konjugieren. Es ist kein Verb.",
+  }
+- { id: ergebnis.steigerung.ja, text: "„{grund}, {komp}, {sup}“: Das Wort lässt sich steigern." }
+- { id: ergebnis.steigerung.nein, text: "„{wort}“ lässt sich nicht steigern. Es ist kein Adjektiv." }
+- {
+    id: ergebnis.steigerung.adverb,
+    text: "„{wort}“ lässt sich steigern, ist aber trotzdem kein Adjektiv. Die Steigerungsprobe allein entscheidet nicht: Mach die Beugeprobe.",
+  }
+- { id: ergebnis.beugen.ja, text: "„{gebeugt}“ geht. „{wort}“ lässt sich beugen. Es ist ein Adjektiv." }
+- {
+    id: ergebnis.beugen.nein,
+    text: "„{wort}“ lässt sich nicht zwischen „{artikel}“ und „{nomen}“ stellen und beugen. Es ist ein Adverb.",
+  }
+- { id: ergebnis.fall, text: "Frag: {frage} {verb} …? „{gruppe}“. Das ist der {fall}." }
+- { id: schluss.rest, text: eine andere Wortart }
+- { id: schluss.falsch, text: Die Probe stimmt. Was folgt daraus? }
+- { id: probe.fehlt, text: Mach zuerst die Probe. }
+- { id: schluss.fehlt, text: Zieh jetzt den Schluss. }
