@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Adjektive und Adverbien"
-summary: "Zwei Fächer, eines links, eines rechts: Adjektiv und Adverb. Die Beugeprobe entscheidet."
+summary: "Zwei Fächer, eines links, eines rechts: Adjektiv und Adverb. Die Steigerungsprobe findet Adjektive, die Beugeprobe trennt sie von Adverbien."
 pages: ["steigern", "vergleichen", "adverbien"]

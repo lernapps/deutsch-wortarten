@@ -346,3 +346,35 @@
   zeitform: praesens
   verbunden: { art: nebenordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
   glieder: []
+
+# Kapitel 3, Seite Person und Numerus: nur Verben ohne Vokalwechsel (der kommt erst auf der Seite danach)
+- id: konjugation-regel
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    {
+      ids:
+        [
+          putzen,
+          suchen,
+          malen,
+          kaufen,
+          kochen,
+          holen,
+          bauen,
+          reparieren,
+          finden,
+          spielen,
+          lachen,
+          singen,
+          tanzen,
+          traeumen,
+          schwimmen,
+          gehen,
+        ],
+    }
+  glieder:
+    - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }

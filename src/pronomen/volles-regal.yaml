@@ -50,11 +50,12 @@ blocks:
         rows:
           - ["Passt der, die, das davor?", "Artikelprobe", "Nomen"]
           - ["Kann ich ich, du, er davorsetzen?", "Konjugationsprobe", "Verb"]
+          - ["Lässt es sich steigern?", "Steigerungsprobe", "oft Adjektiv"]
           - ["Passt es gebeugt zwischen Artikel und Nomen?", "Beugeprobe", "Adjektiv"]
-          - ["Steht es für ein Nomen oder begleitet es?", "Ersatzprobe", "Pronomen"]
-          - ["Bleibt es gleich und sagt wann, wo, wie?", "Beugeprobe geht nicht", "Adverb"]
-          - ["Bestimmt es den Fall der Gruppe danach?", "–", "Präposition"]
-          - ["Verbindet es Sätze?", "Stellung des Verbs", "Konjunktion"]
+          - ["Steht es für ein Nomen oder begleitet es eins?", "Ersatzprobe", "Pronomen"]
+          - ["Sagt es wann, wo, wie, und die Beugeprobe geht nicht?", "Beugeprobe", "Adverb"]
+          - ["Bestimmt es den Fall der Gruppe danach?", "Frageprobe", "Präposition"]
+          - ["Verbindet es Sätze oder Satzteile?", "Stellung des Verbs", "Konjunktion"]
   - type: "section"
     id: "uebung"
     title: "Übung"

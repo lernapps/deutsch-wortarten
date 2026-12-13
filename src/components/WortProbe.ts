@@ -74,13 +74,18 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
   if (probe === "fall") {
     const k = satz.karten[w.karte];
     if (w.wortart !== "nomen" || !k || k.form !== "nominalgruppe") return false;
-    return (k.rolle === "subjekt" || k.rolle === "objekt") && fallEindeutig(satz, w, lex);
+    // nicht an einem Genitivattribut: dessen Frage („Wessen Kiste?“) geht vom Nomen aus, nicht vom Verb
+    const erstes = k.woerter.find((i) => satz.woerter[i]?.wortart === "nomen");
+    return (k.rolle === "subjekt" || k.rolle === "objekt") && erstes === w.i && fallEindeutig(satz, w, lex);
   }
   if (probe === "beugen") {
     if (w.wortart === "adverb") return !lex.adverbien.find((a) => a.id === w.lex)?.verwandt;
-    return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv";
+    // nur Adjektive, die nicht schon zwischen Artikel und Nomen stehen: sonst zeigt der Satz die Probe schon
+    return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv" && satz.karten[w.karte]?.rolle === "praedikativ";
   }
   if (probe === "steigerung" && w.wortart === "adjektiv") return w.merkmale.stufe === "positiv";
+  // „sein“ befragt die Steigerungsprobe nicht („seiner, am seinsten“ verwirrt)
+  if (probe === "steigerung" && w.wortart === "verb" && w.lex === "sein") return false;
   if (probe === "artikel") {
     // Nomen: nur in der Grundform oder im Plural (Nominativ, Akkusativ), damit der Artikel eindeutig ist
     if (w.wortart === "nomen")
@@ -299,7 +304,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
   const schluss = task.schluesse.find((o) => o.id === task.schluss)?.text ?? "";
   return {
     task: `${task.auftrag}\n\n${satzMitMarke(task)}\n\n${task.frage} (${angebote})\n\nSchluss: ${schluesse}`,
-    solution: `Probe: ${richtig}. Schluss: ${schluss}. ${task.erklaerung}`,
+    solution: `Probe: ${richtig}${/[?!.]$/.test(richtig) ? "" : "."} Schluss: ${schluss}. ${task.erklaerung}`,
   };
 }
 

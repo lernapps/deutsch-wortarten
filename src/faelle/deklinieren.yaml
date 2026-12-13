@@ -101,7 +101,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne", "begleiter"]
+          plaene: ["faelle-ohne", "nominal"]
           frage: "kasus"
           anzahl: 4
           nomen:

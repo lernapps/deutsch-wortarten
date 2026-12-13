@@ -84,7 +84,7 @@
 - { id: bilden.steigerung, text: "Welche Form von „{grund}“ passt in die Lücke? Gesucht ist der {wert}." }
 - { id: bilden.ersatz, text: "Ersetze „{gruppe}“ durch ein Personalpronomen. Welches passt in die Lücke?" }
 - { id: bilden.konjunktion, text: "Welche Konjunktion passt in die Lücke? Gesucht: {wert}." }
-- { id: bilden.artikel, text: "Welcher Artikel gehört zu „{grund}“ im Nominativ Singular?" }
+- { id: bilden.artikel, text: "Welcher Artikel gehört zu „{grund}“, wenn es in der Grundform steht wie im Wörterbuch?" }
 - { id: bilden.feld, text: Deine Form }
 - { id: bilden.luecke, text: Lücke }
 - { id: bedeutung.grund, text: ein Grund }
@@ -124,14 +124,14 @@
     id: nicht.konjunktion,
     text: "„{wort}“ ist keine Konjunktion: Eine Konjunktion verbindet Sätze, steht aber für kein Nomen und vor keiner Nominalgruppe.",
   }
-- { id: nicht.rest, text: "„{wort}“ hat schon ein offenes Fach. Mach mit „{wort}“ die Proben der offenen Fächer." }
+- { id: nicht.rest, text: "„{wort}“ gehört in ein offenes Fach. Prüf noch einmal, wohin es passt." }
 - { id: fehlt.wortart, text: Leg zuerst jede markierte Wortkarte in ein Fach. }
 - { id: fehlt.merkmal, text: Wähl zuerst für jedes markierte Wort etwas aus. }
 - { id: fehlt.bilden, text: Wähl zuerst eine Form. }
 # Rückmeldungen zu Merkmalen und Formen: die Probe für dieses Wort
 - {
     id: probe.genus,
-    text: "„{wort}“: Setz das Nomen in den Nominativ Singular und sag „der“, „die“ oder „das“ davor. Der Artikel zeigt das Genus.",
+    text: "„{wort}“: Setz das Nomen in die Grundform, wie es im Wörterbuch steht, und sag „der“, „die“ oder „das“ davor. Der Artikel zeigt das Genus.",
   }
 - { id: probe.numerus, text: "„{wort}“: Sag „ein …“ und „zwei …“. Welche der beiden Formen steht im Satz?" }
 - {
@@ -146,7 +146,7 @@
 - { id: probe.artikelart, text: "„{wort}“: „der“, „die“, „das“ sind bestimmt, „ein“, „eine“ sind unbestimmt." }
 - {
     id: probe.person,
-    text: "„{wort}“: Schau aufs Subjekt „{gruppe}“. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.",
+    text: "„{wort}“: Schau auf das Subjekt „{gruppe}“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.",
   }
 - {
     id: probe.finit,
@@ -174,13 +174,16 @@
     text: "„{wort}“: Folgt ein Nomen, ist es ein Artikel. Kannst du „dieses“ einsetzen, ist es ein Demonstrativpronomen. Kannst du „welches“ einsetzen, ist es ein Relativpronomen.",
   }
 - { id: falsch.form, text: "„{form}“ passt nicht: {grund}" }
-- { id: grund.plural, text: "Das ist nicht der Plural von „{nomen}“. Sag „ein {grund}, zwei …“." }
+- { id: grund.plural, text: "Das ist nicht der Plural von „{nomen}“. Sag „{grund}, zwei …“." }
 - { id: grund.fall, text: "Das ist der {wert}. Frag mit dem Verb nach der Lücke." }
 - { id: grund.personalform, text: "Diese Form passt zu „{wert}“, nicht zum Subjekt „{gruppe}“." }
 - { id: grund.vokalwechsel, text: "Bei „{grund}“ ändert sich bei „du“ und „er, sie, es“ der Vokal." }
 - { id: grund.steigerung, text: "So wird „{grund}“ nicht gesteigert. Achte auf Umlaut und unregelmäßige Formen." }
 - { id: grund.ersatz, text: "Das Pronomen muss im selben Fall stehen wie „{gruppe}“ und Genus und Numerus übernehmen." }
-- { id: grund.konjunktion, text: "Diese Konjunktion drückt {wert} aus oder stellt das Verb an eine andere Stelle." }
+- {
+    id: grund.konjunktion,
+    text: "Gesucht ist {wert}. Diese Konjunktion passt in der Bedeutung nicht, oder das Verb müsste an einer anderen Stelle stehen.",
+  }
 - { id: grund.artikel, text: "Sag das Nomen im Nominativ Singular laut: Welcher Artikel klingt richtig?" }
 # WortProbe (K-03)
 - { id: probe.titel, text: 1 · Probe }
@@ -242,6 +245,7 @@
 - { id: hinweis.steigerung.adverb, text: "Die Steigerungsprobe allein entscheidet nicht. Mach die Beugeprobe." }
 - { id: bilden.praepfall, text: "Welche Form passt hinter „{praep}“ in die Lücke?" }
 - { id: grund.praepfall, text: "Das ist der {wert}. Frag: Welchen Fall verlangt „{praep}“ hier?" }
+- { id: grund.andere-stufe, text: "Das ist der {wert}. Gesucht ist der {gesucht}." }
 - { id: schluss.falsch, text: Die Probe stimmt. Was folgt daraus? }
 - { id: probe.fehlt, text: Mach zuerst die Probe. }
 - { id: schluss.fehlt, text: Zieh jetzt den Schluss. }

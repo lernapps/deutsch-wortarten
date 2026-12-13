@@ -63,7 +63,7 @@ blocks:
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Nominativ Plural immer „die“."
+            text: "Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Plural in der Grundform immer „die“."
   - type: "section"
     id: "uebung"
     title: "Übung"

@@ -8,14 +8,17 @@ blocks:
     title: "Wer tut etwas?"
     blocks:
       - type: "text"
-        text: "Die Personalform passt immer zum Subjekt. Wer liest? Ich lese, du liest, wir lesen. Bestimme zuerst, zu wem die Form gehört."
+        text: "Die Personalform passt immer zum **Subjekt**: dem Wort oder der Wortgruppe, die sagt, wer oder was etwas tut. Wer spielt? Ich spiele, du spielst, wir spielen."
+      - type: "definition"
+        term: "Subjekt"
+        explanation: "Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm."
       - type: "vue-component"
         id: "person-einstieg"
         component: "WortartenRegal"
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation"]
+          plaene: ["konjugation-regel"]
           frage: "person"
           anzahl: 1
           nomen:
@@ -67,7 +70,7 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation"]
+          plaene: ["konjugation-regel"]
           frage: "personalform"
           nomen:
             data: "nomen"
@@ -87,10 +90,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: "esse"
+            - answer: "kaufe"
               seed: 1
           rejected:
-            - answer: "essen"
+            - answer: "kauft"
               seed: 1
       - type: "vue-component"
         id: "person"
@@ -98,7 +101,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation", "nominal"]
+          plaene: ["konjugation-regel", "nominal"]
           frage: "person"
           anzahl: 1
           nomen:

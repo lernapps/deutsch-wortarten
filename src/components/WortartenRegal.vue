@@ -192,7 +192,12 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
         }}
       </p>
       <div class="regal-gestell" role="group" :aria-label="t('regal.name')">
-        <div v-for="s in ['links', 'rechts', 'rest']" :key="s" class="regal-seite" :class="`regal-${s}`">
+        <div
+          v-for="s in ['links', 'rechts', 'rest'].filter((x) => seite(x).length > 0)"
+          :key="s"
+          class="regal-seite"
+          :class="`regal-${s}`"
+        >
           <p v-if="s !== 'rest'" class="regal-seitenname">{{ t(`regal.${s}`) }}</p>
           <div class="regal-faecher">
             <div v-for="f in seite(s)" :key="f.id" class="regal-fach" :class="{ 'regal-zu': !f.offen }">

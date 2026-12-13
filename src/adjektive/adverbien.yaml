@@ -50,7 +50,7 @@ blocks:
         explanation: "Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt: Seine Form passt sich keinem Nomen an."
       - type: "definition"
         term: "Beugeprobe"
-        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die gerne Katze?), ist es ein Adverb."
+        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die gerne Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung."
       - type: "table"
         caption: "Adjektiv oder Adverb?"
         header: ["Wort", "Beugeprobe", "Wortart"]
@@ -72,7 +72,7 @@ blocks:
         component: "WortProbe"
         props:
           probe: "beugen"
-          plaene: ["adverb", "adverb-mitte", "adjektiv-attribut"]
+          plaene: ["adverb", "adverb-mitte", "adjektiv-sein"]
           nomen:
             data: "nomen"
           verben:
@@ -92,13 +92,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                ergebnis: "ja"
-                schluss: "adjektiv"
+                ergebnis: "nein"
+                schluss: "adverb"
               seed: 1
           rejected:
             - answer:
-                ergebnis: "ja"
-                schluss: "adverb"
+                ergebnis: "nein"
+                schluss: "adjektiv"
               seed: 1
       - type: "true-false"
         id: "oft-adjektiv"
@@ -106,13 +106,11 @@ blocks:
         answer: false
         explanation: "Die Steigerung allein entscheidet nicht. „die ofte Katze“ geht nicht: „oft“ ist ein Adverb."
       - type: "vue-component"
-        id: "steig-adverb"
+        id: "beugen-2"
         component: "WortProbe"
         props:
-          probe: "steigerung"
-          plaene: ["adverb", "adverb-mitte"]
-          woerter: ["adverb", "adjektiv"]
-          schluesse: ["adjektiv", "adverb"]
+          probe: "beugen"
+          plaene: ["adjektiv-sein", "adverb-mitte"]
           nomen:
             data: "nomen"
           verben:

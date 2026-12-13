@@ -14,9 +14,9 @@ blocks:
         component: "WortProbe"
         props:
           probe: "steigerung"
-          plaene: ["adjektiv-attribut", "adjektiv-sein"]
+          plaene: ["adjektiv-attribut"]
           woerter: ["adjektiv", "nomen", "verb"]
-          schluesse: ["nomen", "verb", "adjektiv"]
+          schluesse: ["adjektiv", "rest"]
           klein: true
           nomen:
             data: "nomen"
@@ -38,12 +38,12 @@ blocks:
           accepted:
             - answer:
                 ergebnis: "nein"
-                schluss: "nomen"
+                schluss: "rest"
               seed: 1
           rejected:
             - answer:
                 ergebnis: "nein"
-                schluss: "verb"
+                schluss: "adjektiv"
               seed: 1
   - type: "section"
     id: "probe"
@@ -60,8 +60,8 @@ blocks:
         header: ["Positiv", "Komparativ", "Superlativ"]
         rows:
           - ["gelb", "gelber", "am gelbsten"]
-          - ["groß", "größer", "am größten"]
-          - ["gut", "besser", "am besten"]
+          - ["klein", "kleiner", "am kleinsten"]
+          - ["schnell", "schneller", "am schnellsten"]
       - type: "text"
         text: "Zwischen Artikel und Nomen bekommt das Adjektiv eine Endung: die gelb**e** Banane, mit der gelb**en** Banane."
   - type: "section"
@@ -134,17 +134,16 @@ blocks:
             - answer: ["positiv"]
               seed: 1
       - type: "matching"
-        id: "unregelmaessig"
-        text: "Manche Adjektive steigert man unregelmäßig. Ordne den Komparativ zu."
+        id: "stufen"
+        text: "Ordne jede Form ihrer Stufe zu."
         pairs:
-          - left: "gut"
-            right: "besser"
-          - left: "viel"
-            right: "mehr"
-          - left: "hoch"
-            right: "höher"
-        explanation: "gut, besser, am besten; viel, mehr, am meisten; hoch, höher, am höchsten."
-        distractors: ["guter"]
+          - left: "gelb"
+            right: "Positiv"
+          - left: "gelber"
+            right: "Komparativ"
+          - left: "am gelbsten"
+            right: "Superlativ"
+        explanation: "gelb ist die Grundform (Positiv), gelber der Komparativ, am gelbsten der Superlativ."
       - type: "vue-component"
         id: "steigerung"
         component: "WortProbe"
@@ -152,7 +151,7 @@ blocks:
           probe: "steigerung"
           plaene: ["adjektiv-attribut", "nominal"]
           woerter: ["adjektiv", "nomen", "verb"]
-          schluesse: ["nomen", "verb", "adjektiv"]
+          schluesse: ["adjektiv", "rest"]
           klein: true
           nomen:
             data: "nomen"
@@ -174,12 +173,12 @@ blocks:
           accepted:
             - answer:
                 ergebnis: "nein"
-                schluss: "nomen"
+                schluss: "rest"
               seed: 1
           rejected:
             - answer:
                 ergebnis: "nein"
-                schluss: "verb"
+                schluss: "adjektiv"
               seed: 1
       - type: "text"
         text: "Auf der nächsten Seite vergleichst du mit „als“ und „wie“."

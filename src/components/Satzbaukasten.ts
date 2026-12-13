@@ -588,7 +588,8 @@ class Bauer {
     };
     for (const w of woerter) if (w.wortart === "pronomen") w.bezug = nomen;
     woerter.push(nomen);
-    if (g.genitiv && this.z.zahl() < g.genitiv) {
+    // Genitivattribut nur an einem Nomen im Singular („die Kiste des Bruders“, nicht „Elefanten des Pferdes“)
+    if (g.genitiv && numerus === "sg" && this.z.zahl() < g.genitiv) {
       const attr = this.nominalgruppe({ rolle: "attribut", form: [] }, "gen", ["person", "tier"], {
         ohne: [...(opt.ohne ?? []), eintrag.id],
         begleiter: ["bestimmt"],

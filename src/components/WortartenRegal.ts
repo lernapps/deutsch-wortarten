@@ -291,9 +291,10 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
     t.luecke = [n.i];
     richtig = [n.text];
     const nomen = `${artikelVon(lex, n)} ${e.grund}`;
+    const ein = e.genus === "f" ? "eine" : "ein";
     t.auftrag = text(d, "bilden.plural", { nomen });
     for (const f of falsch(satz, "plural", seed, lex).filter((f) => f.wort === n.i))
-      optionen.push({ text: f.text, grund: falschGrund("grund.plural", { nomen, grund: e.grund }) });
+      optionen.push({ text: f.text, grund: falschGrund("grund.plural", { nomen, grund: `${ein} ${e.grund}` }) });
   } else if (frage === "fall" || frage === "ersatz") {
     const ws = satz.woerter.filter((w) => {
       const k = satz.karten[w.karte];
@@ -410,12 +411,22 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
     t.auftrag = text(d, "bilden.steigerung", { grund: e.grund, wert: text(d, `wert.${a.merkmale.stufe}`) });
     for (const f of falsch(satz, "stufe", seed, lex).filter((f) => f.wort === a.i && f.wert === a.merkmale.stufe))
       optionen.push({ text: f.text, grund: falschGrund("grund.steigerung", { grund: e.grund }) });
+    const andereStufe = a.merkmale.stufe === "superlativ" ? "komparativ" : "superlativ";
     const andere = a.merkmale.stufe === "superlativ" ? haupt(e.komp) : haupt(e.sup);
-    optionen.push({ text: andere, grund: falschGrund("grund.steigerung", { grund: e.grund }) });
+    optionen.push({
+      text: andere,
+      grund: falschGrund("grund.andere-stufe", {
+        wert: text(d, `wert.${andereStufe}`),
+        gesucht: text(d, `wert.${a.merkmale.stufe ?? "positiv"}`),
+      }),
+    });
   } else if (frage === "konjunktion") {
     const k = satz.woerter.find((w) => w.wortart === "konjunktion" && fragbar(w));
     const e = lex.konjunktionen.find((x) => x.id === k?.lex);
     if (!k || !e) return undefined;
+    // nur wenn der Teilsatz danach drei Glieder hat: Sonst steht das Verb an zweiter Stelle und am Ende zugleich
+    const teil = satz.teilsaetze[satz.karten[k.karte]?.teilsatz ?? -1];
+    if (!teil || teil.karten.filter((i) => satz.karten[i]?.rolle !== "konjunktion").length < 3) return undefined;
     t.luecke = [k.i];
     richtig = lex.konjunktionen
       .filter(

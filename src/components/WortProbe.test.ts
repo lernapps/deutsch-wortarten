@@ -17,7 +17,7 @@ const faelle: Props[] = [
   { ...basis, probe: "artikel", plaene: ["nominal", "adjektiv-attribut", "adverb"] },
   { ...basis, probe: "konjugation", plaene: ["konjugation", "adjektiv-attribut"] },
   { ...basis, probe: "steigerung", plaene: ["adjektiv-attribut", "adverb", "adjektiv-sein"] },
-  { ...basis, probe: "beugen", plaene: ["adverb", "adverb-mitte", "adjektiv-attribut"] },
+  { ...basis, probe: "beugen", plaene: ["adverb", "adverb-mitte", "adjektiv-sein"] },
   { ...basis, probe: "fall", plaene: ["faelle", "nominal"] },
 ];
 

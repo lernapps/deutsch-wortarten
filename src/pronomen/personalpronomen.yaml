@@ -8,7 +8,7 @@ blocks:
     title: "Er, sie, es"
     blocks:
       - type: "text"
-        text: "**Erinnerung:** Jedes Nomen hat ein Genus (der, die, das) und einen Numerus (Singular, Plural).\n\n„Der Pinguin sucht einen Hut. **Er** findet **ihn** im Schrank.“ Statt „der Pinguin“ steht im zweiten Satz „er“,\nstatt „einen Hut“ steht „ihn“. Diese Wörter stehen für ein Nomen. Sie heißen **Pronomen**. Das letzte Fach öffnet sich."
+        text: "**Erinnerung (Kapitel 1):** Jedes Nomen hat ein Genus (der, die, das) und einen Numerus (Singular, Plural).\n\n„Der Pinguin sucht einen Hut. **Er** findet **ihn** im Schrank.“ Statt „der Pinguin“ steht im zweiten Satz „er“,\nstatt „einen Hut“ steht „ihn“. Diese Wörter stehen für ein Nomen. Sie heißen **Pronomen**. Das letzte Fach öffnet sich."
       - type: "vue-component"
         id: "pron-einstieg"
         component: "WortartenRegal"
@@ -121,7 +121,7 @@ blocks:
         props:
           modus: "wortart"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["personalpronomen", "demonstrativ"]
+          plaene: ["personalpronomen", "nominal"]
           markieren: ["pronomen", "nomen", "verb", "artikel"]
           anzahl: 7
           nomen:

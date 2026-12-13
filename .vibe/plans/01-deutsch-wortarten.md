@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 2 }
 ---
@@ -159,6 +159,25 @@ harmlos.
   nicht.konjunktion, nicht.adverb genauer; „wissen, ob“ entfernt; „sitzen“ nur mit Ortsangabe.
 Offen gelassen: Steigerungsstufe nach „sein“ ist an „am“ und „als“ erkennbar (attributive Steigerung baut der
 Generator nicht); Zuordnungen Präposition → Fall bleiben Nachschlagen.
+
+### Prüfung der ganzen App als Lernender (2026-12-13)
+
+Alle 20 Seiten bei 360 px, 155 richtige Antworten angenommen. Behoben:
+- „Gesucht: ein Gegensatz“: aber und obwohl waren bei kurzen Teilsätzen beide richtig. Jetzt nur Teilsätze mit drei
+  Gliedern, in denen die Stellung des Verbs entscheidet; Meldung grammatisch richtig.
+- Superlativ gesucht, Komparativ gewählt: Meldung sagt jetzt „Das ist der Komparativ. Gesucht ist der Superlativ.“
+- „ein Tante“ → richtiger unbestimmter Artikel; Frageprobe nicht an Genitivattributen; „Wessen?.“ ohne doppeltes
+  Zeichen.
+- Steigerungsprobe: Schluss nur noch Adjektiv oder „eine andere Wortart“; nie an „sein“. Seite Adverbien ohne
+  Aufgabe, die nur mit der Steigerung entscheidet; Beugeprobe nur an Adjektiven nach „sein“.
+- „Noch kein Fach“ falsch gewählt: Meldung ohne „Proben“ (die kommen erst danach).
+- Begriffe vor ihrer Seite: Genus ohne „Nominativ“ (Grundform wie im Wörterbuch); Nominalgruppe, Subjekt,
+  Hauptsatz, Nebensatz definiert und im Glossar; Seite Person und Numerus ohne Vokalwechsel (Bauplan
+  `konjugation-regel`); keine Possessiv- und Demonstrativpronomen vor Kapitel 6; Steigern ohne die Tabelle, die
+  Vergleichen bringt.
+- „beugen“ auf der Seite Adverbien erklärt; Rückblick-Tabelle mit Steigerungsprobe; Kapiteltext 4; Erinnerungen
+  nennen ihr Kapitel; kein leerer Kasten im vollen Regal; Genitivattribut nur an Nomen im Singular.
+Offen gelassen: Im Modus Merkmal bricht der Satz bei 360 px in Karten um.
 
 ### Prüfung der Wortlisten (2026-12-13)
 
@@ -367,14 +386,14 @@ page, which a link. -->
 - [x] Kapitel 5: Baupläne verbunden-neben, verbunden-unter; Seiten verb-wandert, saetze-verbinden
 - [x] Kapitel 6: Baupläne pronomen, relativ, alles; Seiten personalpronomen, begleiter, relativpronomen, volles-regal
 - [x] Wortlisten an Wiktionary, Duden und DWDS prüfen und die Zahl der geprüften Formen unter Notes festhalten
-- [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
+- [x] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

@@ -15,7 +15,7 @@ blocks:
         options:
           - text: "Neutrum, denn es heißt „das Mädchen“."
             correct: true
-            info: "Richtig. Der Artikel im Nominativ Singular zeigt das Genus."
+            info: "Richtig. Der Artikel vor der Grundform zeigt das Genus."
           - text: "Femininum, denn ein Mädchen ist weiblich."
             correct: false
             info: "Das ist das natürliche Geschlecht. Das Genus zeigt der Artikel: das Mädchen."
@@ -31,12 +31,12 @@ blocks:
         term: "Genus"
         explanation: "Das grammatische Geschlecht eines Nomens: Maskulinum (männlich, **der**), Femininum (weiblich, **die**) oder Neutrum (sächlich, **das**)."
       - type: "text"
-        text: "So findest du das Genus: Setz das Nomen in den Nominativ Singular, wie im Wörterbuch. Sag „der“, „die“ oder „das“\ndavor. Aus „den Kakteen“ wird „der Kaktus“: Maskulinum."
+        text: "So findest du das Genus: Setz das Nomen in die Grundform, wie es im Wörterbuch steht. Sag „der“, „die“ oder „das“\ndavor. Aus „dem Pferd“ wird „das Pferd“: Neutrum."
       - type: "note"
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Im Nominativ Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen."
+            text: "Im Plural heißt der Artikel in der Grundform immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -114,7 +114,7 @@ blocks:
             right: "Femininum"
           - left: "Messer"
             right: "Neutrum"
-        explanation: "der Löffel, die Gabel, das Messer: Der Artikel im Nominativ Singular zeigt das Genus."
+        explanation: "der Löffel, die Gabel, das Messer: Der Artikel vor der Grundform zeigt das Genus."
       - type: "true-false"
         id: "plural-genus"
         text: "Am Artikel „die“ in „die Hunde“ siehst du: „Hund“ ist ein Femininum."
