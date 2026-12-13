@@ -50,7 +50,7 @@ Nebenordnende und unterordnende Konjunktionen an der Stellung des gebeugten Verb
 
 ### denn oder weil
 
-**Erinnerung:** Die Personalform ist das gebeugte Verb. Sie passt zum Subjekt.
+**Erinnerung (Kapitel 3):** Die Personalform ist das gebeugte Verb. Sie passt zum Subjekt.
 
 Vergleiche: „Die Kuh lacht, **denn** das Sofa **tanzt**.“ – „Die Kuh lacht, **weil** das Sofa **tanzt**.“ Gleich? Erweitere die
 Sätze: „…, denn das Sofa **tanzt** im Garten.“ – „…, weil das Sofa im Garten **tanzt**.“ Nach „weil“ wandert das
@@ -62,14 +62,18 @@ gebeugte Verb ans Ende.
 
 - **Konjunktion**: Ein Wort, das Sätze oder Satzteile verbindet: und, aber, weil, dass. Es bleibt immer gleich.
 
-- **nebenordnende Konjunktion**: Sie verbindet zwei gleichrangige Sätze. Das gebeugte Verb bleibt an zweiter Stelle: und, oder, aber, denn, sondern.
-
-- **unterordnende Konjunktion**: Sie leitet einen Nebensatz ein. Das gebeugte Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem.
-
 Wo steht das gebeugte Verb?:
 - Konjunktion | Beispiel | Verb
 - denn | …, denn das Sofa **schläft** jetzt. | an zweiter Stelle
 - weil | …, weil das Sofa jetzt **schläft**. | am Ende
+
+- **Hauptsatz**: Ein Satz, der allein stehen kann. Das gebeugte Verb steht an zweiter Stelle: Das Sofa schläft jetzt.
+
+- **Nebensatz**: Ein Satz, der nicht allein stehen kann. Er hängt an einem Hauptsatz, und das gebeugte Verb steht am Ende: …, weil das Sofa jetzt schläft.
+
+- **nebenordnende Konjunktion**: Sie verbindet zwei Hauptsätze. Das gebeugte Verb bleibt an zweiter Stelle: und, oder, aber, denn, sondern.
+
+- **unterordnende Konjunktion**: Sie leitet einen Nebensatz ein. Das gebeugte Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem.
 
 ### Übung
 
@@ -145,8 +149,7 @@ Auf der nächsten Seite verbindest du selbst Sätze mit der passenden Konjunktio
   - Nr. 50: Ist die markierte Konjunktion nebenordnend oder unterordnend? Die Nachbarin wäscht einen Hund, **wenn** der Igel ein Buch holt. Zur Wahl: nebenordnend · unterordnend → Lösung: „wenn“: unterordnend
   - Nr. 51: Ist die markierte Konjunktion nebenordnend oder unterordnend? Opas singen, **denn** Betten springen. Zur Wahl: nebenordnend · unterordnend → Lösung: „denn“: nebenordnend
   - Nr. 52: Ist die markierte Konjunktion nebenordnend oder unterordnend? Eine Ziege holt die Suppe, **aber** Brüder schwimmen. Zur Wahl: nebenordnend · unterordnend → Lösung: „aber“: nebenordnend
-  - Nr. 53: Ist die markierte Konjunktion nebenordnend oder unterordnend? Die Kuh schwimmt **oder** die Kinder füttern die Affen. Zur Wahl: nebenordnend · unterordnend → Lösung: „oder“: nebenordnend
-- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe konj-regal
 
@@ -276,8 +279,7 @@ Auf der nächsten Seite verbindest du selbst Sätze mit der passenden Konjunktio
   - Nr. 51: Ist die markierte Konjunktion nebenordnend oder unterordnend? Opas singen, **denn** Betten springen. Zur Wahl: nebenordnend · unterordnend → Lösung: „denn“: nebenordnend
   - Nr. 52: Ist die markierte Konjunktion nebenordnend oder unterordnend? Eine Ziege holt die Suppe, **obwohl** Brüder schwimmen. Zur Wahl: nebenordnend · unterordnend → Lösung: „obwohl“: unterordnend
   - Nr. 53: Ist die markierte Konjunktion nebenordnend oder unterordnend? Die Kuh schwimmt **oder** die Kinder füttern die Affen. Zur Wahl: nebenordnend · unterordnend → Lösung: „oder“: nebenordnend
-  - Nr. 54: Ist die markierte Konjunktion nebenordnend oder unterordnend? Die Opas fragen, **ob** ein Fahrrad die Tomate findet. Zur Wahl: nebenordnend · unterordnend → Lösung: „ob“: unterordnend
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe verb-ende
 

@@ -60,11 +60,12 @@ Welche Probe entscheidet?:
 - Frage an das Wort | Probe | Fach
 - Passt der, die, das davor? | Artikelprobe | Nomen
 - Kann ich ich, du, er davorsetzen? | Konjugationsprobe | Verb
+- Lässt es sich steigern? | Steigerungsprobe | oft Adjektiv
 - Passt es gebeugt zwischen Artikel und Nomen? | Beugeprobe | Adjektiv
-- Steht es für ein Nomen oder begleitet es? | Ersatzprobe | Pronomen
-- Bleibt es gleich und sagt wann, wo, wie? | Beugeprobe geht nicht | Adverb
-- Bestimmt es den Fall der Gruppe danach? | – | Präposition
-- Verbindet es Sätze? | Stellung des Verbs | Konjunktion
+- Steht es für ein Nomen oder begleitet es eins? | Ersatzprobe | Pronomen
+- Sagt es wann, wo, wie, und die Beugeprobe geht nicht? | Beugeprobe | Adverb
+- Bestimmt es den Fall der Gruppe danach? | Frageprobe | Präposition
+- Verbindet es Sätze oder Satzteile? | Stellung des Verbs | Konjunktion
 
 ### Übung
 
@@ -214,7 +215,7 @@ Geschafft: Das Regal ist voll. Du kannst jedes Wort befragen und in sein Fach le
   - Nr. 10: Leg jede markierte Wortkarte in ihr Fach. **der** **lehrer** **lacht** **oder** **kinder** **streicheln** **einen** **igel**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Der“: Artikel; „Lehrer“: Nomen; „lacht“: Verb; „oder“: Konjunktion; „Kinder“: Nomen; „streicheln“: Verb; „einen“: Artikel; „Igel“: Nomen
   - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. **während** **der** **spiele** **schickt** **der** nachbar **den** **lehrerinnen** **das** kissen. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Während“: Präposition; „der“: Artikel; „Spiele“: Nomen; „schickt“: Verb; „der“: Artikel; „den“: Artikel; „Lehrerinnen“: Nomen; „das“: Artikel
   - Nr. 12: Leg jede markierte Wortkarte in ihr Fach. **die** maus **springt**, **denn** **eine** **tante** **baut** **einen** **schrank**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Die“: Artikel; „springt“: Verb; „denn“: Konjunktion; „eine“: Artikel; „Tante“: Nomen; „baut“: Verb; „einen“: Artikel; „Schrank“: Nomen
-  - Nr. 13: Leg jede markierte Wortkarte in ihr Fach. **ein** **nachbar** **wäscht** **die** **toaster** **des** **opas**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Ein“: Artikel; „Nachbar“: Nomen; „wäscht“: Verb; „die“: Artikel; „Toaster“: Nomen; „des“: Artikel; „Opas“: Nomen
+  - Nr. 13: Leg jede markierte Wortkarte in ihr Fach. **ein** **nachbar** **wäscht** **die** **toaster**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Ein“: Artikel; „Nachbar“: Nomen; „wäscht“: Verb; „die“: Artikel; „Toaster“: Nomen
   - Nr. 14: Leg jede markierte Wortkarte in ihr Fach. **die** **nachbarn** **lachen** **oder** **eine** **maus** **spielt**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Die“: Artikel; „Nachbarn“: Nomen; „lachen“: Verb; „oder“: Konjunktion; „eine“: Artikel; „Maus“: Nomen; „spielt“: Verb
   - Nr. 15: Leg jede markierte Wortkarte in ihr Fach. **wegen** **eines** **windes** **schenkt** eine **ziege** **den** lehrerinnen **eine** **möhre**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Wegen“: Präposition; „eines“: Artikel; „Windes“: Nomen; „schenkt“: Verb; „Ziege“: Nomen; „den“: Artikel; „eine“: Artikel; „Möhre“: Nomen
   - Nr. 16: Leg jede markierte Wortkarte in ihr Fach. **brüder** **holen** **das** **brot**. **sie** **holen** **es**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: „Brüder“: Nomen; „holen“: Verb; „das“: Artikel; „Brot“: Nomen; „Sie“: Pronomen; „holen“: Verb; „es“: Pronomen

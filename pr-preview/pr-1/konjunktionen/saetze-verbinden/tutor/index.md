@@ -87,62 +87,61 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?konj-einstieg=n&via=tutor#konj-einstieg`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Mütze sucht das Kind, ___ der Nachbar wandert. Angebote: wenn · weil · denn · und → Lösung: In die Lücke passt „weil“.
-  - Nr. 2: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Onkel trägt Lampen, ___ die Ziege klettert. Angebote: oder · obwohl · weil · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 3: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Regenschirm wartet, ___ der Bruder lächelt. Angebote: obwohl · aber · weil · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 1: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer tanzt, ___ ein Löwe eine Suppe isst. Angebote: wenn · weil · denn · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 2: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Mädchen malt die Esel, ___ eine Tante einen Schuh fängt. Angebote: oder · weil · wenn · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 3: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Freund kauft einen Schuh, ___ ein Klavier die Kissen kauft. Angebote: obwohl · aber · weil · und → Lösung: In die Lücke passt „weil“.
   - Nr. 4: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freundin schwimmt, ___ Krokodile das Kaninchen sehen. Angebote: wenn · weil · bevor · oder → Lösung: In die Lücke passt „weil“.
   - Nr. 5: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer baut Betten, ___ die Blumen eine Banane tragen. Angebote: und · aber · denn · weil → Lösung: In die Lücke passt „weil“.
-  - Nr. 6: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Eine Nachbarin schwimmt, ___ eine Lehrerin wandert. Angebote: obwohl · wenn · aber · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 7: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Das Baby lacht, ___ Ziegen lachen. Angebote: und · bevor · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 6: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Schwestern füttern eine Eule, ___ die Kaninchen die Fahrräder putzen. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 7: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lampen lachen, ___ ein Frosch den Toaster putzt. Angebote: und · bevor · weil · oder → Lösung: In die Lücke passt „weil“.
   - Nr. 8: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante holt eine Suppe, ___ die Freundinnen den Rucksack reparieren. Angebote: weil · wenn · obwohl · aber → Lösung: In die Lücke passt „weil“.
-  - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Krokodil läuft, ___ ein Nachbar springt. Angebote: oder · und · aber · weil → Lösung: In die Lücke passt „weil“.
+  - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Opas kochen den Kakao, ___ die Mütze eine Möhre kocht. Angebote: oder · und · aber · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 10: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer lacht, ___ Kinder einen Igel streicheln. Angebote: weil · bevor · denn · wenn → Lösung: In die Lücke passt „weil“.
-  - Nr. 11: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Ei kocht eine Nudel, ___ eine Nachbarin schwimmt. Angebote: und · wenn · obwohl · weil → Lösung: In die Lücke passt „weil“.
+  - Nr. 11: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante wandert, ___ die Kuh ein Krokodil sucht. Angebote: und · wenn · obwohl · weil → Lösung: In die Lücke passt „weil“.
   - Nr. 12: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Maus springt, ___ eine Tante einen Schrank baut. Angebote: oder · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 13: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Maus wartet, ___ Opas den Lehrer malen. Angebote: wenn · weil · bevor · obwohl → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Nachbarn lachen, ___ eine Maus spielt. Angebote: weil · denn · obwohl · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 15: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Schwester malt Elefanten, ___ Freunde träumen. Angebote: bevor · oder · obwohl · und → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Katzen laufen, ___ ein Lehrer einen Igel findet. Angebote: obwohl · denn · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 15: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Lehrerin wäscht einen Toaster, ___ Omas Gitarren putzen. Angebote: bevor · oder · weil · und → Lösung: In die Lücke passt „weil“.
   - Nr. 16: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Lehrer warten, ___ eine Schwester einen Toaster wirft. Angebote: aber · wenn · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
   - Nr. 17: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Der Kakao springt, ___ das Krokodil einen Ball holt. Angebote: und · wenn · aber · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 18: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Kühlschrank findet Nachbarinnen, ___ ein Mädchen die Nudel isst. Angebote: bevor · obwohl · oder · weil → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Tassen lächeln, ___ die Kuh schwimmt. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Igel putzen Rucksäcke, ___ Omas Opas finden. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
   - Nr. 20: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Kinder tanzen, ___ der Freund die Esel wäscht. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Esel kauft ein Bild, ___ ein Freund tanzt. Angebote: bevor · obwohl · wenn · oder → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Bruder findet die Mütze, ___ die Blume lächelt. Angebote: oder · bevor · wenn · weil → Lösung: In die Lücke passt „weil“.
-  - Nr. 23: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Schuhe kaufen eine Suppe, ___ der Igel wartet. Angebote: aber · obwohl · bevor · weil → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 24: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Freund holt die Gitarre, ___ die Hamster schlafen. Angebote: oder · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Frösche singen, ___ Brüder eine Katze streicheln. Angebote: bevor · obwohl · wenn · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Igel springt, ___ die Nachbarin die Zeitungen liest. Angebote: oder · bevor · weil · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 23: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lehrer reparieren die Schuhe, ___ das Kind Opas malt. Angebote: aber · weil · bevor · wenn → Lösung: In die Lücke passt „weil“.
+  - Nr. 24: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen warten, ___ das Mädchen Krokodile malt. Angebote: oder · aber · weil · wenn → Lösung: In die Lücke passt „weil“.
   - Nr. 25: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Pferde suchen den Frosch, ___ der Freund die Toaster fängt. Angebote: und · obwohl · weil · denn → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Schwestern reparieren einen Rucksack, ___ eine Banane klettert. Angebote: wenn · obwohl · denn · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Tante wäscht Affen, ___ eine Nachbarin Betten baut. Angebote: wenn · obwohl · denn · oder → Lösung: In die Lücke passt „obwohl“.
   - Nr. 27: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Lehrer putzt das Bild, ___ ein Onkel Mützen kauft. Angebote: obwohl · weil · oder · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 28: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Nachbar wandert, ___ der Opa wandert. Angebote: und · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 28: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Kinder malen einen Kühlschrank, ___ die Freundin die Kiste wirft. Angebote: und · bevor · denn · weil → Lösung: In die Lücke passt „weil“.
   - Nr. 29: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freundin putzt den Rucksack, ___ die Schwestern einen Apfel kochen. Angebote: bevor · weil · wenn · obwohl → Lösung: In die Lücke passt „weil“.
-  - Nr. 30: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Katze kocht einen Kuchen, ___ ein Pinguin schläft. Angebote: bevor · obwohl · oder · weil → Lösung: In die Lücke passt „weil“.
+  - Nr. 30: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Igel trägt den Rucksack, ___ die Schwester die Giraffe streichelt. Angebote: bevor · obwohl · oder · weil → Lösung: In die Lücke passt „weil“.
   - Nr. 31: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Maus holt einen Ball, ___ der Opa eine Nudel kocht. Angebote: bevor · weil · aber · obwohl → Lösung: In die Lücke passt „weil“.
-  - Nr. 32: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Kakao tanzt, ___ Freunde tanzen. Angebote: weil · wenn · denn · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 32: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen tragen das Klavier, ___ die Katzen die Suppen kochen. Angebote: weil · wenn · denn · und → Lösung: In die Lücke passt „weil“.
   - Nr. 33: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen schlafen, ___ eine Eule eine Suppe holt. Angebote: weil · aber · denn · und → Lösung: In die Lücke passt „weil“.
   - Nr. 34: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Elefant trägt einen Kuchen, ___ Onkel die Kissen sehen. Angebote: und · obwohl · weil · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Krokodil liest die Bücher, ___ der Bruder schwimmt. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Oma putzt eine Tasse, ___ Opas die Badewannen bauen. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
   - Nr. 36: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Esel warten, ___ die Opas die Kiste holen. Angebote: und · obwohl · aber · wenn → Lösung: In die Lücke passt „obwohl“.
   - Nr. 37: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Opas wandern, ___ ein Krokodil das Ei findet. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
   - Nr. 38: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Kind wirft die Gitarren, ___ eine Tante das Kissen trägt. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 39: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Freund sieht das Mädchen, ___ Nachbarinnen klettern. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 39: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Pferd sucht den Elefanten, ___ die Babys Tomaten kochen. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „weil“.
   - Nr. 40: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Lampe füttert Katzen, ___ die Oma einen Kaktus malt. Angebote: denn · wenn · und · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 41: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Opas laufen, ___ ein Nachbar den Kakao isst. Angebote: obwohl · weil · denn · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 42: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Omas spielen, ___ ein Kaktus schläft. Angebote: obwohl · und · oder · wenn → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 42: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Nachbar repariert einen Schuh, ___ eine Freundin das Klavier fängt. Angebote: obwohl · und · oder · wenn → Lösung: In die Lücke passt „obwohl“.
   - Nr. 43: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Bett schläft, ___ ein Nachbar einen Ball kauft. Angebote: weil · obwohl · und · aber → Lösung: In die Lücke passt „weil“.
   - Nr. 44: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eulen finden Bälle, ___ ein Baby Pinguine füttert. Angebote: weil · bevor · und · denn → Lösung: In die Lücke passt „weil“.
-  - Nr. 45: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Opa singt, ___ der Lehrer tanzt. Angebote: oder · weil · und · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 46: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Brüder singen, ___ eine Nachbarin tanzt. Angebote: denn · und · bevor · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 45: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen putzen die Stühle, ___ die Schwester den Kakao kocht. Angebote: oder · weil · und · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 46: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Schwestern waschen eine Ziege, ___ ein Esel Regale putzt. Angebote: denn · und · bevor · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 47: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freunde kochen die Suppe, ___ das Baby die Kühe sieht. Angebote: und · bevor · weil · wenn → Lösung: In die Lücke passt „weil“.
-  - Nr. 48: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Pinguin springt, ___ ein Mädchen wandert. Angebote: wenn · oder · weil · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 48: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Der Löwe klettert, ___ das Pferd ein Sofa putzt. Angebote: weil · oder · obwohl · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 49: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Der Brief singt, ___ die Schwester Bananen holt. Angebote: aber · denn · bevor · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 50: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Nachbarin wäscht einen Hund, ___ der Igel ein Buch holt. Angebote: weil · aber · oder · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 51: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Opas singen, ___ Betten springen. Angebote: oder · obwohl · aber · denn → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 52: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Eine Ziege holt die Suppe, ___ Brüder schwimmen. Angebote: aber · obwohl · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 51: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Opas klettern, ___ der Onkel die Mütze trägt. Angebote: oder · obwohl · aber · denn → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 52: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Onkel lachen, ___ die Tante Suppen kauft. Angebote: aber · obwohl · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 53: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Kuh schwimmt, ___ die Kinder die Affen füttern. Angebote: aber · weil · und · denn → Lösung: In die Lücke passt „weil“.
   - Nr. 54: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Mädchen tanzt, ___ die Lehrerin die Eule wäscht. Angebote: weil · wenn · aber · und → Lösung: In die Lücke passt „weil“.
-  - Nr. 55: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Mäuse schwimmen, ___ ein Baby einen Affen streichelt. Angebote: wenn · bevor · weil · oder → Lösung: In die Lücke passt „weil“.
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe konj-bilden
 
@@ -154,62 +153,61 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?konj-bilden=n&via=tutor#konj-bilden`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Mütze sucht das Kind, ___ der Nachbar wandert. Angebote: wenn · weil · denn · und → Lösung: In die Lücke passt „weil“.
-  - Nr. 2: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Onkel trägt Lampen, ___ die Ziege klettert. Angebote: oder · obwohl · weil · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 3: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Regenschirm wartet, ___ der Bruder lächelt. Angebote: obwohl · denn · aber · und → Lösung: In die Lücke passt „aber“.
+  - Nr. 1: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer tanzt, ___ ein Löwe eine Suppe isst. Angebote: wenn · weil · denn · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 2: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Mädchen malt die Esel, ___ eine Tante einen Schuh fängt. Angebote: oder · weil · wenn · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 3: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Freund kauft einen Schuh, ___ ein Klavier die Kissen kauft. Angebote: obwohl · aber · weil · und → Lösung: In die Lücke passt „weil“.
   - Nr. 4: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freundin schwimmt, ___ Krokodile das Kaninchen sehen. Angebote: wenn · weil · bevor · oder → Lösung: In die Lücke passt „weil“.
   - Nr. 5: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer baut Betten, ___ die Blumen eine Banane tragen. Angebote: und · aber · denn · weil → Lösung: In die Lücke passt „weil“.
-  - Nr. 6: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Eine Nachbarin schwimmt, ___ eine Lehrerin wandert. Angebote: obwohl · wenn · aber · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 7: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Baby lacht, ___ Ziegen lachen. Angebote: und · bevor · denn · oder → Lösung: In die Lücke passt „denn“.
+  - Nr. 6: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Schwestern füttern eine Eule, ___ die Kaninchen die Fahrräder putzen. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 7: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lampen lachen, ___ ein Frosch den Toaster putzt. Angebote: und · bevor · weil · oder → Lösung: In die Lücke passt „weil“.
   - Nr. 8: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante holt eine Suppe, ___ die Freundinnen den Rucksack reparieren. Angebote: weil · wenn · obwohl · aber → Lösung: In die Lücke passt „weil“.
-  - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Das Krokodil läuft, ___ ein Nachbar springt. Angebote: oder · und · denn · aber → Lösung: In die Lücke passt „aber“.
+  - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Opas kochen den Kakao, ___ die Mütze kocht eine Möhre. Angebote: oder · und · aber · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 10: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer lacht, ___ Kinder einen Igel streicheln. Angebote: weil · bevor · denn · wenn → Lösung: In die Lücke passt „weil“.
-  - Nr. 11: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Das Ei kocht eine Nudel, ___ eine Nachbarin schwimmt. Angebote: und · wenn · obwohl · aber → Lösung: In die Lücke passt „aber“.
+  - Nr. 11: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante wandert, ___ die Kuh ein Krokodil sucht. Angebote: und · wenn · obwohl · weil → Lösung: In die Lücke passt „weil“.
   - Nr. 12: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Maus springt, ___ eine Tante einen Schrank baut. Angebote: oder · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 13: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Maus wartet, ___ Opas malen den Lehrer. Angebote: obwohl · wenn · bevor · denn → Lösung: In die Lücke passt „denn“.
-  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Nachbarn lachen, ___ eine Maus spielt. Angebote: weil · denn · obwohl · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 15: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Schwester malt Elefanten, ___ Freunde träumen. Angebote: bevor · oder · denn · und → Lösung: In die Lücke passt „denn“.
+  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Katzen laufen, ___ ein Lehrer einen Igel findet. Angebote: obwohl · denn · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 15: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Lehrerin wäscht einen Toaster, ___ Omas Gitarren putzen. Angebote: bevor · oder · weil · und → Lösung: In die Lücke passt „weil“.
   - Nr. 16: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Lehrer warten, ___ eine Schwester einen Toaster wirft. Angebote: aber · wenn · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
   - Nr. 17: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Kakao springt, ___ das Krokodil holt einen Ball. Angebote: und · obwohl · aber · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 18: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Kühlschrank findet Nachbarinnen, ___ ein Mädchen isst die Nudel. Angebote: bevor · denn · oder · wenn → Lösung: In die Lücke passt „denn“.
-  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Tassen lächeln, ___ die Kuh schwimmt. Angebote: und · aber · denn · wenn → Lösung: In die Lücke passt „denn“.
+  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Igel putzen Rucksäcke, ___ Omas Opas finden. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
   - Nr. 20: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Kinder tanzen, ___ der Freund die Esel wäscht. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Esel kauft ein Bild, ___ ein Freund tanzt. Angebote: bevor · obwohl · wenn · oder → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Bruder findet die Mütze, ___ die Blume lächelt. Angebote: oder · bevor · wenn · aber → Lösung: In die Lücke passt „aber“.
-  - Nr. 23: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Schuhe kaufen eine Suppe, ___ der Igel wartet. Angebote: aber · obwohl · bevor · weil → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 24: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Freund holt die Gitarre, ___ die Hamster schlafen. Angebote: oder · aber · denn · wenn → Lösung: In die Lücke passt „denn“.
+  - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Frösche singen, ___ Brüder streicheln eine Katze. Angebote: bevor · denn · obwohl · oder → Lösung: In die Lücke passt „denn“.
+  - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Igel springt, ___ die Nachbarin liest die Zeitungen. Angebote: oder · bevor · wenn · denn → Lösung: In die Lücke passt „denn“.
+  - Nr. 23: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lehrer reparieren die Schuhe, ___ das Kind Opas malt. Angebote: aber · weil · bevor · wenn → Lösung: In die Lücke passt „weil“.
+  - Nr. 24: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Löwen warten, ___ das Mädchen malt Krokodile. Angebote: oder · denn · aber · wenn → Lösung: In die Lücke passt „aber“.
   - Nr. 25: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Pferde suchen den Frosch, ___ der Freund fängt die Toaster. Angebote: und · denn · wenn · weil → Lösung: In die Lücke passt „denn“.
-  - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Schwestern reparieren einen Rucksack, ___ eine Banane klettert. Angebote: obwohl · denn · weil · oder → Lösung: In die Lücke passt „denn“.
+  - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Tante wäscht Affen, ___ eine Nachbarin baut Betten. Angebote: obwohl · denn · weil · oder → Lösung: In die Lücke passt „denn“.
   - Nr. 27: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Lehrer putzt das Bild, ___ ein Onkel Mützen kauft. Angebote: obwohl · weil · oder · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 28: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Nachbar wandert, ___ der Opa wandert. Angebote: und · bevor · weil · denn → Lösung: In die Lücke passt „denn“.
+  - Nr. 28: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Kinder malen einen Kühlschrank, ___ die Freundin wirft die Kiste. Angebote: und · bevor · weil · aber → Lösung: In die Lücke passt „aber“.
   - Nr. 29: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freundin putzt den Rucksack, ___ die Schwestern einen Apfel kochen. Angebote: bevor · weil · wenn · obwohl → Lösung: In die Lücke passt „weil“.
-  - Nr. 30: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Eine Katze kocht einen Kuchen, ___ ein Pinguin schläft. Angebote: bevor · obwohl · oder · aber → Lösung: In die Lücke passt „aber“.
+  - Nr. 30: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Der Igel trägt den Rucksack, ___ die Schwester streichelt die Giraffe. Angebote: bevor · obwohl · oder · aber → Lösung: In die Lücke passt „aber“.
   - Nr. 31: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Maus holt einen Ball, ___ der Opa kocht eine Nudel. Angebote: bevor · aber · denn · obwohl → Lösung: In die Lücke passt „aber“.
-  - Nr. 32: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Kakao tanzt, ___ Freunde tanzen. Angebote: weil · wenn · denn · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 32: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Löwen tragen das Klavier, ___ die Katzen kochen die Suppen. Angebote: aber · wenn · weil · und → Lösung: In die Lücke passt „aber“.
   - Nr. 33: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Löwen schlafen, ___ eine Eule holt eine Suppe. Angebote: aber · denn · weil · und → Lösung: In die Lücke passt „aber“.
   - Nr. 34: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Elefant trägt einen Kuchen, ___ Onkel die Kissen sehen. Angebote: und · obwohl · weil · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Krokodil liest die Bücher, ___ der Bruder schwimmt. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Oma putzt eine Tasse, ___ Opas die Badewannen bauen. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
   - Nr. 36: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Esel warten, ___ die Opas holen die Kiste. Angebote: und · denn · aber · obwohl → Lösung: In die Lücke passt „denn“.
   - Nr. 37: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Opas wandern, ___ ein Krokodil findet das Ei. Angebote: wenn · denn · obwohl · aber → Lösung: In die Lücke passt „denn“.
   - Nr. 38: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Kind wirft die Gitarren, ___ eine Tante trägt das Kissen. Angebote: denn · wenn · obwohl · und → Lösung: In die Lücke passt „denn“.
-  - Nr. 39: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Freund sieht das Mädchen, ___ Nachbarinnen klettern. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „weil“.
+  - Nr. 39: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Pferd sucht den Elefanten, ___ die Babys Tomaten kochen. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „weil“.
   - Nr. 40: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Lampe füttert Katzen, ___ die Oma malt einen Kaktus. Angebote: weil · obwohl · und · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 41: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Opas laufen, ___ ein Nachbar den Kakao isst. Angebote: obwohl · weil · denn · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 42: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Omas spielen, ___ ein Kaktus schläft. Angebote: denn · und · oder · obwohl → Lösung: In die Lücke passt „denn“.
+  - Nr. 42: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Ein Nachbar repariert einen Schuh, ___ eine Freundin das Klavier fängt. Angebote: obwohl · und · oder · wenn → Lösung: In die Lücke passt „obwohl“.
   - Nr. 43: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Das Bett schläft, ___ ein Nachbar einen Ball kauft. Angebote: weil · obwohl · und · aber → Lösung: In die Lücke passt „weil“.
   - Nr. 44: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Eulen finden Bälle, ___ ein Baby füttert Pinguine. Angebote: aber · bevor · und · weil → Lösung: In die Lücke passt „aber“.
-  - Nr. 45: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Opa singt, ___ der Lehrer tanzt. Angebote: oder · weil · und · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 46: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Brüder singen, ___ eine Nachbarin tanzt. Angebote: weil · und · bevor · denn → Lösung: In die Lücke passt „denn“.
+  - Nr. 45: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen putzen die Stühle, ___ die Schwester den Kakao kocht. Angebote: oder · weil · und · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 46: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Schwestern waschen eine Ziege, ___ ein Esel putzt Regale. Angebote: weil · und · bevor · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 47: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freunde kochen die Suppe, ___ das Baby die Kühe sieht. Angebote: und · bevor · weil · wenn → Lösung: In die Lücke passt „weil“.
-  - Nr. 48: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Pinguin springt, ___ ein Mädchen wandert. Angebote: wenn · oder · weil · bevor → Lösung: In die Lücke passt „weil“.
+  - Nr. 48: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Löwe klettert, ___ das Pferd putzt ein Sofa. Angebote: wenn · oder · denn · bevor → Lösung: In die Lücke passt „denn“.
   - Nr. 49: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Brief singt, ___ die Schwester holt Bananen. Angebote: aber · weil · bevor · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 50: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Nachbarin wäscht einen Hund, ___ der Igel holt ein Buch. Angebote: aber · denn · oder · bevor → Lösung: In die Lücke passt „aber“.
-  - Nr. 51: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Opas singen, ___ Betten springen. Angebote: oder · obwohl · aber · denn → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 52: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Eine Ziege holt die Suppe, ___ Brüder schwimmen. Angebote: aber · obwohl · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 51: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Opas klettern, ___ der Onkel die Mütze trägt. Angebote: oder · obwohl · aber · denn → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 52: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Onkel lachen, ___ die Tante kauft Suppen. Angebote: aber · denn · obwohl · bevor → Lösung: In die Lücke passt „denn“.
   - Nr. 53: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Kuh schwimmt, ___ die Kinder die Affen füttern. Angebote: aber · weil · und · denn → Lösung: In die Lücke passt „weil“.
   - Nr. 54: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Das Mädchen tanzt, ___ die Lehrerin wäscht die Eule. Angebote: aber · wenn · denn · und → Lösung: In die Lücke passt „aber“.
-  - Nr. 55: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Mäuse schwimmen, ___ ein Baby einen Affen streichelt. Angebote: wenn · bevor · weil · oder → Lösung: In die Lücke passt „weil“.
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bedeutung
 

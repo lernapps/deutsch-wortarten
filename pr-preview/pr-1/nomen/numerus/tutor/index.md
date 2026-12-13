@@ -72,7 +72,7 @@ Plural-Formen:
 
 **Merke: Merke**
 
-Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Nominativ Plural immer „die“.
+Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Plural in der Grundform immer „die“.
 
 ### Übung
 
@@ -176,14 +176,14 @@ Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vie
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Bilde den Plural: Welche Form passt in die Lücke? (die Banane) Das Pferd kauft dem Nachbarn ___. Angebote: Bananen · Banane · Bananes → Lösung: In die Lücke passt „Bananen“.
   - Nr. 2: Bilde den Plural: Welche Form passt in die Lücke? (das Pferd) ___ tragen Kuchen. Angebote: Pferd · Pferde · Pferden · Pferds → Lösung: In die Lücke passt „Pferde“.
-  - Nr. 3: Bilde den Plural: Welche Form passt in die Lücke? (der Kühlschrank) Ein Hund baut ___ des Hamsters. Angebote: Kuhlschranke · Kühlschranke · Kühlschränke · Kühlschranks → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 3: Bilde den Plural: Welche Form passt in die Lücke? (der Kühlschrank) Ein Hund baut ___. Angebote: Kühlschranken · Kühlschranks · Kühlschränke · Kuhlschranke → Lösung: In die Lücke passt „Kühlschränke“.
   - Nr. 4: Bilde den Plural: Welche Form passt in die Lücke? (der Freund) ___ streicheln einen Hamster. Angebote: Freund · Freunde · Freunds · Freunden → Lösung: In die Lücke passt „Freunde“.
   - Nr. 5: Bilde den Plural: Welche Form passt in die Lücke? (der Elefant) Der Freund streichelt ___. Angebote: Elefants · Elefante · Elefant · Elefanten → Lösung: In die Lücke passt „Elefanten“.
   - Nr. 6: Bilde den Plural: Welche Form passt in die Lücke? (die Schwester) ___ zeigen einem Kind die Maus. Angebote: Schwestern · Schwesters · Schwesteren · Schwestere → Lösung: In die Lücke passt „Schwestern“.
   - Nr. 7: Bilde den Plural: Welche Form passt in die Lücke? (die Tante) Schnelle ___ reparieren das teure Regal. Angebote: Tante · Tanten · Tantes → Lösung: In die Lücke passt „Tanten“.
   - Nr. 8: Bilde den Plural: Welche Form passt in die Lücke? (der Apfel) Der Affe isst ___. Angebote: Äpfel · Apfel · Apfelen · Apfels → Lösung: In die Lücke passt „Äpfel“.
   - Nr. 9: Bilde den Plural: Welche Form passt in die Lücke? (die Zeitung) Das freche Baby holt ___. Angebote: Zeitung · Zeitunge · Zeitungs · Zeitungen → Lösung: In die Lücke passt „Zeitungen“.
-  - Nr. 10: Bilde den Plural: Welche Form passt in die Lücke? (das Buch) Das Pferd holt die ___ des Frosches. Angebote: Bücher · Buch · Buchen · Buchs → Lösung: In die Lücke passt „Bücher“.
+  - Nr. 10: Bilde den Plural: Welche Form passt in die Lücke? (das Buch) Das Pferd holt die ___. Angebote: Bücher · Buch · Bucher · Buche → Lösung: In die Lücke passt „Bücher“.
   - Nr. 11: Bilde den Plural: Welche Form passt in die Lücke? (die Zeitung) Das Ei zeigt einer Freundin ___. Angebote: Zeitung · Zeitunge · Zeitungs · Zeitungen → Lösung: In die Lücke passt „Zeitungen“.
   - Nr. 12: Bilde den Plural: Welche Form passt in die Lücke? (die Tante) Langsame ___ bauen die Badewanne. Angebote: Tantes · Tante · Tanten → Lösung: In die Lücke passt „Tanten“.
   - Nr. 13: Bilde den Plural: Welche Form passt in die Lücke? (der Baum) Ein müdes Kind gießt die alten ___. Angebote: Baum · Baume · Baumen · Bäume → Lösung: In die Lücke passt „Bäume“.
@@ -222,7 +222,7 @@ Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vie
   - Nr. 46: Bilde den Plural: Welche Form passt in die Lücke? (die Schwester) Die ___ streicheln den Frosch. Angebote: Schwester · Schwesteren · Schwestere · Schwestern → Lösung: In die Lücke passt „Schwestern“.
   - Nr. 47: Bilde den Plural: Welche Form passt in die Lücke? (der Freund) Die ___ zeigen der Schwester das Kaninchen. Angebote: Freund · Freunden · Freunde · Freunds → Lösung: In die Lücke passt „Freunde“.
   - Nr. 48: Bilde den Plural: Welche Form passt in die Lücke? (der Affe) Eine Tante streichelt ___. Angebote: Affes · Affen · Affe → Lösung: In die Lücke passt „Affen“.
-  - Nr. 49: Bilde den Plural: Welche Form passt in die Lücke? (der Rucksack) Ein Bruder leiht dem Nachbarn ___ des Krokodils. Angebote: Rucksacks · Rucksacken · Rucksacke · Rucksäcke → Lösung: In die Lücke passt „Rucksäcke“.
+  - Nr. 49: Bilde den Plural: Welche Form passt in die Lücke? (der Rucksack) Ein Bruder leiht dem Nachbarn ___. Angebote: Rucksacke · Rucksacks · Rucksacken · Rucksäcke → Lösung: In die Lücke passt „Rucksäcke“.
   - Nr. 50: Bilde den Plural: Welche Form passt in die Lücke? (der Kühlschrank) Eine Oma baut ___. Angebote: Kühlschränke · Kühlschranks · Kuhlschranke · Kühlschranke → Lösung: In die Lücke passt „Kühlschränke“.
   - Nr. 51: Bilde den Plural: Welche Form passt in die Lücke? (das Fahrrad) Die Opas fangen ___. Angebote: Fahrraden · Fahrräder · Fahrrads · Fahrrad → Lösung: In die Lücke passt „Fahrräder“.
   - Nr. 52: Bilde den Plural: Welche Form passt in die Lücke? (das Pferd) ___ finden einen Bruder. Angebote: Pferds · Pferde · Pferden · Pferd → Lösung: In die Lücke passt „Pferde“.
@@ -271,19 +271,19 @@ Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vie
   - Nr. 17: Bestimme den Numerus jedes markierten Nomens. Die alten **Lehrerinnen** putzen bunte **Hüte**. Zur Wahl: Singular · Plural → Lösung: „Lehrerinnen“: Plural; „Hüte“: Plural
   - Nr. 18: Bestimme den Numerus jedes markierten Nomens. Eine große **Lehrerin** malt einen blauen **Hut**. Zur Wahl: Singular · Plural → Lösung: „Lehrerin“: Singular; „Hut“: Singular
   - Nr. 19: Bestimme den Numerus jedes markierten Nomens. Eine kluge **Maus** putzt leise Kissen. Zur Wahl: Singular · Plural → Lösung: „Maus“: Singular
-  - Nr. 20: Bestimme den Numerus jedes markierten Nomens. Die **Kinder** waschen die Hamster des **Mädchens**. Zur Wahl: Singular · Plural → Lösung: „Kinder“: Plural; „Mädchens“: Singular
+  - Nr. 20: Bestimme den Numerus jedes markierten Nomens. Die **Kinder** waschen die Hamster. Zur Wahl: Singular · Plural → Lösung: „Kinder“: Plural
   - Nr. 21: Bestimme den Numerus jedes markierten Nomens. Ein Esel schenkt einer **Lehrerin** eine **Möhre** des **Freundes**. Zur Wahl: Singular · Plural → Lösung: „Lehrerin“: Singular; „Möhre“: Singular; „Freundes“: Singular
   - Nr. 22: Bestimme den Numerus jedes markierten Nomens. Die teuren **Schuhe** malen den **Hund**. Zur Wahl: Singular · Plural → Lösung: „Schuhe“: Plural; „Hund“: Singular
   - Nr. 23: Bestimme den Numerus jedes markierten Nomens. **Schuhe** schenken einem **Kind** die **Nudel**. Zur Wahl: Singular · Plural → Lösung: „Schuhe“: Plural; „Kind“: Singular; „Nudel“: Singular
   - Nr. 24: Bestimme den Numerus jedes markierten Nomens. Die leisen Lehrer reparieren eine **Gitarre**. Zur Wahl: Singular · Plural → Lösung: „Gitarre“: Singular
   - Nr. 25: Bestimme den Numerus jedes markierten Nomens. Ein lautes **Pferd** liest einen blauen **Brief**. Zur Wahl: Singular · Plural → Lösung: „Pferd“: Singular; „Brief“: Singular
   - Nr. 26: Bestimme den Numerus jedes markierten Nomens. Ein **Nachbar** sieht einen **Freund**. Zur Wahl: Singular · Plural → Lösung: „Nachbar“: Singular; „Freund“: Singular
-  - Nr. 27: Bestimme den Numerus jedes markierten Nomens. Eine **Freundin** kauft der Lehrerin **Fahrräder** des **Hundes**. Zur Wahl: Singular · Plural → Lösung: „Freundin“: Singular; „Fahrräder“: Plural; „Hundes“: Singular
+  - Nr. 27: Bestimme den Numerus jedes markierten Nomens. Eine **Freundin** kauft der **Lehrerin** **Fahrräder**. Zur Wahl: Singular · Plural → Lösung: „Freundin“: Singular; „Lehrerin“: Singular; „Fahrräder“: Plural
   - Nr. 28: Bestimme den Numerus jedes markierten Nomens. Die starke **Schnecke** trägt die gute **Nudel**. Zur Wahl: Singular · Plural → Lösung: „Schnecke“: Singular; „Nudel“: Singular
   - Nr. 29: Bestimme den Numerus jedes markierten Nomens. Das **Baby** kauft der **Lehrerin** einen **Regenschirm**. Zur Wahl: Singular · Plural → Lösung: „Baby“: Singular; „Lehrerin“: Singular; „Regenschirm“: Singular
   - Nr. 30: Bestimme den Numerus jedes markierten Nomens. Ein starker **Frosch** sucht den Nachbarn. Zur Wahl: Singular · Plural → Lösung: „Frosch“: Singular
   - Nr. 31: Bestimme den Numerus jedes markierten Nomens. Eine **Freundin** bringt den **Schwestern** einen **Brief**. Zur Wahl: Singular · Plural → Lösung: „Freundin“: Singular; „Schwestern“: Plural; „Brief“: Singular
-  - Nr. 32: Bestimme den Numerus jedes markierten Nomens. Der Kakao kauft **Rosen** des **Freundes**. Zur Wahl: Singular · Plural → Lösung: „Rosen“: Plural; „Freundes“: Singular
+  - Nr. 32: Bestimme den Numerus jedes markierten Nomens. Der Kakao kauft **Rosen**. Zur Wahl: Singular · Plural → Lösung: „Rosen“: Plural
   - Nr. 33: Bestimme den Numerus jedes markierten Nomens. Ein großer **Kühlschrank** isst eine harte **Suppe**. Zur Wahl: Singular · Plural → Lösung: „Kühlschrank“: Singular; „Suppe“: Singular
   - Nr. 34: Bestimme den Numerus jedes markierten Nomens. Die **Schwester** gibt einer **Nachbarin** den Toaster. Zur Wahl: Singular · Plural → Lösung: „Schwester“: Singular; „Nachbarin“: Singular
   - Nr. 35: Bestimme den Numerus jedes markierten Nomens. Ein **Krokodil** gibt den **Mäusen** eine **Möhre**. Zur Wahl: Singular · Plural → Lösung: „Krokodil“: Singular; „Mäusen“: Plural; „Möhre“: Singular
@@ -296,7 +296,7 @@ Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vie
   - Nr. 42: Bestimme den Numerus jedes markierten Nomens. Ein müder **Frosch** trägt den kalten Kakao. Zur Wahl: Singular · Plural → Lösung: „Frosch“: Singular
   - Nr. 43: Bestimme den Numerus jedes markierten Nomens. Das **Bett** holt ein **Fahrrad** des Affen. Zur Wahl: Singular · Plural → Lösung: „Bett“: Singular; „Fahrrad“: Singular
   - Nr. 44: Bestimme den Numerus jedes markierten Nomens. Eine schnelle **Lehrerin** repariert das alte **Bett**. Zur Wahl: Singular · Plural → Lösung: „Lehrerin“: Singular; „Bett“: Singular
-  - Nr. 45: Bestimme den Numerus jedes markierten Nomens. Der Esel sucht **Zeitungen** des Opas. Zur Wahl: Singular · Plural → Lösung: „Zeitungen“: Plural
+  - Nr. 45: Bestimme den Numerus jedes markierten Nomens. Der Esel sucht **Zeitungen**. Zur Wahl: Singular · Plural → Lösung: „Zeitungen“: Plural
   - Nr. 46: Bestimme den Numerus jedes markierten Nomens. Eine alte **Katze** fängt die bunte **Mütze**. Zur Wahl: Singular · Plural → Lösung: „Katze“: Singular; „Mütze“: Singular
   - Nr. 47: Bestimme den Numerus jedes markierten Nomens. Die **Freunde** zeigen der **Schwester** das Kaninchen. Zur Wahl: Singular · Plural → Lösung: „Freunde“: Plural; „Schwester“: Singular
   - Nr. 48: Bestimme den Numerus jedes markierten Nomens. Eine **Tante** streichelt Affen. Zur Wahl: Singular · Plural → Lösung: „Tante“: Singular
@@ -310,10 +310,10 @@ Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vie
   - Nr. 56: Bestimme den Numerus jedes markierten Nomens. Ein starker **Pinguin** holt **Bücher**. Zur Wahl: Singular · Plural → Lösung: „Pinguin“: Singular; „Bücher“: Plural
   - Nr. 57: Bestimme den Numerus jedes markierten Nomens. Gute Mädchen kaufen eine **Gitarre**. Zur Wahl: Singular · Plural → Lösung: „Gitarre“: Singular
   - Nr. 58: Bestimme den Numerus jedes markierten Nomens. Freche **Freunde** kaufen die schöne **Gitarre**. Zur Wahl: Singular · Plural → Lösung: „Freunde“: Plural; „Gitarre“: Singular
-  - Nr. 59: Bestimme den Numerus jedes markierten Nomens. Ein Igel gießt **Kakteen** des Löwen. Zur Wahl: Singular · Plural → Lösung: „Kakteen“: Plural
+  - Nr. 59: Bestimme den Numerus jedes markierten Nomens. Ein Igel gießt **Kakteen**. Zur Wahl: Singular · Plural → Lösung: „Kakteen“: Plural
   - Nr. 60: Bestimme den Numerus jedes markierten Nomens. Der Igel schenkt dem **Lehrer** eine **Kiste** des **Bruders**. Zur Wahl: Singular · Plural → Lösung: „Lehrer“: Singular; „Kiste“: Singular; „Bruders“: Singular
   - Nr. 61: Bestimme den Numerus jedes markierten Nomens. Die gute **Nachbarin** kauft einen **Rucksack**. Zur Wahl: Singular · Plural → Lösung: „Nachbarin“: Singular; „Rucksack“: Singular
-  - Nr. 62: Bestimme den Numerus jedes markierten Nomens. Die **Schwester** kauft der **Freundin** **Tassen** des Esels. Zur Wahl: Singular · Plural → Lösung: „Schwester“: Singular; „Freundin“: Singular; „Tassen“: Plural
+  - Nr. 62: Bestimme den Numerus jedes markierten Nomens. Die **Schwester** kauft der **Freundin** **Tassen**. Zur Wahl: Singular · Plural → Lösung: „Schwester“: Singular; „Freundin“: Singular; „Tassen“: Plural
   - Nr. 63: Bestimme den Numerus jedes markierten Nomens. Große Hamster gießen eine kleine **Blume**. Zur Wahl: Singular · Plural → Lösung: „Blume“: Singular
   - Nr. 64: Bestimme den Numerus jedes markierten Nomens. Die **Schnecke** fängt das Kissen. Zur Wahl: Singular · Plural → Lösung: „Schnecke“: Singular
   - Nr. 65: Bestimme den Numerus jedes markierten Nomens. Die langsame **Maus** fängt die **Bilder**. Zur Wahl: Singular · Plural → Lösung: „Maus“: Singular; „Bilder“: Plural
