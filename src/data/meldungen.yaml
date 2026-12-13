@@ -128,12 +128,18 @@
 # Rückmeldungen zu Merkmalen und Formen: die Probe für dieses Wort
 - {
     id: probe.genus,
-    text: "„{wort}“: Setz das Nomen in den Nominativ Singular: „{artikel} {grund}“. Der Artikel zeigt das Genus.",
+    text: "„{wort}“: Setz das Nomen in den Nominativ Singular und sag „der“, „die“ oder „das“ davor. Der Artikel zeigt das Genus.",
   }
-- { id: probe.numerus, text: "„{wort}“: Vergleiche mit der anderen Form: „{artikel} {form}“." }
-- { id: probe.kasus, text: "„{gruppe}“: Frag mit dem Verb: {frage} {verb} …? Die Antwort ist „{gruppe}“." }
+- { id: probe.numerus, text: "„{wort}“: Sag „ein …“ und „zwei …“. Welche der beiden Formen steht im Satz?" }
+- {
+    id: probe.kasus,
+    text: "„{gruppe}“: Stell die vier Fragen mit dem Verb „{verb}“: Wer oder was? Wessen? Wem? Wen oder was? Welche Frage führt zu „{gruppe}“?",
+  }
 - { id: probe.kasus-praep, text: "„{gruppe}“: Hier entscheidet die Präposition „{praep}“ über den Fall." }
-- { id: probe.kasus-gen, text: "„{gruppe}“: Frag: Wessen …? Die Antwort ist „{gruppe}“." }
+- {
+    id: probe.kasus-gen,
+    text: "„{gruppe}“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „{gruppe}“?",
+  }
 - { id: probe.artikelart, text: "„{wort}“: „der“, „die“, „das“ sind bestimmt, „ein“, „eine“ sind unbestimmt." }
 - {
     id: probe.person,
@@ -143,7 +149,10 @@
     id: probe.finit,
     text: "„{wort}“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.",
   }
-- { id: probe.stufe, text: "„{wort}“: Die Formen heißen „{grund}“, „{komp}“, „{sup}“." }
+- {
+    id: probe.stufe,
+    text: "„{wort}“: Steigere „{grund}“ selbst: {grund}, …, am … . Welche der drei Formen steht im Satz?",
+  }
 - { id: probe.regiert, text: "„{wort}“ verlangt hier den Fall, in dem „{gruppe}“ steht." }
 - {
     id: probe.lage,
@@ -165,7 +174,7 @@
 - { id: grund.plural, text: "Das ist nicht der Plural von „{nomen}“. Sag „ein {grund}, zwei …“." }
 - { id: grund.fall, text: "Das ist der {wert}. Frag mit dem Verb nach der Lücke." }
 - { id: grund.personalform, text: "Diese Form passt zu „{wert}“, nicht zum Subjekt „{gruppe}“." }
-- { id: grund.vokalwechsel, text: "Bei „{grund}“ ändert sich bei „du“ und „er, sie, es“ der Vokal: „{du}“." }
+- { id: grund.vokalwechsel, text: "Bei „{grund}“ ändert sich bei „du“ und „er, sie, es“ der Vokal." }
 - { id: grund.steigerung, text: "So wird „{grund}“ nicht gesteigert. Achte auf Umlaut und unregelmäßige Formen." }
 - { id: grund.ersatz, text: "Das Pronomen muss im selben Fall stehen wie „{gruppe}“ und Genus und Numerus übernehmen." }
 - { id: grund.konjunktion, text: "Diese Konjunktion drückt {wert} aus oder stellt das Verb an eine andere Stelle." }
@@ -210,6 +219,24 @@
   }
 - { id: ergebnis.fall, text: "Frag: {frage} {verb} …? „{gruppe}“. Das ist der {fall}." }
 - { id: schluss.rest, text: eine andere Wortart }
+- {
+    id: hinweis.probe.artikel,
+    text: "Setz „der“, „die“ oder „das“ direkt vor „{wort}“, so wie es im Satz steht. Ergibt das eine Wortgruppe? Im Plural passt „die“.",
+  }
+- {
+    id: hinweis.probe.konjugation,
+    text: "Setz „ich“, „du“, „er“ vor „{wort}“. Kannst du das Wort so verändern, dass es passt?",
+  }
+- { id: hinweis.probe.steigerung, text: "Versuch, „{wort}“ zu steigern: „…er“, „am …sten“. Ergibt das echte Wörter?" }
+- {
+    id: hinweis.probe.beugen,
+    text: "Stell „{wort}“ zwischen „{artikel}“ und „{nomen}“ und gib ihm eine Endung. Klingt das wie eine richtige Wortgruppe?",
+  }
+- {
+    id: hinweis.probe.fall,
+    text: "Stell die vier Fragen mit dem Verb „{verb}“: Wer oder was? Wessen? Wem? Wen oder was? Welche führt genau zu „{gruppe}“?",
+  }
+- { id: hinweis.steigerung.adverb, text: "Die Steigerungsprobe allein entscheidet nicht. Mach die Beugeprobe." }
 - { id: schluss.falsch, text: Die Probe stimmt. Was folgt daraus? }
 - { id: probe.fehlt, text: Mach zuerst die Probe. }
 - { id: schluss.fehlt, text: Zieh jetzt den Schluss. }

@@ -70,6 +70,9 @@ test("Steigerungsprobe an „gern“: gelingt, der Schluss Adjektiv bekommt den 
     if (!task.adverbSteigerbar) continue;
     gefunden = true;
     expect(reason(task, { ergebnis: "ja", schluss: "adjektiv" }, props)).toContain("Beugeprobe");
+    expect(reason(task, { ergebnis: "nein", schluss: "adverb" }, props)).not.toContain(
+      task.ergebnisse.find((o) => o.id === "ja")?.text ?? "x",
+    );
   }
   expect(gefunden).toBe(true);
 });

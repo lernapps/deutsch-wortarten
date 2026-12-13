@@ -45,6 +45,8 @@ export interface Task {
   schluss: string;
   /** Die richtig ausgeführte Probe mit dem Schluss, als Text. */
   erklaerung: string;
+  /** Die Frage an das Wort, ohne Ergebnis und Schluss: die Meldung, wenn die Probe nicht stimmt. */
+  hinweis: string;
   /** Der Satz wird klein geschrieben gezeigt. */
   klein?: boolean;
   /** Sonderfall: Die Steigerungsprobe gelingt, das Wort ist trotzdem ein Adverb. */
@@ -129,6 +131,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
   let erklaerung = "";
   let frage = t(`frage.probe.${d.probe}`, { wort: klein });
   let adverbSteigerbar = false;
+  const hinweisWerte: Record<string, string> = { wort: klein };
   const schluss = d.probe === "fall" ? (w.merkmale.kasus ?? "nom") : schluesse.includes(w.wortart) ? w.wortart : "rest";
 
   if (d.probe === "artikel") {
@@ -190,6 +193,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     const artikel = { m: "der", f: "die", n: "das" }[genus];
     const nomenText = n?.grund ?? "Katze";
     frage = t("frage.probe.beugen", { wort: klein, artikel, nomen: nomenText });
+    Object.assign(hinweisWerte, { artikel, nomen: nomenText });
     const adj = w.wortart === "adjektiv" ? lex.adjektive.find((a) => a.id === w.lex) : undefined;
     if (adj) {
       const gebeugt = `${artikel} ${adjektivForm(adj, "schwach", "nom", genus, "sg")} ${nomenText}`;
@@ -207,6 +211,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     ergebnisse = ["nom", "gen", "dat", "akk"].map((f) => ({ id: f, text: t(FALL_FRAGE[f] ?? f) }));
     ergebnis = schluss;
     const verb = finitVon(satz, w)?.text.toLowerCase() ?? "";
+    Object.assign(hinweisWerte, { verb, gruppe });
     erklaerung = t("ergebnis.fall", {
       frage: t(FALL_FRAGE[schluss] ?? "").replace("?", ""),
       verb,
@@ -230,6 +235,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     ergebnis,
     schluss,
     erklaerung,
+    hinweis: t(`hinweis.probe.${d.probe}`, hinweisWerte),
     ...(adverbSteigerbar ? { adverbSteigerbar } : {}),
     ...(d.klein ? { klein: true } : {}),
   };
@@ -249,13 +255,16 @@ export function wrong(task: Task): Answer {
   return { ergebnis: task.ergebnis, schluss: anderer };
 }
 
-/** Die Meldung zu einer falschen Antwort: die richtig ausgeführte Probe, oder „Die Probe stimmt …“. */
+/**
+ * Die Meldung zu einer falschen Antwort: die Frage an das Wort (nicht ihr Ergebnis), oder „Die Probe stimmt …“.
+ * Die ausgeführte Probe mit dem Schluss zeigt erst „Lösung zeigen“ (Orchestrator, 2026-12-13).
+ */
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (!answer?.ergebnis) return text(props, "probe.fehlt");
   if (!answer.schluss) return text(props, "schluss.fehlt");
-  if (answer.ergebnis !== task.ergebnis) return task.erklaerung;
+  if (answer.ergebnis !== task.ergebnis) return task.hinweis;
   if (answer.schluss !== task.schluss) {
-    if (task.adverbSteigerbar && answer.schluss === "adjektiv") return task.erklaerung;
+    if (task.adverbSteigerbar && answer.schluss === "adjektiv") return text(props, "hinweis.steigerung.adverb");
     return text(props, "schluss.falsch");
   }
   return undefined;
