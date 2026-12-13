@@ -87,7 +87,7 @@
   verbstellung: zweit
   zeitform: praesens
   glieder:
-    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.4, begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - {
@@ -105,7 +105,7 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.5, begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
     - {
         rolle: objekt,
         form: [nominalgruppe],
