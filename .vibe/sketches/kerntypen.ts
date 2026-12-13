@@ -135,16 +135,25 @@ export type Bauplan = {
   extra?: Record<string, unknown>;
 };
 
+// ---------- Daten (Nachtrag 3) ----------
+// Wortlisten, Baupläne und Meldungen stehen in src/data/<name>.yaml und kommen als Props in die Komponenten.
+// Im Code bleibt nur Logik: Formregeln, Kongruenz, Tabellen von Artikel, Adjektivendung, Pronomen, Zufall.
+export type Lexikon = {
+  nomen: NomenEintrag[]; verben: VerbEintrag[]; adjektive: AdjektivEintrag[];
+  adverbien: AdverbEintrag[]; praepositionen: PraepEintrag[]; konjunktionen: KonjEintrag[];
+};
+export type Meldung = { id: string; text: string }; // Vorlage mit {wort}, {artikel}, {form}, {fach}, {frage}
+
 // ---------- Kern-API ----------
-export declare function baue(bauplan: Bauplan, seed: number): Satz;
+export declare function baue(bauplan: Bauplan, seed: number, lexikon: Lexikon): Satz;
 // Flache Tabelle mit festen Schlüsseln, zum Beispiel
 //   Nomen:     "nom.sg" "gen.sg" … "akk.pl", "artikel" (der/die/das), "plural"
 //   Verb:      "inf", "praesens.1.sg" … "praesens.3.pl"; E03: "praeteritum.…", "partizip2", "hilfsverb";
 //              E17: "konjunktiv1.…", "konjunktiv2.…"
 //   Adjektiv:  "positiv", "komparativ", "superlativ" („am gelbsten“), "attr.<beugung>.<kasus>.<genus|pl>"
 //   Artikel, Pronomen: "nom.m" … "akk.pl"
-export declare function formen(wort: Wort | Eintrag): Record<string, string>;
+export declare function formen(wort: Wort | Eintrag, lexikon: Lexikon): Record<string, string>;
 export type Falsch = { wort: number; text: string; merkmal: keyof Merkmale | "form"; wert: string };
 // Plausible falsche Form für ein Merkmal (falscher Fall, falsche Person, „guter“, „am gutesten“, „du lest“).
-export declare function falsch(satz: Satz, merkmal: keyof Merkmale | "form", seed: number): Falsch[];
+export declare function falsch(satz: Satz, merkmal: keyof Merkmale | "form", seed: number, lexikon: Lexikon): Falsch[];
 export declare function zufall(seed: number): { zahl(): number; ganz(n: number): number; wahl<T>(xs: T[]): T };
