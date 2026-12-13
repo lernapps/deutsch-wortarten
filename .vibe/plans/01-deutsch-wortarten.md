@@ -2,9 +2,9 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-wortarten, first version
@@ -206,8 +206,9 @@ Die Antworten stehen im Auftrag (Issue #1477), den der Orchestrator für den Cre
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator für den Creator, 2026-12-13: Ja. Plan mit 6 Kapiteln und 20 Seiten, Kap. 5 und 6 getauscht; Kerntypen wie in kerntypen.ts bestätigt und in K-15 eingetragen; WortProbe-Props probe, plaene, woerter; Wortlisten als Daten über Props, Lexikon als Argument; Musterseite nomen/nomen-finden, mit Vorschau-Link und gemessener Größe melden.
 
 ### Content method
 
