@@ -522,6 +522,8 @@ class Bauer {
     let numerus: Numerus =
       opt.numerus ?? (nurPlural ? "pl" : (this.z.wahl((g.numerus ?? standard) as Numerus[]) as Numerus));
     if (!eintrag.plural) numerus = "sg";
+    // nach Genitivpräpositionen (wegen, trotz, während) nur Singular: „während der Sommer“ läse sich wie ein Nominativ
+    if (opt.praep?.fall === "gen") numerus = "sg";
     const genus = eintrag.genus as Genus;
     let begleiter = this.z.wahl(opt.begleiter ?? g.begleiter ?? ["bestimmt", "unbestimmt"]);
     if (begleiter === "ohne" && numerus === "sg") begleiter = "bestimmt";
@@ -591,13 +593,15 @@ class Bauer {
     // Genitivattribut nur an einem Nomen im Singular („die Kiste des Bruders“, nicht „Elefanten des Pferdes“)
     if (g.genitiv && numerus === "sg" && this.z.zahl() < g.genitiv) {
       const attr = this.nominalgruppe({ rolle: "attribut", form: [] }, "gen", ["person", "tier"], {
-        ohne: [...(opt.ohne ?? []), eintrag.id],
+        ohne: [...(opt.ohne ?? []), ...this.benutzt, eintrag.id],
         begleiter: ["bestimmt"],
         numerus: "sg",
         // nur „des …“: ein Genitiv mit „der“ ließe sich als Dativobjekt lesen („baut ein Bett der Maus“)
         genera: ["m", "n"],
       });
       woerter.push(...attr.woerter);
+      // auch das Nomen des Attributs kommt im Satz kein zweites Mal vor
+      this.benutzt.push(attr.eintrag.id);
     }
     return { woerter, nomen, eintrag, genus, numerus };
   }
