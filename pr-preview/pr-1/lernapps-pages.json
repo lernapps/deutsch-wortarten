@@ -9,6 +9,139 @@
       "competencies": [
         "nomen-und-artikel"
       ]
+    },
+    {
+      "path": "nomen/artikel/",
+      "title": "Bestimmte und unbestimmte Artikel",
+      "competencies": [
+        "nomen-und-artikel"
+      ]
+    },
+    {
+      "path": "nomen/genus/",
+      "title": "Genus: das grammatische Geschlecht",
+      "competencies": [
+        "genus-und-numerus"
+      ]
+    },
+    {
+      "path": "nomen/numerus/",
+      "title": "Numerus: Singular und Plural",
+      "competencies": [
+        "genus-und-numerus"
+      ]
+    },
+    {
+      "path": "faelle/frageprobe/",
+      "title": "Die Frageprobe",
+      "competencies": [
+        "kasus"
+      ]
+    },
+    {
+      "path": "faelle/deklinieren/",
+      "title": "Nomen deklinieren",
+      "competencies": [
+        "kasus"
+      ]
+    },
+    {
+      "path": "faelle/praepositionen/",
+      "title": "Präpositionen und ihr Fall",
+      "competencies": [
+        "praepositionen"
+      ]
+    },
+    {
+      "path": "faelle/wo-oder-wohin/",
+      "title": "Wo oder wohin?",
+      "competencies": [
+        "praepositionen"
+      ]
+    },
+    {
+      "path": "verben/konjugationsprobe/",
+      "title": "Die Konjugationsprobe",
+      "competencies": [
+        "verb-konjugieren"
+      ]
+    },
+    {
+      "path": "verben/person-und-numerus/",
+      "title": "Person und Numerus",
+      "competencies": [
+        "verb-konjugieren"
+      ]
+    },
+    {
+      "path": "verben/besonderheiten/",
+      "title": "Verben mit Besonderheiten",
+      "competencies": [
+        "verb-konjugieren"
+      ]
+    },
+    {
+      "path": "adjektive/steigern/",
+      "title": "Adjektive erkennen und steigern",
+      "competencies": [
+        "adjektiv-und-steigerung"
+      ]
+    },
+    {
+      "path": "adjektive/vergleichen/",
+      "title": "Vergleichen mit Adjektiven",
+      "competencies": [
+        "adjektiv-und-steigerung"
+      ]
+    },
+    {
+      "path": "adjektive/adverbien/",
+      "title": "Adverbien",
+      "competencies": [
+        "adverb"
+      ]
+    },
+    {
+      "path": "konjunktionen/verb-wandert/",
+      "title": "Wohin wandert das Verb?",
+      "competencies": [
+        "konjunktionen"
+      ]
+    },
+    {
+      "path": "konjunktionen/saetze-verbinden/",
+      "title": "Sätze verbinden",
+      "competencies": [
+        "konjunktionen"
+      ]
+    },
+    {
+      "path": "pronomen/personalpronomen/",
+      "title": "Personalpronomen",
+      "competencies": [
+        "pronomen"
+      ]
+    },
+    {
+      "path": "pronomen/begleiter/",
+      "title": "Possessiv- und Demonstrativpronomen",
+      "competencies": [
+        "pronomen"
+      ]
+    },
+    {
+      "path": "pronomen/relativpronomen/",
+      "title": "Relativpronomen",
+      "competencies": [
+        "pronomen"
+      ]
+    },
+    {
+      "path": "pronomen/volles-regal/",
+      "title": "Das volle Regal",
+      "competencies": [
+        "pronomen"
+      ]
     }
   ]
 }
