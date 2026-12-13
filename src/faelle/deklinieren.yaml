@@ -48,13 +48,13 @@ blocks:
         term: "deklinieren"
         explanation: "Ein Nomen mit seinem Begleiter in einen Fall setzen. Dabei ändert sich vor allem der Artikel: der Hund, des Hundes, dem Hund, den Hund."
       - type: "table"
-        caption: "Drei Nomen in vier Fällen"
-        header: ["Fall", "Maskulinum", "Femininum", "Plural"]
+        caption: "Zwei Nomen in vier Fällen"
+        header: ["Fall", "Singular", "Plural"]
         rows:
-          - ["Nominativ", "der Hund", "die Katze", "die Hunde"]
-          - ["Genitiv", "des Hundes", "der Katze", "der Hunde"]
-          - ["Dativ", "dem Hund", "der Katze", "den Hunden"]
-          - ["Akkusativ", "den Hund", "die Katze", "die Hunde"]
+          - ["Nominativ", "der Hund", "die Hunde"]
+          - ["Genitiv", "des Hundes", "der Hunde"]
+          - ["Dativ", "dem Hund", "den Hunden"]
+          - ["Akkusativ", "den Hund", "die Hunde"]
       - type: "note"
         title: "Merke"
         blocks:

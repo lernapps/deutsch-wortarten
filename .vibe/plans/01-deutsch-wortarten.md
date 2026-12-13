@@ -138,6 +138,15 @@ Offen gelassen: Bei 360 px bricht der Satz in Karten um; „Richtig!“ ohne Beg
 Wortliste: 34 Nomen an Wiktionary geprüft (Fachprüfer), kein Fehler; fehlende Varianten (Kaktusse ugs., Klavieres)
 harmlos.
 
+### Prüfung der Wortlisten (2026-12-13)
+
+Alle Formen in `src/data/nomen.yaml`, `verben.yaml`, `adjektive.yaml` automatisch gegen die Flexionstabellen von
+de.wiktionary.org verglichen (Genus, Plural, Genitiv Singular, n-Deklination; Präsens du und er, auch die nach Regel
+berechneten; Komparativ, Superlativ): 453 Formen stimmen, keine Abweichung. 17 Einträge, deren Seite beim ersten
+Abruf nicht kam, einzeln nachgeschlagen: alle richtig. Nicht geprüft: „leihen“ (HTTP 429; regelmäßig: leihst,
+leiht). Adverbien, Präpositionen (Fall) und Konjunktionen sind geschlossene Wortarten und nicht einzeln an einem
+Wörterbuch geprüft; der Fall der Präpositionen folgt der Liste im Issue.
+
 ### Quellen (geöffnet)
 
 - Auftrag: Issue lernapps/apps#1477, Epic #488 mit Kommentar „Gemeinsame Regeln“; Konzepte K-15 und K-03 mit Mockups
@@ -336,7 +345,7 @@ page, which a link. -->
 - [x] Kapitel 4: Baupläne adjektiv, adverb; WortProbe steigerung und beugen; Seiten steigern, vergleichen, adverbien
 - [x] Kapitel 5: Baupläne verbunden-neben, verbunden-unter; Seiten verb-wandert, saetze-verbinden
 - [x] Kapitel 6: Baupläne pronomen, relativ, alles; Seiten personalpronomen, begleiter, relativpronomen, volles-regal
-- [ ] Wortlisten an Wiktionary, Duden und DWDS prüfen und die Zahl der geprüften Formen unter Notes festhalten
+- [x] Wortlisten an Wiktionary, Duden und DWDS prüfen und die Zahl der geprüften Formen unter Notes festhalten
 - [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

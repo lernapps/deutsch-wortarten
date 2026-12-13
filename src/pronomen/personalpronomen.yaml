@@ -56,11 +56,11 @@ blocks:
         explanation: "Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe."
       - type: "table"
         caption: "Personalpronomen in der 3. Person"
-        header: ["Fall", "Maskulinum", "Femininum", "Neutrum", "Plural"]
+        header: ["Fall", "Singular (m / f / n)", "Plural"]
         rows:
-          - ["Nominativ", "er", "sie", "es", "sie"]
-          - ["Dativ", "ihm", "ihr", "ihm", "ihnen"]
-          - ["Akkusativ", "ihn", "sie", "es", "sie"]
+          - ["Nominativ", "er / sie / es", "sie"]
+          - ["Dativ", "ihm / ihr / ihm", "ihnen"]
+          - ["Akkusativ", "ihn / sie / es", "sie"]
       - type: "text"
         text: "Das Pronomen übernimmt Genus und Numerus seines Nomens und steht im selben Fall: dem Pinguin → ihm."
   - type: "section"
