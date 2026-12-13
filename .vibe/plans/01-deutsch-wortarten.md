@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -52,6 +52,66 @@ Strang `deutsch/sprache`, `explainerFocus: competency`. Alle 9 Bausteine Richtst
 
 Reihenfolge erfüllt `prerequisites-in-order`. Kein Baustein braucht etwas außerhalb der App.
 
+### Seiten und Kapitel (Kapitel 5 und 6 getauscht, Orchestrator 2026-12-13)
+
+Keine Voraussetzung außerhalb der App. Jede Seite: `competencies` mit genau einer id.
+
+| Kapitel | Seite (Datei) | id | neues Fach / Probe |
+|---|---|---|---|
+| 1 Nomen und ihre Begleiter | `nomen/nomen-finden` | nomen-und-artikel | Regal mit Fach Nomen; Artikelprobe |
+| | `nomen/artikel` | nomen-und-artikel | Fach Artikel: bestimmt, unbestimmt |
+| | `nomen/genus` | genus-und-numerus | Merkmal Genus; „das Mädchen“ |
+| | `nomen/numerus` | genus-und-numerus | Merkmal Numerus, Plural bilden; Plural ohne „ein“ |
+| 2 Die vier Fälle | `faelle/frageprobe` | kasus | Frageprobe nach dem Fall |
+| | `faelle/deklinieren` | kasus | Nominalgruppe in den verlangten Fall setzen |
+| | `faelle/praepositionen` | praepositionen | Fach Präposition; ihr Fall |
+| | `faelle/wo-oder-wohin` | praepositionen | Wechselpräpositionen |
+| 3 Verben konjugieren | `verben/konjugationsprobe` | verb-konjugieren | Fach Verb; Infinitiv und Personalform |
+| | `verben/person-und-numerus` | verb-konjugieren | Person, Numerus, Konjugationstabelle |
+| | `verben/besonderheiten` | verb-konjugieren | du liest, er fährt; wandern, lächeln |
+| 4 Adjektive und Adverbien | `adjektive/steigern` | adjektiv-und-steigerung | Fach Adjektiv; Steigerungsprobe |
+| | `adjektive/vergleichen` | adjektiv-und-steigerung | unregelmäßige Formen; „als“, „wie“ |
+| | `adjektive/adverbien` | adverb | Fach Adverb; Beugeprobe |
+| 5 Konjunktionen | `konjunktionen/verb-wandert` | konjunktionen | Fach Konjunktion; Stellung des Verbs |
+| | `konjunktionen/saetze-verbinden` | konjunktionen | Bedeutung: Grund, Gegensatz, Bedingung, Zeit |
+| 6 Pronomen | `pronomen/personalpronomen` | pronomen | Fach Pronomen; Ersatzprobe |
+| | `pronomen/begleiter` | pronomen | Possessiv-, Demonstrativpronomen |
+| | `pronomen/relativpronomen` | pronomen | Relativpronomen; „das“ dreimal |
+| | `pronomen/volles-regal` | pronomen | alle acht Fächer, ganze Sätze |
+
+Am Anfang von Kapitel 2 und 6 ein Absatz „Erinnerung“ an Kapitel 1, am Anfang von Kapitel 5 an Kapitel 3 (statt recap).
+
+### Wie die Kinder hinkommen, und welcher Fehler abgefangen wird
+
+- `nomen-und-artikel`: Sie probieren einen Artikel vor dem Wort aus und schließen daraus. Fehler: Nomen nach dem Sinn
+  („Dinge, die man anfassen kann“); die Probe trifft auch „Freude“, „Montag“.
+- `genus-und-numerus`: Sie setzen das Nomen in den Nominativ Singular und lesen den Artikel ab. Fehler: natürliches
+  Geschlecht („die Mädchen“ als Femininum), „die“ im Plural als Femininum gelesen.
+- `kasus`: Sie stellen die vier Fragen mit dem Verb des Satzes. Fehler: „Wen?“ und „Wem?“ verwechselt; Fall nach der
+  Stellung im Satz statt nach der Frage.
+- `praepositionen`: Sie finden die Präposition vor der Nominalgruppe und lesen den Fall an Artikel oder Endung ab.
+  Fehler: „wegen dem“ (Genitiv); bei Wechselpräpositionen Wo und Wohin verwechselt.
+- `verb-konjugieren`: Sie setzen „ich, du, er“ davor. Fehler: Infinitiv für Personalform gehalten; Person vom Inhalt
+  statt vom Subjekt; „du lest“, „er fahrt“.
+- `adjektiv-und-steigerung`: Sie stellen das Wort zwischen Artikel und Nomen und steigern es. Fehler: „guter, am
+  gutesten“; Komparativ mit „wie“.
+- `adverb`: Beugeprobe. Fehler: nur nach der Steigerung urteilen („oft, öfter“).
+- `konjunktionen`: Sie schauen, wo das gebeugte Verb nach der Konjunktion steht. Fehler: „weil“ und „denn“ gleich
+  behandelt; Konjunktion nach der Bedeutung statt nach der Verbstellung sortiert.
+- `pronomen`: Ersatzprobe, Pfeil zum Nomen. Fehler: Pronomen als Nomen sortiert; „das“ immer als Artikel.
+
+### Umfang
+
+- Drin: die 9 Bausteine wie im Issue, nur Präsens, nur Aussagesätze, Nebensätze nur mit Konjunktion (Kap. 5) und als
+  Relativsatz direkt nach dem Nomen (Kap. 6).
+- Nicht drin: Satzglieder und Satzproben (E02), Zeitformen außer Präsens (E03), Großschreibung und das/dass (E06),
+  Modalverben, Passiv, Konjunktiv (E17); Interjektion und Numerale (keine Fächer im Regal; der Generator meidet sie).
+- Daten: kuratierte Wortlisten, Ziel etwa 80 Nomen, 40 Verben, 30 Adjektive, 15 Adverbien, alle Präpositionen und
+  Konjunktionen aus dem Issue. Jede Form am Wörterbuch geprüft. Gemieden: schwankendes Genus oder schwankender Plural,
+  „kein“, „jeder“, Adverbien mit verwandtem Adjektiv („heute“/„heutig“) in der Beugeprobe, Adjektive beim Verb in
+  Aufgaben zu Adjektiv und Adverb.
+- Sprache: nur Deutsch.
+
 ### Quellen (geöffnet)
 
 - Auftrag: Issue lernapps/apps#1477, Epic #488 mit Kommentar „Gemeinsame Regeln“; Konzepte K-15 und K-03 mit Mockups
@@ -84,22 +144,23 @@ Reihenfolge erfüllt `prerequisites-in-order`. Kein Baustein braucht etwas auße
 - [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
 - [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator für den Creator, 2026-12-13: Beide Entscheidungen einverstanden (keine Recap-Seiten innerhalb der App; WortProbe ohne verlaengern). Funde übernommen: PascalCase-Dateinamen, WortProbe baut E01 zuerst, Pflichtübung je Seite eine feste Frage, Formen nach Regeln und früh messen. Begleiter bleiben Pronomen wie im Issue, ein Satz nennt den Namen Artikel, kein und jeder meidet der Generator. Kapitel 5 und 6 tauschen: erst Konjunktionen, dann Pronomen.
 
 ### Answers
 
@@ -111,14 +172,18 @@ Die Antworten stehen im Auftrag (Issue #1477), den der Orchestrator für den Cre
   indem ich es befrage.“
 - Learners: subject, school year, prior knowledge. → Deutsch, Richtstufe 5-6, Wortarten aus der Grundschule bekannt.
 - Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+  visualisations, game feel). → Issue: Modell „Wortarten-Regal“; generierte Übungen mit vielen Aufgaben zählen am meisten.
+- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments. → Issue: Wortart nach
+  Sinn statt nach Bau; grammatisches statt natürliches Geschlecht („das Mädchen“); Plural ohne unbestimmten Artikel;
+  Steigerung allein trennt Adjektiv und Adverb nicht; „das“ als Artikel, Demonstrativ- oder Relativpronomen.
+- Content: who writes it (creator, you, from sources); own material (worksheets, tests). → ich, nach Issue und Quellen; kein eigenes Material.
+- Amount: how much content in the first version; what comes later. → alle 6 Kapitel, 9 Bausteine.
+- Languages: German only, or German and English. Never English only. → nur Deutsch (Regeln #488, Abschnitt 2).
+- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode. → fixed by the archetype.
+- Terms: the creator's words for the main things in the app, used everywhere. → Fachausdrücke der KMK mit deutschem
+  Merkwort (Regeln #488): Nomen, Artikel, Verb, Adjektiv, Pronomen, Präposition, Konjunktion, Adverb; Nominativ (Wer oder
+  was?) usw.; „Wortarten-Regal“, „Fach“, „Wortkarte“, „Probe“. Keine Klassenstufe in Texten (Nachtrag 1).
+- Finding the app: what teachers and parents would search for. → offen bis zum Katalogeintrag (macht der Orchestrator).
 
 ## Plan
 
@@ -129,15 +194,15 @@ Die Antworten stehen im Auftrag (Issue #1477), den der Orchestrator für den Cre
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -145,6 +210,65 @@ Die Antworten stehen im Auftrag (Issue #1477), den der Orchestrator für den Cre
       them, then ask again.
 
 ### Content method
+
+**Bausteine der App**
+- `Satzbaukasten.ts` (K-15, zuerst hier gebaut): Wortlisten in `SatzbaukastenWoerter.ts`, Baupläne in
+  `SatzbaukastenPlaeneWortarten.ts`, Kerntypen nach `.vibe/sketches/kerntypen.ts` (vom Orchestrator bestätigt, bevor
+  gebaut wird). Test `Satzbaukasten.test.ts` mit 1000 Seeds je Bauplan.
+- `WortProbe` (K-03, zuerst hier gebaut): Proben `artikel`, `konjugation`, `steigerung`, `beugen`, `fall`. Prüft
+  Ergebnis der Probe und Schluss aus dem `Satz`. Kann nicht: freie Sätze des Kindes prüfen.
+- `WortartenRegal` (eigene Komponente): Modi `wortart`, `merkmal`, `bilden`. Prüft gegen Wortart und Merkmale des
+  `Satz`. Kann nicht: Wörter außerhalb der Wortlisten, Sätze des Kindes.
+- Warum Komponenten (`prefer-built-in-block`): Ein `generated`-Block kann keine Sätze bauen und keine Kongruenz
+  sichern; Fragen-Typen kennen kein Einsortieren in Fächer. Die Sätze müssen aus dem Satzbaukasten kommen.
+- Pflichtübung je Seite: eine feste Frage (single-choice, multiple-choice, true-false, matching oder ordering) zur
+  Probe oder zum typischen Fehler, mit `info` je Option (Nachtrag 2 der Regeln). Keine Wortlisten im YAML.
+- Baupläne: `nominal` (1–3 Nominalgruppen, Kap. 1), `faelle` (Subjekt, Dativ-, Akkusativobjekt, Genitiv bei
+  Präposition), `praep` (Präpositionalgruppe mit Akk/Dat/Gen), `wechsel` (Verb der Lage oder Richtung),
+  `konjugation` (Subjekt mit Person 1–3, Sg/Pl, manchmal zweites Verb im Infinitiv), `adjektiv` (Attribut, nach
+  „sein“, Vergleich mit „als“), `adverb` (Adverb der Zeit, des Ortes, der Art), `verbunden-neben`, `verbunden-unter`
+  (zwei Sätze mit Konjunktion, Verb am Ende), `pronomen` (Personal-, Possessiv-, Demonstrativpronomen mit Bezug),
+  `relativ` (Hauptsatz mit Relativsatz nach dem Nomen), `alles` (Mischung für das volle Regal).
+
+**Muster (exercise-patterns)**
+- Erkennen (zuordnen): Regal `wortart`, WortProbe mit Schluss Wortart.
+- Bestimmen (Merkmal benennen): Regal `merkmal` (Genus, Numerus, Kasus, Artikelart, Person, Stufe, Fall nach
+  Präposition, Wo/Wohin, Pronomenart, Konjunktionsart).
+- Bilden (Form wählen oder tippen): Regal `bilden`, Ablenker aus `falsch`.
+- Entscheiden mit Grund: feste Frage, jede Option mit `info`.
+- Falsche Antwort: `reason` nennt Wort, Probe und ihr Ergebnis für dieses Wort (Issue, Abschnitt „Falsche Antwort“
+  je Kapitel).
+
+**Je Seite (Engagement):** Einstieg = erste Aufgabe vor der Erklärung, Wechsel = sehen/tun/lesen, Lohn = ein Fach
+mehr im Regal, Geschichte = keine (Anker: die Sprache ist der Gegenstand).
+- nomen-finden: Einstieg Regal mit nur „Nomen“ und „Noch kein Fach“; Artikelprobe; WortProbe artikel; Frage: Ist
+  „Freude“ ein Nomen?; Lohn: erstes Fach.
+- artikel: Einstieg zwei Sätze („der Hund“, „ein Hund“); Regal merkmal Artikelart; Regal wortart Nomen+Artikel;
+  matching bestimmt/unbestimmt.
+- genus: Einstieg „das Mädchen“; Regal merkmal Genus; bilden Artikel im Nom. Sg.; true-false zum natürlichen Geschlecht.
+- numerus: Einstieg „Giraffen putzen Klaviere“; merkmal Numerus; bilden Plural; single-choice „Wo ist der unbestimmte
+  Artikel im Plural?“.
+- frageprobe: Einstieg Frage an einen Satz; WortProbe fall; merkmal Kasus; ordering der vier Fragen zu den Fällen.
+- deklinieren: Einstieg Lücke; bilden Fall setzen; merkmal Kasus; multiple-choice „Welche Formen sind Dativ?“.
+- praepositionen: Einstieg „wegen des Regens“; Regal wortart mit Präposition; merkmal regierter Fall; matching
+  Präposition → Fall.
+- wo-oder-wohin: Einstieg „auf dem Tisch“ / „auf den Tisch“; merkmal Wo/Wohin; bilden Fall nach Wechselpräposition;
+  single-choice.
+- konjugationsprobe: WortProbe konjugation; Regal wortart mit Verb; merkmal finit/Infinitiv; true-false.
+- person-und-numerus: Tabelle; merkmal Person; bilden Personalform zum Subjekt; ordering einer Tabelle.
+- besonderheiten: bilden „du liest“, „er fährt“, „wir lächeln“; merkmal; single-choice mit „du lest“.
+- steigern: WortProbe steigerung; Regal wortart mit Adjektiv; bilden Komparativ/Superlativ; matching unregelmäßig.
+- vergleichen: bilden mit „als“; merkmal Stufe; multiple-choice.
+- adverbien: WortProbe beugen; Regal wortart Adjektiv/Adverb; Merke „Steigerung allein entscheidet nicht“; true-false.
+- verb-wandert: Regal wortart mit Konjunktion; merkmal neben-/unterordnend; Figur: Verb wandert ans Ende; single-choice.
+- saetze-verbinden: bilden passende Konjunktion (Bedeutung); merkmal; matching Bedeutung.
+- personalpronomen: Regal wortart mit Pronomen; bilden Ersatz (dem Pinguin → ihm); true-false.
+- begleiter: merkmal Pronomenart; Satz „manche Bücher sagen Possessivartikel“; matching Besitzer.
+- relativpronomen: merkmal „das“: Artikel, Demonstrativ- oder Relativpronomen; WortProbe; single-choice.
+- volles-regal: Regal wortart mit allen acht Fächern, ganze Sätze; Lohn: das volle Regal; Rückblick auf alle Proben.
+
+**Später ergänzen:** ein neuer Bauplan kommt in `SatzbaukastenPlaeneWortarten.ts` und in die Liste des Tests; ein
+neues Wort mit allen Merkmalen in `SatzbaukastenWoerter.ts`, am Wörterbuch geprüft.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
@@ -170,12 +294,23 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Satzbaukasten: Kern (Satzbaukasten.ts nach den bestätigten Kerntypen), erste Wortlisten (Nomen, Verben) und Bauplan 'nominal', Test mit 1000 Seeds; Größe gzip messen und melden
+- [ ] WortartenRegal (Modus wortart) und WortProbe (Probe artikel) mit Logikmodul und Tests
+- [ ] Musterseite nomen/nomen-finden: Text, Artikelprobe, Regal mit Fach Nomen, WortProbe, feste Frage; als Lernender prüfen
+<!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 fertig: artikel, genus, numerus mit Regal merkmal und bilden
+- [ ] Kapitel 2: Baupläne faelle, praep, wechsel; WortProbe fall; Seiten frageprobe, deklinieren, praepositionen, wo-oder-wohin
+- [ ] Kapitel 3: Bauplan konjugation, WortProbe konjugation; Seiten konjugationsprobe, person-und-numerus, besonderheiten
+- [ ] Kapitel 4: Baupläne adjektiv, adverb; WortProbe steigerung und beugen; Seiten steigern, vergleichen, adverbien
+- [ ] Kapitel 5: Baupläne verbunden-neben, verbunden-unter; Seiten verb-wandert, saetze-verbinden
+- [ ] Kapitel 6: Baupläne pronomen, relativ, alles; Seiten personalpronomen, begleiter, relativpronomen, volles-regal
+- [ ] Wortlisten an Wiktionary, Duden und DWDS prüfen und die Zahl der geprüften Formen unter Notes festhalten
+- [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
