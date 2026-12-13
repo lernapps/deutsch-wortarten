@@ -2,3 +2,13 @@
 title: "Nomen und ihre Begleiter"
 summary: "Die ersten Fächer im Regal: Nomen und Artikel. Mit der Artikelprobe findest du Nomen. Dann bestimmst du ihr Genus und ihren Numerus."
 pages: ["nomen-finden", "artikel", "genus", "numerus"]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nomen/nomen-finden/#regal-satz
+        - /nomen/nomen-finden/#probe-artikel
+        - /nomen/artikel/#artikelart
+    - exercises:
+        - /nomen/genus/#genus
+        - /nomen/numerus/#plural-bilden
+        - /nomen/numerus/#numerus

@@ -2,3 +2,12 @@
 title: "Adjektive und Adverbien"
 summary: "Zwei Fächer, eines links, eines rechts: Adjektiv und Adverb. Die Steigerungsprobe findet Adjektive, die Beugeprobe trennt sie von Adverbien."
 pages: ["steigern", "vergleichen", "adverbien"]
+selfAssessment:
+  pages:
+    - exercises:
+        - /adjektive/steigern/#steigerung
+        - /adjektive/steigern/#stufe
+        - /adjektive/vergleichen/#steigerung-bilden
+    - exercises:
+        - /adjektive/adverbien/#beugen
+        - /adjektive/adverbien/#beugen-2

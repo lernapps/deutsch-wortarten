@@ -97,8 +97,10 @@ Großschreibung ein Nomen verraten würde (Orchestrator, 2026-12-13). Beispiele 
 2. Fehlende Wörter in `src/data/<liste>.yaml` mit allen Feldern ergänzen, am Wörterbuch prüfen.
 3. Neuen Bauplan in `src/data/bauplaene.yaml`; der Test `Satzbaukasten.test.ts` baut jeden Bauplan (außer Teilen
    wie `*-teil`, `einfach`) mit 1000 Seeds.
-4. Neue Meldungen in `src/data/meldungen.yaml`. Blöcke nach den Mustern oben, dazu eine feste Pflichtfrage.
-5. `npx --no -- lernapps check`, dann Commit.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment`
+   sagt (am besten Komponentenblöcke, je Schritt 2 bis 3 Übungen).
+5. Neue Meldungen in `src/data/meldungen.yaml`. Blöcke nach den Mustern oben, dazu eine feste Pflichtfrage.
+6. `npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes
 

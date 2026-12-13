@@ -2,3 +2,9 @@
 title: "Konjunktionen"
 summary: "Das Fach Konjunktion öffnet sich. Die Probe: Wohin wandert das gebeugte Verb?"
 pages: ["verb-wandert", "saetze-verbinden"]
+selfAssessment:
+  pages:
+    - exercises:
+        - /konjunktionen/verb-wandert/#konjart
+        - /konjunktionen/verb-wandert/#konj-regal
+        - /konjunktionen/saetze-verbinden/#konj-bilden
