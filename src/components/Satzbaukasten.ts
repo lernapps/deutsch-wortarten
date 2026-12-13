@@ -490,10 +490,14 @@ class Bauer {
     this.plan = plan;
   }
 
-  nomen(gruppen: string[] | undefined, opt: { plural?: boolean; ohne?: string[] | undefined } = {}): NomenEintrag {
+  nomen(
+    gruppen: string[] | undefined,
+    opt: { plural?: boolean; ohne?: string[] | undefined; genera?: string[] } = {},
+  ): NomenEintrag {
     const kandidaten = this.lex.nomen.filter(
       (n) =>
         (!gruppen || gruppen.includes(n.gruppe)) &&
+        (!opt.genera || opt.genera.includes(n.genus)) &&
         (!opt.plural || n.plural !== undefined) &&
         !(opt.ohne ?? []).includes(n.id),
     );
@@ -506,10 +510,14 @@ class Bauer {
     g: Glied,
     kasus: Kasus,
     gruppen: string[] | undefined,
-    opt: { ohne?: string[]; begleiter?: string[]; numerus?: Numerus; praep?: PraepEintrag } = {},
+    opt: { ohne?: string[]; begleiter?: string[]; numerus?: Numerus; praep?: PraepEintrag; genera?: string[] } = {},
   ): Nomengruppe {
     const nurPlural = opt.praep?.plural === true;
-    const eintrag = this.nomen(gruppen, { plural: nurPlural || opt.numerus === "pl", ohne: opt.ohne });
+    const eintrag = this.nomen(gruppen, {
+      plural: nurPlural || opt.numerus === "pl",
+      ohne: opt.ohne,
+      ...(opt.genera ? { genera: opt.genera } : {}),
+    });
     const standard: Numerus[] = opt.praep ? ["sg", "sg", "sg", "sg", "pl"] : ["sg", "sg", "pl"];
     let numerus: Numerus =
       opt.numerus ?? (nurPlural ? "pl" : (this.z.wahl((g.numerus ?? standard) as Numerus[]) as Numerus));
@@ -585,6 +593,8 @@ class Bauer {
         ohne: [...(opt.ohne ?? []), eintrag.id],
         begleiter: ["bestimmt"],
         numerus: "sg",
+        // nur „des …“: ein Genitiv mit „der“ ließe sich als Dativobjekt lesen („baut ein Bett der Maus“)
+        genera: ["m", "n"],
       });
       woerter.push(...attr.woerter);
     }
@@ -1161,12 +1171,14 @@ export function falsch(satz: Satz, merkmal: string, seed: number, lex: Lexikon):
       const n = lex.nomen.find((x) => x.id === w.lex);
       if (!n?.plural) continue;
       const richtig = n.plural;
+      const ohneUmlaut = richtig.replace("ä", "a").replace("ö", "o").replace("ü", "u").replace("äu", "au");
+      const endetE = n.grund.endsWith("e");
       const kandidaten = new Set([
-        `${n.grund}s`,
-        `${n.grund}e`,
-        n.grund.endsWith("e") ? `${n.grund}n` : `${n.grund}en`,
+        ohneUmlaut, // Baume, Stuhle: Umlaut vergessen
+        `${n.grund}s`, // Bananes, Klaviers
+        endetE ? `${n.grund}n` : `${n.grund}e`,
+        endetE ? `${n.grund.slice(0, -1)}en` : `${n.grund}en`,
         n.grund,
-        `${n.grund}er`,
       ]);
       for (const t of kandidaten)
         if (t !== richtig && !(merkmal === "numerus" && t === n.grund))

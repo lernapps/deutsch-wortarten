@@ -8,7 +8,7 @@ blocks:
     title: "Eins oder viele?"
     blocks:
       - type: "text"
-        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und der unbestimmte Artikel ist verschwunden."
+        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und die Artikel „eine“ und „das“ fehlen. Im Plural gibt es keinen unbestimmten Artikel."
       - type: "vue-component"
         id: "numerus-einstieg"
         component: "WortartenRegal"
@@ -36,10 +36,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["sg", "sg", "pl"]
+            - answer: ["sg", "pl"]
               seed: 1
           rejected:
-            - answer: ["pl", "sg", "pl"]
+            - answer: ["pl", "pl"]
               seed: 1
   - type: "section"
     id: "probe"
@@ -63,7 +63,7 @@ blocks:
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Plural immer „die“."
+            text: "Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Nominativ Plural immer „die“."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -97,7 +97,7 @@ blocks:
             - answer: "Bananen"
               seed: 1
           rejected:
-            - answer: "Bananee"
+            - answer: "Banane"
               seed: 1
       - type: "vue-component"
         id: "numerus"
@@ -126,10 +126,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["sg", "sg", "pl"]
+            - answer: ["sg", "pl"]
               seed: 1
           rejected:
-            - answer: ["pl", "sg", "pl"]
+            - answer: ["pl", "pl"]
               seed: 1
       - type: "single-choice"
         id: "plural-artikel"

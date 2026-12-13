@@ -44,7 +44,7 @@
 - { id: auftrag.lage, text: "Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“?" }
 - { id: auftrag.pronomenart, text: "Welche Art von Pronomen ist das markierte Wort?" }
 - { id: auftrag.konjart, text: "Ist die markierte Konjunktion nebenordnend oder unterordnend?" }
-- { id: auftrag.das, text: "Was ist das markierte „das“ oder „die“ hier?" }
+- { id: auftrag.das, text: "Was ist das markierte „der“, „die“ oder „das“ hier?" }
 - { id: wert.m, text: Maskulinum }
 - { id: wert.f, text: Femininum }
 - { id: wert.n, text: Neutrum }
@@ -110,17 +110,20 @@
   }
 - {
     id: nicht.pronomen,
-    text: "„{wort}“ ist kein Pronomen: Es steht nicht für ein Nomen und begleitet keins wie „mein“ oder „dieser“.",
+    text: "„{wort}“ ist kein Pronomen. Frag: Steht es für ein Nomen? Zeigt es einen Besitzer oder auf etwas? Leitet es einen Nebensatz ein? Ein „der“, „die“, „das“ oder „ein“ direkt vor seinem Nomen ist ein Artikel.",
   }
 - {
     id: nicht.adverb,
-    text: "„{wort}“ ist kein Adverb: Ein Adverb bleibt immer gleich. Prüf, ob „{wort}“ seine Form ändern kann.",
+    text: "„{wort}“ ist kein Adverb: Prüf, ob es seine Form ändern kann, ob es vor einer Nominalgruppe steht oder ob es Sätze verbindet.",
   }
 - {
     id: nicht.praeposition,
     text: "„{wort}“ ist keine Präposition: Eine Präposition steht vor einer Nominalgruppe und bestimmt ihren Fall.",
   }
-- { id: nicht.konjunktion, text: "„{wort}“ ist keine Konjunktion: Es verbindet keine zwei Sätze." }
+- {
+    id: nicht.konjunktion,
+    text: "„{wort}“ ist keine Konjunktion: Eine Konjunktion verbindet Sätze, steht aber für kein Nomen und vor keiner Nominalgruppe.",
+  }
 - { id: nicht.rest, text: "„{wort}“ hat schon ein offenes Fach. Mach mit „{wort}“ die Proben der offenen Fächer." }
 - { id: fehlt.wortart, text: Leg zuerst jede markierte Wortkarte in ein Fach. }
 - { id: fehlt.merkmal, text: Wähl zuerst für jedes markierte Wort etwas aus. }
@@ -156,7 +159,7 @@
 - { id: probe.regiert, text: "„{wort}“ verlangt hier den Fall, in dem „{gruppe}“ steht." }
 - {
     id: probe.lage,
-    text: "„{wort}“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?) oder bewegt es sich dorthin (Wohin?)?",
+    text: "„{wort}“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?), oder kommt es an einen neuen Ort (Wohin?)?",
   }
 - {
     id: probe.pronomenart,
@@ -164,7 +167,7 @@
   }
 - {
     id: probe.konjart,
-    text: "„{wort}“: Schau, wo das gebeugte Verb „{verb}“ steht. Am Ende des Teilsatzes heißt: unterordnend.",
+    text: "„{wort}“: Erweitere den Teilsatz danach um ein Wort wie „heute“. Bleibt das gebeugte Verb „{verb}“ an zweiter Stelle, oder rückt es ans Ende?",
   }
 - {
     id: probe.das,
@@ -225,7 +228,7 @@
   }
 - {
     id: hinweis.probe.konjugation,
-    text: "Setz „ich“, „du“, „er“ vor „{wort}“. Kannst du das Wort so verändern, dass es passt?",
+    text: "Setz „ich“, „du“, „er“ vor „{wort}“. Wird daraus mit einer anderen Endung eine Personalform wie „ich lache, du lachst“?",
   }
 - { id: hinweis.probe.steigerung, text: "Versuch, „{wort}“ zu steigern: „…er“, „am …sten“. Ergibt das echte Wörter?" }
 - {

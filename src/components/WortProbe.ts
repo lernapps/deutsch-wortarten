@@ -9,6 +9,7 @@ import { adjektivForm, haupt, type Satz, type Wort, zufall } from "./Satzbaukast
 import {
   artikelVon,
   type Daten,
+  fallEindeutig,
   finitVon,
   fragbar,
   gruppenIndizes,
@@ -73,7 +74,7 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
   if (probe === "fall") {
     const k = satz.karten[w.karte];
     if (w.wortart !== "nomen" || !k || k.form !== "nominalgruppe") return false;
-    return k.rolle === "subjekt" || k.rolle === "objekt";
+    return (k.rolle === "subjekt" || k.rolle === "objekt") && fallEindeutig(satz, w, lex);
   }
   if (probe === "beugen") {
     if (w.wortart === "adverb") return !lex.adverbien.find((a) => a.id === w.lex)?.verwandt;
@@ -86,6 +87,8 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
       return w.merkmale.numerus === "pl"
         ? w.merkmale.kasus === "nom" || w.merkmale.kasus === "akk"
         : w.text === w.grund;
+    // Verben nicht in der Form des Infinitivs: „das Putzen“ ist eine echte Nominalisierung
+    if (w.wortart === "verb" && w.text.toLowerCase() === lex.verben.find((v) => v.id === w.lex)?.inf) return false;
     // andere Wörter: nie direkt hinter einem Begleiter („die kalten Suppen“) und nie großgeschrieben am Satzanfang
     const vorher = satz.woerter[w.i - 1];
     if (vorher && (vorher.wortart === "artikel" || vorher.merkmale.begleiter)) return false;
@@ -167,12 +170,14 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
     if (formen) {
       const komp = haupt(formen.komp);
       const sup = haupt(formen.sup);
+      // Ablenker: ein typischer Fehler (ohne Umlaut, regelmäßig statt unregelmäßig, falsches -esten)
       const regel = `${formen.grund}er, am ${formen.grund}sten`;
+      const alt = /(d|t|s|ß|x|z)$/.test(formen.grund)
+        ? `${komp}, am ${formen.grund}sten`
+        : `${komp}, am ${formen.grund}esten`;
       ergebnisse = [{ id: "ja", text: `${komp}, ${sup}` }];
-      ergebnisse.push({
-        id: "x",
-        text: regel !== `${komp}, ${sup}` ? regel : `${formen.grund}iger, am ${formen.grund}igsten`,
-      });
+      const ablenker = [regel, alt].find((x) => x !== `${komp}, ${sup}` && !x.includes(sup.replace("am ", "")));
+      if (ablenker) ergebnisse.push({ id: "x", text: ablenker });
       ergebnis = "ja";
       erklaerung = t("ergebnis.steigerung.ja", { grund: formen.grund, komp, sup });
       if (adv) {
@@ -180,7 +185,8 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
         erklaerung = `${erklaerung} ${t("ergebnis.steigerung.adverb", { wort: klein })}`;
       }
     } else {
-      ergebnisse = [{ id: "x", text: `${klein}er, am ${klein}sten` }];
+      const g = w.grund.toLowerCase().replace(/e$/, "");
+      ergebnisse = [{ id: "x", text: `${g}er, am ${g}sten` }];
       erklaerung = t("ergebnis.steigerung.nein", { wort: klein });
     }
     ergebnisse.push(nein);

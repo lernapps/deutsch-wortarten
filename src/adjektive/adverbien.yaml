@@ -47,7 +47,7 @@ blocks:
     blocks:
       - type: "definition"
         term: "Adverb"
-        explanation: "Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht: heute, dort, gern, deshalb. Es bleibt immer gleich."
+        explanation: "Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt: Seine Form passt sich keinem Nomen an."
       - type: "definition"
         term: "Beugeprobe"
         explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die gerne Katze?), ist es ein Adverb."

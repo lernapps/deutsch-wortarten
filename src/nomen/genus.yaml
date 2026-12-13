@@ -8,7 +8,7 @@ blocks:
     title: "Ist ein Mädchen weiblich?"
     blocks:
       - type: "text"
-        text: "Ein Mädchen ist ein Mensch, der weiblich ist. Aber es heißt „**das** Mädchen“, nicht „die Mädchen“. Die Sprache hat ein\neigenes Geschlecht für Wörter. Es heißt **Genus**."
+        text: "Ein Mädchen ist ein Mensch, der weiblich ist. Trotzdem sagt man „**das** Mädchen“ mit dem Artikel „das“. Die Sprache\nhat ein eigenes Geschlecht für Wörter. Es heißt **Genus**."
       - type: "single-choice"
         id: "maedchen"
         text: "Welches Genus hat „Mädchen“?"
@@ -36,7 +36,7 @@ blocks:
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Im Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen."
+            text: "Im Nominativ Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -99,10 +99,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: "das"
+            - answer: "der"
               seed: 1
           rejected:
-            - answer: "der"
+            - answer: "die"
               seed: 1
       - type: "matching"
         id: "genus-paare"

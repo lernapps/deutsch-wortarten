@@ -76,38 +76,6 @@ blocks:
           rejected:
             - answer: "am lautesten"
               seed: 1
-      - type: "vue-component"
-        id: "stufe-2"
-        component: "WortartenRegal"
-        props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["adjektiv-sein"]
-          frage: "stufe"
-          anzahl: 1
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: ["komparativ"]
-              seed: 1
-          rejected:
-            - answer: ["positiv"]
-              seed: 1
       - type: "multiple-choice"
         id: "superlative"
         text: "Welche Superlative sind richtig?"
@@ -128,36 +96,10 @@ blocks:
             correct: true
             info: "Richtig: viel, mehr, am meisten."
         explanation: "gut, viel und hoch werden unregelmäßig gesteigert."
-      - type: "vue-component"
-        id: "steigerung-bilden-2"
-        component: "WortartenRegal"
-        props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["adjektiv-sein"]
-          frage: "steigerung"
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: "lauter"
-              seed: 1
-          rejected:
-            - answer: "am lautesten"
-              seed: 1
+      - type: "true-false"
+        id: "so-wie"
+        text: "„Die Giraffe ist so groß wie der Elefant.“ In diesem Satz steht ein Komparativ."
+        answer: false
+        explanation: "„so groß wie“ vergleicht Gleiches mit dem Positiv „groß“. Der Komparativ wäre „größer als“."
       - type: "text"
         text: "Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: das Adverb."

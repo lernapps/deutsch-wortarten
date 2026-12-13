@@ -15,6 +15,7 @@ blocks:
         props:
           probe: "konjugation"
           plaene: ["konjugation", "adjektiv-attribut"]
+          schluesse: ["verb", "rest"]
           klein: true
           nomen:
             data: "nomen"
@@ -36,7 +37,7 @@ blocks:
           accepted:
             - answer:
                 ergebnis: "nein"
-                schluss: "nomen"
+                schluss: "rest"
               seed: 1
           rejected:
             - answer:
@@ -136,7 +137,7 @@ blocks:
             info: "Richtig. So steht das Verb im Wörterbuch."
           - text: "liest"
             correct: false
-            info: "„liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en."
+            info: "„liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n."
           - text: "lies"
             correct: false
             info: "„lies!“ ist eine Aufforderung. Der Infinitiv ist die Grundform: lesen."
@@ -150,6 +151,7 @@ blocks:
         props:
           probe: "konjugation"
           plaene: ["konjugation", "nominal"]
+          schluesse: ["nomen", "verb", "rest"]
           klein: true
           nomen:
             data: "nomen"

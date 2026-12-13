@@ -138,6 +138,28 @@ Offen gelassen: Bei 360 px bricht der Satz in Karten um; „Richtig!“ ohne Beg
 Wortliste: 34 Nomen an Wiktionary geprüft (Fachprüfer), kein Fehler; fehlende Varianten (Kaktusse ugs., Klavieres)
 harmlos.
 
+### Fachprüfung der ganzen App (2026-12-13)
+
+58 generierte Blöcke mit je 40 bis 400 Seeds geprüft. Behoben:
+- Personalform bilden nach „Sie“ (Singular oder Plural): solche Aufgaben kommen nicht mehr.
+- Ersatzprobe: kein Akkusativpronomen hinter einem Dativobjekt aus Nomen, keine Karte mit Genitivattribut.
+- Wo oder wohin: „wohin“ nur noch mit Verben, die etwas an einen neuen Ort bringen (legen, stellen); Text und feste
+  Aufgabe ohne „Springen ist eine Bewegung“.
+- Genitivattribut nur mit „des“ (Maskulinum, Neutrum), nie mit „der“, das sich als Dativ lesen ließe.
+- Fall bestimmen nur, wo er eindeutig ist (Form oder Numerus unterscheidet Nominativ und Akkusativ).
+- Numerus nur an Nomen, deren Singular und Plural im Satz verschieden aussehen.
+- Konjunktionsart: Hinweis „Erweitere den Teilsatz“; Konjunktion bilden nur Grund oder Gegensatz, „wenn“ nie
+  Ablenker bei „Zeit“; Fall nach Präposition bilden ohne Genitivpräpositionen.
+- Artikelprobe nicht an Verben in Infinitivform („das Putzen“); Konjugationsprobe in Kap. 3 ohne Schluss Adjektiv.
+- Ablenker: Plural mit echten Fehlern (ohne Umlaut, -s, -e/-en), Steigerung ohne „gelbiger“.
+- Fall bilden nur, wo sich die Form ändert (Dativ, Akkusativ Maskulinum); Artikel bilden nicht, wenn er schon davor
+  steht; doppelte Blöcke ersetzt.
+- Texte: kein Perfekt auf der Seite Artikel; „im Nominativ Plural immer die“; Dativ-Plural-Ausnahme (den Omas);
+  Infinitiv auf -en oder -n; Adverb-Definition mit „leider“; „obwohl“ als Einräumung; Meldungen nicht.pronomen,
+  nicht.konjunktion, nicht.adverb genauer; „wissen, ob“ entfernt; „sitzen“ nur mit Ortsangabe.
+Offen gelassen: Steigerungsstufe nach „sein“ ist an „am“ und „als“ erkennbar (attributive Steigerung baut der
+Generator nicht); Zuordnungen Präposition → Fall bleiben Nachschlagen.
+
 ### Prüfung der Wortlisten (2026-12-13)
 
 Alle Formen in `src/data/nomen.yaml`, `verben.yaml`, `adjektive.yaml` automatisch gegen die Flexionstabellen von

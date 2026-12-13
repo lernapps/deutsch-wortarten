@@ -15,7 +15,7 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-unter"]
+          plaene: ["verbunden-gg-unter"]
           frage: "konjunktion"
           nomen:
             data: "nomen"
@@ -49,7 +49,7 @@ blocks:
         header: ["Bedeutung", "Konjunktionen", "Beispiel"]
         rows:
           - ["Grund", "weil, denn", "Ich lache, weil der Hund tanzt."]
-          - ["Gegensatz", "aber, obwohl", "Ich lache, obwohl ich müde bin."]
+          - ["Gegensatz, Einräumung", "aber, obwohl", "Ich lache, obwohl ich müde bin."]
           - ["Bedingung", "wenn", "Ich lache, wenn der Hund tanzt."]
           - ["Zeit", "bevor, nachdem, als", "Ich lache, bevor der Hund tanzt."]
       - type: "text"
@@ -64,7 +64,7 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-unter", "verbunden-neben"]
+          plaene: ["verbunden-gg-unter", "verbunden-gg-neben"]
           frage: "konjunktion"
           nomen:
             data: "nomen"
@@ -96,12 +96,12 @@ blocks:
           - left: "weil"
             right: "Grund"
           - left: "obwohl"
-            right: "Gegensatz"
+            right: "Einräumung (trotzdem)"
           - left: "wenn"
             right: "Bedingung"
           - left: "bevor"
             right: "Zeit"
-        explanation: "weil: Grund; obwohl: Gegensatz (trotzdem); wenn: Bedingung; bevor: Zeit."
+        explanation: "weil: Grund; obwohl: Einräumung, also ein Gegensatz mit „trotzdem“; wenn: Bedingung; bevor: Zeit."
       - type: "single-choice"
         id: "dass-ob"
         text: "„Die Kuh fragt, ___ das Sofa tanzt.“ Was passt?"

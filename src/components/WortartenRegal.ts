@@ -7,6 +7,7 @@ import {
   gruppeInFall,
   haupt,
   type Kasus,
+  nomenForm,
   praesens,
   type Satz,
   varianten,
@@ -17,6 +18,7 @@ import {
 import {
   artikelVon,
   type Daten,
+  fallEindeutig,
   finitVon,
   fragbar,
   gruppenIndizes,
@@ -91,10 +93,15 @@ function wert(frage: string, w: Wort, satz: Satz, d: Props): string | undefined 
   switch (frage) {
     case "genus":
       return w.wortart === "nomen" ? lex.nomen.find((n) => n.id === w.lex)?.genus : undefined;
-    case "numerus":
-      return w.wortart === "nomen" ? m.numerus : undefined;
+    case "numerus": {
+      // nur wenn Singular und Plural in diesem Fall verschieden aussehen (nicht: der Lehrer – die Lehrer)
+      const n = lex.nomen.find((x) => x.id === w.lex);
+      const k = m.kasus ?? "nom";
+      if (w.wortart !== "nomen" || !n?.plural) return undefined;
+      return nomenForm(n, k, "sg") !== nomenForm(n, k, "pl") ? m.numerus : undefined;
+    }
     case "kasus":
-      return w.wortart === "nomen" ? m.kasus : undefined;
+      return w.wortart === "nomen" && fallEindeutig(satz, w, lex) ? m.kasus : undefined;
     case "artikelart":
       return w.wortart === "artikel" ? m.artikelart : undefined;
     case "person":
@@ -117,7 +124,6 @@ function wert(frage: string, w: Wort, satz: Satz, d: Props): string | undefined 
       return w.wortart === "pronomen" && m.pronomenart !== "personal" ? m.pronomenart : undefined;
     }
   }
-  void satz;
   return undefined;
 }
 
@@ -291,13 +297,31 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   } else if (frage === "fall" || frage === "ersatz") {
     const ws = satz.woerter.filter((w) => {
       const k = satz.karten[w.karte];
-      return (
-        w.wortart === "nomen" &&
-        k?.rolle === "objekt" &&
-        k.form === "nominalgruppe" &&
-        satz.woerter[k.woerter[0] ?? -1] !== undefined &&
-        gruppenIndizes(satz, w)[0] === k.woerter[0]
-      );
+      if (
+        !(
+          w.wortart === "nomen" &&
+          k?.rolle === "objekt" &&
+          k.form === "nominalgruppe" &&
+          gruppenIndizes(satz, w)[0] === k.woerter[0] &&
+          // nur ein Nomen in der Karte: kein Genitivattribut, das nach dem Pronomen stehen bliebe
+          k.woerter.filter((i) => satz.woerter[i]?.wortart === "nomen").length === 1
+        )
+      )
+        return false;
+      const e = lex.nomen.find((x) => x.id === w.lex);
+      if (frage === "fall")
+        // nur Lücken, in denen der Fall die Form wirklich ändert: Dativ, oder Akkusativ Maskulinum Singular
+        return (
+          !e?.obl &&
+          (w.merkmale.kasus === "dat" ||
+            (w.merkmale.kasus === "akk" && e?.genus === "m" && w.merkmale.numerus === "sg"))
+        );
+      // Ersatzprobe: ein Akkusativpronomen stünde hinter einem Dativobjekt aus Nomen falsch („bringt der Lehrerin sie“)
+      if (w.merkmale.kasus === "akk")
+        return !satz.karten.some(
+          (x) => x.teilsatz === k.teilsatz && x.rolle === "objekt" && x.fall === "dat" && x.form === "nominalgruppe",
+        );
+      return true;
     });
     const n = ws.length > 0 ? z.wahl(ws) : undefined;
     if (!n) return undefined;
@@ -332,10 +356,13 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
     // die Nominalgruppe hinter einer Präposition in den Fall setzen, den die Präposition verlangt
     const ws = satz.woerter.filter((w) => {
       const k = satz.karten[w.karte];
+      const p = k ? satz.woerter[k.woerter[0] ?? -1] : undefined;
+      // ohne Genitivpräpositionen: Nach „trotz“ ist auch der Dativ erlaubt
       return (
         w.wortart === "nomen" &&
         k?.form === "praepositionalgruppe" &&
-        gruppenIndizes(satz, w)[0] === (k.woerter[1] ?? -1)
+        gruppenIndizes(satz, w)[0] === (k.woerter[1] ?? -1) &&
+        p?.merkmale.regiert !== "gen"
       );
     });
     const n = ws.length > 0 ? z.wahl(ws) : undefined;
@@ -351,7 +378,10 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
         grund: falschGrund("grund.praepfall", { wert: text(d, `wert.${f.wert}`), praep: praep.text.toLowerCase() }),
       });
   } else if (frage === "personalform") {
-    const ws = satz.woerter.filter((w) => w.wortart === "verb" && w.merkmale.finit);
+    // nicht nach „sie“: Es kann Singular oder Plural sein, und ohne das Verb entscheidet nichts
+    const ws = satz.woerter.filter(
+      (w) => w.wortart === "verb" && w.merkmale.finit && subjektVon(satz, w).toLowerCase() !== "sie",
+    );
     const v = ws.length > 0 ? z.wahl(ws) : undefined;
     const e = lex.verben.find((x) => x.id === v?.lex);
     if (!v || !e) return undefined;
@@ -394,13 +424,18 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
       .map((x) => x.wort);
     t.auftrag = text(d, "bilden.konjunktion", { wert: text(d, `bedeutung.${e.bedeutung}`) });
     for (const x of lex.konjunktionen)
-      if (!x.meiden && !richtig.includes(x.wort) && !x.braucht)
+      if (!x.meiden && !richtig.includes(x.wort) && !x.braucht && !(e.bedeutung === "zeit" && x.wort === "wenn"))
         optionen.push({
           text: x.wort,
           grund: falschGrund("grund.konjunktion", { wert: text(d, `bedeutung.${e.bedeutung}`) }),
         });
   } else if (frage === "artikel") {
-    const ws = satz.woerter.filter((w) => w.wortart === "nomen");
+    // nicht, wenn der gesuchte Artikel schon vor dem Nomen steht
+    const ws = satz.woerter.filter((w) => {
+      if (w.wortart !== "nomen") return false;
+      const vor = satz.woerter[gruppenIndizes(satz, w)[0] ?? -1];
+      return !(vor?.wortart === "artikel" && vor.text.toLowerCase() === artikelVon(lex, w));
+    });
     const n = ws.length > 0 ? z.wahl(ws) : undefined;
     if (!n) return undefined;
     t.markiert = [n.i];

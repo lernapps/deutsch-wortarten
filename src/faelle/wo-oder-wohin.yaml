@@ -8,7 +8,7 @@ blocks:
     title: "Auf dem Tisch oder auf den Tisch?"
     blocks:
       - type: "text"
-        text: "„Das Buch liegt **auf dem** Tisch.“ – „Die Oma legt das Buch **auf den** Tisch.“ Dieselbe Präposition, zwei Fälle.\nWas ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten bewegt es sich dorthin."
+        text: "„Das Buch liegt **auf dem** Tisch.“ – „Die Oma legt das Buch **auf den** Tisch.“ Dieselbe Präposition, zwei Fälle.\nWas ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten kommt es an einen neuen Ort."
       - type: "vue-component"
         id: "lage-einstieg"
         component: "WortartenRegal"
@@ -52,13 +52,13 @@ blocks:
         caption: "Wo und wohin"
         header: ["Frage", "Fall", "Beispiel"]
         rows:
-          - ["Wo?", "Dativ", "Die Katze schläft **auf dem** Sofa."]
-          - ["Wohin?", "Akkusativ", "Die Katze springt **auf das** Sofa."]
+          - ["Wo?", "Dativ", "Das Kissen liegt **auf dem** Sofa."]
+          - ["Wohin?", "Akkusativ", "Die Oma legt das Kissen **auf das** Sofa."]
       - type: "note"
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Frag mit dem Verb: Wo schläft die Katze? Dann steht der Dativ. Wohin springt die Katze? Dann steht der Akkusativ."
+            text: "Frag mit dem Verb: Wo liegt das Kissen? Dann steht der Dativ. Wohin legt die Oma das Kissen? Kommt etwas an einen neuen Ort, steht der Akkusativ. Vorsicht bei „springen“ oder „laufen“: „Die Katze springt auf dem Sofa herum“ bleibt auf dem Sofa, also Dativ."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -100,31 +100,31 @@ blocks:
         pairs:
           - left: "Der Ball liegt unter dem Bett."
             right: "Wo? – Dativ"
-          - left: "Der Hund kriecht unter das Bett."
+          - left: "Der Hund legt den Ball unter das Bett."
             right: "Wohin? – Akkusativ"
-        explanation: "Bleibt etwas an seinem Ort, fragst du „Wo?“: Dativ. Bewegt es sich dorthin, fragst du „Wohin?“: Akkusativ."
+        explanation: "Bleibt etwas an seinem Ort, fragst du „Wo?“: Dativ. Kommt es an einen neuen Ort, fragst du „Wohin?“: Akkusativ."
       - type: "single-choice"
         id: "sofa"
-        text: "„Die Katze springt auf ___ Sofa.“ Was passt?"
+        text: "„Die Oma stellt die Lampe neben ___ Sofa.“ Was passt?"
         options:
           - text: "das"
             correct: true
-            info: "Richtig: Wohin springt die Katze? Auf das Sofa. Akkusativ."
+            info: "Richtig: Wohin stellt die Oma die Lampe? Neben das Sofa. Die Lampe kommt an einen neuen Ort: Akkusativ."
           - text: "dem"
             correct: false
-            info: "„dem“ ist Dativ und passt zu „Wo?“. Springen ist eine Bewegung: Wohin?"
+            info: "„dem“ ist Dativ und passt zu „Wo?“. Die Lampe kommt aber an einen neuen Ort: Wohin?"
           - text: "des"
             correct: false
-            info: "„des“ ist Genitiv. Nach „auf“ steht Dativ oder Akkusativ."
-        explanation: "„springen“ ist eine Bewegung. Frag: Wohin? Dann steht der Akkusativ."
+            info: "„des“ ist Genitiv. Nach „neben“ steht Dativ oder Akkusativ."
+        explanation: "Kommt etwas an einen neuen Ort, frag „Wohin?“. Dann steht der Akkusativ."
       - type: "vue-component"
-        id: "lage"
+        id: "lage-fall"
         component: "WortartenRegal"
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
           plaene: ["wechsel-wo", "wechsel-wohin"]
-          frage: "lage"
+          frage: "regiert"
           anzahl: 1
           nomen:
             data: "nomen"
@@ -144,10 +144,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["wo"]
+            - answer: ["dat"]
               seed: 1
           rejected:
-            - answer: ["wohin"]
+            - answer: ["akk"]
               seed: 1
       - type: "text"
         text: "Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb."

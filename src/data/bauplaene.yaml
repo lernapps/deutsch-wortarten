@@ -50,7 +50,7 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
 
 # Kapitel 3: Präsens mit Subjekt in jeder Person, manchmal ein zweites Verb im Infinitiv
@@ -332,3 +332,17 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 5: Grund oder Gegensatz, damit die Stellung des Verbs zwischen weil und denn, obwohl und aber entscheidet
+- id: verbunden-gg-unter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-gg-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: nebenordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []

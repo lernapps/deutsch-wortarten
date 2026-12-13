@@ -15,7 +15,7 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne", "nominal"]
+          plaene: ["nominal"]
           frage: "fall"
           nomen:
             data: "nomen"
@@ -35,10 +35,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: "dem Nachbarn"
+            - answer: "den Omas"
               seed: 1
           rejected:
-            - answer: "den Nachbarn"
+            - answer: "die Omas"
               seed: 1
   - type: "section"
     id: "probe"
@@ -59,7 +59,7 @@ blocks:
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Im Dativ Plural bekommt das Nomen ein -n: den Hunden, den Kindern. Manche Nomen wie „der Löwe“ enden außer im Nominativ Singular auf -n: den Löwen, dem Löwen."
+            text: "Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s endet: den Hunden, den Kindern, aber den Omas. Manche Nomen wie „der Löwe“ enden außer im Nominativ Singular auf -n: den Löwen, dem Löwen."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -70,7 +70,7 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne", "nominal"]
+          plaene: ["faelle-ohne"]
           frage: "fall"
           nomen:
             data: "nomen"
@@ -90,10 +90,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: "dem Nachbarn"
+            - answer: "den Omas"
               seed: 1
           rejected:
-            - answer: "den Nachbarn"
+            - answer: "die Omas"
               seed: 1
       - type: "vue-component"
         id: "kasus-2"

@@ -102,18 +102,18 @@ blocks:
               seed: 1
       - type: "single-choice"
         id: "igel-erzaehlen"
-        text: "Lena erzählt: „Gestern habe ich ___ Igel gesehen. ___ Igel war ganz klein.“ Welche Artikel passen in die Lücken?"
+        text: "Lena erzählt: „Im Garten sitzt ___ Igel. ___ Igel ist ganz klein.“ Welche Artikel passen in die Lücken?"
         options:
-          - text: "einen … Der"
+          - text: "ein … Der"
             correct: true
             info: "Richtig. Der Igel ist erst neu (unbestimmt), dann bekannt (bestimmt)."
-          - text: "den … Ein"
+          - text: "der … Ein"
             correct: false
             info: "Beim ersten Mal ist der Igel neu. Dafür nimmt man den unbestimmten Artikel."
-          - text: "den … Der"
+          - text: "der … Der"
             correct: false
-            info: "Beim ersten Mal kennt der Zuhörer den Igel noch nicht. Dann passt „einen“."
-          - text: "einen … Ein"
+            info: "Beim ersten Mal kennt der Zuhörer den Igel noch nicht. Dann passt „ein“."
+          - text: "ein … Ein"
             correct: false
             info: "Beim zweiten Mal ist der Igel schon bekannt. Dann passt der bestimmte Artikel."
         explanation: "Was neu ist, bekommt den unbestimmten Artikel. Was schon bekannt ist, bekommt den bestimmten Artikel."

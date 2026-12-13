@@ -61,8 +61,10 @@ const faelle: Props[] = [
           : frage === "konjunktion"
             ? ["verbunden-neben", "verbunden-unter"]
             : frage === "personalform"
-              ? ["konjugation"]
-              : ["nominal", "faelle"],
+              ? ["konjugation", "konjugation-besonders"]
+              : frage === "praepfall"
+                ? ["praep", "wechsel-wo", "wechsel-wohin"]
+                : ["nominal", "faelle"],
     }),
   ),
 ];

@@ -90,7 +90,7 @@
 - { id: wohnen, inf: wohnen, valenz: [ort], subjekt: [person, tier], lage: wo }
 - { id: liegen, inf: liegen, valenz: [ort], subjekt: [ding, tier, papier, essen], lage: wo }
 - { id: stehen, inf: stehen, valenz: [ort], subjekt: [ding, moebel, pflanze], lage: wo }
-- { id: sitzen, inf: sitzen, valenz: [], subjekt: [person, tier], lage: wo }
+- { id: sitzen, inf: sitzen, valenz: [ort], subjekt: [person, tier], lage: wo }
 - { id: legen, inf: legen, valenz: [akk, ort], subjekt: [person], akk: [ding, essen, papier], lage: wohin }
 - { id: stellen, inf: stellen, valenz: [akk, ort], subjekt: [person], akk: [ding, pflanze], lage: wohin }
 - { id: springen, inf: springen, valenz: [], subjekt: [person, tier], lage: wohin }
@@ -101,12 +101,6 @@
 - { id: glauben, inf: glauben, valenz: [], subjekt: [person], satz: dass }
 - { id: hoffen, inf: hoffen, valenz: [], subjekt: [person], satz: dass }
 - { id: sagen, inf: sagen, valenz: [], subjekt: [person], satz: dass }
-- id: wissen
-  inf: wissen
-  praesens: [weiß, weißt, weiß, wissen, wisst, wissen]
-  valenz: []
-  subjekt: [person]
-  satz: ob
 - { id: fragen, inf: fragen, valenz: [], subjekt: [person], satz: ob }
 # sein (Adjektiv nach „sein“)
 - id: sein
