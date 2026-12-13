@@ -119,6 +119,25 @@ Am Anfang von Kapitel 2 und 6 ein Absatz „Erinnerung“ an Kapitel 1, am Anfan
   Aufgaben zu Adjektiv und Adverb.
 - Sprache: nur Deutsch.
 
+### Prüfung der Musterseite (2026-12-13)
+
+Lernender (Klasse 5) und Fachprüfung (Deutsch). Behoben:
+- Artikelprobe falsch bewertet bei Nomen im Plural („Kakteen“: „die“ ist richtig) und bei Adjektiven direkt hinter
+  einem Artikel („die kalten Suppen“). Jetzt: Nomen nur in Grundform oder im Plural (Nom., Akk.), Plural mit „die“;
+  andere Wörter nie direkt hinter einem Begleiter und nie am Satzanfang.
+- Großschreibung verriet die Nomen. Jetzt: Übungen mit `klein: true` zeigen den Satz klein; die Seite sagt, warum.
+- Im Regal waren nicht alle Nomen markiert. Jetzt: Im Modus wortart sind alle Wörter der offenen Fächer markiert.
+- Rückmeldung nannte nur die erste falsche Karte. Jetzt: jede falsche Karte. Unfertige Antwort: keine Antwort, bis
+  jede Karte liegt.
+- Artikelprobe genauer erklärt (Wortgruppe; der Artikel gehört zum Nomen), Merke zu „die kalten Suppen“, feste
+  Fragen mit neuen Fällen in Kleinschreibung und einer Aufgabe „Fehler finden“; „Vor sie passt“ korrigiert.
+- Regal: Auswahl-Zeichen „➜“ statt „✓“, Fach-Hinweis „kommt auf der nächsten Seite“, Fokus springt zur nächsten
+  Karte, Zurücklegen wählt die Karte nicht gleich wieder aus.
+- Generator: kein Dativ Plural ohne Artikel mehr („schenkt Mädchen die Banane“).
+Offen gelassen: Bei 360 px bricht der Satz in Karten um; „Richtig!“ ohne Begründung zeichnet die Runtime.
+Wortliste: 34 Nomen an Wiktionary geprüft (Fachprüfer), kein Fehler; fehlende Varianten (Kaktusse ugs., Klavieres)
+harmlos.
+
 ### Quellen (geöffnet)
 
 - Auftrag: Issue lernapps/apps#1477, Epic #488 mit Kommentar „Gemeinsame Regeln“; Konzepte K-15 und K-03 mit Mockups
@@ -306,8 +325,8 @@ page, which a link. -->
 - [x] WortartenRegal (Modus wortart) und WortProbe (Probe artikel) mit Logikmodul und Tests
 - [x] Musterseite nomen/nomen-finden: Text, Artikelprobe, Regal mit Fach Nomen, WortProbe, feste Frage; als Lernender prüfen
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 fertig: artikel, genus, numerus mit Regal merkmal und bilden
