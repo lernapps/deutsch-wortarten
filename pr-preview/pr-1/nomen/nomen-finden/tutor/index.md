@@ -50,50 +50,61 @@ Mit der Artikelprobe Nomen im Satz finden: das erste Fach im Wortarten-Regal.
 
 ### Das erste Fach
 
-Unten steht ein Satz als Reihe von Wortkarten. Darunter steht das Wortarten-Regal. Heute ist nur ein Fach
-offen: **Nomen**. Wähl eine markierte Karte und leg sie ins Fach Nomen oder in „Noch kein Fach“. Am Ende
-dieser Seite kannst du jedes Nomen sicher finden.
+Unten steht ein Satz als Reihe von Wortkarten. Darunter steht das **Wortarten-Regal**. Links stehen
+Wortarten, die ihre Form ändern können, rechts die, die immer gleich bleiben. Gestrichelte Fächer sind noch
+zu. Heute ist nur ein Fach offen: **Nomen**.
+
+Probier es aus, ganz ohne Regel: Wähl eine markierte Karte und leg sie ins Fach Nomen oder in „Noch kein
+Fach“. Danach lernst du eine Probe, mit der du jedes Nomen sicher findest.
 
 - Aufgabe `regal-einstieg` (unten)
 
 ### Die Artikelprobe
 
-Hast du nach dem Sinn sortiert? „Dinge, die man anfassen kann“? Das klappt nicht immer. Sicherer ist eine
-**Probe**: Du fragst das Wort, wie es gebaut ist.
+Hast du nach dem Sinn sortiert, nach „Dingen, die man anfassen kann“? Das klappt nicht immer. Sicherer ist
+eine **Probe**: Du fragst das Wort, wie es gebaut ist.
 
-Die Frage an ein Nomen heißt: Passt „der“, „die“ oder „das“ davor? Wenn ja, ist das Wort ein Nomen.
+Nimm das Wort so, wie es im Satz steht. Setz „der“, „die“ oder „das“ davor. Wird daraus eine Wortgruppe wie
+„die Giraffe“? Dann ist das Wort ein Nomen. Im Plural passt immer „die“: die Kakteen.
 
-- **Nomen**: Ein Nomen ist ein Wort, vor das ein Artikel passt: der Hund, die Freude, das Klavier. Nomen schreibst du groß.
-
-- **Artikelprobe**: Die Artikelprobe prüft, ob ein Wort ein Nomen ist: Du setzt „der“, „die“ oder „das“ davor. Passt einer davon, ist es ein Nomen.
+- **Artikelprobe**: Mit der Artikelprobe findest du Nomen: Passt „der“, „die“ oder „das“ direkt vor das Wort, so dass eine Wortgruppe entsteht? Dann ist es ein Nomen.
 
 **Beispiel: Die Artikelprobe am Satz „Eine Giraffe putzt das Klavier.“**
 
-Passt „der“, „die“ oder „das“ davor?:
+Wird aus Artikel und Wort eine Wortgruppe?:
 - Wort | Probe | Schluss
 - Giraffe | die Giraffe ✓ | Nomen
-- putzt | der putzt? die putzt? ✗ | kein Nomen
+- putzt | das putzt ✗ | kein Nomen
 - Klavier | das Klavier ✓ | Nomen
 
-### Nicht nach dem Sinn
+### Worauf du achten musst
 
 **Merke: Merke**
 
-Nomen sind nicht nur Dinge, die man anfassen kann. Auch Gefühle, Ideen und Zeiten sind Nomen: die
-Freude, die Idee, der Montag. Die Artikelprobe findet sie alle.
+Der Artikel gehört zum Nomen, nicht zum Wort dazwischen. In „die kalten Suppen“ gehört „die“ zu
+„Suppen“. „die kalten“ allein ist keine Wortgruppe. Also ist „kalten“ kein Nomen.
+
+Nomen sind auch nicht nur Dinge zum Anfassen. Gefühle, Ideen und Zeiten sind auch Nomen.
+
+- **Nomen**: Ein Nomen ist ein Wort, vor das im Satz ein Artikel passt: der Hund, die Freude, das Klavier. Nomen schreibst du groß.
 
 ### Übung
 
+In den Übungen stehen alle Wörter klein. So verrät dir der große Anfangsbuchstabe nichts, und du brauchst
+die Probe.
+
 - Aufgabe `probe-artikel` (unten)
 
-- Aufgabe `freude` (unten)
+- Aufgabe `angst` (unten)
 
 - Aufgabe `welche-nomen` (unten)
 
+- Aufgabe `fehler-finden` (unten)
+
 - Aufgabe `regal-satz` (unten)
 
-Geschafft: Das Fach Nomen steht. Auf der nächsten Seite öffnet sich das Fach daneben: die Artikel, die
-vor dem Nomen stehen.
+Geschafft: Das Fach Nomen steht. Auf der nächsten Seite öffnet sich das Fach daneben: die Artikel, die vor
+dem Nomen stehen.
 
 ### Aufgabe regal-einstieg
 
@@ -105,60 +116,57 @@ vor dem Nomen stehen.
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?regal-einstieg=n&via=tutor#regal-einstieg`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Leg jede markierte Wortkarte in ihr Fach. Das **Pferd** **kauft** dem **Nachbarn** Bananen. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Pferd“: Nomen; „kauft“: Noch kein Fach; „Nachbarn“: Nomen
-  - Nr. 2: Leg jede markierte Wortkarte in ihr Fach. Ein **Lehrer** **gibt** Krokodilen den **Kuchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gibt“: Noch kein Fach; „Kuchen“: Nomen
+  - Nr. 1: Leg jede markierte Wortkarte in ihr Fach. Das **Pferd** **kauft** dem **Nachbarn** **Bananen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Pferd“: Nomen; „kauft“: Noch kein Fach; „Nachbarn“: Nomen; „Bananen“: Nomen
+  - Nr. 2: Leg jede markierte Wortkarte in ihr Fach. Ein **Lehrer** **gibt** den **Krokodilen** den **Kuchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gibt“: Noch kein Fach; „Krokodilen“: Nomen; „Kuchen“: Nomen
   - Nr. 3: Leg jede markierte Wortkarte in ihr Fach. Ein **Hund** **baut** **Kühlschränke**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Hund“: Nomen; „baut“: Noch kein Fach; „Kühlschränke“: Nomen
   - Nr. 4: Leg jede markierte Wortkarte in ihr Fach. Der **Freund** **füttert** eine **Kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „füttert“: Noch kein Fach; „Kuh“: Nomen
-  - Nr. 5: Leg jede markierte Wortkarte in ihr Fach. Die **Oma** **bringt** **Nachbarinnen** den Brief. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „bringt“: Noch kein Fach; „Nachbarinnen“: Nomen
+  - Nr. 5: Leg jede markierte Wortkarte in ihr Fach. Die **Oma** **bringt** den **Nachbarinnen** den **Brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „bringt“: Noch kein Fach; „Nachbarinnen“: Nomen; „Brief“: Nomen
   - Nr. 6: Leg jede markierte Wortkarte in ihr Fach. Ein **Mädchen** **füttert** einen **Affen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Mädchen“: Nomen; „füttert“: Noch kein Fach; „Affen“: Nomen
   - Nr. 7: Leg jede markierte Wortkarte in ihr Fach. Die **Freundin** **sucht** die **Briefe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundin“: Nomen; „sucht“: Noch kein Fach; „Briefe“: Nomen
-  - Nr. 8: Leg jede markierte Wortkarte in ihr Fach. Eine Tante **bringt** einem **Mädchen** die **Gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „bringt“: Noch kein Fach; „Mädchen“: Nomen; „Gitarre“: Nomen
+  - Nr. 8: Leg jede markierte Wortkarte in ihr Fach. Eine **Tante** **bringt** einem **Mädchen** die **Gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tante“: Nomen; „bringt“: Noch kein Fach; „Mädchen“: Nomen; „Gitarre“: Nomen
   - Nr. 9: Leg jede markierte Wortkarte in ihr Fach. Der **Bruder** **gießt** eine **Rose**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Bruder“: Nomen; „gießt“: Noch kein Fach; „Rose“: Nomen
   - Nr. 10: Leg jede markierte Wortkarte in ihr Fach. Die **Oma** **sucht** die **Kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „sucht“: Noch kein Fach; „Kuh“: Nomen
-  - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. Das **Ei** **zeigt** einer Freundin **Zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ei“: Nomen; „zeigt“: Noch kein Fach; „Zeitungen“: Nomen
+  - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. Das **Ei** **zeigt** einer **Freundin** **Zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ei“: Nomen; „zeigt“: Noch kein Fach; „Freundin“: Nomen; „Zeitungen“: Nomen
   - Nr. 12: Leg jede markierte Wortkarte in ihr Fach. Der **Opa** **streichelt** einen **Esel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Opa“: Nomen; „streichelt“: Noch kein Fach; „Esel“: Nomen
   - Nr. 13: Leg jede markierte Wortkarte in ihr Fach. Der **Opa** **baut** ein **Bett**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Opa“: Nomen; „baut“: Noch kein Fach; „Bett“: Nomen
   - Nr. 14: Leg jede markierte Wortkarte in ihr Fach. Die **Ziegen** **putzen** **Kühlschränke**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ziegen“: Nomen; „putzen“: Noch kein Fach; „Kühlschränke“: Nomen
-  - Nr. 15: Leg jede markierte Wortkarte in ihr Fach. Die **Schwester** **kauft** **Omas** die Rose. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwester“: Nomen; „kauft“: Noch kein Fach; „Omas“: Nomen
+  - Nr. 15: Leg jede markierte Wortkarte in ihr Fach. Die **Schwester** **kauft** den **Omas** die **Rose**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwester“: Nomen; „kauft“: Noch kein Fach; „Omas“: Nomen; „Rose“: Nomen
   - Nr. 16: Leg jede markierte Wortkarte in ihr Fach. **Freundinnen** **bauen** das **Sofa**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundinnen“: Nomen; „bauen“: Noch kein Fach; „Sofa“: Nomen
   - Nr. 17: Leg jede markierte Wortkarte in ihr Fach. Die **Nudel** **streichelt** eine **Giraffe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Nudel“: Nomen; „streichelt“: Noch kein Fach; „Giraffe“: Nomen
-  - Nr. 18: Leg jede markierte Wortkarte in ihr Fach. Ein Tisch **zeigt** **Nachbarinnen** den **Hund**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „zeigt“: Noch kein Fach; „Nachbarinnen“: Nomen; „Hund“: Nomen
+  - Nr. 18: Leg jede markierte Wortkarte in ihr Fach. Ein **Tisch** **zeigt** den **Nachbarinnen** den **Hund**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tisch“: Nomen; „zeigt“: Noch kein Fach; „Nachbarinnen“: Nomen; „Hund“: Nomen
   - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. **Tassen** **waschen** eine **Lampe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tassen“: Nomen; „waschen“: Noch kein Fach; „Lampe“: Nomen
   - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. Die **Kinder** **waschen** die **Hamster**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kinder“: Nomen; „waschen“: Noch kein Fach; „Hamster“: Nomen
-  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. Ein **Esel** **schenkt** einer **Lehrerin** eine Möhre. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „schenkt“: Noch kein Fach; „Lehrerin“: Nomen
+  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. Ein **Esel** **schenkt** einer **Lehrerin** eine **Möhre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „schenkt“: Noch kein Fach; „Lehrerin“: Nomen; „Möhre“: Nomen
   - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. Ein **Bruder** **findet** die **Mütze**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Bruder“: Nomen; „findet“: Noch kein Fach; „Mütze“: Nomen
-  - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. Schuhe **schenken** einem **Kind** die **Nudel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „schenken“: Noch kein Fach; „Kind“: Nomen; „Nudel“: Nomen
+  - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. **Schuhe** **schenken** einem **Kind** die **Nudel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schuhe“: Nomen; „schenken“: Noch kein Fach; „Kind“: Nomen; „Nudel“: Nomen
   - Nr. 24: Leg jede markierte Wortkarte in ihr Fach. Ein **Freund** **holt** die **Gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „holt“: Noch kein Fach; „Gitarre“: Nomen
-  - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. Die Omas **kaufen** der **Schwester** einen **Brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kaufen“: Noch kein Fach; „Schwester“: Nomen; „Brief“: Nomen
-  - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. **Schwestern** **leihen** einem Lehrer die **Gitarren**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwestern“: Nomen; „leihen“: Noch kein Fach; „Gitarren“: Nomen
+  - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. Die **Omas** **kaufen** der **Schwester** einen **Brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Omas“: Nomen; „kaufen“: Noch kein Fach; „Schwester“: Nomen; „Brief“: Nomen
+  - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. **Schwestern** **leihen** einem **Lehrer** die **Gitarren**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwestern“: Nomen; „leihen“: Noch kein Fach; „Lehrer“: Nomen; „Gitarren“: Nomen
   - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. Ein **Lehrer** **putzt** das **Bild**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „putzt“: Noch kein Fach; „Bild“: Nomen
   - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. Eine **Ziege** **isst** den **Kakao**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ziege“: Nomen; „isst“: Noch kein Fach; „Kakao“: Nomen
   - Nr. 29: Leg jede markierte Wortkarte in ihr Fach. Die **Freundin** **putzt** den **Rucksack**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundin“: Nomen; „putzt“: Noch kein Fach; „Rucksack“: Nomen
   - Nr. 30: Leg jede markierte Wortkarte in ihr Fach. Eine **Katze** **kocht** einen **Kuchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Katze“: Nomen; „kocht“: Noch kein Fach; „Kuchen“: Nomen
-  - Nr. 31: Leg jede markierte Wortkarte in ihr Fach. Die Maus **bringt** einer **Schwester** die **Kiste**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „bringt“: Noch kein Fach; „Schwester“: Nomen; „Kiste“: Nomen
+  - Nr. 31: Leg jede markierte Wortkarte in ihr Fach. Die **Maus** **bringt** einer **Schwester** die **Kiste**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Maus“: Nomen; „bringt“: Noch kein Fach; „Schwester“: Nomen; „Kiste“: Nomen
   - Nr. 32: Leg jede markierte Wortkarte in ihr Fach. Der **Kakao** **kauft** **Rosen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kakao“: Nomen; „kauft“: Noch kein Fach; „Rosen“: Nomen
   - Nr. 33: Leg jede markierte Wortkarte in ihr Fach. Die **Löwen** **holen** ein **Buch**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Löwen“: Nomen; „holen“: Noch kein Fach; „Buch“: Nomen
-  - Nr. 34: Leg jede markierte Wortkarte in ihr Fach. Die **Schwester** **gibt** einer **Nachbarin** den Toaster. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwester“: Nomen; „gibt“: Noch kein Fach; „Nachbarin“: Nomen
+  - Nr. 34: Leg jede markierte Wortkarte in ihr Fach. Die **Schwester** **gibt** einer **Nachbarin** den **Toaster**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwester“: Nomen; „gibt“: Noch kein Fach; „Nachbarin“: Nomen; „Toaster“: Nomen
   - Nr. 35: Leg jede markierte Wortkarte in ihr Fach. Ein **Krokodil** **liest** die **Bücher**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Krokodil“: Nomen; „liest“: Noch kein Fach; „Bücher“: Nomen
   - Nr. 36: Leg jede markierte Wortkarte in ihr Fach. Die **Opas** **bauen** den **Tisch**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Opas“: Nomen; „bauen“: Noch kein Fach; „Tisch“: Nomen
   - Nr. 37: Leg jede markierte Wortkarte in ihr Fach. Die **Mäuse** **tragen** die **Bälle**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Mäuse“: Nomen; „tragen“: Noch kein Fach; „Bälle“: Nomen
-  - Nr. 38: Leg jede markierte Wortkarte in ihr Fach. Ein **Kind** **schickt** den **Lehrern** die Bälle. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kind“: Nomen; „schickt“: Noch kein Fach; „Lehrern“: Nomen
-  - Nr. 39: Leg jede markierte Wortkarte in ihr Fach. Der **Freund** **bringt** der **Lehrerin** die Äpfel. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „bringt“: Noch kein Fach; „Lehrerin“: Nomen
+  - Nr. 38: Leg jede markierte Wortkarte in ihr Fach. Ein **Kind** **schickt** den **Lehrern** die **Bälle**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kind“: Nomen; „schickt“: Noch kein Fach; „Lehrern“: Nomen; „Bälle“: Nomen
+  - Nr. 39: Leg jede markierte Wortkarte in ihr Fach. Der **Freund** **bringt** der **Lehrerin** die **Äpfel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „bringt“: Noch kein Fach; „Lehrerin“: Nomen; „Äpfel“: Nomen
   - Nr. 40: Leg jede markierte Wortkarte in ihr Fach. Die **Lampe** **füttert** **Katzen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lampe“: Nomen; „füttert“: Noch kein Fach; „Katzen“: Nomen
   - Nr. 41: Leg jede markierte Wortkarte in ihr Fach. **Lehrer** **gießen** die **Blumen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gießen“: Noch kein Fach; „Blumen“: Nomen
   - Nr. 42: Leg jede markierte Wortkarte in ihr Fach. Die **Lehrer** **kochen** die **Tomaten**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „kochen“: Noch kein Fach; „Tomaten“: Nomen
   - Nr. 43: Leg jede markierte Wortkarte in ihr Fach. Das **Bett** **holt** ein **Fahrrad**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Bett“: Nomen; „holt“: Noch kein Fach; „Fahrrad“: Nomen
-  - Nr. 44: Leg jede markierte Wortkarte in ihr Fach. **Brüder** **zeigen** **Kindern** eine Maus. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Brüder“: Nomen; „zeigen“: Noch kein Fach; „Kindern“: Nomen
+  - Nr. 44: Leg jede markierte Wortkarte in ihr Fach. **Brüder** **zeigen** den **Kindern** eine **Maus**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Brüder“: Nomen; „zeigen“: Noch kein Fach; „Kindern“: Nomen; „Maus“: Nomen
   - Nr. 45: Leg jede markierte Wortkarte in ihr Fach. Der **Esel** **sucht** **Zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „sucht“: Noch kein Fach; „Zeitungen“: Nomen
   - Nr. 46: Leg jede markierte Wortkarte in ihr Fach. Die **Brüder** **malen** den **Ball**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Brüder“: Nomen; „malen“: Noch kein Fach; „Ball“: Nomen
-  - Nr. 47: Leg jede markierte Wortkarte in ihr Fach. Die Freunde **zeigen** der **Schwester** das **Kaninchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „zeigen“: Noch kein Fach; „Schwester“: Nomen; „Kaninchen“: Nomen
+  - Nr. 47: Leg jede markierte Wortkarte in ihr Fach. Die **Freunde** **zeigen** der **Schwester** das **Kaninchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freunde“: Nomen; „zeigen“: Noch kein Fach; „Schwester“: Nomen; „Kaninchen“: Nomen
   - Nr. 48: Leg jede markierte Wortkarte in ihr Fach. Eine **Tante** **streichelt** **Affen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tante“: Nomen; „streichelt“: Noch kein Fach; „Affen“: Nomen
   - Nr. 49: Leg jede markierte Wortkarte in ihr Fach. Das **Kissen** **sucht** einen **Löwen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kissen“: Nomen; „sucht“: Noch kein Fach; „Löwen“: Nomen
-  - Nr. 50: Leg jede markierte Wortkarte in ihr Fach. Die Nachbarin **schenkt** einer **Oma** einen **Kaktus**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „schenkt“: Noch kein Fach; „Oma“: Nomen; „Kaktus“: Nomen
-  - Nr. 51: Leg jede markierte Wortkarte in ihr Fach. **Esel** **suchen** den **Kakao**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „suchen“: Noch kein Fach; „Kakao“: Nomen
-  - Nr. 52: Leg jede markierte Wortkarte in ihr Fach. Eine **Ziege** **holt** die **Suppe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ziege“: Nomen; „holt“: Noch kein Fach; „Suppe“: Nomen
-  - Nr. 53: Leg jede markierte Wortkarte in ihr Fach. Der **Onkel** **kocht** den **Apfel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Onkel“: Nomen; „kocht“: Noch kein Fach; „Apfel“: Nomen
-- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 50: Leg jede markierte Wortkarte in ihr Fach. Die **Nachbarin** **schenkt** einer **Oma** einen **Kaktus**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Nachbarin“: Nomen; „schenkt“: Noch kein Fach; „Oma“: Nomen; „Kaktus“: Nomen
+- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe probe-artikel
 
@@ -170,87 +178,96 @@ vor dem Nomen stehen.
   - F2: Die Probe richtig, aber den falschen Schluss gezogen, oft nach dem Sinn des Wortes statt nach der Probe.
 - Link zu Nummer n: `../?probe-artikel=n&via=tutor#probe-artikel`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Das Pferd **kauft** dem Nachbarn Bananen. Welcher Artikel passt vor „kauft“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „kauft“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 2: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein Lehrer **gibt** Krokodilen den Kuchen. Welcher Artikel passt vor „gibt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gibt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 3: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein guter Bruder sucht die **kalten** Suppen. Welcher Artikel passt vor „kalten“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „kalten“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 4: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der **Freund** füttert eine Kuh. Welcher Artikel passt vor „Freund“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Freund“ passt „der“. Es ist ein Nomen.
-  - Nr. 5: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Oma bringt **Nachbarinnen** den Brief. Welcher Artikel passt vor „Nachbarinnen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Nachbarin“ passt „die“. Es ist ein Nomen.
-  - Nr. 6: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein Mädchen **füttert** einen Affen. Welcher Artikel passt vor „füttert“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „füttert“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 7: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Schnelle **Tanten** reparieren das teure Regal. Welcher Artikel passt vor „Tanten“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Tante“ passt „die“. Es ist ein Nomen.
-  - Nr. 8: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine Tante **bringt** einem Mädchen die Gitarre. Welcher Artikel passt vor „bringt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „bringt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 9: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Das **freche** Baby holt Zeitungen. Welcher Artikel passt vor „freche“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „freche“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 10: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Oma sucht die **Kuh**. Welcher Artikel passt vor „Kuh“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Kuh“ passt „die“. Es ist ein Nomen.
-  - Nr. 11: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die langen Affen **putzen** die Bälle. Welcher Artikel passt vor „putzen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 12: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der Opa **streichelt** einen Esel. Welcher Artikel passt vor „streichelt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „streichelt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 13: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein **müdes** Kind gießt die alten Bäume. Welcher Artikel passt vor „müdes“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „müdes“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 14: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Ziegen **putzen** Kühlschränke. Welcher Artikel passt vor „putzen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 15: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der starke Onkel **gießt** Bäume. Welcher Artikel passt vor „gießt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gießt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 16: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Freundinnen bauen das **Sofa**. Welcher Artikel passt vor „Sofa“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „Sofa“ passt „das“. Es ist ein Nomen.
-  - Nr. 17: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die alten **Lehrerinnen** putzen bunte Hüte. Welcher Artikel passt vor „Lehrerinnen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Lehrerin“ passt „die“. Es ist ein Nomen.
-  - Nr. 18: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine große Lehrerin malt einen blauen **Hut**. Welcher Artikel passt vor „Hut“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Hut“ passt „der“. Es ist ein Nomen.
-  - Nr. 19: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine kluge Maus putzt **leise** Kissen. Welcher Artikel passt vor „leise“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „leise“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 20: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Kinder **waschen** die Hamster. Welcher Artikel passt vor „waschen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „waschen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 21: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein Esel **schenkt** einer Lehrerin eine Möhre. Welcher Artikel passt vor „schenkt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „schenkt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 22: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die teuren Schuhe **malen** den Hund. Welcher Artikel passt vor „malen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „malen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 23: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Schuhe **schenken** einem Kind die Nudel. Welcher Artikel passt vor „schenken“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „schenken“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 24: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die **leisen** Lehrer reparieren eine Gitarre. Welcher Artikel passt vor „leisen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „leisen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 25: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein lautes Pferd liest einen **blauen** Brief. Welcher Artikel passt vor „blauen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „blauen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 26: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein Nachbar sieht einen **Freund**. Welcher Artikel passt vor „Freund“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Freund“ passt „der“. Es ist ein Nomen.
-  - Nr. 27: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein Lehrer **putzt** das Bild. Welcher Artikel passt vor „putzt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 28: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die starke **Schnecke** trägt die gute Nudel. Welcher Artikel passt vor „Schnecke“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Schnecke“ passt „die“. Es ist ein Nomen.
-  - Nr. 29: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Freundin **putzt** den Rucksack. Welcher Artikel passt vor „putzt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 30: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein starker **Frosch** sucht den Nachbarn. Welcher Artikel passt vor „Frosch“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Frosch“ passt „der“. Es ist ein Nomen.
-  - Nr. 31: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der **kluge** Lehrer füttert die langsamen Löwen. Welcher Artikel passt vor „kluge“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „kluge“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 32: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der **Kakao** kauft Rosen. Welcher Artikel passt vor „Kakao“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Kakao“ passt „der“. Es ist ein Nomen.
-  - Nr. 33: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein **großer** Kühlschrank isst eine harte Suppe. Welcher Artikel passt vor „großer“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „großer“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 34: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Schwester **gibt** einer Nachbarin den Toaster. Welcher Artikel passt vor „gibt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gibt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 35: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein Krokodil **liest** die Bücher. Welcher Artikel passt vor „liest“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „liest“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 36: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine **starke** Schwester trägt ein Bild. Welcher Artikel passt vor „starke“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „starke“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 37: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine müde Schwester **füttert** eine schnelle Eule. Welcher Artikel passt vor „füttert“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „füttert“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 38: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Freundinnen finden die **langen** Bälle. Welcher Artikel passt vor „langen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „langen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 39: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der Freund **bringt** der Lehrerin die Äpfel. Welcher Artikel passt vor „bringt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „bringt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 40: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der lustige Affe **sucht** einen dunklen Hut. Welcher Artikel passt vor „sucht“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „sucht“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 41: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Lehrer **gießen** die Blumen. Welcher Artikel passt vor „gießen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gießen“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 42: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Ein müder Frosch trägt den kalten **Kakao**. Welcher Artikel passt vor „Kakao“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Kakao“ passt „der“. Es ist ein Nomen.
-  - Nr. 43: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Das Bett **holt** ein Fahrrad. Welcher Artikel passt vor „holt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „holt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 44: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine schnelle **Lehrerin** repariert das alte Bett. Welcher Artikel passt vor „Lehrerin“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Lehrerin“ passt „die“. Es ist ein Nomen.
-  - Nr. 45: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der **Esel** sucht Zeitungen. Welcher Artikel passt vor „Esel“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Esel“ passt „der“. Es ist ein Nomen.
-  - Nr. 46: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine alte **Katze** fängt die bunte Mütze. Welcher Artikel passt vor „Katze“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Katze“ passt „die“. Es ist ein Nomen.
-  - Nr. 47: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die Freunde zeigen der Schwester das **Kaninchen**. Welcher Artikel passt vor „Kaninchen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „Kaninchen“ passt „das“. Es ist ein Nomen.
-  - Nr. 48: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine **Tante** streichelt Affen. Welcher Artikel passt vor „Tante“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Tante“ passt „die“. Es ist ein Nomen.
-  - Nr. 49: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der gute Regenschirm putzt **Kissen**. Welcher Artikel passt vor „Kissen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „Kissen“ passt „das“. Es ist ein Nomen.
-  - Nr. 50: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der kleine Opa **streichelt** das müde Pferd. Welcher Artikel passt vor „streichelt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „streichelt“ passt kein Artikel. Es ist kein Nomen.
-  - Nr. 51: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Esel suchen den **Kakao**. Welcher Artikel passt vor „Kakao“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Kakao“ passt „der“. Es ist ein Nomen.
-  - Nr. 52: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Eine **Ziege** holt die Suppe. Welcher Artikel passt vor „Ziege“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Ziege“ passt „die“. Es ist ein Nomen.
-  - Nr. 53: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Der Onkel kocht den **Apfel**. Welcher Artikel passt vor „Apfel“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „Apfel“ passt „der“. Es ist ein Nomen.
-  - Nr. 54: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? Die schnellen Opas malen die **Kuh**. Welcher Artikel passt vor „Kuh“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „Kuh“ passt „die“. Es ist ein Nomen.
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 1: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? das pferd **kauft** dem nachbarn bananen. Welcher Artikel passt vor „kauft“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „kauft“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 2: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein lehrer **gibt** den krokodilen den kuchen. Welcher Artikel passt vor „gibt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gibt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 3: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein guter bruder sucht die kalten **suppen**. Welcher Artikel passt vor „suppen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „suppen“ passt „die“. Es ist ein Nomen.
+  - Nr. 4: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der **freund** füttert eine kuh. Welcher Artikel passt vor „freund“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „freund“ passt „der“. Es ist ein Nomen.
+  - Nr. 5: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die **oma** bringt den nachbarinnen den brief. Welcher Artikel passt vor „oma“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „oma“ passt „die“. Es ist ein Nomen.
+  - Nr. 6: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein mädchen **füttert** einen affen. Welcher Artikel passt vor „füttert“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „füttert“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 7: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? schnelle tanten **reparieren** das teure regal. Welcher Artikel passt vor „reparieren“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „reparieren“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 8: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine tante **bringt** einem mädchen die gitarre. Welcher Artikel passt vor „bringt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „bringt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 9: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? das freche baby holt **zeitungen**. Welcher Artikel passt vor „zeitungen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „zeitungen“ passt „die“. Es ist ein Nomen.
+  - Nr. 10: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die oma sucht die **kuh**. Welcher Artikel passt vor „kuh“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „kuh“ passt „die“. Es ist ein Nomen.
+  - Nr. 11: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die langen affen **putzen** die bälle. Welcher Artikel passt vor „putzen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzen“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 12: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der opa **streichelt** einen esel. Welcher Artikel passt vor „streichelt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „streichelt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 13: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein müdes **kind** gießt die alten bäume. Welcher Artikel passt vor „kind“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „kind“ passt „das“. Es ist ein Nomen.
+  - Nr. 14: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die ziegen **putzen** kühlschränke. Welcher Artikel passt vor „putzen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzen“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 15: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der starke onkel **gießt** bäume. Welcher Artikel passt vor „gießt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gießt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 16: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? freundinnen bauen das **sofa**. Welcher Artikel passt vor „sofa“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „sofa“ passt „das“. Es ist ein Nomen.
+  - Nr. 17: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die alten lehrerinnen **putzen** bunte hüte. Welcher Artikel passt vor „putzen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzen“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 18: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine große lehrerin malt einen blauen **hut**. Welcher Artikel passt vor „hut“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „hut“ passt „der“. Es ist ein Nomen.
+  - Nr. 19: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine kluge maus putzt leise **kissen**. Welcher Artikel passt vor „kissen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „kissen“ passt „die“. Es ist ein Nomen.
+  - Nr. 20: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die kinder **waschen** die hamster. Welcher Artikel passt vor „waschen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „waschen“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 21: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein esel **schenkt** einer lehrerin eine möhre. Welcher Artikel passt vor „schenkt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „schenkt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 22: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die teuren schuhe **malen** den hund. Welcher Artikel passt vor „malen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „malen“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 23: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? schuhe **schenken** einem kind die nudel. Welcher Artikel passt vor „schenken“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „schenken“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 24: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die leisen **lehrer** reparieren eine gitarre. Welcher Artikel passt vor „lehrer“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „lehrer“ passt „die“. Es ist ein Nomen.
+  - Nr. 25: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein lautes pferd liest einen blauen **brief**. Welcher Artikel passt vor „brief“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „brief“ passt „der“. Es ist ein Nomen.
+  - Nr. 26: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein nachbar sieht einen **freund**. Welcher Artikel passt vor „freund“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „freund“ passt „der“. Es ist ein Nomen.
+  - Nr. 27: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein lehrer **putzt** das bild. Welcher Artikel passt vor „putzt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 28: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die starke **schnecke** trägt die gute nudel. Welcher Artikel passt vor „schnecke“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „schnecke“ passt „die“. Es ist ein Nomen.
+  - Nr. 29: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die freundin **putzt** den rucksack. Welcher Artikel passt vor „putzt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „putzt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 30: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein starker **frosch** sucht den nachbarn. Welcher Artikel passt vor „frosch“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „frosch“ passt „der“. Es ist ein Nomen.
+  - Nr. 31: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der kluge **lehrer** füttert die langsamen löwen. Welcher Artikel passt vor „lehrer“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „lehrer“ passt „der“. Es ist ein Nomen.
+  - Nr. 32: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der **kakao** kauft rosen. Welcher Artikel passt vor „kakao“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „kakao“ passt „der“. Es ist ein Nomen.
+  - Nr. 33: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein großer **kühlschrank** isst eine harte suppe. Welcher Artikel passt vor „kühlschrank“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „kühlschrank“ passt „der“. Es ist ein Nomen.
+  - Nr. 34: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die schwester **gibt** einer nachbarin den toaster. Welcher Artikel passt vor „gibt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gibt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 35: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein krokodil **liest** die bücher. Welcher Artikel passt vor „liest“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „liest“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 36: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine starke schwester trägt ein **bild**. Welcher Artikel passt vor „bild“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „bild“ passt „das“. Es ist ein Nomen.
+  - Nr. 37: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine müde schwester **füttert** eine schnelle eule. Welcher Artikel passt vor „füttert“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „füttert“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 38: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die freundinnen **finden** die langen bälle. Welcher Artikel passt vor „finden“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „finden“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 39: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der freund **bringt** der lehrerin die äpfel. Welcher Artikel passt vor „bringt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „bringt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 40: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der lustige affe **sucht** einen dunklen hut. Welcher Artikel passt vor „sucht“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „sucht“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 41: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? lehrer **gießen** die blumen. Welcher Artikel passt vor „gießen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „gießen“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 42: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? ein müder frosch trägt den kalten **kakao**. Welcher Artikel passt vor „kakao“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „kakao“ passt „der“. Es ist ein Nomen.
+  - Nr. 43: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? das bett **holt** ein fahrrad. Welcher Artikel passt vor „holt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „holt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 44: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine schnelle **lehrerin** repariert das alte bett. Welcher Artikel passt vor „lehrerin“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „lehrerin“ passt „die“. Es ist ein Nomen.
+  - Nr. 45: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der **esel** sucht zeitungen. Welcher Artikel passt vor „esel“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „esel“ passt „der“. Es ist ein Nomen.
+  - Nr. 46: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine alte **katze** fängt die bunte mütze. Welcher Artikel passt vor „katze“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „katze“ passt „die“. Es ist ein Nomen.
+  - Nr. 47: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? die freunde zeigen der schwester das **kaninchen**. Welcher Artikel passt vor „kaninchen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: das. Schluss: Nomen. Vor „kaninchen“ passt „das“. Es ist ein Nomen.
+  - Nr. 48: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? eine **tante** streichelt affen. Welcher Artikel passt vor „tante“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „tante“ passt „die“. Es ist ein Nomen.
+  - Nr. 49: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der gute regenschirm putzt **kissen**. Welcher Artikel passt vor „kissen“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: die. Schluss: Nomen. Vor „kissen“ passt „die“. Es ist ein Nomen.
+  - Nr. 50: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? der kleine opa **streichelt** das müde pferd. Welcher Artikel passt vor „streichelt“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: keiner passt. Schluss: eine andere Wortart. Vor „streichelt“ passt kein Artikel. Es ist kein Nomen.
+  - Nr. 51: Mach die Artikelprobe. Welche Wortart ist das markierte Wort? esel suchen den **kakao**. Welcher Artikel passt vor „kakao“? (der · die · das · keiner passt) Schluss: Nomen · eine andere Wortart → Lösung: Probe: der. Schluss: Nomen. Vor „kakao“ passt „der“. Es ist ein Nomen.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe freude
+### Aufgabe angst
 
-- Aufgabe: Ist „Freude“ ein Nomen?
+- Aufgabe: Im Satz „hast du angst vor dem gewitter?“ ist alles klein geschrieben. Ist „angst“ ein Nomen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, denn „die Freude“ passt. – Richtig. Vor „Freude“ passt „die“. Die Artikelprobe entscheidet, nicht der Sinn.
-  - ✗ Nein, denn Freude kann man nicht anfassen. – Das ist ein Urteil nach dem Sinn. Mach die Artikelprobe: „die Freude“ passt.
-  - ✗ Nein, denn es ist ein Gefühl. – Auch Gefühle können Nomen sein. Mach die Artikelprobe: „die Freude“ passt.
-- Lösung: Ja, denn „die Freude“ passt.
-- Erklärung: Vor „Freude“ passt der Artikel „die“. Also ist „Freude“ ein Nomen.
-- Link: [../?via=tutor#freude](../?via=tutor#freude)
+  - ✓ Ja, denn „die Angst“ passt als Wortgruppe. – Richtig. Vor „angst“ passt „die“. Also ist es ein Nomen und wird großgeschrieben.
+  - ✗ Nein, denn Angst kann man nicht anfassen. – Das ist ein Urteil nach dem Sinn. Die Probe entscheidet: „die Angst“ passt.
+  - ✗ Nein, denn es ist ein Gefühl. – Auch Gefühle können Nomen sein. Mach die Artikelprobe: „die Angst“ passt.
+- Lösung: Ja, denn „die Angst“ passt als Wortgruppe.
+- Erklärung: Vor „angst“ passt der Artikel „die“. Also ist „Angst“ ein Nomen.
+- Link: [../?via=tutor#angst](../?via=tutor#angst)
 
 ### Aufgabe welche-nomen
 
-- Aufgabe: Welche dieser Wörter sind Nomen? Mach bei jedem die Artikelprobe.
+- Aufgabe: Im Satz „die kleine maus liest heute eine zeitung.“ fehlen die großen Buchstaben. Welche Wörter sind Nomen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Montag – „der Montag“ passt. Montag ist ein Nomen.
-  - ✗ lachen – „der lachen“, „die lachen“, „das lachen“ passt nicht. Es ist kein Nomen.
-  - ✓ Idee – „die Idee“ passt. Idee ist ein Nomen.
-  - ✗ leise – „die leise“ allein passt nicht. Dann fehlt ein Nomen: „die leise Maus“. Es ist kein Nomen.
-  - ✓ Mut – „der Mut“ passt. Mut ist ein Nomen.
-- Lösung: Montag; Idee; Mut
-- Erklärung: Montag, Idee und Mut sind Nomen. Vor sie passt ein Artikel. Vor „lachen“ und „leise“ passt keiner.
+  - ✓ maus – „die Maus“ passt. Maus ist ein Nomen.
+  - ✗ kleine – „die“ gehört zu „maus“. „die kleine“ allein ist keine Wortgruppe. Es ist kein Nomen.
+  - ✗ liest – „das liest“ ist keine Wortgruppe. Es ist kein Nomen.
+  - ✗ heute – „das heute“ ist im Satz keine Wortgruppe. Es ist kein Nomen.
+  - ✓ zeitung – „eine zeitung“ steht schon da, und „die Zeitung“ passt. Zeitung ist ein Nomen.
+- Lösung: maus; zeitung
+- Erklärung: Maus und Zeitung sind Nomen. Vor diese Wörter passt ein Artikel.
 - Link: [../?via=tutor#welche-nomen](../?via=tutor#welche-nomen)
+
+### Aufgabe fehler-finden
+
+- Aufgabe: Tim sagt: „kalten“ ist ein Nomen, denn im Satz „die kalten Suppen“ steht „die“ davor. Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Tim irrt sich. „die“ gehört zu „Suppen“. – Richtig. Die Wortgruppe heißt „die Suppen“. „die kalten“ allein ist keine.
+  - ✗ Tim hat recht, denn ein Artikel steht davor. – Der Artikel steht zwar davor, gehört aber zum Nomen „Suppen“. Prüf, ob „die kalten“ allein eine Wortgruppe ist.
+  - ✗ Tim hat recht, denn „kalten“ ist lang. – Die Länge eines Wortes sagt nichts über seine Wortart. Mach die Artikelprobe.
+- Lösung: Tim irrt sich. „die“ gehört zu „Suppen“.
+- Erklärung: Ein Artikel gehört immer zu seinem Nomen. Wörter dazwischen sind keine Nomen.
+- Link: [../?via=tutor#fehler-finden](../?via=tutor#fehler-finden)
 
 ### Aufgabe regal-satz
 
@@ -262,58 +279,55 @@ vor dem Nomen stehen.
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?regal-satz=n&via=tutor#regal-satz`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Leg jede markierte Wortkarte in ihr Fach. Das **Pferd** **kauft** dem **Nachbarn** **Bananen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Pferd“: Nomen; „kauft“: Noch kein Fach; „Nachbarn“: Nomen; „Bananen“: Nomen
-  - Nr. 2: Leg jede markierte Wortkarte in ihr Fach. Ein **Lehrer** **gibt** **Krokodilen** den **Kuchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gibt“: Noch kein Fach; „Krokodilen“: Nomen; „Kuchen“: Nomen
-  - Nr. 3: Leg jede markierte Wortkarte in ihr Fach. Ein **guter** **Bruder** **sucht** die **kalten** **Suppen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „guter“: Noch kein Fach; „Bruder“: Nomen; „sucht“: Noch kein Fach; „kalten“: Noch kein Fach; „Suppen“: Nomen
-  - Nr. 4: Leg jede markierte Wortkarte in ihr Fach. Der **Freund** **füttert** eine **Kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „füttert“: Noch kein Fach; „Kuh“: Nomen
-  - Nr. 5: Leg jede markierte Wortkarte in ihr Fach. Die **Oma** **bringt** **Nachbarinnen** den **Brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „bringt“: Noch kein Fach; „Nachbarinnen“: Nomen; „Brief“: Nomen
-  - Nr. 6: Leg jede markierte Wortkarte in ihr Fach. Ein **Mädchen** **füttert** einen **Affen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Mädchen“: Nomen; „füttert“: Noch kein Fach; „Affen“: Nomen
-  - Nr. 7: Leg jede markierte Wortkarte in ihr Fach. **Schnelle** **Tanten** **reparieren** das **teure** **Regal**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schnelle“: Noch kein Fach; „Tanten“: Nomen; „reparieren“: Noch kein Fach; „teure“: Noch kein Fach; „Regal“: Nomen
-  - Nr. 8: Leg jede markierte Wortkarte in ihr Fach. Eine **Tante** **bringt** einem **Mädchen** die **Gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tante“: Nomen; „bringt“: Noch kein Fach; „Mädchen“: Nomen; „Gitarre“: Nomen
-  - Nr. 9: Leg jede markierte Wortkarte in ihr Fach. Das **freche** **Baby** **holt** **Zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „freche“: Noch kein Fach; „Baby“: Nomen; „holt“: Noch kein Fach; „Zeitungen“: Nomen
-  - Nr. 10: Leg jede markierte Wortkarte in ihr Fach. Die **Oma** **sucht** die **Kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „sucht“: Noch kein Fach; „Kuh“: Nomen
-  - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. Die **langen** **Affen** **putzen** die **Bälle**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „langen“: Noch kein Fach; „Affen“: Nomen; „putzen“: Noch kein Fach; „Bälle“: Nomen
-  - Nr. 12: Leg jede markierte Wortkarte in ihr Fach. Der **Opa** **streichelt** einen **Esel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Opa“: Nomen; „streichelt“: Noch kein Fach; „Esel“: Nomen
-  - Nr. 13: Leg jede markierte Wortkarte in ihr Fach. Ein **müdes** **Kind** **gießt** die **alten** **Bäume**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „müdes“: Noch kein Fach; „Kind“: Nomen; „gießt“: Noch kein Fach; „alten“: Noch kein Fach; „Bäume“: Nomen
-  - Nr. 14: Leg jede markierte Wortkarte in ihr Fach. Die **Ziegen** **putzen** **Kühlschränke**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ziegen“: Nomen; „putzen“: Noch kein Fach; „Kühlschränke“: Nomen
-  - Nr. 15: Leg jede markierte Wortkarte in ihr Fach. Der **starke** **Onkel** **gießt** **Bäume**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starke“: Noch kein Fach; „Onkel“: Nomen; „gießt“: Noch kein Fach; „Bäume“: Nomen
-  - Nr. 16: Leg jede markierte Wortkarte in ihr Fach. **Freundinnen** **bauen** das **Sofa**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundinnen“: Nomen; „bauen“: Noch kein Fach; „Sofa“: Nomen
-  - Nr. 17: Leg jede markierte Wortkarte in ihr Fach. Die **alten** **Lehrerinnen** **putzen** **bunte** **Hüte**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „alten“: Noch kein Fach; „Lehrerinnen“: Nomen; „putzen“: Noch kein Fach; „bunte“: Noch kein Fach; „Hüte“: Nomen
-  - Nr. 18: Leg jede markierte Wortkarte in ihr Fach. Eine **große** **Lehrerin** **malt** einen **blauen** **Hut**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „große“: Noch kein Fach; „Lehrerin“: Nomen; „malt“: Noch kein Fach; „blauen“: Noch kein Fach; „Hut“: Nomen
-  - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. Eine **kluge** **Maus** **putzt** **leise** **Kissen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kluge“: Noch kein Fach; „Maus“: Nomen; „putzt“: Noch kein Fach; „leise“: Noch kein Fach; „Kissen“: Nomen
-  - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. Die **Kinder** **waschen** die **Hamster**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kinder“: Nomen; „waschen“: Noch kein Fach; „Hamster“: Nomen
-  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. Ein **Esel** **schenkt** einer **Lehrerin** eine **Möhre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „schenkt“: Noch kein Fach; „Lehrerin“: Nomen; „Möhre“: Nomen
-  - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. Die **teuren** **Schuhe** **malen** den **Hund**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „teuren“: Noch kein Fach; „Schuhe“: Nomen; „malen“: Noch kein Fach; „Hund“: Nomen
-  - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. **Schuhe** **schenken** einem **Kind** die **Nudel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schuhe“: Nomen; „schenken“: Noch kein Fach; „Kind“: Nomen; „Nudel“: Nomen
-  - Nr. 24: Leg jede markierte Wortkarte in ihr Fach. Die **leisen** **Lehrer** **reparieren** eine **Gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „leisen“: Noch kein Fach; „Lehrer“: Nomen; „reparieren“: Noch kein Fach; „Gitarre“: Nomen
-  - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. Ein **lautes** **Pferd** **liest** einen **blauen** **Brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „lautes“: Noch kein Fach; „Pferd“: Nomen; „liest“: Noch kein Fach; „blauen“: Noch kein Fach; „Brief“: Nomen
-  - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. Ein **Nachbar** **sieht** einen **Freund**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Nachbar“: Nomen; „sieht“: Noch kein Fach; „Freund“: Nomen
-  - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. Ein **Lehrer** **putzt** das **Bild**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „putzt“: Noch kein Fach; „Bild“: Nomen
-  - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. Die **starke** **Schnecke** **trägt** die **gute** **Nudel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starke“: Noch kein Fach; „Schnecke“: Nomen; „trägt“: Noch kein Fach; „gute“: Noch kein Fach; „Nudel“: Nomen
-  - Nr. 29: Leg jede markierte Wortkarte in ihr Fach. Die **Freundin** **putzt** den **Rucksack**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundin“: Nomen; „putzt“: Noch kein Fach; „Rucksack“: Nomen
-  - Nr. 30: Leg jede markierte Wortkarte in ihr Fach. Ein **starker** **Frosch** **sucht** den **Nachbarn**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starker“: Noch kein Fach; „Frosch“: Nomen; „sucht“: Noch kein Fach; „Nachbarn“: Nomen
-  - Nr. 31: Leg jede markierte Wortkarte in ihr Fach. Der **kluge** **Lehrer** **füttert** die **langsamen** **Löwen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kluge“: Noch kein Fach; „Lehrer“: Nomen; „füttert“: Noch kein Fach; „langsamen“: Noch kein Fach; „Löwen“: Nomen
-  - Nr. 32: Leg jede markierte Wortkarte in ihr Fach. Der **Kakao** **kauft** **Rosen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kakao“: Nomen; „kauft“: Noch kein Fach; „Rosen“: Nomen
-  - Nr. 33: Leg jede markierte Wortkarte in ihr Fach. Ein **großer** **Kühlschrank** **isst** eine **harte** **Suppe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „großer“: Noch kein Fach; „Kühlschrank“: Nomen; „isst“: Noch kein Fach; „harte“: Noch kein Fach; „Suppe“: Nomen
-  - Nr. 34: Leg jede markierte Wortkarte in ihr Fach. Die **Schwester** **gibt** einer **Nachbarin** den **Toaster**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwester“: Nomen; „gibt“: Noch kein Fach; „Nachbarin“: Nomen; „Toaster“: Nomen
-  - Nr. 35: Leg jede markierte Wortkarte in ihr Fach. Ein **Krokodil** **liest** die **Bücher**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Krokodil“: Nomen; „liest“: Noch kein Fach; „Bücher“: Nomen
-  - Nr. 36: Leg jede markierte Wortkarte in ihr Fach. Eine **starke** **Schwester** **trägt** ein **Bild**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starke“: Noch kein Fach; „Schwester“: Nomen; „trägt“: Noch kein Fach; „Bild“: Nomen
-  - Nr. 37: Leg jede markierte Wortkarte in ihr Fach. Eine **müde** **Schwester** **füttert** eine **schnelle** **Eule**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „müde“: Noch kein Fach; „Schwester“: Nomen; „füttert“: Noch kein Fach; „schnelle“: Noch kein Fach; „Eule“: Nomen
-  - Nr. 38: Leg jede markierte Wortkarte in ihr Fach. Die **Freundinnen** **finden** die **langen** **Bälle**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundinnen“: Nomen; „finden“: Noch kein Fach; „langen“: Noch kein Fach; „Bälle“: Nomen
-  - Nr. 39: Leg jede markierte Wortkarte in ihr Fach. Der **Freund** **bringt** der **Lehrerin** die **Äpfel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „bringt“: Noch kein Fach; „Lehrerin“: Nomen; „Äpfel“: Nomen
-  - Nr. 40: Leg jede markierte Wortkarte in ihr Fach. Der **lustige** **Affe** **sucht** einen **dunklen** **Hut**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „lustige“: Noch kein Fach; „Affe“: Nomen; „sucht“: Noch kein Fach; „dunklen“: Noch kein Fach; „Hut“: Nomen
-  - Nr. 41: Leg jede markierte Wortkarte in ihr Fach. **Lehrer** **gießen** die **Blumen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gießen“: Noch kein Fach; „Blumen“: Nomen
-  - Nr. 42: Leg jede markierte Wortkarte in ihr Fach. Ein **müder** **Frosch** **trägt** den **kalten** **Kakao**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „müder“: Noch kein Fach; „Frosch“: Nomen; „trägt“: Noch kein Fach; „kalten“: Noch kein Fach; „Kakao“: Nomen
-  - Nr. 43: Leg jede markierte Wortkarte in ihr Fach. Das **Bett** **holt** ein **Fahrrad**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Bett“: Nomen; „holt“: Noch kein Fach; „Fahrrad“: Nomen
-  - Nr. 44: Leg jede markierte Wortkarte in ihr Fach. Eine **schnelle** **Lehrerin** **repariert** das **alte** **Bett**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „schnelle“: Noch kein Fach; „Lehrerin“: Nomen; „repariert“: Noch kein Fach; „alte“: Noch kein Fach; „Bett“: Nomen
-  - Nr. 45: Leg jede markierte Wortkarte in ihr Fach. Der **Esel** **sucht** **Zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „sucht“: Noch kein Fach; „Zeitungen“: Nomen
-  - Nr. 46: Leg jede markierte Wortkarte in ihr Fach. Eine **alte** **Katze** **fängt** die **bunte** **Mütze**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „alte“: Noch kein Fach; „Katze“: Nomen; „fängt“: Noch kein Fach; „bunte“: Noch kein Fach; „Mütze“: Nomen
-  - Nr. 47: Leg jede markierte Wortkarte in ihr Fach. Die **Freunde** **zeigen** der **Schwester** das **Kaninchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freunde“: Nomen; „zeigen“: Noch kein Fach; „Schwester“: Nomen; „Kaninchen“: Nomen
-  - Nr. 48: Leg jede markierte Wortkarte in ihr Fach. Eine **Tante** **streichelt** **Affen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tante“: Nomen; „streichelt“: Noch kein Fach; „Affen“: Nomen
-  - Nr. 49: Leg jede markierte Wortkarte in ihr Fach. Der **gute** **Regenschirm** **putzt** **Kissen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „gute“: Noch kein Fach; „Regenschirm“: Nomen; „putzt“: Noch kein Fach; „Kissen“: Nomen
-  - Nr. 50: Leg jede markierte Wortkarte in ihr Fach. Der **kleine** **Opa** **streichelt** das **müde** **Pferd**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kleine“: Noch kein Fach; „Opa“: Nomen; „streichelt“: Noch kein Fach; „müde“: Noch kein Fach; „Pferd“: Nomen
-  - Nr. 51: Leg jede markierte Wortkarte in ihr Fach. **Esel** **suchen** den **Kakao**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „suchen“: Noch kein Fach; „Kakao“: Nomen
-  - Nr. 52: Leg jede markierte Wortkarte in ihr Fach. Eine **Ziege** **holt** die **Suppe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ziege“: Nomen; „holt“: Noch kein Fach; „Suppe“: Nomen
-  - Nr. 53: Leg jede markierte Wortkarte in ihr Fach. Der **Onkel** **kocht** den **Apfel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Onkel“: Nomen; „kocht“: Noch kein Fach; „Apfel“: Nomen
-  - Nr. 54: Leg jede markierte Wortkarte in ihr Fach. Die **schnellen** **Opas** **malen** die **Kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „schnellen“: Noch kein Fach; „Opas“: Nomen; „malen“: Noch kein Fach; „Kuh“: Nomen
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 1: Leg jede markierte Wortkarte in ihr Fach. das **pferd** **kauft** dem **nachbarn** **bananen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Pferd“: Nomen; „kauft“: Noch kein Fach; „Nachbarn“: Nomen; „Bananen“: Nomen
+  - Nr. 2: Leg jede markierte Wortkarte in ihr Fach. ein **lehrer** **gibt** den **krokodilen** den **kuchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gibt“: Noch kein Fach; „Krokodilen“: Nomen; „Kuchen“: Nomen
+  - Nr. 3: Leg jede markierte Wortkarte in ihr Fach. ein **guter** **bruder** **sucht** die **kalten** **suppen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „guter“: Noch kein Fach; „Bruder“: Nomen; „sucht“: Noch kein Fach; „kalten“: Noch kein Fach; „Suppen“: Nomen
+  - Nr. 4: Leg jede markierte Wortkarte in ihr Fach. der **freund** **füttert** eine **kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „füttert“: Noch kein Fach; „Kuh“: Nomen
+  - Nr. 5: Leg jede markierte Wortkarte in ihr Fach. die **oma** **bringt** den **nachbarinnen** den **brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „bringt“: Noch kein Fach; „Nachbarinnen“: Nomen; „Brief“: Nomen
+  - Nr. 6: Leg jede markierte Wortkarte in ihr Fach. ein **mädchen** **füttert** einen **affen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Mädchen“: Nomen; „füttert“: Noch kein Fach; „Affen“: Nomen
+  - Nr. 7: Leg jede markierte Wortkarte in ihr Fach. **schnelle** **tanten** **reparieren** das **teure** **regal**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schnelle“: Noch kein Fach; „Tanten“: Nomen; „reparieren“: Noch kein Fach; „teure“: Noch kein Fach; „Regal“: Nomen
+  - Nr. 8: Leg jede markierte Wortkarte in ihr Fach. eine **tante** **bringt** einem **mädchen** die **gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tante“: Nomen; „bringt“: Noch kein Fach; „Mädchen“: Nomen; „Gitarre“: Nomen
+  - Nr. 9: Leg jede markierte Wortkarte in ihr Fach. das **freche** **baby** **holt** **zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „freche“: Noch kein Fach; „Baby“: Nomen; „holt“: Noch kein Fach; „Zeitungen“: Nomen
+  - Nr. 10: Leg jede markierte Wortkarte in ihr Fach. die **oma** **sucht** die **kuh**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Oma“: Nomen; „sucht“: Noch kein Fach; „Kuh“: Nomen
+  - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. die **langen** **affen** **putzen** die **bälle**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „langen“: Noch kein Fach; „Affen“: Nomen; „putzen“: Noch kein Fach; „Bälle“: Nomen
+  - Nr. 12: Leg jede markierte Wortkarte in ihr Fach. der **opa** **streichelt** einen **esel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Opa“: Nomen; „streichelt“: Noch kein Fach; „Esel“: Nomen
+  - Nr. 13: Leg jede markierte Wortkarte in ihr Fach. ein **müdes** **kind** **gießt** die **alten** **bäume**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „müdes“: Noch kein Fach; „Kind“: Nomen; „gießt“: Noch kein Fach; „alten“: Noch kein Fach; „Bäume“: Nomen
+  - Nr. 14: Leg jede markierte Wortkarte in ihr Fach. die **ziegen** **putzen** **kühlschränke**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Ziegen“: Nomen; „putzen“: Noch kein Fach; „Kühlschränke“: Nomen
+  - Nr. 15: Leg jede markierte Wortkarte in ihr Fach. der **starke** **onkel** **gießt** **bäume**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starke“: Noch kein Fach; „Onkel“: Nomen; „gießt“: Noch kein Fach; „Bäume“: Nomen
+  - Nr. 16: Leg jede markierte Wortkarte in ihr Fach. **freundinnen** **bauen** das **sofa**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundinnen“: Nomen; „bauen“: Noch kein Fach; „Sofa“: Nomen
+  - Nr. 17: Leg jede markierte Wortkarte in ihr Fach. die **alten** **lehrerinnen** **putzen** **bunte** **hüte**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „alten“: Noch kein Fach; „Lehrerinnen“: Nomen; „putzen“: Noch kein Fach; „bunte“: Noch kein Fach; „Hüte“: Nomen
+  - Nr. 18: Leg jede markierte Wortkarte in ihr Fach. eine **große** **lehrerin** **malt** einen **blauen** **hut**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „große“: Noch kein Fach; „Lehrerin“: Nomen; „malt“: Noch kein Fach; „blauen“: Noch kein Fach; „Hut“: Nomen
+  - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. eine **kluge** **maus** **putzt** **leise** **kissen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kluge“: Noch kein Fach; „Maus“: Nomen; „putzt“: Noch kein Fach; „leise“: Noch kein Fach; „Kissen“: Nomen
+  - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. die **kinder** **waschen** die **hamster**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kinder“: Nomen; „waschen“: Noch kein Fach; „Hamster“: Nomen
+  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. ein **esel** **schenkt** einer **lehrerin** eine **möhre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „schenkt“: Noch kein Fach; „Lehrerin“: Nomen; „Möhre“: Nomen
+  - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. die **teuren** **schuhe** **malen** den **hund**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „teuren“: Noch kein Fach; „Schuhe“: Nomen; „malen“: Noch kein Fach; „Hund“: Nomen
+  - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. **schuhe** **schenken** einem **kind** die **nudel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schuhe“: Nomen; „schenken“: Noch kein Fach; „Kind“: Nomen; „Nudel“: Nomen
+  - Nr. 24: Leg jede markierte Wortkarte in ihr Fach. die **leisen** **lehrer** **reparieren** eine **gitarre**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „leisen“: Noch kein Fach; „Lehrer“: Nomen; „reparieren“: Noch kein Fach; „Gitarre“: Nomen
+  - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. ein **lautes** **pferd** **liest** einen **blauen** **brief**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „lautes“: Noch kein Fach; „Pferd“: Nomen; „liest“: Noch kein Fach; „blauen“: Noch kein Fach; „Brief“: Nomen
+  - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. ein **nachbar** **sieht** einen **freund**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Nachbar“: Nomen; „sieht“: Noch kein Fach; „Freund“: Nomen
+  - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. ein **lehrer** **putzt** das **bild**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „putzt“: Noch kein Fach; „Bild“: Nomen
+  - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. die **starke** **schnecke** **trägt** die **gute** **nudel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starke“: Noch kein Fach; „Schnecke“: Nomen; „trägt“: Noch kein Fach; „gute“: Noch kein Fach; „Nudel“: Nomen
+  - Nr. 29: Leg jede markierte Wortkarte in ihr Fach. die **freundin** **putzt** den **rucksack**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundin“: Nomen; „putzt“: Noch kein Fach; „Rucksack“: Nomen
+  - Nr. 30: Leg jede markierte Wortkarte in ihr Fach. ein **starker** **frosch** **sucht** den **nachbarn**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starker“: Noch kein Fach; „Frosch“: Nomen; „sucht“: Noch kein Fach; „Nachbarn“: Nomen
+  - Nr. 31: Leg jede markierte Wortkarte in ihr Fach. der **kluge** **lehrer** **füttert** die **langsamen** **löwen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kluge“: Noch kein Fach; „Lehrer“: Nomen; „füttert“: Noch kein Fach; „langsamen“: Noch kein Fach; „Löwen“: Nomen
+  - Nr. 32: Leg jede markierte Wortkarte in ihr Fach. der **kakao** **kauft** **rosen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Kakao“: Nomen; „kauft“: Noch kein Fach; „Rosen“: Nomen
+  - Nr. 33: Leg jede markierte Wortkarte in ihr Fach. ein **großer** **kühlschrank** **isst** eine **harte** **suppe**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „großer“: Noch kein Fach; „Kühlschrank“: Nomen; „isst“: Noch kein Fach; „harte“: Noch kein Fach; „Suppe“: Nomen
+  - Nr. 34: Leg jede markierte Wortkarte in ihr Fach. die **schwester** **gibt** einer **nachbarin** den **toaster**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Schwester“: Nomen; „gibt“: Noch kein Fach; „Nachbarin“: Nomen; „Toaster“: Nomen
+  - Nr. 35: Leg jede markierte Wortkarte in ihr Fach. ein **krokodil** **liest** die **bücher**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Krokodil“: Nomen; „liest“: Noch kein Fach; „Bücher“: Nomen
+  - Nr. 36: Leg jede markierte Wortkarte in ihr Fach. eine **starke** **schwester** **trägt** ein **bild**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „starke“: Noch kein Fach; „Schwester“: Nomen; „trägt“: Noch kein Fach; „Bild“: Nomen
+  - Nr. 37: Leg jede markierte Wortkarte in ihr Fach. eine **müde** **schwester** **füttert** eine **schnelle** **eule**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „müde“: Noch kein Fach; „Schwester“: Nomen; „füttert“: Noch kein Fach; „schnelle“: Noch kein Fach; „Eule“: Nomen
+  - Nr. 38: Leg jede markierte Wortkarte in ihr Fach. die **freundinnen** **finden** die **langen** **bälle**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freundinnen“: Nomen; „finden“: Noch kein Fach; „langen“: Noch kein Fach; „Bälle“: Nomen
+  - Nr. 39: Leg jede markierte Wortkarte in ihr Fach. der **freund** **bringt** der **lehrerin** die **äpfel**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freund“: Nomen; „bringt“: Noch kein Fach; „Lehrerin“: Nomen; „Äpfel“: Nomen
+  - Nr. 40: Leg jede markierte Wortkarte in ihr Fach. der **lustige** **affe** **sucht** einen **dunklen** **hut**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „lustige“: Noch kein Fach; „Affe“: Nomen; „sucht“: Noch kein Fach; „dunklen“: Noch kein Fach; „Hut“: Nomen
+  - Nr. 41: Leg jede markierte Wortkarte in ihr Fach. **lehrer** **gießen** die **blumen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Lehrer“: Nomen; „gießen“: Noch kein Fach; „Blumen“: Nomen
+  - Nr. 42: Leg jede markierte Wortkarte in ihr Fach. ein **müder** **frosch** **trägt** den **kalten** **kakao**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „müder“: Noch kein Fach; „Frosch“: Nomen; „trägt“: Noch kein Fach; „kalten“: Noch kein Fach; „Kakao“: Nomen
+  - Nr. 43: Leg jede markierte Wortkarte in ihr Fach. das **bett** **holt** ein **fahrrad**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Bett“: Nomen; „holt“: Noch kein Fach; „Fahrrad“: Nomen
+  - Nr. 44: Leg jede markierte Wortkarte in ihr Fach. eine **schnelle** **lehrerin** **repariert** das **alte** **bett**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „schnelle“: Noch kein Fach; „Lehrerin“: Nomen; „repariert“: Noch kein Fach; „alte“: Noch kein Fach; „Bett“: Nomen
+  - Nr. 45: Leg jede markierte Wortkarte in ihr Fach. der **esel** **sucht** **zeitungen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „sucht“: Noch kein Fach; „Zeitungen“: Nomen
+  - Nr. 46: Leg jede markierte Wortkarte in ihr Fach. eine **alte** **katze** **fängt** die **bunte** **mütze**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „alte“: Noch kein Fach; „Katze“: Nomen; „fängt“: Noch kein Fach; „bunte“: Noch kein Fach; „Mütze“: Nomen
+  - Nr. 47: Leg jede markierte Wortkarte in ihr Fach. die **freunde** **zeigen** der **schwester** das **kaninchen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Freunde“: Nomen; „zeigen“: Noch kein Fach; „Schwester“: Nomen; „Kaninchen“: Nomen
+  - Nr. 48: Leg jede markierte Wortkarte in ihr Fach. eine **tante** **streichelt** **affen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Tante“: Nomen; „streichelt“: Noch kein Fach; „Affen“: Nomen
+  - Nr. 49: Leg jede markierte Wortkarte in ihr Fach. der **gute** **regenschirm** **putzt** **kissen**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „gute“: Noch kein Fach; „Regenschirm“: Nomen; „putzt“: Noch kein Fach; „Kissen“: Nomen
+  - Nr. 50: Leg jede markierte Wortkarte in ihr Fach. der **kleine** **opa** **streichelt** das **müde** **pferd**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „kleine“: Noch kein Fach; „Opa“: Nomen; „streichelt“: Noch kein Fach; „müde“: Noch kein Fach; „Pferd“: Nomen
+  - Nr. 51: Leg jede markierte Wortkarte in ihr Fach. **esel** **suchen** den **kakao**. Zur Wahl: Nomen · Noch kein Fach → Lösung: „Esel“: Nomen; „suchen“: Noch kein Fach; „Kakao“: Nomen
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
