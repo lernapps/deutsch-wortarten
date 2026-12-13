@@ -102,7 +102,7 @@ Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer.
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welche Form von „helfen“ passt in die Lücke? Du ___ der Tante. Angebote: helfe · hilfst · helft · helfst → Lösung: In die Lücke passt „hilfst“.
   - Nr. 2: Welche Form von „geben“ passt in die Lücke? Ein Opa ___ den Kindern ein Fahrrad. Angebote: gebe · gibt · gibst · gebt → Lösung: In die Lücke passt „gibt“.
-  - Nr. 3: Welche Form von „lächeln“ passt in die Lücke? Sie ___. Angebote: lächle · lächelst · lächelt · lächeln → Lösung: In die Lücke passt „lächelt“.
+  - Nr. 3: Welche Form von „sehen“ passt in die Lücke? Du ___ den Schuh. Angebote: sehe · sehen · siehst · sehst → Lösung: In die Lücke passt „siehst“.
   - Nr. 4: Welche Form von „schlafen“ passt in die Lücke? Eine Katze ___. Angebote: schlafe · schläft · schläfst · schlafen → Lösung: In die Lücke passt „schläft“.
   - Nr. 5: Welche Form von „geben“ passt in die Lücke? Der Nachbar ___ den Mädchen das Fahrrad. Angebote: gebt · gebe · geben · gibt → Lösung: In die Lücke passt „gibt“.
   - Nr. 6: Welche Form von „streicheln“ passt in die Lücke? Die Schwester ___ das Pferd. Angebote: streichelt · streicheln · streichelst · streichle → Lösung: In die Lücke passt „streichelt“.
@@ -115,10 +115,10 @@ Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer.
   - Nr. 13: Welche Form von „lesen“ passt in die Lücke? Ein Nachbar ___ die Briefe. Angebote: lest · lesen · lese · liest → Lösung: In die Lücke passt „liest“.
   - Nr. 14: Welche Form von „schlafen“ passt in die Lücke? Ihr ___. Angebote: schlaft · schlafe · schläft · schläfst → Lösung: In die Lücke passt „schlaft“.
   - Nr. 15: Welche Form von „geben“ passt in die Lücke? Eine Ziege ___ den Nachbarinnen eine Gitarre. Angebote: gebe · gebt · gibt · geben → Lösung: In die Lücke passt „gibt“.
-  - Nr. 16: Welche Form von „waschen“ passt in die Lücke? Sie ___ einen Hund. Angebote: wäscht · wascht · waschen · wäschst → Lösung: In die Lücke passt „waschen“.
+  - Nr. 16: Welche Form von „sehen“ passt in die Lücke? Ich ___ eine Oma. Angebote: sehen · seht · sehe · sieht → Lösung: In die Lücke passt „sehe“.
   - Nr. 17: Welche Form von „tragen“ passt in die Lücke? Wir ___ Schuhe. Angebote: trägt · tragt · trage · tragen → Lösung: In die Lücke passt „tragen“.
   - Nr. 18: Welche Form von „geben“ passt in die Lücke? Ihr ___ einer Nachbarin den Regenschirm. Angebote: gibst · gebt · geben · gebe → Lösung: In die Lücke passt „gebt“.
-  - Nr. 19: Welche Form von „werfen“ passt in die Lücke? Sie ___ Tassen. Angebote: wirfst · werft · werfen · wirft → Lösung: In die Lücke passt „werfen“.
+  - Nr. 19: Welche Form von „geben“ passt in die Lücke? Ein Kühlschrank ___ den Nachbarinnen Äpfel. Angebote: gebe · gebt · gibt · geben → Lösung: In die Lücke passt „gibt“.
   - Nr. 20: Welche Form von „schlafen“ passt in die Lücke? Die Freundin ___. Angebote: schlafe · schläft · schlafen · schlaft → Lösung: In die Lücke passt „schläft“.
   - Nr. 21: Welche Form von „helfen“ passt in die Lücke? Du ___ den Fröschen. Angebote: helfen · hilfst · helfst · helfe → Lösung: In die Lücke passt „hilfst“.
   - Nr. 22: Welche Form von „werfen“ passt in die Lücke? Ihr ___ den Toaster. Angebote: werfen · wirfst · werfe · werft → Lösung: In die Lücke passt „werft“.
@@ -127,14 +127,14 @@ Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer.
   - Nr. 25: Welche Form von „geben“ passt in die Lücke? Du ___ einer Oma Klaviere. Angebote: gebst · gibst · gebe · gebt → Lösung: In die Lücke passt „gibst“.
   - Nr. 26: Welche Form von „geben“ passt in die Lücke? Es ___ einer Ziege einen Apfel. Angebote: gibst · gibt · gebe · gebt → Lösung: In die Lücke passt „gibt“.
   - Nr. 27: Welche Form von „fangen“ passt in die Lücke? Tische ___ eine Lampe. Angebote: fangen · fangt · fange · fängt → Lösung: In die Lücke passt „fangen“.
-  - Nr. 28: Welche Form von „werfen“ passt in die Lücke? Sie ___ den Rucksack. Angebote: werft · wirft · wirfst · werfen → Lösung: In die Lücke passt „werfen“.
+  - Nr. 28: Welche Form von „streicheln“ passt in die Lücke? Mädchen ___ einen Frosch. Angebote: streichle · streichelt · streichelst · streicheln → Lösung: In die Lücke passt „streicheln“.
   - Nr. 29: Welche Form von „fangen“ passt in die Lücke? Ihr ___ die Lampe. Angebote: fängt · fangt · fange · fangen → Lösung: In die Lücke passt „fangt“.
   - Nr. 30: Welche Form von „werfen“ passt in die Lücke? Du ___ die Lampe. Angebote: werfst · werfe · werfen · wirfst → Lösung: In die Lücke passt „wirfst“.
   - Nr. 31: Welche Form von „geben“ passt in die Lücke? Er ___ den Ziegen den Schuh. Angebote: gibst · gibt · gebt · gebe → Lösung: In die Lücke passt „gibt“.
   - Nr. 32: Welche Form von „schlafen“ passt in die Lücke? Ihr ___. Angebote: schlaft · schlafen · schläft · schläfst → Lösung: In die Lücke passt „schlaft“.
   - Nr. 33: Welche Form von „essen“ passt in die Lücke? Es ___ eine Suppe. Angebote: isst · essen · esse · esst → Lösung: In die Lücke passt „isst“.
   - Nr. 34: Welche Form von „helfen“ passt in die Lücke? Der Löwe ___ den Hamstern. Angebote: hilfst · helfen · hilft · helft → Lösung: In die Lücke passt „hilft“.
-  - Nr. 35: Welche Form von „wandern“ passt in die Lücke? Sie ___. Angebote: wanderst · wandert · wandern · wandere → Lösung: In die Lücke passt „wandert“.
+  - Nr. 35: Welche Form von „geben“ passt in die Lücke? Wir ___ der Oma einen Apfel. Angebote: gebe · geben · gibt · gebt → Lösung: In die Lücke passt „geben“.
   - Nr. 36: Welche Form von „werfen“ passt in die Lücke? Es ___ eine Gitarre. Angebote: werfe · wirft · wirfst · werft → Lösung: In die Lücke passt „wirft“.
   - Nr. 37: Welche Form von „sehen“ passt in die Lücke? Es ___ einen Regenschirm. Angebote: sehe · sieht · siehst · seht → Lösung: In die Lücke passt „sieht“.
   - Nr. 38: Welche Form von „geben“ passt in die Lücke? Wir ___ einer Schwester den Apfel. Angebote: geben · gebe · gibt · gibst → Lösung: In die Lücke passt „geben“.
@@ -142,7 +142,7 @@ Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer.
   - Nr. 40: Welche Form von „schlafen“ passt in die Lücke? Du ___. Angebote: schlafe · schlafst · schlaft · schläfst → Lösung: In die Lücke passt „schläfst“.
   - Nr. 41: Welche Form von „sehen“ passt in die Lücke? Ein Baby ___ den Hut. Angebote: sieht · siehst · sehe · seht → Lösung: In die Lücke passt „sieht“.
   - Nr. 42: Welche Form von „wandern“ passt in die Lücke? Ihr ___. Angebote: wandert · wandern · wandere · wanderst → Lösung: In die Lücke passt „wandert“.
-  - Nr. 43: Welche Form von „essen“ passt in die Lücke? Sie ___ die Möhren. Angebote: essen · esse · esst · isst → Lösung: In die Lücke passt „essen“.
+  - Nr. 43: Welche Form von „waschen“ passt in die Lücke? Die Mädchen ___ die Fahrräder. Angebote: waschen · wascht · wäschst · wasche → Lösung: In die Lücke passt „waschen“.
   - Nr. 44: Welche Form von „helfen“ passt in die Lücke? Der Nachbar ___ der Nachbarin. Angebote: hilft · helfe · helfen · helft → Lösung: In die Lücke passt „hilft“.
   - Nr. 45: Welche Form von „tragen“ passt in die Lücke? Der Ball ___ das Brot. Angebote: tragen · trägt · tragt · trägst → Lösung: In die Lücke passt „trägt“.
   - Nr. 46: Welche Form von „wandern“ passt in die Lücke? Der Stuhl ___. Angebote: wandern · wanderst · wandere · wandert → Lösung: In die Lücke passt „wandert“.
@@ -151,12 +151,12 @@ Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer.
   - Nr. 49: Welche Form von „sehen“ passt in die Lücke? Du ___ Nachbarn. Angebote: sehen · sieht · seht · siehst → Lösung: In die Lücke passt „siehst“.
   - Nr. 50: Welche Form von „helfen“ passt in die Lücke? Der Pinguin ___ der Eule. Angebote: hilft · helfe · helft · hilfst → Lösung: In die Lücke passt „hilft“.
   - Nr. 51: Welche Form von „tragen“ passt in die Lücke? Bananen ___ eine Möhre. Angebote: trägt · tragen · tragt · trage → Lösung: In die Lücke passt „tragen“.
-  - Nr. 52: Welche Form von „sehen“ passt in die Lücke? Sie ___ ein Mädchen. Angebote: seht · sehen · sehe · sieht → Lösung: In die Lücke passt „sehen“.
+  - Nr. 52: Welche Form von „schlafen“ passt in die Lücke? Ihr ___. Angebote: schlafen · schlaft · schlafe · schläft → Lösung: In die Lücke passt „schlaft“.
   - Nr. 53: Welche Form von „waschen“ passt in die Lücke? Du ___ den Frosch. Angebote: wäscht · wäschst · wascht · waschst → Lösung: In die Lücke passt „wäschst“.
-  - Nr. 54: Welche Form von „wandern“ passt in die Lücke? Sie ___. Angebote: wandern · wandere · wanderst · wandert → Lösung: In die Lücke passt „wandern“.
+  - Nr. 54: Welche Form von „geben“ passt in die Lücke? Du ___ der Katze den Hut. Angebote: gibst · geben · gebe · gebst → Lösung: In die Lücke passt „gibst“.
   - Nr. 55: Welche Form von „werfen“ passt in die Lücke? Du ___ Regenschirme. Angebote: werfe · werfst · wirfst · werfen → Lösung: In die Lücke passt „wirfst“.
   - Nr. 56: Welche Form von „lesen“ passt in die Lücke? Ein Bett ___ Bücher. Angebote: lesen · lese · liest · lest → Lösung: In die Lücke passt „liest“.
-  - Nr. 57: Welche Form von „lesen“ passt in die Lücke? Sie ___ einen Brief. Angebote: lese · liest · lesen · lest → Lösung: In die Lücke passt „lesen“.
+  - Nr. 57: Welche Form von „geben“ passt in die Lücke? Omas ___ dem Kind Schuhe. Angebote: gebe · gebt · geben · gibst → Lösung: In die Lücke passt „geben“.
   - Nr. 58: Welche Form von „schlafen“ passt in die Lücke? Wir ___. Angebote: schlafe · schläft · schlafen · schläfst → Lösung: In die Lücke passt „schlafen“.
   - Nr. 59: Welche Form von „sehen“ passt in die Lücke? Ich ___ die Kissen. Angebote: sieht · sehe · sehen · siehst → Lösung: In die Lücke passt „sehe“.
   - Nr. 60: Welche Form von „geben“ passt in die Lücke? Du ___ dem Onkel die Gitarren. Angebote: gibt · gebst · geben · gibst → Lösung: In die Lücke passt „gibst“.

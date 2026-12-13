@@ -50,8 +50,8 @@ Das Genus eines Nomens bestimmen: Maskulinum, Femininum oder Neutrum.
 
 ### Ist ein Mädchen weiblich?
 
-Ein Mädchen ist ein Mensch, der weiblich ist. Aber es heißt „**das** Mädchen“, nicht „die Mädchen“. Die Sprache hat ein
-eigenes Geschlecht für Wörter. Es heißt **Genus**.
+Ein Mädchen ist ein Mensch, der weiblich ist. Trotzdem sagt man „**das** Mädchen“ mit dem Artikel „das“. Die Sprache
+hat ein eigenes Geschlecht für Wörter. Es heißt **Genus**.
 
 - Aufgabe `maedchen` (unten)
 
@@ -64,7 +64,7 @@ davor. Aus „den Kakteen“ wird „der Kaktus“: Maskulinum.
 
 **Merke: Merke**
 
-Im Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen.
+Im Nominativ Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen.
 
 ### Übung
 
@@ -102,17 +102,17 @@ Als Nächstes zählst du: ein Nomen oder viele?
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Bestimme das Genus jedes markierten Nomens. Das **Pferd** kauft dem **Nachbarn** **Bananen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Pferd“: Neutrum; „Nachbarn“: Maskulinum; „Bananen“: Femininum
   - Nr. 2: Bestimme das Genus jedes markierten Nomens. Ein **Lehrer** gibt den **Krokodilen** den **Kuchen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Lehrer“: Maskulinum; „Krokodilen“: Neutrum; „Kuchen“: Maskulinum
-  - Nr. 3: Bestimme das Genus jedes markierten Nomens. Ein **Hund** baut **Kühlschränke** der **Eule**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Hund“: Maskulinum; „Kühlschränke“: Maskulinum; „Eule“: Femininum
+  - Nr. 3: Bestimme das Genus jedes markierten Nomens. Ein **Hund** baut **Kühlschränke** des **Hamsters**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Hund“: Maskulinum; „Kühlschränke“: Maskulinum; „Hamsters“: Maskulinum
   - Nr. 4: Bestimme das Genus jedes markierten Nomens. Der **Freund** füttert eine **Kuh**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freund“: Maskulinum; „Kuh“: Femininum
   - Nr. 5: Bestimme das Genus jedes markierten Nomens. Die **Oma** bringt den **Nachbarinnen** den **Brief**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Oma“: Femininum; „Nachbarinnen“: Femininum; „Brief“: Maskulinum
   - Nr. 6: Bestimme das Genus jedes markierten Nomens. Ein **Mädchen** füttert einen **Affen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Mädchen“: Neutrum; „Affen“: Maskulinum
-  - Nr. 7: Bestimme das Genus jedes markierten Nomens. Die **Freundin** sucht die **Briefe** des **Elefanten**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freundin“: Femininum; „Briefe“: Maskulinum; „Elefanten“: Maskulinum
+  - Nr. 7: Bestimme das Genus jedes markierten Nomens. Die **Freundin** sucht die **Briefe** des **Löwen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freundin“: Femininum; „Briefe“: Maskulinum; „Löwen“: Maskulinum
   - Nr. 8: Bestimme das Genus jedes markierten Nomens. Eine **Tante** bringt einem **Mädchen** die **Gitarre**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Tante“: Femininum; „Mädchen“: Neutrum; „Gitarre“: Femininum
   - Nr. 9: Bestimme das Genus jedes markierten Nomens. Der **Bruder** gießt eine **Rose**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Bruder“: Maskulinum; „Rose“: Femininum
   - Nr. 10: Bestimme das Genus jedes markierten Nomens. Die **Oma** sucht die **Kuh**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Oma“: Femininum; „Kuh“: Femininum
   - Nr. 11: Bestimme das Genus jedes markierten Nomens. Das **Ei** zeigt einer **Freundin** **Zeitungen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Ei“: Neutrum; „Freundin“: Femininum; „Zeitungen“: Femininum
   - Nr. 12: Bestimme das Genus jedes markierten Nomens. Der **Opa** streichelt einen **Esel**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Opa“: Maskulinum; „Esel“: Maskulinum
-  - Nr. 13: Bestimme das Genus jedes markierten Nomens. Der **Opa** baut ein **Bett** der **Maus**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Opa“: Maskulinum; „Bett“: Neutrum; „Maus“: Femininum
+  - Nr. 13: Bestimme das Genus jedes markierten Nomens. Der **Opa** baut ein **Bett** des **Elefanten**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Opa“: Maskulinum; „Bett“: Neutrum; „Elefanten“: Maskulinum
   - Nr. 14: Bestimme das Genus jedes markierten Nomens. Die **Ziegen** putzen **Kühlschränke**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Ziegen“: Femininum; „Kühlschränke“: Maskulinum
   - Nr. 15: Bestimme das Genus jedes markierten Nomens. Die **Schwester** kauft den **Omas** die **Rose**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Schwester“: Femininum; „Omas“: Femininum; „Rose“: Femininum
   - Nr. 16: Bestimme das Genus jedes markierten Nomens. **Freundinnen** bauen das **Sofa**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freundinnen“: Femininum; „Sofa“: Neutrum
@@ -121,7 +121,7 @@ Als Nächstes zählst du: ein Nomen oder viele?
   - Nr. 19: Bestimme das Genus jedes markierten Nomens. **Tassen** waschen eine **Lampe**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Tassen“: Femininum; „Lampe“: Femininum
   - Nr. 20: Bestimme das Genus jedes markierten Nomens. Die **Kinder** waschen die **Hamster**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Kinder“: Neutrum; „Hamster“: Maskulinum
   - Nr. 21: Bestimme das Genus jedes markierten Nomens. Ein **Esel** schenkt einer **Lehrerin** eine **Möhre**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Esel“: Maskulinum; „Lehrerin“: Femininum; „Möhre“: Femininum
-  - Nr. 22: Bestimme das Genus jedes markierten Nomens. Ein **Kind** zeigt der **Lehrerin** die Blume des **Freundes**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Kind“: Neutrum; „Lehrerin“: Femininum; „Freundes“: Maskulinum
+  - Nr. 22: Bestimme das Genus jedes markierten Nomens. Ein **Kind** zeigt der **Lehrerin** die Blume des **Babys**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Kind“: Neutrum; „Lehrerin“: Femininum; „Babys“: Neutrum
   - Nr. 23: Bestimme das Genus jedes markierten Nomens. **Schuhe** schenken einem **Kind** die **Nudel**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Schuhe“: Maskulinum; „Kind“: Neutrum; „Nudel“: Femininum
   - Nr. 24: Bestimme das Genus jedes markierten Nomens. Ein **Freund** bringt der **Nachbarin** eine **Tomate**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freund“: Maskulinum; „Nachbarin“: Femininum; „Tomate“: Femininum
   - Nr. 25: Bestimme das Genus jedes markierten Nomens. Die **Omas** kaufen der **Schwester** einen **Brief**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Omas“: Femininum; „Schwester“: Femininum; „Brief“: Maskulinum
@@ -137,7 +137,7 @@ Als Nächstes zählst du: ein Nomen oder viele?
   - Nr. 35: Bestimme das Genus jedes markierten Nomens. Ein **Krokodil** liest die **Bücher**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Krokodil“: Neutrum; „Bücher“: Neutrum
   - Nr. 36: Bestimme das Genus jedes markierten Nomens. Die **Opas** bauen den **Tisch**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Opas“: Maskulinum; „Tisch“: Maskulinum
   - Nr. 37: Bestimme das Genus jedes markierten Nomens. Die **Opas** geben den **Mäusen** eine **Lampe**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Opas“: Maskulinum; „Mäusen“: Femininum; „Lampe“: Femininum
-  - Nr. 38: Bestimme das Genus jedes markierten Nomens. Ein **Kind** schickt den Lehrern die **Bälle** der **Tante**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Kind“: Neutrum; „Bälle“: Maskulinum; „Tante“: Femininum
+  - Nr. 38: Bestimme das Genus jedes markierten Nomens. Ein **Kind** schickt den **Lehrern** die **Bälle** des Kaninchens. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Kind“: Neutrum; „Lehrern“: Maskulinum; „Bälle“: Maskulinum
   - Nr. 39: Bestimme das Genus jedes markierten Nomens. Der **Freund** bringt der **Lehrerin** die **Äpfel**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freund“: Maskulinum; „Lehrerin“: Femininum; „Äpfel“: Maskulinum
   - Nr. 40: Bestimme das Genus jedes markierten Nomens. Die **Lampe** zeigt den **Opas** Elefanten des **Pferdes**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Lampe“: Femininum; „Opas“: Maskulinum; „Pferdes“: Neutrum
   - Nr. 41: Bestimme das Genus jedes markierten Nomens. **Lehrer** gießen die **Blumen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Lehrer“: Maskulinum; „Blumen“: Femininum
@@ -145,7 +145,7 @@ Als Nächstes zählst du: ein Nomen oder viele?
   - Nr. 43: Bestimme das Genus jedes markierten Nomens. Das **Bett** holt ein **Fahrrad**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Bett“: Neutrum; „Fahrrad“: Neutrum
   - Nr. 44: Bestimme das Genus jedes markierten Nomens. **Brüder** zeigen den **Kindern** eine **Maus**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Brüder“: Maskulinum; „Kindern“: Neutrum; „Maus“: Femininum
   - Nr. 45: Bestimme das Genus jedes markierten Nomens. Der **Esel** sucht **Zeitungen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Esel“: Maskulinum; „Zeitungen“: Femininum
-  - Nr. 46: Bestimme das Genus jedes markierten Nomens. Die **Brüder** malen den **Ball** der **Eule**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Brüder“: Maskulinum; „Ball“: Maskulinum; „Eule“: Femininum
+  - Nr. 46: Bestimme das Genus jedes markierten Nomens. Die **Brüder** malen den **Ball** des **Krokodils**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Brüder“: Maskulinum; „Ball“: Maskulinum; „Krokodils“: Neutrum
   - Nr. 47: Bestimme das Genus jedes markierten Nomens. Die **Freunde** zeigen der **Schwester** das **Kaninchen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freunde“: Maskulinum; „Schwester“: Femininum; „Kaninchen“: Neutrum
   - Nr. 48: Bestimme das Genus jedes markierten Nomens. Eine **Tante** streichelt **Affen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Tante“: Femininum; „Affen“: Maskulinum
   - Nr. 49: Bestimme das Genus jedes markierten Nomens. Das **Kissen** sucht einen **Löwen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Kissen“: Neutrum; „Löwen“: Maskulinum
@@ -153,16 +153,16 @@ Als Nächstes zählst du: ein Nomen oder viele?
   - Nr. 51: Bestimme das Genus jedes markierten Nomens. **Esel** suchen den **Kakao**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Esel“: Maskulinum; „Kakao“: Maskulinum
   - Nr. 52: Bestimme das Genus jedes markierten Nomens. Eine **Ziege** holt die **Suppe**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Ziege“: Femininum; „Suppe“: Femininum
   - Nr. 53: Bestimme das Genus jedes markierten Nomens. Der **Onkel** kocht den **Apfel**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Onkel“: Maskulinum; „Apfel“: Maskulinum
-  - Nr. 54: Bestimme das Genus jedes markierten Nomens. Das **Mädchen** kauft eine **Lampe** der **Tante**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Mädchen“: Neutrum; „Lampe“: Femininum; „Tante“: Femininum
+  - Nr. 54: Bestimme das Genus jedes markierten Nomens. Das **Mädchen** kauft eine **Lampe** des **Onkels**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Mädchen“: Neutrum; „Lampe“: Femininum; „Onkels“: Maskulinum
   - Nr. 55: Bestimme das Genus jedes markierten Nomens. **Opas** füttern ein **Pferd**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Opas“: Maskulinum; „Pferd“: Neutrum
   - Nr. 56: Bestimme das Genus jedes markierten Nomens. **Elefanten** putzen eine **Tasse**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Elefanten“: Maskulinum; „Tasse“: Femininum
-  - Nr. 57: Bestimme das Genus jedes markierten Nomens. **Babys** leihen einem **Nachbarn** die Tasse der **Maus**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Babys“: Neutrum; „Nachbarn“: Maskulinum; „Maus“: Femininum
+  - Nr. 57: Bestimme das Genus jedes markierten Nomens. **Babys** leihen einem Nachbarn die **Tasse** des **Elefanten**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Babys“: Neutrum; „Tasse“: Femininum; „Elefanten“: Maskulinum
   - Nr. 58: Bestimme das Genus jedes markierten Nomens. Das **Baby** schickt einem **Lehrer** die **Lampen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Baby“: Neutrum; „Lehrer“: Maskulinum; „Lampen“: Femininum
   - Nr. 59: Bestimme das Genus jedes markierten Nomens. Ein **Igel** gießt **Kakteen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Igel“: Maskulinum; „Kakteen“: Maskulinum
   - Nr. 60: Bestimme das Genus jedes markierten Nomens. Der **Igel** schenkt dem **Lehrer** eine **Kiste**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Igel“: Maskulinum; „Lehrer“: Maskulinum; „Kiste“: Femininum
   - Nr. 61: Bestimme das Genus jedes markierten Nomens. Die **Schwester** zeigt der **Nachbarin** eine **Rose**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Schwester“: Femininum; „Nachbarin“: Femininum; „Rose“: Femininum
   - Nr. 62: Bestimme das Genus jedes markierten Nomens. Die **Schwester** kauft der **Freundin** **Tassen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Schwester“: Femininum; „Freundin“: Femininum; „Tassen“: Femininum
-  - Nr. 63: Bestimme das Genus jedes markierten Nomens. Die **Mädchen** schenken dem **Onkel** eine Tasse der **Ziege**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Mädchen“: Neutrum; „Onkel“: Maskulinum; „Ziege“: Femininum
+  - Nr. 63: Bestimme das Genus jedes markierten Nomens. Die **Mädchen** schenken dem Onkel eine **Tasse** des **Affen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Mädchen“: Neutrum; „Tasse“: Femininum; „Affen“: Maskulinum
   - Nr. 64: Bestimme das Genus jedes markierten Nomens. Die **Schnecke** fängt das **Kissen**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Schnecke“: Femininum; „Kissen“: Neutrum
   - Nr. 65: Bestimme das Genus jedes markierten Nomens. Der **Bruder** schenkt den **Mädchen** die **Banane** des Löwen. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Bruder“: Maskulinum; „Mädchen“: Neutrum; „Banane“: Femininum
   - Nr. 66: Bestimme das Genus jedes markierten Nomens. Die **Freunde** füttern die **Schnecke**. Zur Wahl: Maskulinum · Femininum · Neutrum → Lösung: „Freunde“: Maskulinum; „Schnecke“: Femininum
@@ -178,72 +178,72 @@ Als Nächstes zählst du: ein Nomen oder viele?
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?genus-artikel=n&via=tutor#genus-artikel`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welcher Artikel gehört zu „Pferd“ im Nominativ Singular? Das **Pferd** kauft dem Nachbarn Bananen. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
+  - Nr. 1: Welcher Artikel gehört zu „Nachbar“ im Nominativ Singular? Das Pferd kauft dem **Nachbarn** Bananen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 2: Welcher Artikel gehört zu „Lehrer“ im Nominativ Singular? Ein **Lehrer** gibt den Krokodilen den Kuchen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 3: Welcher Artikel gehört zu „Suppe“ im Nominativ Singular? Ein guter Bruder sucht die kalten **Suppen**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 4: Welcher Artikel gehört zu „Freund“ im Nominativ Singular? Der **Freund** füttert eine Kuh. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 3: Welcher Artikel gehört zu „Bruder“ im Nominativ Singular? Ein guter **Bruder** sucht die kalten Suppen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 4: Welcher Artikel gehört zu „Kuh“ im Nominativ Singular? Der Freund füttert eine **Kuh**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 5: Welcher Artikel gehört zu „Brief“ im Nominativ Singular? Die Oma bringt den Nachbarinnen den **Brief**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 6: Welcher Artikel gehört zu „Affe“ im Nominativ Singular? Ein Mädchen füttert einen **Affen**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 7: Welcher Artikel gehört zu „Regal“ im Nominativ Singular? Schnelle Tanten reparieren das teure **Regal**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
-  - Nr. 8: Welcher Artikel gehört zu „Gitarre“ im Nominativ Singular? Eine Tante bringt einem Mädchen die **Gitarre**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 7: Welcher Artikel gehört zu „Tante“ im Nominativ Singular? Schnelle **Tanten** reparieren das teure Regal. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 8: Welcher Artikel gehört zu „Mädchen“ im Nominativ Singular? Eine Tante bringt einem **Mädchen** die Gitarre. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 9: Welcher Artikel gehört zu „Zeitung“ im Nominativ Singular? Das freche Baby holt **Zeitungen**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 10: Welcher Artikel gehört zu „Kuh“ im Nominativ Singular? Die Oma sucht die **Kuh**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 10: Welcher Artikel gehört zu „Ei“ im Nominativ Singular? Der Hamster isst ein **Ei**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 11: Welcher Artikel gehört zu „Ball“ im Nominativ Singular? Die langen Affen putzen die **Bälle**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 12: Welcher Artikel gehört zu „Opa“ im Nominativ Singular? Der **Opa** streichelt einen Esel. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 12: Welcher Artikel gehört zu „Esel“ im Nominativ Singular? Der Opa streichelt einen **Esel**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 13: Welcher Artikel gehört zu „Kind“ im Nominativ Singular? Ein müdes **Kind** gießt die alten Bäume. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
-  - Nr. 14: Welcher Artikel gehört zu „Ziege“ im Nominativ Singular? Die **Ziegen** putzen Kühlschränke. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 15: Welcher Artikel gehört zu „Onkel“ im Nominativ Singular? Der starke **Onkel** gießt Bäume. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 16: Welcher Artikel gehört zu „Sofa“ im Nominativ Singular? Freundinnen bauen das **Sofa**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
+  - Nr. 14: Welcher Artikel gehört zu „Kühlschrank“ im Nominativ Singular? Die Ziegen putzen **Kühlschränke**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 15: Welcher Artikel gehört zu „Baum“ im Nominativ Singular? Der starke Onkel gießt **Bäume**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 16: Welcher Artikel gehört zu „Freundin“ im Nominativ Singular? **Freundinnen** bauen das Sofa. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 17: Welcher Artikel gehört zu „Hut“ im Nominativ Singular? Die alten Lehrerinnen putzen bunte **Hüte**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 18: Welcher Artikel gehört zu „Lehrerin“ im Nominativ Singular? Eine große **Lehrerin** malt einen blauen Hut. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 19: Welcher Artikel gehört zu „Kissen“ im Nominativ Singular? Eine kluge Maus putzt leise **Kissen**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 20: Welcher Artikel gehört zu „Hamster“ im Nominativ Singular? Die Kinder waschen die **Hamster**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 21: Welcher Artikel gehört zu „Lehrerin“ im Nominativ Singular? Ein Esel schenkt einer **Lehrerin** eine Möhre. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 22: Welcher Artikel gehört zu „Schuh“ im Nominativ Singular? Die teuren **Schuhe** malen den Hund. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 23: Welcher Artikel gehört zu „Nudel“ im Nominativ Singular? Schuhe schenken einem Kind die **Nudel**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 23: Welcher Artikel gehört zu „Kind“ im Nominativ Singular? Schuhe schenken einem **Kind** die Nudel. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 24: Welcher Artikel gehört zu „Lehrer“ im Nominativ Singular? Die leisen **Lehrer** reparieren eine Gitarre. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 25: Welcher Artikel gehört zu „Pferd“ im Nominativ Singular? Ein lautes **Pferd** liest einen blauen Brief. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 26: Welcher Artikel gehört zu „Nachbar“ im Nominativ Singular? Ein **Nachbar** sieht einen Freund. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 27: Welcher Artikel gehört zu „Bild“ im Nominativ Singular? Ein Lehrer putzt das **Bild**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
-  - Nr. 28: Welcher Artikel gehört zu „Schnecke“ im Nominativ Singular? Die starke **Schnecke** trägt die gute Nudel. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 27: Welcher Artikel gehört zu „Lehrer“ im Nominativ Singular? Ein **Lehrer** putzt das Bild. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 28: Welcher Artikel gehört zu „Mädchen“ im Nominativ Singular? **Mädchen** reparieren die Sofas. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 29: Welcher Artikel gehört zu „Rucksack“ im Nominativ Singular? Die Freundin putzt den **Rucksack**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 30: Welcher Artikel gehört zu „Frosch“ im Nominativ Singular? Ein starker **Frosch** sucht den Nachbarn. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 31: Welcher Artikel gehört zu „Lehrer“ im Nominativ Singular? Der kluge **Lehrer** füttert die langsamen Löwen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 32: Welcher Artikel gehört zu „Kakao“ im Nominativ Singular? Der **Kakao** kauft Rosen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 31: Welcher Artikel gehört zu „Löwe“ im Nominativ Singular? Der kluge Lehrer füttert die langsamen **Löwen**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 32: Welcher Artikel gehört zu „Rose“ im Nominativ Singular? Der Kakao kauft **Rosen**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 33: Welcher Artikel gehört zu „Suppe“ im Nominativ Singular? Ein großer Kühlschrank isst eine harte **Suppe**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 34: Welcher Artikel gehört zu „Schwester“ im Nominativ Singular? Die **Schwester** gibt einer Nachbarin den Toaster. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 34: Welcher Artikel gehört zu „Nachbarin“ im Nominativ Singular? Die Schwester gibt einer **Nachbarin** den Toaster. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 35: Welcher Artikel gehört zu „Buch“ im Nominativ Singular? Ein Krokodil liest die **Bücher**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 36: Welcher Artikel gehört zu „Schwester“ im Nominativ Singular? Eine starke **Schwester** trägt ein Bild. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 37: Welcher Artikel gehört zu „Eule“ im Nominativ Singular? Eine müde Schwester füttert eine schnelle **Eule**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 38: Welcher Artikel gehört zu „Freundin“ im Nominativ Singular? Die **Freundinnen** finden die langen Bälle. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 39: Welcher Artikel gehört zu „Lehrerin“ im Nominativ Singular? Der Freund bringt der **Lehrerin** die Äpfel. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 40: Welcher Artikel gehört zu „Affe“ im Nominativ Singular? Der lustige **Affe** sucht einen dunklen Hut. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 41: Welcher Artikel gehört zu „Blume“ im Nominativ Singular? Lehrer gießen die **Blumen**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 38: Welcher Artikel gehört zu „Ball“ im Nominativ Singular? Die Freundinnen finden die langen **Bälle**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 39: Welcher Artikel gehört zu „Apfel“ im Nominativ Singular? Der Freund bringt der Lehrerin die **Äpfel**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 40: Welcher Artikel gehört zu „Hut“ im Nominativ Singular? Der lustige Affe sucht einen dunklen **Hut**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 41: Welcher Artikel gehört zu „Lehrer“ im Nominativ Singular? **Lehrer** gießen die Blumen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 42: Welcher Artikel gehört zu „Kakao“ im Nominativ Singular? Ein müder Frosch trägt den kalten **Kakao**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 43: Welcher Artikel gehört zu „Fahrrad“ im Nominativ Singular? Das Bett holt ein **Fahrrad**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
   - Nr. 44: Welcher Artikel gehört zu „Lehrerin“ im Nominativ Singular? Eine schnelle **Lehrerin** repariert das alte Bett. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 45: Welcher Artikel gehört zu „Esel“ im Nominativ Singular? Der **Esel** sucht Zeitungen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 46: Welcher Artikel gehört zu „Mütze“ im Nominativ Singular? Eine alte Katze fängt die bunte **Mütze**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 47: Welcher Artikel gehört zu „Schwester“ im Nominativ Singular? Die Freunde zeigen der **Schwester** das Kaninchen. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 45: Welcher Artikel gehört zu „Zeitung“ im Nominativ Singular? Der Esel sucht **Zeitungen**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 46: Welcher Artikel gehört zu „Katze“ im Nominativ Singular? Eine alte **Katze** fängt die bunte Mütze. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 47: Welcher Artikel gehört zu „Freund“ im Nominativ Singular? Die **Freunde** zeigen der Schwester das Kaninchen. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 48: Welcher Artikel gehört zu „Tante“ im Nominativ Singular? Eine **Tante** streichelt Affen. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 49: Welcher Artikel gehört zu „Kissen“ im Nominativ Singular? Der gute Regenschirm putzt **Kissen**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
-  - Nr. 50: Welcher Artikel gehört zu „Pferd“ im Nominativ Singular? Der kleine Opa streichelt das müde **Pferd**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
+  - Nr. 50: Welcher Artikel gehört zu „Kühlschrank“ im Nominativ Singular? Eine Oma baut **Kühlschränke**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 51: Welcher Artikel gehört zu „Kakao“ im Nominativ Singular? Esel suchen den **Kakao**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
-  - Nr. 52: Welcher Artikel gehört zu „Suppe“ im Nominativ Singular? Eine Ziege holt die **Suppe**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 53: Welcher Artikel gehört zu „Onkel“ im Nominativ Singular? Der **Onkel** kocht den Apfel. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
+  - Nr. 52: Welcher Artikel gehört zu „Ziege“ im Nominativ Singular? Eine **Ziege** holt die Suppe. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 53: Welcher Artikel gehört zu „Apfel“ im Nominativ Singular? Der Onkel kocht den **Apfel**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 54: Welcher Artikel gehört zu „Opa“ im Nominativ Singular? Die schnellen **Opas** malen die Kuh. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 55: Welcher Artikel gehört zu „Opa“ im Nominativ Singular? **Opas** füttern ein Pferd. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 56: Welcher Artikel gehört zu „Pinguin“ im Nominativ Singular? Ein starker **Pinguin** holt Bücher. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 57: Welcher Artikel gehört zu „Gitarre“ im Nominativ Singular? Gute Mädchen kaufen eine **Gitarre**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 58: Welcher Artikel gehört zu „Gitarre“ im Nominativ Singular? Freche Freunde kaufen die schöne **Gitarre**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 58: Welcher Artikel gehört zu „Freund“ im Nominativ Singular? Freche **Freunde** kaufen die schöne Gitarre. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 59: Welcher Artikel gehört zu „Kaktus“ im Nominativ Singular? Ein Igel gießt **Kakteen**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 60: Welcher Artikel gehört zu „Kiste“ im Nominativ Singular? Der Igel schenkt dem Lehrer eine **Kiste**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 61: Welcher Artikel gehört zu „Nachbarin“ im Nominativ Singular? Die gute **Nachbarin** kauft einen Rucksack. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 61: Welcher Artikel gehört zu „Rucksack“ im Nominativ Singular? Die gute Nachbarin kauft einen **Rucksack**. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 62: Welcher Artikel gehört zu „Tasse“ im Nominativ Singular? Die Schwester kauft der Freundin **Tassen**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 63: Welcher Artikel gehört zu „Blume“ im Nominativ Singular? Große Hamster gießen eine kleine **Blume**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
-  - Nr. 64: Welcher Artikel gehört zu „Schnecke“ im Nominativ Singular? Die **Schnecke** fängt das Kissen. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 64: Welcher Artikel gehört zu „Lehrerin“ im Nominativ Singular? Eine **Lehrerin** schickt dem Baby die Mütze. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
   - Nr. 65: Welcher Artikel gehört zu „Bild“ im Nominativ Singular? Die langsame Maus fängt die **Bilder**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
-  - Nr. 66: Welcher Artikel gehört zu „Schnecke“ im Nominativ Singular? Die Freunde füttern die **Schnecke**. Angebote: der · die · das → Lösung: In die Lücke passt „die“.
+  - Nr. 66: Welcher Artikel gehört zu „Freund“ im Nominativ Singular? Die **Freunde** füttern die Schnecke. Angebote: der · die · das → Lösung: In die Lücke passt „der“.
   - Nr. 67: Welcher Artikel gehört zu „Bild“ im Nominativ Singular? Igel bringen den Freundinnen ein **Bild**. Angebote: der · die · das → Lösung: In die Lücke passt „das“.
 
 ### Aufgabe genus-paare

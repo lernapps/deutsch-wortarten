@@ -255,32 +255,32 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
 - Link zu Nummer n: `../?praepfall=n&via=tutor#praepfall`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welche Form passt hinter „ohne“ in die Lücke? Die Kuh sucht ein Mädchen ohne ___. Angebote: die Hüte · den Hüten · der Hüte → Lösung: In die Lücke passt „die Hüte“.
-  - Nr. 2: Welche Form passt hinter „während“ in die Lücke? Die Schwester gießt eine Rose während ___. Angebote: ein Konzert · einem Konzert · eines Konzertes → Lösung: In die Lücke passt „eines Konzertes“.
+  - Nr. 2: Welche Form passt hinter „um“ in die Lücke? Ein Opa baut Sofas um ___. Angebote: dem Zimmer · des Zimmers · das Zimmer → Lösung: In die Lücke passt „das Zimmer“.
   - Nr. 3: Welche Form passt hinter „für“ in die Lücke? Ein Bruder sucht Opas für ___. Angebote: eine Schnecke · einer Schnecke → Lösung: In die Lücke passt „eine Schnecke“.
   - Nr. 4: Welche Form passt hinter „mit“ in die Lücke? Die Nachbarn gießen eine Blume mit ___. Angebote: einem Hut · eines Hutes · einen Hut → Lösung: In die Lücke passt „einem Hut“.
   - Nr. 5: Welche Form passt hinter „für“ in die Lücke? Ein Kind gießt eine Blume für ___. Angebote: des Elefanten · dem Elefanten · den Elefanten → Lösung: In die Lücke passt „den Elefanten“.
   - Nr. 6: Welche Form passt hinter „gegen“ in die Lücke? Die Nachbarn bauen die Stühle gegen ___. Angebote: eines Fahrrades · ein Fahrrad · einem Fahrrad → Lösung: In die Lücke passt „ein Fahrrad“.
   - Nr. 7: Welche Form passt hinter „für“ in die Lücke? Tanten reparieren ein Sofa für ___. Angebote: des Lehrers · den Lehrer · dem Lehrer → Lösung: In die Lücke passt „den Lehrer“.
   - Nr. 8: Welche Form passt hinter „nach“ in die Lücke? Ein Lehrer gießt die Kakteen nach ___. Angebote: einem Konzert · eines Konzertes · ein Konzert → Lösung: In die Lücke passt „einem Konzert“.
-  - Nr. 9: Welche Form passt hinter „während“ in die Lücke? Das Baby holt die Schuhe während ___. Angebote: die Sommer · den Sommern · der Sommer → Lösung: In die Lücke passt „der Sommer“.
-  - Nr. 10: Welche Form passt hinter „während“ in die Lücke? Ein Toaster isst die Suppe während ___. Angebote: des Winters · dem Winter · den Winter → Lösung: In die Lücke passt „des Winters“.
+  - Nr. 9: Welche Form passt hinter „von“ in die Lücke? Ein Freund kauft eine Banane von ___. Angebote: die Kinder · der Kinder · den Kindern → Lösung: In die Lücke passt „den Kindern“.
+  - Nr. 10: Welche Form passt hinter „gegen“ in die Lücke? Der Opa findet einen Hut gegen ___. Angebote: die Kisten · der Kisten · den Kisten → Lösung: In die Lücke passt „die Kisten“.
   - Nr. 11: Welche Form passt hinter „seit“ in die Lücke? Die Affen putzen die Klaviere seit ___. Angebote: eines Abends · einen Abend · einem Abend → Lösung: In die Lücke passt „einem Abend“.
-  - Nr. 12: Welche Form passt hinter „wegen“ in die Lücke? Die Freundin baut die Badewanne wegen ___. Angebote: dem Regen · den Regen · des Regens → Lösung: In die Lücke passt „des Regens“.
+  - Nr. 12: Welche Form passt hinter „zu“ in die Lücke? Tanten bauen ein Regal zu ___. Angebote: eines Bruders · einen Bruder · einem Bruder → Lösung: In die Lücke passt „einem Bruder“.
   - Nr. 13: Welche Form passt hinter „für“ in die Lücke? Ein Kind gießt einen Baum für ___. Angebote: eines Opas · einem Opa · einen Opa → Lösung: In die Lücke passt „einen Opa“.
   - Nr. 14: Welche Form passt hinter „bei“ in die Lücke? Eine Tante liest Bücher bei ___. Angebote: einer Schwester · eine Schwester → Lösung: In die Lücke passt „einer Schwester“.
-  - Nr. 15: Welche Form passt hinter „während“ in die Lücke? Der Onkel gießt eine Blume während ___. Angebote: einer Woche · eine Woche → Lösung: In die Lücke passt „einer Woche“.
-  - Nr. 16: Welche Form passt hinter „wegen“ in die Lücke? Brüder holen das Brot wegen ___. Angebote: den Schnee · des Schnees · dem Schnee → Lösung: In die Lücke passt „des Schnees“.
+  - Nr. 15: Welche Form passt hinter „durch“ in die Lücke? Der Opa gießt die Blume durch ___. Angebote: dem Park · den Park · des Parks → Lösung: In die Lücke passt „den Park“.
+  - Nr. 16: Welche Form passt hinter „um“ in die Lücke? Opas putzen den Tisch um ___. Angebote: dem Regal · das Regal · des Regals → Lösung: In die Lücke passt „das Regal“.
   - Nr. 17: Welche Form passt hinter „mit“ in die Lücke? Die Lehrerinnen putzen das Sofa mit ___. Angebote: einen Esel · eines Esels · einem Esel → Lösung: In die Lücke passt „einem Esel“.
-  - Nr. 18: Welche Form passt hinter „wegen“ in die Lücke? Eine Lehrerin malt ein Klavier wegen ___. Angebote: der Wolke · die Wolke → Lösung: In die Lücke passt „der Wolke“.
+  - Nr. 18: Welche Form passt hinter „mit“ in die Lücke? Das Kind repariert den Kühlschrank mit ___. Angebote: dem Löwen · des Löwen · den Löwen → Lösung: In die Lücke passt „dem Löwen“.
   - Nr. 19: Welche Form passt hinter „aus“ in die Lücke? Eine Maus putzt Rucksäcke aus ___. Angebote: eine Schule · einer Schule → Lösung: In die Lücke passt „einer Schule“.
   - Nr. 20: Welche Form passt hinter „um“ in die Lücke? Opas streicheln einen Frosch um ___. Angebote: dem Tisch · den Tisch · des Tisches → Lösung: In die Lücke passt „den Tisch“.
   - Nr. 21: Welche Form passt hinter „von“ in die Lücke? Das Pferd sucht die Nachbarin von ___. Angebote: der Oma · die Oma → Lösung: In die Lücke passt „der Oma“.
   - Nr. 22: Welche Form passt hinter „um“ in die Lücke? Die Schuhe malen den Rucksack um ___. Angebote: dem Wald · des Waldes · den Wald → Lösung: In die Lücke passt „den Wald“.
-  - Nr. 23: Welche Form passt hinter „während“ in die Lücke? Ein Hund sucht Giraffen während ___. Angebote: einer Pause · eine Pause → Lösung: In die Lücke passt „einer Pause“.
-  - Nr. 24: Welche Form passt hinter „während“ in die Lücke? Die Lehrer reparieren das Klavier während ___. Angebote: einem Spiel · ein Spiel · eines Spieles → Lösung: In die Lücke passt „eines Spieles“.
-  - Nr. 25: Welche Form passt hinter „wegen“ in die Lücke? Ein Pferd liest ein Buch wegen ___. Angebote: die Wolken · der Wolken · den Wolken → Lösung: In die Lücke passt „der Wolken“.
-  - Nr. 26: Welche Form passt hinter „während“ in die Lücke? Ein Nachbar sieht ein Bild während ___. Angebote: eines Winters · einen Winter · einem Winter → Lösung: In die Lücke passt „eines Winters“.
-  - Nr. 27: Welche Form passt hinter „wegen“ in die Lücke? Die Tanten gießen die Blume wegen ___. Angebote: den Lärm · des Lärms · dem Lärm → Lösung: In die Lücke passt „des Lärms“.
+  - Nr. 23: Welche Form passt hinter „durch“ in die Lücke? Ein Mädchen liest einen Brief durch ___. Angebote: den See · dem See · des Sees → Lösung: In die Lücke passt „den See“.
+  - Nr. 24: Welche Form passt hinter „ohne“ in die Lücke? Ein Mädchen liest ein Buch ohne ___. Angebote: einer Mütze · eine Mütze → Lösung: In die Lücke passt „eine Mütze“.
+  - Nr. 25: Welche Form passt hinter „zu“ in die Lücke? Der Bruder gießt eine Blume zu ___. Angebote: einer Tante · eine Tante → Lösung: In die Lücke passt „einer Tante“.
+  - Nr. 26: Welche Form passt hinter „von“ in die Lücke? Die Oma isst den Kakao von ___. Angebote: der Tante · die Tante → Lösung: In die Lücke passt „der Tante“.
+  - Nr. 27: Welche Form passt hinter „gegen“ in die Lücke? Der Lehrer wirft den Schuh gegen ___. Angebote: die Gitarre · der Gitarre → Lösung: In die Lücke passt „die Gitarre“.
   - Nr. 28: Welche Form passt hinter „bei“ in die Lücke? Die Schnecke trägt Bananen bei ___. Angebote: die Nachbarin · der Nachbarin → Lösung: In die Lücke passt „der Nachbarin“.
   - Nr. 29: Welche Form passt hinter „durch“ in die Lücke? Die Giraffen waschen den Toaster durch ___. Angebote: der Schule · die Schule → Lösung: In die Lücke passt „die Schule“.
   - Nr. 30: Welche Form passt hinter „ohne“ in die Lücke? Ein Frosch sucht die Tomate ohne ___. Angebote: eines Schuhes · einem Schuh · einen Schuh → Lösung: In die Lücke passt „einen Schuh“.
@@ -288,14 +288,14 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
   - Nr. 32: Welche Form passt hinter „um“ in die Lücke? Die Omas malen Kinder um ___. Angebote: ein Haus · einem Haus · eines Hauses → Lösung: In die Lücke passt „ein Haus“.
   - Nr. 33: Welche Form passt hinter „mit“ in die Lücke? Ein Kühlschrank isst den Apfel mit ___. Angebote: eines Freundes · einen Freund · einem Freund → Lösung: In die Lücke passt „einem Freund“.
   - Nr. 34: Welche Form passt hinter „durch“ in die Lücke? Die Schwester repariert die Badewannen durch ___. Angebote: einer Schule · eine Schule → Lösung: In die Lücke passt „eine Schule“.
-  - Nr. 35: Welche Form passt hinter „während“ in die Lücke? Ein Bruder malt eine Katze während ___. Angebote: eine Pause · einer Pause → Lösung: In die Lücke passt „einer Pause“.
+  - Nr. 35: Welche Form passt hinter „seit“ in die Lücke? Babys malen Freundinnen seit ___. Angebote: einem Winter · eines Winters · einen Winter → Lösung: In die Lücke passt „einem Winter“.
   - Nr. 36: Welche Form passt hinter „seit“ in die Lücke? Eine Schwester trägt eine Tomate seit ___. Angebote: eines Winters · einen Winter · einem Winter → Lösung: In die Lücke passt „einem Winter“.
   - Nr. 37: Welche Form passt hinter „mit“ in die Lücke? Eine Schwester füttert ein Kaninchen mit ___. Angebote: einem Affen · eines Affen · einen Affen → Lösung: In die Lücke passt „einem Affen“.
   - Nr. 38: Welche Form passt hinter „mit“ in die Lücke? Die Freundinnen finden einen Igel mit ___. Angebote: das Klavier · dem Klavier · des Klaviers → Lösung: In die Lücke passt „dem Klavier“.
   - Nr. 39: Welche Form passt hinter „seit“ in die Lücke? Die Lehrerinnen lesen das Buch seit ___. Angebote: einem Winter · eines Winters · einen Winter → Lösung: In die Lücke passt „einem Winter“.
-  - Nr. 40: Welche Form passt hinter „wegen“ in die Lücke? Der Affe sucht eine Giraffe wegen ___. Angebote: den Winden · die Winde · der Winde → Lösung: In die Lücke passt „der Winde“.
+  - Nr. 40: Welche Form passt hinter „um“ in die Lücke? Ein Bruder repariert einen Schuh um ___. Angebote: einem Kühlschrank · eines Kühlschrankes · einen Kühlschrank → Lösung: In die Lücke passt „einen Kühlschrank“.
   - Nr. 41: Welche Form passt hinter „von“ in die Lücke? Ein Baby repariert ein Regal von ___. Angebote: die Nachbarn · den Nachbarn · der Nachbarn → Lösung: In die Lücke passt „den Nachbarn“.
-  - Nr. 42: Welche Form passt hinter „wegen“ in die Lücke? Ein Frosch trägt eine Suppe wegen ___. Angebote: des Gewitters · das Gewitter · dem Gewitter → Lösung: In die Lücke passt „des Gewitters“.
+  - Nr. 42: Welche Form passt hinter „aus“ in die Lücke? Das Mädchen streichelt einen Igel aus ___. Angebote: einer Badewanne · eine Badewanne → Lösung: In die Lücke passt „einer Badewanne“.
   - Nr. 43: Welche Form passt hinter „gegen“ in die Lücke? Eine Oma sucht einen Esel gegen ___. Angebote: den Mützen · die Mützen · der Mützen → Lösung: In die Lücke passt „die Mützen“.
   - Nr. 44: Welche Form passt hinter „für“ in die Lücke? Eine Lehrerin repariert eine Gitarre für ___. Angebote: die Ziegen · der Ziegen · den Ziegen → Lösung: In die Lücke passt „die Ziegen“.
   - Nr. 45: Welche Form passt hinter „ohne“ in die Lücke? Das Pferd repariert einen Regenschirm ohne ___. Angebote: die Tasse · der Tasse → Lösung: In die Lücke passt „die Tasse“.
@@ -304,13 +304,13 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
   - Nr. 48: Welche Form passt hinter „von“ in die Lücke? Ein Kuchen gießt Kakteen von ___. Angebote: der Lehrerinnen · den Lehrerinnen · die Lehrerinnen → Lösung: In die Lücke passt „den Lehrerinnen“.
   - Nr. 49: Welche Form passt hinter „seit“ in die Lücke? Der Regenschirm putzt einen Schrank seit ___. Angebote: die Woche · der Woche → Lösung: In die Lücke passt „der Woche“.
   - Nr. 50: Welche Form passt hinter „aus“ in die Lücke? Der Opa streichelt den Elefanten aus ___. Angebote: einer Küche · eine Küche → Lösung: In die Lücke passt „einer Küche“.
-  - Nr. 51: Welche Form passt hinter „trotz“ in die Lücke? Ein Onkel repariert Schränke trotz ___. Angebote: des Lärms · den Lärm · dem Lärm → Lösung: In die Lücke passt „des Lärms“.
-  - Nr. 52: Welche Form passt hinter „während“ in die Lücke? Ein Opa holt Fahrräder während ___. Angebote: eines Konzertes · ein Konzert · einem Konzert → Lösung: In die Lücke passt „eines Konzertes“.
+  - Nr. 51: Welche Form passt hinter „ohne“ in die Lücke? Freundinnen reparieren einen Schrank ohne ___. Angebote: das Klavier · des Klaviers · dem Klavier → Lösung: In die Lücke passt „das Klavier“.
+  - Nr. 52: Welche Form passt hinter „durch“ in die Lücke? Eine Tante wirft das Bild durch ___. Angebote: die Küche · der Küche → Lösung: In die Lücke passt „die Küche“.
   - Nr. 53: Welche Form passt hinter „seit“ in die Lücke? Die Nachbarin liest den Brief seit ___. Angebote: einem Abend · einen Abend · eines Abends → Lösung: In die Lücke passt „einem Abend“.
   - Nr. 54: Welche Form passt hinter „ohne“ in die Lücke? Die Opas malen die Giraffe ohne ___. Angebote: der Kiste · die Kiste → Lösung: In die Lücke passt „die Kiste“.
-  - Nr. 55: Welche Form passt hinter „während“ in die Lücke? Eine Ziege trägt das Buch während ___. Angebote: die Pause · der Pause → Lösung: In die Lücke passt „der Pause“.
-  - Nr. 56: Welche Form passt hinter „während“ in die Lücke? Ein Pinguin holt die Zeitung während ___. Angebote: einem Frühstück · eines Frühstücks · ein Frühstück → Lösung: In die Lücke passt „eines Frühstücks“.
-  - Nr. 57: Welche Form passt hinter „trotz“ in die Lücke? Mädchen kaufen die Gitarre trotz ___. Angebote: das Gewitter · des Gewitters · dem Gewitter → Lösung: In die Lücke passt „des Gewitters“.
+  - Nr. 55: Welche Form passt hinter „ohne“ in die Lücke? Der Opa streichelt den Esel ohne ___. Angebote: der Fahrräder · die Fahrräder · den Fahrrädern → Lösung: In die Lücke passt „die Fahrräder“.
+  - Nr. 56: Welche Form passt hinter „von“ in die Lücke? Die Lehrerin liest das Buch von ___. Angebote: einer Freundin · eine Freundin → Lösung: In die Lücke passt „einer Freundin“.
+  - Nr. 57: Welche Form passt hinter „durch“ in die Lücke? Die Badewannen finden Nachbarn durch ___. Angebote: eine Wiese · einer Wiese → Lösung: In die Lücke passt „eine Wiese“.
   - Nr. 58: Welche Form passt hinter „gegen“ in die Lücke? Freunde kaufen die Lampe gegen ___. Angebote: eines Kühlschrankes · einen Kühlschrank · einem Kühlschrank → Lösung: In die Lücke passt „einen Kühlschrank“.
   - Nr. 59: Welche Form passt hinter „für“ in die Lücke? Der Baum malt eine Lampe für ___. Angebote: den Elefanten · des Elefanten · dem Elefanten → Lösung: In die Lücke passt „den Elefanten“.
   - Nr. 60: Welche Form passt hinter „für“ in die Lücke? Der Hund putzt eine Badewanne für ___. Angebote: der Frösche · den Fröschen · die Frösche → Lösung: In die Lücke passt „die Frösche“.

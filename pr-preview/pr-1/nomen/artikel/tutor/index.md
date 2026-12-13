@@ -157,17 +157,17 @@ Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht e
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Ist der markierte Artikel bestimmt oder unbestimmt? **Das** Pferd kauft **dem** Nachbarn Bananen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Das“: bestimmt; „dem“: bestimmt
   - Nr. 2: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Lehrer gibt **den** Krokodilen **den** Kuchen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „den“: bestimmt; „den“: bestimmt
-  - Nr. 3: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Hund baut Kühlschränke **der** Eule. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „der“: bestimmt
+  - Nr. 3: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Hund baut Kühlschränke **des** Hamsters. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „des“: bestimmt
   - Nr. 4: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Freund füttert **eine** Kuh. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt; „eine“: unbestimmt
   - Nr. 5: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Oma bringt **den** Nachbarinnen **den** Brief. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt; „den“: bestimmt
   - Nr. 6: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Mädchen füttert **einen** Affen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „einen“: unbestimmt
-  - Nr. 7: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Freundin sucht **die** Briefe **des** Elefanten. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „die“: bestimmt; „des“: bestimmt
+  - Nr. 7: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Freundin sucht **die** Briefe **des** Löwen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „die“: bestimmt; „des“: bestimmt
   - Nr. 8: Ist der markierte Artikel bestimmt oder unbestimmt? **Eine** Tante bringt **einem** Mädchen **die** Gitarre. Zur Wahl: bestimmt · unbestimmt → Lösung: „Eine“: unbestimmt; „einem“: unbestimmt; „die“: bestimmt
   - Nr. 9: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Bruder gießt **eine** Rose. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt; „eine“: unbestimmt
   - Nr. 10: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Oma sucht **die** Kuh. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „die“: bestimmt
   - Nr. 11: Ist der markierte Artikel bestimmt oder unbestimmt? **Das** Ei zeigt **einer** Freundin Zeitungen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Das“: bestimmt; „einer“: unbestimmt
   - Nr. 12: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Opa streichelt **einen** Esel. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt; „einen“: unbestimmt
-  - Nr. 13: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Opa baut **ein** Bett **der** Maus. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt; „ein“: unbestimmt; „der“: bestimmt
+  - Nr. 13: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Opa baut **ein** Bett **des** Elefanten. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt; „ein“: unbestimmt; „des“: bestimmt
   - Nr. 14: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Ziegen putzen Kühlschränke. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt
   - Nr. 15: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Schwester kauft **den** Omas **die** Rose. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt; „die“: bestimmt
   - Nr. 16: Ist der markierte Artikel bestimmt oder unbestimmt? Freundinnen bauen **das** Sofa. Zur Wahl: bestimmt · unbestimmt → Lösung: „das“: bestimmt
@@ -176,7 +176,7 @@ Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht e
   - Nr. 19: Ist der markierte Artikel bestimmt oder unbestimmt? Tassen waschen **eine** Lampe. Zur Wahl: bestimmt · unbestimmt → Lösung: „eine“: unbestimmt
   - Nr. 20: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Kinder waschen **die** Hamster. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „die“: bestimmt
   - Nr. 21: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Esel schenkt **einer** Lehrerin **eine** Möhre. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „einer“: unbestimmt; „eine“: unbestimmt
-  - Nr. 22: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Kind zeigt **der** Lehrerin die Blume **des** Freundes. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „der“: bestimmt; „des“: bestimmt
+  - Nr. 22: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Kind zeigt **der** Lehrerin die Blume **des** Babys. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „der“: bestimmt; „des“: bestimmt
   - Nr. 23: Ist der markierte Artikel bestimmt oder unbestimmt? Schuhe schenken **einem** Kind **die** Nudel. Zur Wahl: bestimmt · unbestimmt → Lösung: „einem“: unbestimmt; „die“: bestimmt
   - Nr. 24: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Freund bringt **der** Nachbarin **eine** Tomate. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „der“: bestimmt; „eine“: unbestimmt
   - Nr. 25: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Omas kaufen **der** Schwester **einen** Brief. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „der“: bestimmt; „einen“: unbestimmt
@@ -192,7 +192,7 @@ Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht e
   - Nr. 35: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Krokodil liest **die** Bücher. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „die“: bestimmt
   - Nr. 36: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Opas bauen **den** Tisch. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt
   - Nr. 37: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Opas geben **den** Mäusen **eine** Lampe. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt; „eine“: unbestimmt
-  - Nr. 38: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Kind schickt **den** Lehrern **die** Bälle der Tante. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „den“: bestimmt; „die“: bestimmt
+  - Nr. 38: Ist der markierte Artikel bestimmt oder unbestimmt? **Ein** Kind schickt **den** Lehrern **die** Bälle des Kaninchens. Zur Wahl: bestimmt · unbestimmt → Lösung: „Ein“: unbestimmt; „den“: bestimmt; „die“: bestimmt
   - Nr. 39: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Freund bringt **der** Lehrerin **die** Äpfel. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt; „der“: bestimmt; „die“: bestimmt
   - Nr. 40: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Lampe zeigt **den** Opas Elefanten **des** Pferdes. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt; „des“: bestimmt
   - Nr. 41: Ist der markierte Artikel bestimmt oder unbestimmt? Lehrer gießen **die** Blumen. Zur Wahl: bestimmt · unbestimmt → Lösung: „die“: bestimmt
@@ -200,21 +200,21 @@ Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht e
   - Nr. 43: Ist der markierte Artikel bestimmt oder unbestimmt? **Das** Bett holt **ein** Fahrrad. Zur Wahl: bestimmt · unbestimmt → Lösung: „Das“: bestimmt; „ein“: unbestimmt
   - Nr. 44: Ist der markierte Artikel bestimmt oder unbestimmt? Brüder zeigen **den** Kindern **eine** Maus. Zur Wahl: bestimmt · unbestimmt → Lösung: „den“: bestimmt; „eine“: unbestimmt
   - Nr. 45: Ist der markierte Artikel bestimmt oder unbestimmt? **Der** Esel sucht Zeitungen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Der“: bestimmt
-  - Nr. 46: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Brüder malen **den** Ball **der** Eule. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt; „der“: bestimmt
+  - Nr. 46: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Brüder malen **den** Ball **des** Krokodils. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „den“: bestimmt; „des“: bestimmt
   - Nr. 47: Ist der markierte Artikel bestimmt oder unbestimmt? **Die** Freunde zeigen **der** Schwester **das** Kaninchen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Die“: bestimmt; „der“: bestimmt; „das“: bestimmt
   - Nr. 48: Ist der markierte Artikel bestimmt oder unbestimmt? **Eine** Tante streichelt Affen. Zur Wahl: bestimmt · unbestimmt → Lösung: „Eine“: unbestimmt
 - Hier stehen die Nummern 1 bis 48 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe igel-erzaehlen
 
-- Aufgabe: Lena erzählt: „Gestern habe ich ___ Igel gesehen. ___ Igel war ganz klein.“ Welche Artikel passen in die Lücken?
+- Aufgabe: Lena erzählt: „Im Garten sitzt ___ Igel. ___ Igel ist ganz klein.“ Welche Artikel passen in die Lücken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ einen … Der – Richtig. Der Igel ist erst neu (unbestimmt), dann bekannt (bestimmt).
-  - ✗ den … Ein – Beim ersten Mal ist der Igel neu. Dafür nimmt man den unbestimmten Artikel.
-  - ✗ den … Der – Beim ersten Mal kennt der Zuhörer den Igel noch nicht. Dann passt „einen“.
-  - ✗ einen … Ein – Beim zweiten Mal ist der Igel schon bekannt. Dann passt der bestimmte Artikel.
-- Lösung: einen … Der
+  - ✓ ein … Der – Richtig. Der Igel ist erst neu (unbestimmt), dann bekannt (bestimmt).
+  - ✗ der … Ein – Beim ersten Mal ist der Igel neu. Dafür nimmt man den unbestimmten Artikel.
+  - ✗ der … Der – Beim ersten Mal kennt der Zuhörer den Igel noch nicht. Dann passt „ein“.
+  - ✗ ein … Ein – Beim zweiten Mal ist der Igel schon bekannt. Dann passt der bestimmte Artikel.
+- Lösung: ein … Der
 - Erklärung: Was neu ist, bekommt den unbestimmten Artikel. Was schon bekannt ist, bekommt den bestimmten Artikel.
 - Link: [../?via=tutor#igel-erzaehlen](../?via=tutor#igel-erzaehlen)
 
@@ -262,18 +262,18 @@ Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht e
   - Nr. 18: Leg jede markierte Wortkarte in ihr Fach. **eine** **große** **lehrerin** **malt** **einen** **blauen** **hut**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „große“: Noch kein Fach; „Lehrerin“: Nomen; „malt“: Noch kein Fach; „einen“: Artikel; „blauen“: Noch kein Fach; „Hut“: Nomen
   - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. **eine** **kluge** **maus** **putzt** **leise** **kissen**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „kluge“: Noch kein Fach; „Maus“: Nomen; „putzt“: Noch kein Fach; „leise“: Noch kein Fach; „Kissen“: Nomen
   - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. **die** **kinder** **waschen** **die** **hamster** **des** **mädchens**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Die“: Artikel; „Kinder“: Nomen; „waschen“: Noch kein Fach; „die“: Artikel; „Hamster“: Nomen; „des“: Artikel; „Mädchens“: Nomen
-  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. **ein** **esel** schenkt **einer** lehrerin **eine** **möhre** **der** **freundin**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „Esel“: Nomen; „einer“: Artikel; „eine“: Artikel; „Möhre“: Nomen; „der“: Artikel; „Freundin“: Nomen
+  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. **ein** **esel** schenkt **einer** lehrerin **eine** **möhre** **des** **freundes**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „Esel“: Nomen; „einer“: Artikel; „eine“: Artikel; „Möhre“: Nomen; „des“: Artikel; „Freundes“: Nomen
   - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. **die** **teuren** **schuhe** **malen** **den** **hund**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Die“: Artikel; „teuren“: Noch kein Fach; „Schuhe“: Nomen; „malen“: Noch kein Fach; „den“: Artikel; „Hund“: Nomen
   - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. **schuhe** **schenken** **einem** **kind** **die** **nudel**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Schuhe“: Nomen; „schenken“: Noch kein Fach; „einem“: Artikel; „Kind“: Nomen; „die“: Artikel; „Nudel“: Nomen
   - Nr. 24: Leg jede markierte Wortkarte in ihr Fach. **die** **leisen** **lehrer** **reparieren** **eine** **gitarre**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Die“: Artikel; „leisen“: Noch kein Fach; „Lehrer“: Nomen; „reparieren“: Noch kein Fach; „eine“: Artikel; „Gitarre“: Nomen
   - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. **ein** **lautes** **pferd** **liest** **einen** **blauen** **brief**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „lautes“: Noch kein Fach; „Pferd“: Nomen; „liest“: Noch kein Fach; „einen“: Artikel; „blauen“: Noch kein Fach; „Brief“: Nomen
   - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. **ein** **nachbar** **sieht** **einen** **freund**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „Nachbar“: Nomen; „sieht“: Noch kein Fach; „einen“: Artikel; „Freund“: Nomen
-  - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. **eine** **freundin** **kauft** **der** **lehrerin** **fahrräder** **des** **igels**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „Freundin“: Nomen; „kauft“: Noch kein Fach; „der“: Artikel; „Lehrerin“: Nomen; „Fahrräder“: Nomen; „des“: Artikel; „Igels“: Nomen
+  - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. **eine** **freundin** **kauft** **der** **lehrerin** **fahrräder** **des** **hundes**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „Freundin“: Nomen; „kauft“: Noch kein Fach; „der“: Artikel; „Lehrerin“: Nomen; „Fahrräder“: Nomen; „des“: Artikel; „Hundes“: Nomen
   - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. **die** **starke** **schnecke** **trägt** **die** **gute** **nudel**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Die“: Artikel; „starke“: Noch kein Fach; „Schnecke“: Nomen; „trägt“: Noch kein Fach; „die“: Artikel; „gute“: Noch kein Fach; „Nudel“: Nomen
   - Nr. 29: Leg jede markierte Wortkarte in ihr Fach. **das** **baby** **kauft** **der** **lehrerin** **einen** **regenschirm**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Das“: Artikel; „Baby“: Nomen; „kauft“: Noch kein Fach; „der“: Artikel; „Lehrerin“: Nomen; „einen“: Artikel; „Regenschirm“: Nomen
   - Nr. 30: Leg jede markierte Wortkarte in ihr Fach. **ein** **starker** **frosch** **sucht** **den** **nachbarn**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „starker“: Noch kein Fach; „Frosch“: Nomen; „sucht“: Noch kein Fach; „den“: Artikel; „Nachbarn“: Nomen
   - Nr. 31: Leg jede markierte Wortkarte in ihr Fach. **der** **kluge** **lehrer** **füttert** **die** **langsamen** **löwen**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Der“: Artikel; „kluge“: Noch kein Fach; „Lehrer“: Nomen; „füttert“: Noch kein Fach; „die“: Artikel; „langsamen“: Noch kein Fach; „Löwen“: Nomen
-  - Nr. 32: Leg jede markierte Wortkarte in ihr Fach. **der** **kakao** **kauft** **rosen** **der** **freundin**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Der“: Artikel; „Kakao“: Nomen; „kauft“: Noch kein Fach; „Rosen“: Nomen; „der“: Artikel; „Freundin“: Nomen
+  - Nr. 32: Leg jede markierte Wortkarte in ihr Fach. **der** **kakao** **kauft** **rosen** **des** **freundes**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Der“: Artikel; „Kakao“: Nomen; „kauft“: Noch kein Fach; „Rosen“: Nomen; „des“: Artikel; „Freundes“: Nomen
   - Nr. 33: Leg jede markierte Wortkarte in ihr Fach. **ein** **großer** **kühlschrank** **isst** **eine** **harte** **suppe**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „großer“: Noch kein Fach; „Kühlschrank“: Nomen; „isst“: Noch kein Fach; „eine“: Artikel; „harte“: Noch kein Fach; „Suppe“: Nomen
   - Nr. 34: Leg jede markierte Wortkarte in ihr Fach. **die** **schwester** **gibt** **einer** **nachbarin** **den** **toaster**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Die“: Artikel; „Schwester“: Nomen; „gibt“: Noch kein Fach; „einer“: Artikel; „Nachbarin“: Nomen; „den“: Artikel; „Toaster“: Nomen
   - Nr. 35: Leg jede markierte Wortkarte in ihr Fach. **ein** **krokodil** **gibt** **den** **mäusen** **eine** **möhre**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „Krokodil“: Nomen; „gibt“: Noch kein Fach; „den“: Artikel; „Mäusen“: Nomen; „eine“: Artikel; „Möhre“: Nomen
@@ -286,7 +286,7 @@ Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht e
   - Nr. 42: Leg jede markierte Wortkarte in ihr Fach. **ein** **müder** **frosch** **trägt** **den** **kalten** **kakao**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Ein“: Artikel; „müder“: Noch kein Fach; „Frosch“: Nomen; „trägt“: Noch kein Fach; „den“: Artikel; „kalten“: Noch kein Fach; „Kakao“: Nomen
   - Nr. 43: Leg jede markierte Wortkarte in ihr Fach. **das** **bett** **holt** **ein** **fahrrad** **des** **affen**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Das“: Artikel; „Bett“: Nomen; „holt“: Noch kein Fach; „ein“: Artikel; „Fahrrad“: Nomen; „des“: Artikel; „Affen“: Nomen
   - Nr. 44: Leg jede markierte Wortkarte in ihr Fach. **eine** **schnelle** **lehrerin** **repariert** **das** **alte** **bett**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „schnelle“: Noch kein Fach; „Lehrerin“: Nomen; „repariert“: Noch kein Fach; „das“: Artikel; „alte“: Noch kein Fach; „Bett“: Nomen
-  - Nr. 45: Leg jede markierte Wortkarte in ihr Fach. **der** **esel** **sucht** **zeitungen** **der** **oma**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Der“: Artikel; „Esel“: Nomen; „sucht“: Noch kein Fach; „Zeitungen“: Nomen; „der“: Artikel; „Oma“: Nomen
+  - Nr. 45: Leg jede markierte Wortkarte in ihr Fach. **der** **esel** **sucht** **zeitungen** **des** **opas**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Der“: Artikel; „Esel“: Nomen; „sucht“: Noch kein Fach; „Zeitungen“: Nomen; „des“: Artikel; „Opas“: Nomen
   - Nr. 46: Leg jede markierte Wortkarte in ihr Fach. **eine** **alte** **katze** **fängt** **die** **bunte** **mütze**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „alte“: Noch kein Fach; „Katze“: Nomen; „fängt“: Noch kein Fach; „die“: Artikel; „bunte“: Noch kein Fach; „Mütze“: Nomen
   - Nr. 47: Leg jede markierte Wortkarte in ihr Fach. **die** **freunde** **zeigen** **der** **schwester** **das** **kaninchen**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Die“: Artikel; „Freunde“: Nomen; „zeigen“: Noch kein Fach; „der“: Artikel; „Schwester“: Nomen; „das“: Artikel; „Kaninchen“: Nomen
   - Nr. 48: Leg jede markierte Wortkarte in ihr Fach. **eine** **tante** **streichelt** **affen**. Zur Wahl: Nomen · Artikel · Noch kein Fach → Lösung: „Eine“: Artikel; „Tante“: Nomen; „streichelt“: Noch kein Fach; „Affen“: Nomen

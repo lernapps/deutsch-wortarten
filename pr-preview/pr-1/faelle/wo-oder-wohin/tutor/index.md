@@ -51,7 +51,7 @@ Bei Wechselpräpositionen den Fall mit „Wo?“ oder „Wohin?“ bestimmen.
 ### Auf dem Tisch oder auf den Tisch?
 
 „Das Buch liegt **auf dem** Tisch.“ – „Die Oma legt das Buch **auf den** Tisch.“ Dieselbe Präposition, zwei Fälle.
-Was ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten bewegt es sich dorthin.
+Was ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten kommt es an einen neuen Ort.
 
 - Aufgabe `lage-einstieg` (unten)
 
@@ -61,12 +61,12 @@ Was ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten bewegt es 
 
 Wo und wohin:
 - Frage | Fall | Beispiel
-- Wo? | Dativ | Die Katze schläft **auf dem** Sofa.
-- Wohin? | Akkusativ | Die Katze springt **auf das** Sofa.
+- Wo? | Dativ | Das Kissen liegt **auf dem** Sofa.
+- Wohin? | Akkusativ | Die Oma legt das Kissen **auf das** Sofa.
 
 **Merke: Merke**
 
-Frag mit dem Verb: Wo schläft die Katze? Dann steht der Dativ. Wohin springt die Katze? Dann steht der Akkusativ.
+Frag mit dem Verb: Wo liegt das Kissen? Dann steht der Dativ. Wohin legt die Oma das Kissen? Kommt etwas an einen neuen Ort, steht der Akkusativ. Vorsicht bei „springen“ oder „laufen“: „Die Katze springt auf dem Sofa herum“ bleibt auf dem Sofa, also Dativ.
 
 ### Übung
 
@@ -76,7 +76,7 @@ Frag mit dem Verb: Wo schläft die Katze? Dann steht der Dativ. Wohin springt di
 
 - Aufgabe `sofa` (unten)
 
-- Aufgabe `lage` (unten)
+- Aufgabe `lage-fall` (unten)
 
 Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
 
@@ -92,69 +92,69 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kuh schläft **neben** der Küche. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wo?
   - Nr. 2: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Elefant sitzt **in** den Wiesen. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
-  - Nr. 3: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Regenschirm läuft **vor** den Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
+  - Nr. 3: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind legt Kisten **in** eine Badewanne. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
   - Nr. 4: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Ziegen sitzen **auf** den Stühlen. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wo?
   - Nr. 5: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Schwester sitzt **in** den Seen. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
   - Nr. 6: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kissen stehen **vor** dem Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 7: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Freundin springt **vor** den Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
+  - Nr. 7: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Tanten stellen ein Kissen **hinter** den Keller. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
   - Nr. 8: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Opa sitzt **vor** den Tischen. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 9: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Krokodil geht **hinter** die Seen. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
+  - Nr. 9: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Baby stellt die Tassen **unter** die Stühle. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
   - Nr. 10: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Toaster wohnt **an** einem Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wo?
-  - Nr. 11: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Ei legt ein Brot **vor** einen Park. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
+  - Nr. 11: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Nachbarn legen die Klaviere **über** einen Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
   - Nr. 12: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Regal steht **in** den Wäldern. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
-  - Nr. 13: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Maus läuft **über** die Badewanne. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
+  - Nr. 13: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind stellt einen Hut **hinter** eine Schule. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
   - Nr. 14: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Pinguin wohnt **zwischen** den Badewannen. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wo?
-  - Nr. 15: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Schwester legt Bücher **neben** einen Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
+  - Nr. 15: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Onkel stellt eine Tasse **zwischen** die Hüte. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
   - Nr. 16: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Hüte liegen **auf** einem Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wo?
-  - Nr. 17: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Kakao geht **neben** den Keller. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 18: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Tisch stellt Lampen **an** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
-  - Nr. 19: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Betten springen **neben** den See. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
+  - Nr. 17: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Freundinnen legen den Apfel **in** einen Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
+  - Nr. 18: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Lehrerin legt ein Kissen **auf** den Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
+  - Nr. 19: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Opa legt Rucksäcke **an** ein Regal. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
   - Nr. 20: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Fahrräder stehen **in** einem Haus. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
   - Nr. 21: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Pferd schläft **über** einem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 22: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind stellt den Schuh **neben** einen Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
+  - Nr. 22: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Schuhe legen das Brot **zwischen** die Kissen. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
   - Nr. 23: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Hund schläft **unter** einem Regal. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wo?
-  - Nr. 24: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Baby stellt die Kiste **auf** den Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
-  - Nr. 25: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Omas legen die Zeitung **an** die Badewannen. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
-  - Nr. 26: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Schwestern stellen einen Schuh **unter** die Tische. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
+  - Nr. 24: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Lehrer stellen das Klavier **vor** einen Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
+  - Nr. 25: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Pferd legt einen Toaster **auf** die Tische. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
+  - Nr. 26: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Mädchen stellt einen Baum **unter** ein Regal. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
   - Nr. 27: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Pinguine sitzen **über** einem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 28: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Ziege klettert **zwischen** die Gitarren. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
+  - Nr. 28: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Bruder legt Bananen **hinter** den Garten. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
   - Nr. 29: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kakteen warten **über** dem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 30: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Katze legt eine Zeitung **unter** das Bett. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
-  - Nr. 31: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Opa stellt einen Ball **neben** den Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
+  - Nr. 30: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Nachbarin legt das Ei **unter** ein Regal. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
+  - Nr. 31: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Lehrer stellt eine Rose **in** den Garten. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
   - Nr. 32: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Hunde schlafen **zwischen** den Betten. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wo?
-  - Nr. 33: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Löwen laufen **in** die Schule. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
+  - Nr. 33: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Bild legt die Mütze **in** eine Schule. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
   - Nr. 34: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kiste steht **unter** den Schränken. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wo?
   - Nr. 35: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Schnecke schläft **hinter** einem Zimmer. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 36: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Esel laufen **über** ein Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
-  - Nr. 37: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Mäuse klettern **unter** das Bett. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
-  - Nr. 38: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind stellt die Hüte **unter** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
+  - Nr. 36: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind legt eine Tomate **über** ein Regal. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
+  - Nr. 37: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Schwester stellt eine Rose **in** einen Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
+  - Nr. 38: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Babys stellen einen Kaktus **in** ein Haus. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
   - Nr. 39: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Tanten wohnen **über** dem Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 40: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Lampe legt Briefe **vor** den Keller. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
+  - Nr. 40: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Nachbar legt ein Klavier **hinter** die Keller. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
   - Nr. 41: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Rose steht **hinter** der Wiese. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 42: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Omas klettern **zwischen** die Klaviere. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
+  - Nr. 42: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Nachbarin legt eine Suppe **an** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
   - Nr. 43: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Oma schläft **hinter** den Schulen. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 44: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Brüder stellen Hüte **neben** einen Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
+  - Nr. 44: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Lehrerin stellt eine Kiste **auf** die Stühle. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
   - Nr. 45: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Igel steht **über** dem Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 46: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Krokodile springen **hinter** den Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
+  - Nr. 46: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Onkel stellt die Gitarre **in** die Schränke. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
   - Nr. 47: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Hamster wohnen **hinter** dem Bett. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
   - Nr. 48: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Möhre sitzt **vor** den Wiesen. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 49: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Kissen springt **neben** einen Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 50: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Nachbarin legt ein Buch **über** den Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
+  - Nr. 49: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Hund legt ein Brot **unter** den Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
+  - Nr. 50: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Opa stellt die Tasse **an** ein Regal. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
   - Nr. 51: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Toaster steht **zwischen** den Stühlen. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wo?
   - Nr. 52: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Gitarre liegt **unter** einem Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wo?
   - Nr. 53: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Frosch wartet **auf** dem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wo?
-  - Nr. 54: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Lehrerin springt **an** einen Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
+  - Nr. 54: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Opas legen das Klavier **über** den Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
   - Nr. 55: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Ziege wartet **hinter** den Schränken. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 56: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Elefanten springen **auf** die Kühlschränke. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
-  - Nr. 57: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Babys stellen eine Gitarre **in** den Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
-  - Nr. 58: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Baby stellt einen Hut **zwischen** die Klaviere. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
+  - Nr. 56: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Tante stellt die Mütze **zwischen** die Kühlschränke. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
+  - Nr. 57: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Mädchen legen die Gitarre **über** das Bett. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
+  - Nr. 58: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Freunde legen das Fahrrad **neben** einen See. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
   - Nr. 59: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Rose schläft **an** den Badewannen. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wo?
   - Nr. 60: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Hund schläft **über** dem Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 61: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Schwester legt die Tasse **in** die Häuser. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
+  - Nr. 61: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Nachbarin legt eine Gitarre **zwischen** die Kisten. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
   - Nr. 62: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Katze wohnt **vor** dem Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 63: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Mädchen legen die Mütze **neben** einen Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
+  - Nr. 63: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Hamster stellen die Blume **in** die Gärten. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
   - Nr. 64: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Mädchen wartet **vor** einem Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 65: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Bruder legt Kuchen **an** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
+  - Nr. 65: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Opa stellt Rosen **über** den Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
   - Nr. 66: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Kissen stehen **über** einem Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
   - Nr. 67: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Tasse liegt **vor** den Zimmern. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
 
@@ -170,69 +170,69 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welche Form passt hinter „neben“ in die Lücke? Die Kuh schläft neben ___. Angebote: der Küche · die Küche → Lösung: In die Lücke passt „der Küche“.
   - Nr. 2: Welche Form passt hinter „in“ in die Lücke? Der Elefant sitzt in ___. Angebote: die Wiesen · der Wiesen · den Wiesen → Lösung: In die Lücke passt „den Wiesen“.
-  - Nr. 3: Welche Form passt hinter „vor“ in die Lücke? Ein Regenschirm läuft vor ___. Angebote: des Zoos · den Zoo · dem Zoo → Lösung: In die Lücke passt „den Zoo“.
+  - Nr. 3: Welche Form passt hinter „in“ in die Lücke? Ein Kind legt Kisten in ___. Angebote: eine Badewanne · einer Badewanne → Lösung: In die Lücke passt „eine Badewanne“.
   - Nr. 4: Welche Form passt hinter „auf“ in die Lücke? Die Ziegen sitzen auf ___. Angebote: den Stühlen · die Stühle · der Stühle → Lösung: In die Lücke passt „den Stühlen“.
   - Nr. 5: Welche Form passt hinter „in“ in die Lücke? Eine Schwester sitzt in ___. Angebote: der Seen · die Seen · den Seen → Lösung: In die Lücke passt „den Seen“.
   - Nr. 6: Welche Form passt hinter „vor“ in die Lücke? Die Kissen stehen vor ___. Angebote: des Kühlschrankes · dem Kühlschrank · den Kühlschrank → Lösung: In die Lücke passt „dem Kühlschrank“.
-  - Nr. 7: Welche Form passt hinter „vor“ in die Lücke? Die Freundin springt vor ___. Angebote: des Tisches · den Tisch · dem Tisch → Lösung: In die Lücke passt „den Tisch“.
+  - Nr. 7: Welche Form passt hinter „hinter“ in die Lücke? Tanten stellen ein Kissen hinter ___. Angebote: des Kellers · den Keller · dem Keller → Lösung: In die Lücke passt „den Keller“.
   - Nr. 8: Welche Form passt hinter „vor“ in die Lücke? Ein Opa sitzt vor ___. Angebote: den Tischen · der Tische · die Tische → Lösung: In die Lücke passt „den Tischen“.
-  - Nr. 9: Welche Form passt hinter „hinter“ in die Lücke? Das Krokodil geht hinter ___. Angebote: der Seen · den Seen · die Seen → Lösung: In die Lücke passt „die Seen“.
+  - Nr. 9: Welche Form passt hinter „unter“ in die Lücke? Das Baby stellt die Tassen unter ___. Angebote: der Stühle · den Stühlen · die Stühle → Lösung: In die Lücke passt „die Stühle“.
   - Nr. 10: Welche Form passt hinter „an“ in die Lücke? Ein Toaster wohnt an ___. Angebote: einem Bett · eines Bettes · ein Bett → Lösung: In die Lücke passt „einem Bett“.
-  - Nr. 11: Welche Form passt hinter „vor“ in die Lücke? Das Ei legt ein Brot vor ___. Angebote: eines Parks · einem Park · einen Park → Lösung: In die Lücke passt „einen Park“.
+  - Nr. 11: Welche Form passt hinter „über“ in die Lücke? Die Nachbarn legen die Klaviere über ___. Angebote: eines Kühlschrankes · einem Kühlschrank · einen Kühlschrank → Lösung: In die Lücke passt „einen Kühlschrank“.
   - Nr. 12: Welche Form passt hinter „in“ in die Lücke? Das Regal steht in ___. Angebote: der Wälder · die Wälder · den Wäldern → Lösung: In die Lücke passt „den Wäldern“.
-  - Nr. 13: Welche Form passt hinter „über“ in die Lücke? Die Maus läuft über ___. Angebote: der Badewanne · die Badewanne → Lösung: In die Lücke passt „die Badewanne“.
+  - Nr. 13: Welche Form passt hinter „hinter“ in die Lücke? Ein Kind stellt einen Hut hinter ___. Angebote: einer Schule · eine Schule → Lösung: In die Lücke passt „eine Schule“.
   - Nr. 14: Welche Form passt hinter „zwischen“ in die Lücke? Ein Pinguin wohnt zwischen ___. Angebote: die Badewannen · den Badewannen · der Badewannen → Lösung: In die Lücke passt „den Badewannen“.
-  - Nr. 15: Welche Form passt hinter „neben“ in die Lücke? Die Schwester legt Bücher neben ___. Angebote: einem Schrank · einen Schrank · eines Schrankes → Lösung: In die Lücke passt „einen Schrank“.
+  - Nr. 15: Welche Form passt hinter „zwischen“ in die Lücke? Der Onkel stellt eine Tasse zwischen ___. Angebote: den Hüten · die Hüte · der Hüte → Lösung: In die Lücke passt „die Hüte“.
   - Nr. 16: Welche Form passt hinter „auf“ in die Lücke? Hüte liegen auf ___. Angebote: ein Sofa · einem Sofa · eines Sofas → Lösung: In die Lücke passt „einem Sofa“.
-  - Nr. 17: Welche Form passt hinter „neben“ in die Lücke? Der Kakao geht neben ___. Angebote: dem Keller · des Kellers · den Keller → Lösung: In die Lücke passt „den Keller“.
-  - Nr. 18: Welche Form passt hinter „an“ in die Lücke? Ein Tisch stellt Lampen an ___. Angebote: ein Bett · einem Bett · eines Bettes → Lösung: In die Lücke passt „ein Bett“.
-  - Nr. 19: Welche Form passt hinter „neben“ in die Lücke? Betten springen neben ___. Angebote: des Sees · dem See · den See → Lösung: In die Lücke passt „den See“.
+  - Nr. 17: Welche Form passt hinter „in“ in die Lücke? Die Freundinnen legen den Apfel in ___. Angebote: einem Schrank · eines Schrankes · einen Schrank → Lösung: In die Lücke passt „einen Schrank“.
+  - Nr. 18: Welche Form passt hinter „auf“ in die Lücke? Eine Lehrerin legt ein Kissen auf ___. Angebote: den Tisch · des Tisches · dem Tisch → Lösung: In die Lücke passt „den Tisch“.
+  - Nr. 19: Welche Form passt hinter „an“ in die Lücke? Ein Opa legt Rucksäcke an ___. Angebote: einem Regal · eines Regals · ein Regal → Lösung: In die Lücke passt „ein Regal“.
   - Nr. 20: Welche Form passt hinter „in“ in die Lücke? Fahrräder stehen in ___. Angebote: ein Haus · einem Haus · eines Hauses → Lösung: In die Lücke passt „einem Haus“.
   - Nr. 21: Welche Form passt hinter „über“ in die Lücke? Das Pferd schläft über ___. Angebote: einem Schrank · einen Schrank · eines Schrankes → Lösung: In die Lücke passt „einem Schrank“.
-  - Nr. 22: Welche Form passt hinter „neben“ in die Lücke? Ein Kind stellt den Schuh neben ___. Angebote: einem Tisch · eines Tisches · einen Tisch → Lösung: In die Lücke passt „einen Tisch“.
+  - Nr. 22: Welche Form passt hinter „zwischen“ in die Lücke? Die Schuhe legen das Brot zwischen ___. Angebote: den Kissen · der Kissen · die Kissen → Lösung: In die Lücke passt „die Kissen“.
   - Nr. 23: Welche Form passt hinter „unter“ in die Lücke? Ein Hund schläft unter ___. Angebote: einem Regal · ein Regal · eines Regals → Lösung: In die Lücke passt „einem Regal“.
-  - Nr. 24: Welche Form passt hinter „auf“ in die Lücke? Ein Baby stellt die Kiste auf ___. Angebote: des Stuhles · dem Stuhl · den Stuhl → Lösung: In die Lücke passt „den Stuhl“.
-  - Nr. 25: Welche Form passt hinter „an“ in die Lücke? Die Omas legen die Zeitung an ___. Angebote: den Badewannen · die Badewannen · der Badewannen → Lösung: In die Lücke passt „die Badewannen“.
-  - Nr. 26: Welche Form passt hinter „unter“ in die Lücke? Schwestern stellen einen Schuh unter ___. Angebote: die Tische · den Tischen · der Tische → Lösung: In die Lücke passt „die Tische“.
+  - Nr. 24: Welche Form passt hinter „vor“ in die Lücke? Die Lehrer stellen das Klavier vor ___. Angebote: eines Stuhles · einem Stuhl · einen Stuhl → Lösung: In die Lücke passt „einen Stuhl“.
+  - Nr. 25: Welche Form passt hinter „auf“ in die Lücke? Ein Pferd legt einen Toaster auf ___. Angebote: den Tischen · die Tische · der Tische → Lösung: In die Lücke passt „die Tische“.
+  - Nr. 26: Welche Form passt hinter „unter“ in die Lücke? Ein Mädchen stellt einen Baum unter ___. Angebote: ein Regal · einem Regal · eines Regals → Lösung: In die Lücke passt „ein Regal“.
   - Nr. 27: Welche Form passt hinter „über“ in die Lücke? Die Pinguine sitzen über ___. Angebote: einen Schrank · einem Schrank · eines Schrankes → Lösung: In die Lücke passt „einem Schrank“.
-  - Nr. 28: Welche Form passt hinter „zwischen“ in die Lücke? Eine Ziege klettert zwischen ___. Angebote: der Gitarren · den Gitarren · die Gitarren → Lösung: In die Lücke passt „die Gitarren“.
+  - Nr. 28: Welche Form passt hinter „hinter“ in die Lücke? Der Bruder legt Bananen hinter ___. Angebote: des Gartens · dem Garten · den Garten → Lösung: In die Lücke passt „den Garten“.
   - Nr. 29: Welche Form passt hinter „über“ in die Lücke? Die Kakteen warten über ___. Angebote: des Schrankes · dem Schrank · den Schrank → Lösung: In die Lücke passt „dem Schrank“.
-  - Nr. 30: Welche Form passt hinter „unter“ in die Lücke? Eine Katze legt eine Zeitung unter ___. Angebote: des Bettes · dem Bett · das Bett → Lösung: In die Lücke passt „das Bett“.
-  - Nr. 31: Welche Form passt hinter „neben“ in die Lücke? Der Opa stellt einen Ball neben ___. Angebote: des Schrankes · den Schrank · dem Schrank → Lösung: In die Lücke passt „den Schrank“.
+  - Nr. 30: Welche Form passt hinter „unter“ in die Lücke? Eine Nachbarin legt das Ei unter ___. Angebote: eines Regals · einem Regal · ein Regal → Lösung: In die Lücke passt „ein Regal“.
+  - Nr. 31: Welche Form passt hinter „in“ in die Lücke? Der Lehrer stellt eine Rose in ___. Angebote: des Gartens · den Garten · dem Garten → Lösung: In die Lücke passt „den Garten“.
   - Nr. 32: Welche Form passt hinter „zwischen“ in die Lücke? Die Hunde schlafen zwischen ___. Angebote: den Betten · die Betten · der Betten → Lösung: In die Lücke passt „den Betten“.
-  - Nr. 33: Welche Form passt hinter „in“ in die Lücke? Die Löwen laufen in ___. Angebote: der Schule · die Schule → Lösung: In die Lücke passt „die Schule“.
+  - Nr. 33: Welche Form passt hinter „in“ in die Lücke? Ein Bild legt die Mütze in ___. Angebote: einer Schule · eine Schule → Lösung: In die Lücke passt „eine Schule“.
   - Nr. 34: Welche Form passt hinter „unter“ in die Lücke? Die Kiste steht unter ___. Angebote: der Schränke · den Schränken · die Schränke → Lösung: In die Lücke passt „den Schränken“.
   - Nr. 35: Welche Form passt hinter „hinter“ in die Lücke? Eine Schnecke schläft hinter ___. Angebote: einem Zimmer · eines Zimmers · ein Zimmer → Lösung: In die Lücke passt „einem Zimmer“.
-  - Nr. 36: Welche Form passt hinter „über“ in die Lücke? Die Esel laufen über ___. Angebote: eines Sofas · einem Sofa · ein Sofa → Lösung: In die Lücke passt „ein Sofa“.
-  - Nr. 37: Welche Form passt hinter „unter“ in die Lücke? Die Mäuse klettern unter ___. Angebote: das Bett · des Bettes · dem Bett → Lösung: In die Lücke passt „das Bett“.
-  - Nr. 38: Welche Form passt hinter „unter“ in die Lücke? Ein Kind stellt die Hüte unter ___. Angebote: einem Bett · ein Bett · eines Bettes → Lösung: In die Lücke passt „ein Bett“.
+  - Nr. 36: Welche Form passt hinter „über“ in die Lücke? Ein Kind legt eine Tomate über ___. Angebote: eines Regals · einem Regal · ein Regal → Lösung: In die Lücke passt „ein Regal“.
+  - Nr. 37: Welche Form passt hinter „in“ in die Lücke? Eine Schwester stellt eine Rose in ___. Angebote: einen Kühlschrank · eines Kühlschrankes · einem Kühlschrank → Lösung: In die Lücke passt „einen Kühlschrank“.
+  - Nr. 38: Welche Form passt hinter „in“ in die Lücke? Die Babys stellen einen Kaktus in ___. Angebote: einem Haus · ein Haus · eines Hauses → Lösung: In die Lücke passt „ein Haus“.
   - Nr. 39: Welche Form passt hinter „über“ in die Lücke? Die Tanten wohnen über ___. Angebote: dem Tisch · des Tisches · den Tisch → Lösung: In die Lücke passt „dem Tisch“.
-  - Nr. 40: Welche Form passt hinter „vor“ in die Lücke? Die Lampe legt Briefe vor ___. Angebote: dem Keller · des Kellers · den Keller → Lösung: In die Lücke passt „den Keller“.
+  - Nr. 40: Welche Form passt hinter „hinter“ in die Lücke? Der Nachbar legt ein Klavier hinter ___. Angebote: den Kellern · der Keller · die Keller → Lösung: In die Lücke passt „die Keller“.
   - Nr. 41: Welche Form passt hinter „hinter“ in die Lücke? Eine Rose steht hinter ___. Angebote: der Wiese · die Wiese → Lösung: In die Lücke passt „der Wiese“.
-  - Nr. 42: Welche Form passt hinter „zwischen“ in die Lücke? Die Omas klettern zwischen ___. Angebote: die Klaviere · den Klavieren · der Klaviere → Lösung: In die Lücke passt „die Klaviere“.
+  - Nr. 42: Welche Form passt hinter „an“ in die Lücke? Eine Nachbarin legt eine Suppe an ___. Angebote: ein Bett · eines Bettes · einem Bett → Lösung: In die Lücke passt „ein Bett“.
   - Nr. 43: Welche Form passt hinter „hinter“ in die Lücke? Eine Oma schläft hinter ___. Angebote: die Schulen · den Schulen · der Schulen → Lösung: In die Lücke passt „den Schulen“.
-  - Nr. 44: Welche Form passt hinter „neben“ in die Lücke? Brüder stellen Hüte neben ___. Angebote: einen Zoo · eines Zoos · einem Zoo → Lösung: In die Lücke passt „einen Zoo“.
+  - Nr. 44: Welche Form passt hinter „auf“ in die Lücke? Eine Lehrerin stellt eine Kiste auf ___. Angebote: die Stühle · der Stühle · den Stühlen → Lösung: In die Lücke passt „die Stühle“.
   - Nr. 45: Welche Form passt hinter „über“ in die Lücke? Der Igel steht über ___. Angebote: des Kühlschrankes · dem Kühlschrank · den Kühlschrank → Lösung: In die Lücke passt „dem Kühlschrank“.
-  - Nr. 46: Welche Form passt hinter „hinter“ in die Lücke? Die Krokodile springen hinter ___. Angebote: des Kühlschrankes · dem Kühlschrank · den Kühlschrank → Lösung: In die Lücke passt „den Kühlschrank“.
+  - Nr. 46: Welche Form passt hinter „in“ in die Lücke? Ein Onkel stellt die Gitarre in ___. Angebote: der Schränke · den Schränken · die Schränke → Lösung: In die Lücke passt „die Schränke“.
   - Nr. 47: Welche Form passt hinter „hinter“ in die Lücke? Hamster wohnen hinter ___. Angebote: das Bett · dem Bett · des Bettes → Lösung: In die Lücke passt „dem Bett“.
   - Nr. 48: Welche Form passt hinter „vor“ in die Lücke? Eine Möhre sitzt vor ___. Angebote: der Wiesen · den Wiesen · die Wiesen → Lösung: In die Lücke passt „den Wiesen“.
-  - Nr. 49: Welche Form passt hinter „neben“ in die Lücke? Das Kissen springt neben ___. Angebote: einem Zoo · eines Zoos · einen Zoo → Lösung: In die Lücke passt „einen Zoo“.
-  - Nr. 50: Welche Form passt hinter „über“ in die Lücke? Die Nachbarin legt ein Buch über ___. Angebote: den Stuhl · des Stuhles · dem Stuhl → Lösung: In die Lücke passt „den Stuhl“.
+  - Nr. 49: Welche Form passt hinter „unter“ in die Lücke? Der Hund legt ein Brot unter ___. Angebote: des Schrankes · dem Schrank · den Schrank → Lösung: In die Lücke passt „den Schrank“.
+  - Nr. 50: Welche Form passt hinter „an“ in die Lücke? Der Opa stellt die Tasse an ___. Angebote: ein Regal · eines Regals · einem Regal → Lösung: In die Lücke passt „ein Regal“.
   - Nr. 51: Welche Form passt hinter „zwischen“ in die Lücke? Ein Toaster steht zwischen ___. Angebote: den Stühlen · die Stühle · der Stühle → Lösung: In die Lücke passt „den Stühlen“.
   - Nr. 52: Welche Form passt hinter „unter“ in die Lücke? Eine Gitarre liegt unter ___. Angebote: einem Stuhl · einen Stuhl · eines Stuhles → Lösung: In die Lücke passt „einem Stuhl“.
   - Nr. 53: Welche Form passt hinter „auf“ in die Lücke? Der Frosch wartet auf ___. Angebote: dem Schrank · des Schrankes · den Schrank → Lösung: In die Lücke passt „dem Schrank“.
-  - Nr. 54: Welche Form passt hinter „an“ in die Lücke? Die Lehrerin springt an ___. Angebote: eines Stuhles · einem Stuhl · einen Stuhl → Lösung: In die Lücke passt „einen Stuhl“.
+  - Nr. 54: Welche Form passt hinter „über“ in die Lücke? Die Opas legen das Klavier über ___. Angebote: dem Stuhl · des Stuhles · den Stuhl → Lösung: In die Lücke passt „den Stuhl“.
   - Nr. 55: Welche Form passt hinter „hinter“ in die Lücke? Eine Ziege wartet hinter ___. Angebote: die Schränke · den Schränken · der Schränke → Lösung: In die Lücke passt „den Schränken“.
-  - Nr. 56: Welche Form passt hinter „auf“ in die Lücke? Elefanten springen auf ___. Angebote: den Kühlschränken · die Kühlschränke · der Kühlschränke → Lösung: In die Lücke passt „die Kühlschränke“.
-  - Nr. 57: Welche Form passt hinter „in“ in die Lücke? Babys stellen eine Gitarre in ___. Angebote: dem Tisch · den Tisch · des Tisches → Lösung: In die Lücke passt „den Tisch“.
-  - Nr. 58: Welche Form passt hinter „zwischen“ in die Lücke? Das Baby stellt einen Hut zwischen ___. Angebote: den Klavieren · die Klaviere · der Klaviere → Lösung: In die Lücke passt „die Klaviere“.
+  - Nr. 56: Welche Form passt hinter „zwischen“ in die Lücke? Eine Tante stellt die Mütze zwischen ___. Angebote: der Kühlschränke · die Kühlschränke · den Kühlschränken → Lösung: In die Lücke passt „die Kühlschränke“.
+  - Nr. 57: Welche Form passt hinter „über“ in die Lücke? Mädchen legen die Gitarre über ___. Angebote: dem Bett · das Bett · des Bettes → Lösung: In die Lücke passt „das Bett“.
+  - Nr. 58: Welche Form passt hinter „neben“ in die Lücke? Freunde legen das Fahrrad neben ___. Angebote: eines Sees · einen See · einem See → Lösung: In die Lücke passt „einen See“.
   - Nr. 59: Welche Form passt hinter „an“ in die Lücke? Die Rose schläft an ___. Angebote: den Badewannen · der Badewannen · die Badewannen → Lösung: In die Lücke passt „den Badewannen“.
   - Nr. 60: Welche Form passt hinter „über“ in die Lücke? Der Hund schläft über ___. Angebote: den Stuhl · des Stuhles · dem Stuhl → Lösung: In die Lücke passt „dem Stuhl“.
-  - Nr. 61: Welche Form passt hinter „in“ in die Lücke? Die Schwester legt die Tasse in ___. Angebote: die Häuser · der Häuser · den Häusern → Lösung: In die Lücke passt „die Häuser“.
+  - Nr. 61: Welche Form passt hinter „zwischen“ in die Lücke? Die Nachbarin legt eine Gitarre zwischen ___. Angebote: die Kisten · der Kisten · den Kisten → Lösung: In die Lücke passt „die Kisten“.
   - Nr. 62: Welche Form passt hinter „vor“ in die Lücke? Eine Katze wohnt vor ___. Angebote: den Tisch · dem Tisch · des Tisches → Lösung: In die Lücke passt „dem Tisch“.
-  - Nr. 63: Welche Form passt hinter „neben“ in die Lücke? Die Mädchen legen die Mütze neben ___. Angebote: eines Zoos · einen Zoo · einem Zoo → Lösung: In die Lücke passt „einen Zoo“.
+  - Nr. 63: Welche Form passt hinter „in“ in die Lücke? Hamster stellen die Blume in ___. Angebote: den Gärten · die Gärten · der Gärten → Lösung: In die Lücke passt „die Gärten“.
   - Nr. 64: Welche Form passt hinter „vor“ in die Lücke? Das Mädchen wartet vor ___. Angebote: ein Sofa · einem Sofa · eines Sofas → Lösung: In die Lücke passt „einem Sofa“.
-  - Nr. 65: Welche Form passt hinter „an“ in die Lücke? Der Bruder legt Kuchen an ___. Angebote: eines Bettes · einem Bett · ein Bett → Lösung: In die Lücke passt „ein Bett“.
+  - Nr. 65: Welche Form passt hinter „über“ in die Lücke? Der Opa stellt Rosen über ___. Angebote: des Tisches · dem Tisch · den Tisch → Lösung: In die Lücke passt „den Tisch“.
   - Nr. 66: Welche Form passt hinter „über“ in die Lücke? Kissen stehen über ___. Angebote: eines Sofas · ein Sofa · einem Sofa → Lösung: In die Lücke passt „einem Sofa“.
   - Nr. 67: Welche Form passt hinter „vor“ in die Lücke? Eine Tasse liegt vor ___. Angebote: die Zimmer · den Zimmern · der Zimmer → Lösung: In die Lücke passt „den Zimmern“.
 
@@ -240,23 +240,23 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
 
 - Aufgabe: Ordne zu: Wo? (Dativ) oder Wohin? (Akkusativ)
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Ball liegt unter dem Bett. – Wo? – Dativ; Der Hund kriecht unter das Bett. – Wohin? – Akkusativ
-- Erklärung: Bleibt etwas an seinem Ort, fragst du „Wo?“: Dativ. Bewegt es sich dorthin, fragst du „Wohin?“: Akkusativ.
+- Lösung: Der Ball liegt unter dem Bett. – Wo? – Dativ; Der Hund legt den Ball unter das Bett. – Wohin? – Akkusativ
+- Erklärung: Bleibt etwas an seinem Ort, fragst du „Wo?“: Dativ. Kommt es an einen neuen Ort, fragst du „Wohin?“: Akkusativ.
 - Link: [../?via=tutor#wo-wohin](../?via=tutor#wo-wohin)
 
 ### Aufgabe sofa
 
-- Aufgabe: „Die Katze springt auf ___ Sofa.“ Was passt?
+- Aufgabe: „Die Oma stellt die Lampe neben ___ Sofa.“ Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ das – Richtig: Wohin springt die Katze? Auf das Sofa. Akkusativ.
-  - ✗ dem – „dem“ ist Dativ und passt zu „Wo?“. Springen ist eine Bewegung: Wohin?
-  - ✗ des – „des“ ist Genitiv. Nach „auf“ steht Dativ oder Akkusativ.
+  - ✓ das – Richtig: Wohin stellt die Oma die Lampe? Neben das Sofa. Die Lampe kommt an einen neuen Ort: Akkusativ.
+  - ✗ dem – „dem“ ist Dativ und passt zu „Wo?“. Die Lampe kommt aber an einen neuen Ort: Wohin?
+  - ✗ des – „des“ ist Genitiv. Nach „neben“ steht Dativ oder Akkusativ.
 - Lösung: das
-- Erklärung: „springen“ ist eine Bewegung. Frag: Wohin? Dann steht der Akkusativ.
+- Erklärung: Kommt etwas an einen neuen Ort, frag „Wohin?“. Dann steht der Akkusativ.
 - Link: [../?via=tutor#sofa](../?via=tutor#sofa)
 
-### Aufgabe lage
+### Aufgabe lage-fall
 
 - Was zu tun ist: Ein Satz liegt als Reihe von Wortkarten vor dem Wortarten-Regal. Je nach Aufgabe legt das Kind die markierten Karten in die offenen Fächer (Nomen, Artikel, Verb, Adjektiv, Pronomen links; Adverb, Präposition, Konjunktion rechts; „Noch kein Fach“ für Wörter, deren Fach noch zu ist), bestimmt ein Merkmal (Genus, Numerus, Fall, Person, Steigerungsstufe …) oder wählt die Form, die in eine Lücke passt. Danach drückt es „Prüfen“.
 - Antwortformat: Je markierter Karte ein Fach oder ein Merkmal, oder eine Form für die Lücke.
@@ -264,72 +264,72 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Die Wortart nach dem Sinn bestimmt statt mit der Probe (zum Beispiel „Freude“ nicht als Nomen erkannt).
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
-- Link zu Nummer n: `../?lage=n&via=tutor#lage`
+- Link zu Nummer n: `../?lage-fall=n&via=tutor#lage-fall`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kuh schläft **neben** der Küche. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wo?
-  - Nr. 2: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Elefant sitzt **in** den Wiesen. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
-  - Nr. 3: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Regenschirm läuft **vor** den Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
-  - Nr. 4: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Ziegen sitzen **auf** den Stühlen. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wo?
-  - Nr. 5: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Schwester sitzt **in** den Seen. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
-  - Nr. 6: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kissen stehen **vor** dem Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 7: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Freundin springt **vor** den Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
-  - Nr. 8: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Opa sitzt **vor** den Tischen. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 9: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Krokodil geht **hinter** die Seen. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
-  - Nr. 10: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Toaster wohnt **an** einem Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wo?
-  - Nr. 11: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Ei legt ein Brot **vor** einen Park. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
-  - Nr. 12: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Regal steht **in** den Wäldern. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
-  - Nr. 13: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Maus läuft **über** die Badewanne. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
-  - Nr. 14: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Pinguin wohnt **zwischen** den Badewannen. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wo?
-  - Nr. 15: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Schwester legt Bücher **neben** einen Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 16: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Hüte liegen **auf** einem Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wo?
-  - Nr. 17: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Kakao geht **neben** den Keller. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 18: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Tisch stellt Lampen **an** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
-  - Nr. 19: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Betten springen **neben** den See. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 20: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Fahrräder stehen **in** einem Haus. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wo?
-  - Nr. 21: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Pferd schläft **über** einem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 22: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind stellt den Schuh **neben** einen Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 23: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Hund schläft **unter** einem Regal. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wo?
-  - Nr. 24: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Baby stellt die Kiste **auf** den Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
-  - Nr. 25: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Omas legen die Zeitung **an** die Badewannen. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
-  - Nr. 26: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Schwestern stellen einen Schuh **unter** die Tische. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
-  - Nr. 27: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Pinguine sitzen **über** einem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 28: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Ziege klettert **zwischen** die Gitarren. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
-  - Nr. 29: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kakteen warten **über** dem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 30: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Katze legt eine Zeitung **unter** das Bett. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
-  - Nr. 31: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Opa stellt einen Ball **neben** den Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 32: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Hunde schlafen **zwischen** den Betten. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wo?
-  - Nr. 33: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Löwen laufen **in** die Schule. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
-  - Nr. 34: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Kiste steht **unter** den Schränken. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wo?
-  - Nr. 35: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Schnecke schläft **hinter** einem Zimmer. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 36: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Esel laufen **über** ein Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
-  - Nr. 37: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Mäuse klettern **unter** das Bett. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
-  - Nr. 38: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Kind stellt die Hüte **unter** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wohin?
-  - Nr. 39: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Tanten wohnen **über** dem Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 40: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Lampe legt Briefe **vor** den Keller. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wohin?
-  - Nr. 41: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Rose steht **hinter** der Wiese. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 42: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Omas klettern **zwischen** die Klaviere. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
-  - Nr. 43: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Oma schläft **hinter** den Schulen. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 44: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Brüder stellen Hüte **neben** einen Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 45: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Igel steht **über** dem Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 46: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Krokodile springen **hinter** den Kühlschrank. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wohin?
-  - Nr. 47: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Hamster wohnen **hinter** dem Bett. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 48: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Möhre sitzt **vor** den Wiesen. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 49: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Kissen springt **neben** einen Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 50: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Nachbarin legt ein Buch **über** den Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wohin?
-  - Nr. 51: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Ein Toaster steht **zwischen** den Stühlen. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wo?
-  - Nr. 52: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Gitarre liegt **unter** einem Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „unter“: Wo?
-  - Nr. 53: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Frosch wartet **auf** dem Schrank. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wo?
-  - Nr. 54: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Lehrerin springt **an** einen Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
-  - Nr. 55: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Ziege wartet **hinter** den Schränken. Zur Wahl: Wo? · Wohin? → Lösung: „hinter“: Wo?
-  - Nr. 56: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Elefanten springen **auf** die Kühlschränke. Zur Wahl: Wo? · Wohin? → Lösung: „auf“: Wohin?
-  - Nr. 57: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Babys stellen eine Gitarre **in** den Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
-  - Nr. 58: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Baby stellt einen Hut **zwischen** die Klaviere. Zur Wahl: Wo? · Wohin? → Lösung: „zwischen“: Wohin?
-  - Nr. 59: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Rose schläft **an** den Badewannen. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wo?
-  - Nr. 60: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Hund schläft **über** dem Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 61: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Schwester legt die Tasse **in** die Häuser. Zur Wahl: Wo? · Wohin? → Lösung: „in“: Wohin?
-  - Nr. 62: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Katze wohnt **vor** dem Tisch. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 63: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Mädchen legen die Mütze **neben** einen Zoo. Zur Wahl: Wo? · Wohin? → Lösung: „neben“: Wohin?
-  - Nr. 64: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Das Mädchen wartet **vor** einem Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
-  - Nr. 65: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Bruder legt Kuchen **an** ein Bett. Zur Wahl: Wo? · Wohin? → Lösung: „an“: Wohin?
-  - Nr. 66: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Kissen stehen **über** einem Sofa. Zur Wahl: Wo? · Wohin? → Lösung: „über“: Wo?
-  - Nr. 67: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Tasse liegt **vor** den Zimmern. Zur Wahl: Wo? · Wohin? → Lösung: „vor“: Wo?
+  - Nr. 1: Welchen Fall verlangt die markierte Präposition hier? Die Kuh schläft **neben** der Küche. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „neben“: Dativ
+  - Nr. 2: Welchen Fall verlangt die markierte Präposition hier? Der Elefant sitzt **in** den Wiesen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Dativ
+  - Nr. 3: Welchen Fall verlangt die markierte Präposition hier? Ein Kind legt Kisten **in** eine Badewanne. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 4: Welchen Fall verlangt die markierte Präposition hier? Die Ziegen sitzen **auf** den Stühlen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „auf“: Dativ
+  - Nr. 5: Welchen Fall verlangt die markierte Präposition hier? Eine Schwester sitzt **in** den Seen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Dativ
+  - Nr. 6: Welchen Fall verlangt die markierte Präposition hier? Die Kissen stehen **vor** dem Kühlschrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Dativ
+  - Nr. 7: Welchen Fall verlangt die markierte Präposition hier? Tanten stellen ein Kissen **hinter** den Keller. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Akkusativ
+  - Nr. 8: Welchen Fall verlangt die markierte Präposition hier? Ein Opa sitzt **vor** den Tischen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Dativ
+  - Nr. 9: Welchen Fall verlangt die markierte Präposition hier? Das Baby stellt die Tassen **unter** die Stühle. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Akkusativ
+  - Nr. 10: Welchen Fall verlangt die markierte Präposition hier? Ein Toaster wohnt **an** einem Bett. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „an“: Dativ
+  - Nr. 11: Welchen Fall verlangt die markierte Präposition hier? Die Nachbarn legen die Klaviere **über** einen Kühlschrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Akkusativ
+  - Nr. 12: Welchen Fall verlangt die markierte Präposition hier? Das Regal steht **in** den Wäldern. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Dativ
+  - Nr. 13: Welchen Fall verlangt die markierte Präposition hier? Ein Kind stellt einen Hut **hinter** eine Schule. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Akkusativ
+  - Nr. 14: Welchen Fall verlangt die markierte Präposition hier? Ein Pinguin wohnt **zwischen** den Badewannen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Dativ
+  - Nr. 15: Welchen Fall verlangt die markierte Präposition hier? Der Onkel stellt eine Tasse **zwischen** die Hüte. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Akkusativ
+  - Nr. 16: Welchen Fall verlangt die markierte Präposition hier? Hüte liegen **auf** einem Sofa. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „auf“: Dativ
+  - Nr. 17: Welchen Fall verlangt die markierte Präposition hier? Die Freundinnen legen den Apfel **in** einen Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 18: Welchen Fall verlangt die markierte Präposition hier? Eine Lehrerin legt ein Kissen **auf** den Tisch. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „auf“: Akkusativ
+  - Nr. 19: Welchen Fall verlangt die markierte Präposition hier? Ein Opa legt Rucksäcke **an** ein Regal. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „an“: Akkusativ
+  - Nr. 20: Welchen Fall verlangt die markierte Präposition hier? Fahrräder stehen **in** einem Haus. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Dativ
+  - Nr. 21: Welchen Fall verlangt die markierte Präposition hier? Das Pferd schläft **über** einem Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 22: Welchen Fall verlangt die markierte Präposition hier? Die Schuhe legen das Brot **zwischen** die Kissen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Akkusativ
+  - Nr. 23: Welchen Fall verlangt die markierte Präposition hier? Ein Hund schläft **unter** einem Regal. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Dativ
+  - Nr. 24: Welchen Fall verlangt die markierte Präposition hier? Die Lehrer stellen das Klavier **vor** einen Stuhl. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Akkusativ
+  - Nr. 25: Welchen Fall verlangt die markierte Präposition hier? Ein Pferd legt einen Toaster **auf** die Tische. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „auf“: Akkusativ
+  - Nr. 26: Welchen Fall verlangt die markierte Präposition hier? Ein Mädchen stellt einen Baum **unter** ein Regal. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Akkusativ
+  - Nr. 27: Welchen Fall verlangt die markierte Präposition hier? Die Pinguine sitzen **über** einem Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 28: Welchen Fall verlangt die markierte Präposition hier? Der Bruder legt Bananen **hinter** den Garten. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Akkusativ
+  - Nr. 29: Welchen Fall verlangt die markierte Präposition hier? Die Kakteen warten **über** dem Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 30: Welchen Fall verlangt die markierte Präposition hier? Eine Nachbarin legt das Ei **unter** ein Regal. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Akkusativ
+  - Nr. 31: Welchen Fall verlangt die markierte Präposition hier? Der Lehrer stellt eine Rose **in** den Garten. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 32: Welchen Fall verlangt die markierte Präposition hier? Die Hunde schlafen **zwischen** den Betten. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Dativ
+  - Nr. 33: Welchen Fall verlangt die markierte Präposition hier? Ein Bild legt die Mütze **in** eine Schule. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 34: Welchen Fall verlangt die markierte Präposition hier? Die Kiste steht **unter** den Schränken. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Dativ
+  - Nr. 35: Welchen Fall verlangt die markierte Präposition hier? Eine Schnecke schläft **hinter** einem Zimmer. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Dativ
+  - Nr. 36: Welchen Fall verlangt die markierte Präposition hier? Ein Kind legt eine Tomate **über** ein Regal. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Akkusativ
+  - Nr. 37: Welchen Fall verlangt die markierte Präposition hier? Eine Schwester stellt eine Rose **in** einen Kühlschrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 38: Welchen Fall verlangt die markierte Präposition hier? Die Babys stellen einen Kaktus **in** ein Haus. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 39: Welchen Fall verlangt die markierte Präposition hier? Die Tanten wohnen **über** dem Tisch. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 40: Welchen Fall verlangt die markierte Präposition hier? Der Nachbar legt ein Klavier **hinter** die Keller. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Akkusativ
+  - Nr. 41: Welchen Fall verlangt die markierte Präposition hier? Eine Rose steht **hinter** der Wiese. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Dativ
+  - Nr. 42: Welchen Fall verlangt die markierte Präposition hier? Eine Nachbarin legt eine Suppe **an** ein Bett. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „an“: Akkusativ
+  - Nr. 43: Welchen Fall verlangt die markierte Präposition hier? Eine Oma schläft **hinter** den Schulen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Dativ
+  - Nr. 44: Welchen Fall verlangt die markierte Präposition hier? Eine Lehrerin stellt eine Kiste **auf** die Stühle. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „auf“: Akkusativ
+  - Nr. 45: Welchen Fall verlangt die markierte Präposition hier? Der Igel steht **über** dem Kühlschrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 46: Welchen Fall verlangt die markierte Präposition hier? Ein Onkel stellt die Gitarre **in** die Schränke. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 47: Welchen Fall verlangt die markierte Präposition hier? Hamster wohnen **hinter** dem Bett. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Dativ
+  - Nr. 48: Welchen Fall verlangt die markierte Präposition hier? Eine Möhre sitzt **vor** den Wiesen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Dativ
+  - Nr. 49: Welchen Fall verlangt die markierte Präposition hier? Der Hund legt ein Brot **unter** den Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Akkusativ
+  - Nr. 50: Welchen Fall verlangt die markierte Präposition hier? Der Opa stellt die Tasse **an** ein Regal. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „an“: Akkusativ
+  - Nr. 51: Welchen Fall verlangt die markierte Präposition hier? Ein Toaster steht **zwischen** den Stühlen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Dativ
+  - Nr. 52: Welchen Fall verlangt die markierte Präposition hier? Eine Gitarre liegt **unter** einem Stuhl. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „unter“: Dativ
+  - Nr. 53: Welchen Fall verlangt die markierte Präposition hier? Der Frosch wartet **auf** dem Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „auf“: Dativ
+  - Nr. 54: Welchen Fall verlangt die markierte Präposition hier? Die Opas legen das Klavier **über** den Stuhl. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Akkusativ
+  - Nr. 55: Welchen Fall verlangt die markierte Präposition hier? Eine Ziege wartet **hinter** den Schränken. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „hinter“: Dativ
+  - Nr. 56: Welchen Fall verlangt die markierte Präposition hier? Eine Tante stellt die Mütze **zwischen** die Kühlschränke. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Akkusativ
+  - Nr. 57: Welchen Fall verlangt die markierte Präposition hier? Mädchen legen die Gitarre **über** das Bett. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Akkusativ
+  - Nr. 58: Welchen Fall verlangt die markierte Präposition hier? Freunde legen das Fahrrad **neben** einen See. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „neben“: Akkusativ
+  - Nr. 59: Welchen Fall verlangt die markierte Präposition hier? Die Rose schläft **an** den Badewannen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „an“: Dativ
+  - Nr. 60: Welchen Fall verlangt die markierte Präposition hier? Der Hund schläft **über** dem Stuhl. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 61: Welchen Fall verlangt die markierte Präposition hier? Die Nachbarin legt eine Gitarre **zwischen** die Kisten. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „zwischen“: Akkusativ
+  - Nr. 62: Welchen Fall verlangt die markierte Präposition hier? Eine Katze wohnt **vor** dem Tisch. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Dativ
+  - Nr. 63: Welchen Fall verlangt die markierte Präposition hier? Hamster stellen die Blume **in** die Gärten. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „in“: Akkusativ
+  - Nr. 64: Welchen Fall verlangt die markierte Präposition hier? Das Mädchen wartet **vor** einem Sofa. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Dativ
+  - Nr. 65: Welchen Fall verlangt die markierte Präposition hier? Der Opa stellt Rosen **über** den Tisch. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Akkusativ
+  - Nr. 66: Welchen Fall verlangt die markierte Präposition hier? Kissen stehen **über** einem Sofa. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „über“: Dativ
+  - Nr. 67: Welchen Fall verlangt die markierte Präposition hier? Eine Tasse liegt **vor** den Zimmern. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: „vor“: Dativ

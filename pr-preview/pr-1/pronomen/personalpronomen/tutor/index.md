@@ -153,17 +153,17 @@ Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Ersetze „dem Nachbarn“ durch ein Personalpronomen. Welches passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: sie · ihm · ihnen · ihn → Lösung: In die Lücke passt „ihm“.
   - Nr. 2: Ersetze „den Krokodilen“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: ihn · ihnen · ihm · es → Lösung: In die Lücke passt „ihnen“.
-  - Nr. 3: Ersetze „Kühlschränke“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Hund baut ___ der Eule. Angebote: es · ihnen · sie · ihm → Lösung: In die Lücke passt „sie“.
+  - Nr. 3: Ersetze „Eier“ durch ein Personalpronomen. Welches passt in die Lücke? Klaviere essen ___. Angebote: es · ihnen · sie · ihm → Lösung: In die Lücke passt „sie“.
   - Nr. 4: Ersetze „eine Kuh“ durch ein Personalpronomen. Welches passt in die Lücke? Der Freund füttert ___. Angebote: ihnen · sie · ihr · ihn → Lösung: In die Lücke passt „sie“.
-  - Nr. 5: Ersetze „den Brief“ durch ein Personalpronomen. Welches passt in die Lücke? Die Oma bringt den Nachbarinnen ___. Angebote: ihm · es · ihr · ihn → Lösung: In die Lücke passt „ihn“.
+  - Nr. 5: Ersetze „den Nachbarinnen“ durch ein Personalpronomen. Welches passt in die Lücke? Die Oma bringt ___ den Brief. Angebote: ihm · sie · ihn · ihnen → Lösung: In die Lücke passt „ihnen“.
   - Nr. 6: Ersetze „einen Affen“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Mädchen füttert ___. Angebote: ihn · sie · ihnen · es → Lösung: In die Lücke passt „ihn“.
-  - Nr. 7: Ersetze „die Briefe“ durch ein Personalpronomen. Welches passt in die Lücke? Die Freundin sucht ___ des Elefanten. Angebote: ihnen · ihr · sie · ihm → Lösung: In die Lücke passt „sie“.
-  - Nr. 8: Ersetze „die Gitarre“ durch ein Personalpronomen. Welches passt in die Lücke? Eine Tante bringt einem Mädchen ___. Angebote: sie · es · ihnen · ihm → Lösung: In die Lücke passt „sie“.
+  - Nr. 7: Ersetze „eine Gitarre“ durch ein Personalpronomen. Welches passt in die Lücke? Lampen fangen ___. Angebote: ihnen · ihr · sie · ihm → Lösung: In die Lücke passt „sie“.
+  - Nr. 8: Ersetze „einem Mädchen“ durch ein Personalpronomen. Welches passt in die Lücke? Eine Tante bringt ___ die Gitarre. Angebote: ihm · es · ihnen · ihn → Lösung: In die Lücke passt „ihm“.
   - Nr. 9: Ersetze „eine Rose“ durch ein Personalpronomen. Welches passt in die Lücke? Der Bruder gießt ___. Angebote: ihm · es · ihn · sie → Lösung: In die Lücke passt „sie“.
   - Nr. 10: Ersetze „die Kuh“ durch ein Personalpronomen. Welches passt in die Lücke? Die Oma sucht ___. Angebote: sie · ihnen · ihr · ihn → Lösung: In die Lücke passt „sie“.
-  - Nr. 11: Ersetze „Zeitungen“ durch ein Personalpronomen. Welches passt in die Lücke? Das Ei zeigt einer Freundin ___. Angebote: ihn · es · ihm · sie → Lösung: In die Lücke passt „sie“.
+  - Nr. 11: Ersetze „einer Freundin“ durch ein Personalpronomen. Welches passt in die Lücke? Das Ei zeigt ___ Zeitungen. Angebote: ihn · es · ihm · ihr → Lösung: In die Lücke passt „ihr“.
   - Nr. 12: Ersetze „einen Esel“ durch ein Personalpronomen. Welches passt in die Lücke? Der Opa streichelt ___. Angebote: ihr · sie · ihnen · ihn → Lösung: In die Lücke passt „ihn“.
-  - Nr. 13: Ersetze „ein Bett“ durch ein Personalpronomen. Welches passt in die Lücke? Der Opa baut ___ der Maus. Angebote: ihnen · sie · ihr · es → Lösung: In die Lücke passt „es“.
+  - Nr. 13: Ersetze „den Schwestern“ durch ein Personalpronomen. Welches passt in die Lücke? Eine Nachbarin schenkt ___ den Kaktus des Löwen. Angebote: es · sie · ihr · ihnen → Lösung: In die Lücke passt „ihnen“.
   - Nr. 14: Ersetze „Kühlschränke“ durch ein Personalpronomen. Welches passt in die Lücke? Die Ziegen putzen ___. Angebote: sie · ihnen · es · ihr → Lösung: In die Lücke passt „sie“.
   - Nr. 15: Ersetze „den Omas“ durch ein Personalpronomen. Welches passt in die Lücke? Die Schwester kauft ___ die Rose. Angebote: ihr · ihm · ihnen · es → Lösung: In die Lücke passt „ihnen“.
   - Nr. 16: Ersetze „das Sofa“ durch ein Personalpronomen. Welches passt in die Lücke? Freundinnen bauen ___. Angebote: ihr · ihnen · es · ihn → Lösung: In die Lücke passt „es“.
@@ -171,9 +171,9 @@ Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
   - Nr. 18: Ersetze „den Nachbarinnen“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Tisch zeigt ___ den Hund. Angebote: es · ihnen · ihr · ihn → Lösung: In die Lücke passt „ihnen“.
   - Nr. 19: Ersetze „eine Lampe“ durch ein Personalpronomen. Welches passt in die Lücke? Tassen waschen ___. Angebote: ihm · ihn · sie · ihr → Lösung: In die Lücke passt „sie“.
   - Nr. 20: Ersetze „die Hamster“ durch ein Personalpronomen. Welches passt in die Lücke? Die Kinder waschen ___. Angebote: ihnen · sie · es · ihr → Lösung: In die Lücke passt „sie“.
-  - Nr. 21: Ersetze „eine Möhre“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Esel schenkt einer Lehrerin ___. Angebote: es · sie · ihm · ihnen → Lösung: In die Lücke passt „sie“.
-  - Nr. 22: Ersetze „der Lehrerin“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Kind zeigt ___ die Blume des Freundes. Angebote: ihnen · ihm · ihn · ihr → Lösung: In die Lücke passt „ihr“.
-  - Nr. 23: Ersetze „die Nudel“ durch ein Personalpronomen. Welches passt in die Lücke? Schuhe schenken einem Kind ___. Angebote: ihr · sie · ihn · es → Lösung: In die Lücke passt „sie“.
+  - Nr. 21: Ersetze „einer Lehrerin“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Esel schenkt ___ eine Möhre. Angebote: es · ihr · ihm · ihnen → Lösung: In die Lücke passt „ihr“.
+  - Nr. 22: Ersetze „der Lehrerin“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Kind zeigt ___ die Blume des Babys. Angebote: ihnen · ihm · ihn · ihr → Lösung: In die Lücke passt „ihr“.
+  - Nr. 23: Ersetze „einem Kind“ durch ein Personalpronomen. Welches passt in die Lücke? Schuhe schenken ___ die Nudel. Angebote: sie · ihm · ihr · es → Lösung: In die Lücke passt „ihm“.
   - Nr. 24: Ersetze „der Nachbarin“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Freund bringt ___ eine Tomate. Angebote: ihm · ihn · ihr · sie → Lösung: In die Lücke passt „ihr“.
   - Nr. 25: Ersetze „der Schwester“ durch ein Personalpronomen. Welches passt in die Lücke? Die Omas kaufen ___ einen Brief. Angebote: ihm · ihr · sie · es → Lösung: In die Lücke passt „ihr“.
   - Nr. 26: Ersetze „einem Lehrer“ durch ein Personalpronomen. Welches passt in die Lücke? Schwestern leihen ___ die Gitarren. Angebote: ihn · ihm · ihnen · sie → Lösung: In die Lücke passt „ihm“.
@@ -187,9 +187,9 @@ Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
   - Nr. 34: Ersetze „einer Nachbarin“ durch ein Personalpronomen. Welches passt in die Lücke? Die Schwester gibt ___ den Toaster. Angebote: ihnen · es · ihr · ihm → Lösung: In die Lücke passt „ihr“.
   - Nr. 35: Ersetze „die Bücher“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Krokodil liest ___. Angebote: es · sie · ihnen · ihn → Lösung: In die Lücke passt „sie“.
   - Nr. 36: Ersetze „den Tisch“ durch ein Personalpronomen. Welches passt in die Lücke? Die Opas bauen ___. Angebote: ihm · ihn · ihr · es → Lösung: In die Lücke passt „ihn“.
-  - Nr. 37: Ersetze „eine Lampe“ durch ein Personalpronomen. Welches passt in die Lücke? Die Opas geben den Mäusen ___. Angebote: es · sie · ihnen · ihm → Lösung: In die Lücke passt „sie“.
-  - Nr. 38: Ersetze „den Lehrern“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Kind schickt ___ die Bälle der Tante. Angebote: ihnen · ihn · sie · ihm → Lösung: In die Lücke passt „ihnen“.
-  - Nr. 39: Ersetze „die Äpfel“ durch ein Personalpronomen. Welches passt in die Lücke? Der Freund bringt der Lehrerin ___. Angebote: ihr · sie · es · ihm → Lösung: In die Lücke passt „sie“.
+  - Nr. 37: Ersetze „den Mäusen“ durch ein Personalpronomen. Welches passt in die Lücke? Die Opas geben ___ eine Lampe. Angebote: sie · ihnen · es · ihm → Lösung: In die Lücke passt „ihnen“.
+  - Nr. 38: Ersetze „den Lehrern“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Kind schickt ___ die Bälle des Kaninchens. Angebote: ihnen · ihn · sie · ihm → Lösung: In die Lücke passt „ihnen“.
+  - Nr. 39: Ersetze „der Lehrerin“ durch ein Personalpronomen. Welches passt in die Lücke? Der Freund bringt ___ die Äpfel. Angebote: sie · ihr · es · ihm → Lösung: In die Lücke passt „ihr“.
   - Nr. 40: Ersetze „den Opas“ durch ein Personalpronomen. Welches passt in die Lücke? Die Lampe zeigt ___ Elefanten des Pferdes. Angebote: ihn · ihm · ihr · ihnen → Lösung: In die Lücke passt „ihnen“.
   - Nr. 41: Ersetze „die Blumen“ durch ein Personalpronomen. Welches passt in die Lücke? Lehrer gießen ___. Angebote: sie · ihnen · ihr · es → Lösung: In die Lücke passt „sie“.
   - Nr. 42: Ersetze „die Tomaten“ durch ein Personalpronomen. Welches passt in die Lücke? Die Lehrer kochen ___. Angebote: sie · ihm · es · ihr → Lösung: In die Lücke passt „sie“.
