@@ -9,7 +9,7 @@ intro: |
   neu. Manche sind ein bisschen verrückt: „Eine Giraffe putzt das Klavier.“ Das ist Absicht. Die Wortart hängt am
   Bau des Satzes, nicht am Sinn.
 languages: [de]
-chapters: [nomen]
+chapters: [nomen, faelle, verben, adjektive, konjunktionen, pronomen]
 tutor:
   rules: |
     Die App übt Wortarten mit Proben (Artikelprobe, Konjugationsprobe, Steigerungsprobe, Beugeprobe, Frageprobe

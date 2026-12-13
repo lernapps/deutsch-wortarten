@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die vier Fälle"
+summary: "Das Fach Nomen bekommt vier Schubladen: Nominativ, Genitiv, Dativ, Akkusativ. Dazu öffnet sich das Fach Präposition."
+pages: ["frageprobe", "deklinieren", "praepositionen", "wo-oder-wohin"]

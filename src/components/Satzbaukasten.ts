@@ -1113,6 +1113,8 @@ export function gruppeInFall(satz: Satz, karte: number, kasus: Kasus, lex: Lexik
     } else if (w.wortart === "nomen") t = haupt(nomenForm(n, kasus, numerus));
     else if (w.wortart === "praeposition") continue;
     teile.push(erstes ? gross(t) : t);
+    // nur die Gruppe bis zum Nomen: ein Genitivattribut danach behält seinen Fall
+    if (w === nomen) break;
   }
   return teile.join(" ");
 }
@@ -1127,7 +1129,7 @@ export function falsch(satz: Satz, merkmal: string, seed: number, lex: Lexikon):
   for (const w of satz.woerter) {
     if (merkmal === "kasus" && w.wortart === "nomen" && w.merkmale.kasus) {
       const k = satz.karten[w.karte];
-      if (!k || k.form !== "nominalgruppe") continue;
+      if (!k || (k.form !== "nominalgruppe" && k.form !== "praepositionalgruppe")) continue;
       const richtig = gruppeInFall(satz, w.karte, w.merkmale.kasus, lex);
       for (const kasus of KASUS) {
         if (kasus === w.merkmale.kasus) continue;

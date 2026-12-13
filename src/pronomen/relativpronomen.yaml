@@ -1,0 +1,146 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Relativpronomen"
+description: "Relativpronomen erkennen und „das“ als Artikel, Demonstrativ- oder Relativpronomen bestimmen."
+competencies: ["pronomen"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Der Toaster, der singt"
+    blocks:
+      - type: "text"
+        text: "„Dieser Toaster gehört meiner Tante, **die** ihn jeden Morgen streichelt.“ Das Wort „die“ steht für „meiner Tante“\nund leitet einen Nebensatz ein. Das gebeugte Verb „streichelt“ steht am Ende. So ein Wort heißt **Relativpronomen**."
+      - type: "vue-component"
+        id: "rel-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["relativ", "relativ-ding"]
+          frage: "pronomenart"
+          anzahl: 2
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["demonstrativ", "relativ"]
+              seed: 1
+          rejected:
+            - answer: ["personal", "relativ"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Der, die, das – dreimal anders"
+    blocks:
+      - type: "definition"
+        term: "Relativpronomen"
+        explanation: "Es bezieht sich auf ein Nomen davor und leitet einen Nebensatz ein: der, die, das, welcher. Das gebeugte Verb steht am Ende des Nebensatzes."
+      - type: "table"
+        caption: "Was ist „das“?"
+        header: ["Satz", "„das“ ist …", "Probe"]
+        rows:
+          - ["**Das** Buch ist spannend.", "Artikel", "Ein Nomen folgt."]
+          - ["**Das** gehört mir.", "Demonstrativpronomen", "„dieses“ passt."]
+          - ["Das Buch, **das** ich lese, …", "Relativpronomen", "„welches“ passt."]
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "das"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["relativ-ding", "demonstrativ", "relativ"]
+          frage: "das"
+          anzahl: 2
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["relativ"]
+              seed: 1
+          rejected:
+            - answer: ["artikel"]
+              seed: 1
+      - type: "single-choice"
+        id: "das-buch"
+        text: "„Das Buch, das ich lese, ist spannend.“ Was ist das zweite „das“?"
+        options:
+          - text: "ein Relativpronomen"
+            correct: true
+            info: "Richtig: Es bezieht sich auf „Das Buch“ und leitet einen Nebensatz ein. „welches“ passt."
+          - text: "ein Artikel"
+            correct: false
+            info: "Nach dem zweiten „das“ folgt kein Nomen. Probier „welches“."
+          - text: "ein Demonstrativpronomen"
+            correct: false
+            info: "„dieses“ passt hier nicht. „welches“ passt: Es ist ein Relativpronomen."
+        explanation: "Kannst du „welches“ einsetzen, ist „das“ ein Relativpronomen."
+      - type: "true-false"
+        id: "verb-ende"
+        text: "Im Nebensatz mit einem Relativpronomen steht das gebeugte Verb am Ende."
+        answer: true
+        explanation: "Richtig: …, die ihn jeden Morgen streichelt. Wie nach „weil“ wandert das Verb ans Ende."
+      - type: "vue-component"
+        id: "pronart-rel"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["relativ", "relativ-objekt", "demonstrativ"]
+          frage: "pronomenart"
+          anzahl: 2
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["demonstrativ", "relativ"]
+              seed: 1
+          rejected:
+            - answer: ["personal", "relativ"]
+              seed: 1
+      - type: "text"
+        text: "Jetzt sind alle acht Fächer offen. Auf der letzten Seite sortierst du ganze Sätze."

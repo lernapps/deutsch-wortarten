@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Adjektive erkennen und steigern"
+description: "Adjektive mit der Steigerungsprobe finden: Positiv, Komparativ, Superlativ."
+competencies: ["adjektiv-und-steigerung"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "groß, größer, am größten"
+    blocks:
+      - type: "text"
+        text: "Ein neues Fach: **Adjektiv**. Adjektive sagen, wie etwas ist: die **gelbe** Banane. Viele kannst du steigern: gelb, gelber, am gelbsten."
+      - type: "vue-component"
+        id: "steig-einstieg"
+        component: "WortProbe"
+        props:
+          probe: "steigerung"
+          plaene: ["adjektiv-attribut", "adjektiv-sein"]
+          woerter: ["adjektiv", "nomen", "verb"]
+          schluesse: ["nomen", "verb", "adjektiv"]
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer:
+                ergebnis: "nein"
+                schluss: "nomen"
+              seed: 1
+          rejected:
+            - answer:
+                ergebnis: "nein"
+                schluss: "verb"
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Die Steigerungsprobe"
+    blocks:
+      - type: "definition"
+        term: "Adjektiv"
+        explanation: "Ein Wort, das sagt, wie etwas ist: groß, gelb, leise. Es steht zwischen Artikel und Nomen (die gelbe Banane) oder nach „sein“ (die Banane ist gelb)."
+      - type: "definition"
+        term: "Steigerungsprobe"
+        explanation: "Du versuchst, ein Wort zu steigern: gelb, gelber, am gelbsten. Geht das, ist es oft ein Adjektiv."
+      - type: "table"
+        caption: "Die drei Stufen"
+        header: ["Positiv", "Komparativ", "Superlativ"]
+        rows:
+          - ["gelb", "gelber", "am gelbsten"]
+          - ["groß", "größer", "am größten"]
+          - ["gut", "besser", "am besten"]
+      - type: "text"
+        text: "Zwischen Artikel und Nomen bekommt das Adjektiv eine Endung: die gelb**e** Banane, mit der gelb**en** Banane."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "adj-regal"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv"]
+          plaene: ["adjektiv-attribut"]
+          markieren: ["nomen", "verb", "adjektiv", "artikel"]
+          anzahl: 7
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["artikel", "adjektiv", "nomen", "verb", "artikel", "nomen"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "adjektiv", "nomen", "verb", "artikel", "nomen"]
+              seed: 1
+      - type: "vue-component"
+        id: "stufe"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["adjektiv-sein"]
+          frage: "stufe"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["komparativ"]
+              seed: 1
+          rejected:
+            - answer: ["positiv"]
+              seed: 1
+      - type: "matching"
+        id: "unregelmaessig"
+        text: "Manche Adjektive steigert man unregelmäßig. Ordne den Komparativ zu."
+        pairs:
+          - left: "gut"
+            right: "besser"
+          - left: "viel"
+            right: "mehr"
+          - left: "hoch"
+            right: "höher"
+        explanation: "gut, besser, am besten; viel, mehr, am meisten; hoch, höher, am höchsten."
+        distractors: ["guter"]
+      - type: "vue-component"
+        id: "steigerung"
+        component: "WortProbe"
+        props:
+          probe: "steigerung"
+          plaene: ["adjektiv-attribut", "nominal"]
+          woerter: ["adjektiv", "nomen", "verb"]
+          schluesse: ["nomen", "verb", "adjektiv"]
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer:
+                ergebnis: "nein"
+                schluss: "nomen"
+              seed: 1
+          rejected:
+            - answer:
+                ergebnis: "nein"
+                schluss: "verb"
+              seed: 1
+      - type: "text"
+        text: "Auf der nächsten Seite vergleichst du mit „als“ und „wie“."

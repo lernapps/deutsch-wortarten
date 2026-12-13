@@ -49,20 +49,22 @@ const faelle: Props[] = [
                 ? ["praep", "wechsel-wo"]
                 : ["faelle", "konjugation"],
   })),
-  ...["plural", "fall", "ersatz", "personalform", "steigerung", "konjunktion", "artikel"].map((frage): Props => ({
-    ...basis,
-    modus: "bilden",
-    frage,
-    faecher: alle,
-    plaene:
-      frage === "steigerung"
-        ? ["adjektiv-sein"]
-        : frage === "konjunktion"
-          ? ["verbunden-neben", "verbunden-unter"]
-          : frage === "personalform"
-            ? ["konjugation"]
-            : ["nominal", "faelle"],
-  })),
+  ...["plural", "fall", "praepfall", "ersatz", "personalform", "steigerung", "konjunktion", "artikel"].map(
+    (frage): Props => ({
+      ...basis,
+      modus: "bilden",
+      frage,
+      faecher: alle,
+      plaene:
+        frage === "steigerung"
+          ? ["adjektiv-sein"]
+          : frage === "konjunktion"
+            ? ["verbunden-neben", "verbunden-unter"]
+            : frage === "personalform"
+              ? ["konjugation"]
+              : ["nominal", "faelle"],
+    }),
+  ),
 ];
 
 test("jeder Modus: Lösung richtig, falsche Antwort falsch, Meldungen fertig", () => {

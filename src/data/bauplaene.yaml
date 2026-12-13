@@ -287,3 +287,48 @@
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+
+# Kapitel 2 ohne Präpositionen (Frageprobe), Kapitel 3 mit Verben mit Besonderheiten im Präsens
+- id: faelle-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, genitiv: 0.35, begleiter: [bestimmt, unbestimmt] }
+- id: konjugation-besonders
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    {
+      ids:
+        [
+          lesen,
+          essen,
+          tragen,
+          waschen,
+          sehen,
+          werfen,
+          fangen,
+          fuettern,
+          streicheln,
+          wandern,
+          laecheln,
+          schlafen,
+          helfen,
+          geben,
+        ],
+    }
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [pronomen, pronomen, nominalgruppe],
+        person: [2, 3, 2, 3, 1],
+        begleiter: [bestimmt, unbestimmt],
+      }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }

@@ -230,16 +230,18 @@ function wortartAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   const markieren = d.markieren ?? WORTARTEN;
   const ws = satz.woerter.filter((w) => fragbar(w) && markieren.includes(w.wortart));
   if (!ws.some((w) => d.faecher.includes(w.wortart))) return undefined;
-  // alle Wörter der offenen Fächer, dazu andere, bis `anzahl` erreicht ist
-  const offen = ws.filter((w) => d.faecher.includes(w.wortart));
+  // alle Wörter der offenen Fächer (bei vielen eine bunte Auswahl), dazu andere, bis `anzahl` erreicht ist
+  const anzahl = d.anzahl ?? 4;
+  const alleOffen = ws.filter((w) => d.faecher.includes(w.wortart));
+  const offen = alleOffen.length > anzahl ? auswaehlen(alleOffen, anzahl, seed, (w) => w.wortart) : alleOffen;
   const andere = auswaehlen(
     ws.filter((w) => !d.faecher.includes(w.wortart)),
-    Math.max(1, (d.anzahl ?? 4) - offen.length),
+    Math.max(alleOffen.length > anzahl ? 0 : 1, anzahl - offen.length),
     seed,
     (w) => w.wortart,
   );
   const gewaehlt = [...offen, ...andere].sort((a, b) => a.i - b.i);
-  if (offen.length > 6) return undefined;
+  if (offen.length === 0) return undefined;
   const t = basis(satz, d, text(d, "auftrag.wortart"));
   t.markiert = gewaehlt.map((w) => w.i);
   t.loesung = gewaehlt.map((w) => (d.faecher.includes(w.wortart) ? w.wortart : "rest"));
@@ -326,6 +328,28 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
       for (const a of andere)
         if (a && a !== ziel) optionen.push({ text: a, grund: falschGrund("grund.ersatz", { gruppe }) });
     }
+  } else if (frage === "praepfall") {
+    // die Nominalgruppe hinter einer Präposition in den Fall setzen, den die Präposition verlangt
+    const ws = satz.woerter.filter((w) => {
+      const k = satz.karten[w.karte];
+      return (
+        w.wortart === "nomen" &&
+        k?.form === "praepositionalgruppe" &&
+        gruppenIndizes(satz, w)[0] === (k.woerter[1] ?? -1)
+      );
+    });
+    const n = ws.length > 0 ? z.wahl(ws) : undefined;
+    const k = n ? satz.karten[n.karte] : undefined;
+    const praep = k ? satz.woerter[k.woerter[0] ?? -1] : undefined;
+    if (!n || !praep) return undefined;
+    t.luecke = gruppenIndizes(satz, n);
+    richtig = [gruppeVon(satz, n)];
+    t.auftrag = text(d, "bilden.praepfall", { praep: praep.text.toLowerCase() });
+    for (const f of falsch(satz, "kasus", seed, lex).filter((f) => f.wort === n.i && f.wert !== "nom"))
+      optionen.push({
+        text: f.text,
+        grund: falschGrund("grund.praepfall", { wert: text(d, `wert.${f.wert}`), praep: praep.text.toLowerCase() }),
+      });
   } else if (frage === "personalform") {
     const ws = satz.woerter.filter((w) => w.wortart === "verb" && w.merkmale.finit);
     const v = ws.length > 0 ? z.wahl(ws) : undefined;

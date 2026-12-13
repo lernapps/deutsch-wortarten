@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Konjunktionen"
+summary: "Das Fach Konjunktion öffnet sich. Die Probe: Wohin wandert das gebeugte Verb?"
+pages: ["verb-wandert", "saetze-verbinden"]

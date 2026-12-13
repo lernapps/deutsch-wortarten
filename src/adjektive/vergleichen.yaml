@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Vergleichen mit Adjektiven"
+description: "Komparativ und Superlativ richtig bilden, auch die unregelmäßigen, und mit „als“ vergleichen."
+competencies: ["adjektiv-und-steigerung"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Größer als oder größer wie?"
+    blocks:
+      - type: "text"
+        text: "„Die Giraffe ist größer ___ der Hund.“ Welches Wort passt?"
+      - type: "single-choice"
+        id: "als-wie"
+        text: "Welches Wort passt in „Die Giraffe ist größer ___ der Hund.“?"
+        options:
+          - text: "als"
+            correct: true
+            info: "Richtig. Nach dem Komparativ steht „als“."
+          - text: "wie"
+            correct: false
+            info: "„wie“ steht nach dem Positiv: so groß wie. Nach „größer“ steht „als“."
+          - text: "so"
+            correct: false
+            info: "„so“ steht vor dem Positiv: so groß wie. Nach „größer“ steht „als“."
+        explanation: "Gleich: so groß wie. Ungleich: größer als."
+  - type: "section"
+    id: "probe"
+    title: "Umlaut und unregelmäßige Formen"
+    blocks:
+      - type: "table"
+        caption: "Steigerung mit Besonderheiten"
+        header: ["Positiv", "Komparativ", "Superlativ"]
+        rows:
+          - ["alt", "älter", "am ältesten"]
+          - ["kurz", "kürzer", "am kürzesten"]
+          - ["hoch", "höher", "am höchsten"]
+          - ["gut", "besser", "am besten"]
+          - ["viel", "mehr", "am meisten"]
+      - type: "note"
+        title: "Merke"
+        blocks:
+          - type: "text"
+            text: "Nach einem Komparativ steht „als“: kälter als. Gleiches vergleichst du mit „so … wie“: so kalt wie. Viele kurze Adjektive bekommen einen Umlaut: alt, älter."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "steigerung-bilden"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["adjektiv-sein"]
+          frage: "steigerung"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "lauter"
+              seed: 1
+          rejected:
+            - answer: "am lautesten"
+              seed: 1
+      - type: "vue-component"
+        id: "stufe-2"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["adjektiv-sein"]
+          frage: "stufe"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["komparativ"]
+              seed: 1
+          rejected:
+            - answer: ["positiv"]
+              seed: 1
+      - type: "multiple-choice"
+        id: "superlative"
+        text: "Welche Superlative sind richtig?"
+        options:
+          - text: "am besten"
+            correct: true
+            info: "Richtig: gut, besser, am besten."
+          - text: "am gutesten"
+            correct: false
+            info: "„gut“ wird unregelmäßig gesteigert: am besten."
+          - text: "am höchsten"
+            correct: true
+            info: "Richtig: hoch, höher, am höchsten."
+          - text: "am hochsten"
+            correct: false
+            info: "Bei „hoch“ kommt ein Umlaut dazu: am höchsten."
+          - text: "am meisten"
+            correct: true
+            info: "Richtig: viel, mehr, am meisten."
+        explanation: "gut, viel und hoch werden unregelmäßig gesteigert."
+      - type: "vue-component"
+        id: "steigerung-bilden-2"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["adjektiv-sein"]
+          frage: "steigerung"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "lauter"
+              seed: 1
+          rejected:
+            - answer: "am lautesten"
+              seed: 1
+      - type: "text"
+        text: "Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: das Adverb."

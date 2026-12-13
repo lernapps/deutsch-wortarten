@@ -237,6 +237,8 @@
     text: "Stell die vier Fragen mit dem Verb „{verb}“: Wer oder was? Wessen? Wem? Wen oder was? Welche führt genau zu „{gruppe}“?",
   }
 - { id: hinweis.steigerung.adverb, text: "Die Steigerungsprobe allein entscheidet nicht. Mach die Beugeprobe." }
+- { id: bilden.praepfall, text: "Welche Form passt hinter „{praep}“ in die Lücke?" }
+- { id: grund.praepfall, text: "Das ist der {wert}. Frag: Welchen Fall verlangt „{praep}“ hier?" }
 - { id: schluss.falsch, text: Die Probe stimmt. Was folgt daraus? }
 - { id: probe.fehlt, text: Mach zuerst die Probe. }
 - { id: schluss.fehlt, text: Zieh jetzt den Schluss. }

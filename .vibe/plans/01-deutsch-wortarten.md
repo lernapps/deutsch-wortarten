@@ -327,14 +327,15 @@ page, which a link. -->
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 fertig: artikel, genus, numerus mit Regal merkmal und bilden
-- [ ] Kapitel 2: Baupläne faelle, praep, wechsel; WortProbe fall; Seiten frageprobe, deklinieren, praepositionen, wo-oder-wohin
-- [ ] Kapitel 3: Bauplan konjugation, WortProbe konjugation; Seiten konjugationsprobe, person-und-numerus, besonderheiten
-- [ ] Kapitel 4: Baupläne adjektiv, adverb; WortProbe steigerung und beugen; Seiten steigern, vergleichen, adverbien
-- [ ] Kapitel 5: Baupläne verbunden-neben, verbunden-unter; Seiten verb-wandert, saetze-verbinden
-- [ ] Kapitel 6: Baupläne pronomen, relativ, alles; Seiten personalpronomen, begleiter, relativpronomen, volles-regal
+      Creator: Orchestrator, 2026-12-13: fachlich und didaktisch gut; klein: true bestätigt; reason nennt die Probe, nicht Ergebnis und Schluss (Tooling gewinnt, K-03 geändert); übrige 19 Seiten nach dem Muster bauen; Aussehen und Ton prüft der Mensch, sobald die Vorschau geht.
+- [x] Kapitel 1 fertig: artikel, genus, numerus mit Regal merkmal und bilden
+- [x] Kapitel 2: Baupläne faelle, praep, wechsel; WortProbe fall; Seiten frageprobe, deklinieren, praepositionen, wo-oder-wohin
+- [x] Kapitel 3: Bauplan konjugation, WortProbe konjugation; Seiten konjugationsprobe, person-und-numerus, besonderheiten
+- [x] Kapitel 4: Baupläne adjektiv, adverb; WortProbe steigerung und beugen; Seiten steigern, vergleichen, adverbien
+- [x] Kapitel 5: Baupläne verbunden-neben, verbunden-unter; Seiten verb-wandert, saetze-verbinden
+- [x] Kapitel 6: Baupläne pronomen, relativ, alles; Seiten personalpronomen, begleiter, relativpronomen, volles-regal
 - [ ] Wortlisten an Wiktionary, Duden und DWDS prüfen und die Zahl der geprüften Formen unter Notes festhalten
 - [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->

@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Verben mit Besonderheiten"
+description: "Präsensformen mit Vokalwechsel (du liest, er fährt) und von Verben auf -eln und -ern bilden."
+competencies: ["verb-konjugieren"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Du lest oder du liest?"
+    blocks:
+      - type: "text"
+        text: "Bei manchen Verben reicht es nicht, nur die Endung anzuhängen. Welche Form ist richtig?"
+      - type: "single-choice"
+        id: "liest"
+        text: "„du ___ (lesen)“: Welche Form passt?"
+        options:
+          - text: "liest"
+            correct: true
+            info: "Richtig. Bei „lesen“ wird das e zu ie: du liest, er liest."
+          - text: "lest"
+            correct: false
+            info: "„lest“ passt zu „ihr“. Bei „du“ ändert sich bei „lesen“ der Vokal."
+          - text: "lesst"
+            correct: false
+            info: "So gibt es das Wort nicht. Bei „du“ heißt es „liest“."
+        explanation: "Bei „lesen“ ändert sich bei „du“ und „er, sie, es“ der Vokal: du liest, er liest."
+  - type: "section"
+    id: "probe"
+    title: "Vokalwechsel und -eln, -ern"
+    blocks:
+      - type: "table"
+        caption: "Vokalwechsel bei du und er, sie, es"
+        header: ["Infinitiv", "du", "er, sie, es", "ihr"]
+        rows:
+          - ["lesen", "liest", "liest", "lest"]
+          - ["essen", "isst", "isst", "esst"]
+          - ["tragen", "trägst", "trägt", "tragt"]
+          - ["helfen", "hilfst", "hilft", "helft"]
+      - type: "text"
+        text: "Der Vokal wechselt nur bei „du“ und bei „er, sie, es“. Bei „ihr“ bleibt er: ihr lest. Verben auf -eln und -ern haben\nbei „ich“ zwei richtige Formen: ich lächle oder ich lächele, ich wandere oder ich wandre."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "besonders"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation-besonders"]
+          frage: "personalform"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "hilfst"
+              seed: 1
+          rejected:
+            - answer: "helfe"
+              seed: 1
+      - type: "vue-component"
+        id: "besonders-person"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation-besonders"]
+          frage: "person"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["2.sg"]
+              seed: 1
+          rejected:
+            - answer: ["1.sg"]
+              seed: 1
+      - type: "true-false"
+        id: "wandern"
+        text: "Bei „wandern“ ist „ich wandere“ richtig und „ich wandre“ auch."
+        answer: true
+        explanation: "Bei Verben auf -ern sind beide Formen richtig: ich wandere, ich wandre."
+      - type: "multiple-choice"
+        id: "vokal"
+        text: "Welche Formen sind richtig?"
+        options:
+          - text: "er isst"
+            correct: true
+            info: "Richtig: essen – er isst."
+          - text: "du trägst"
+            correct: true
+            info: "Richtig: tragen – du trägst."
+          - text: "er helft"
+            correct: false
+            info: "Bei „er“ wechselt der Vokal: er hilft. „helft“ passt zu „ihr“."
+          - text: "ihr lest"
+            correct: true
+            info: "Richtig: Bei „ihr“ bleibt der Vokal: ihr lest."
+          - text: "du fangst"
+            correct: false
+            info: "Bei „fangen“ heißt es „du fängst“."
+        explanation: "Der Vokal wechselt bei „du“ und „er, sie, es“, nicht bei „ihr“."
+      - type: "text"
+        text: "Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer."
