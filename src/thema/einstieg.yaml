@@ -8,6 +8,19 @@ blocks:
     blocks:
       - type: text
         text: Ersetze diese Seite durch die erste geplante.
+      - type: vue-component
+        component: Tmp
+        props:
+          {
+            a: { data: nomen },
+            b: { data: verben },
+            c: { data: adjektive },
+            d: { data: adverbien },
+            e: { data: praepositionen },
+            f: { data: konjunktionen },
+            g: { data: bauplaene },
+          }
+        nojs: x
   - type: section
     id: uebung
     title: Aufgaben
