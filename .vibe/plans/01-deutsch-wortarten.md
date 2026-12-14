@@ -409,8 +409,9 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Mensch über den Orchestrator, 2026-12-14: Deine App darf online gehen. PR #1 per Squash nach main mergen, Deploy abwarten, App prüfen, melden.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
