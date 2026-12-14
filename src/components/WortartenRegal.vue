@@ -3,7 +3,7 @@
 // Regal: links die Wortarten, die ihre Form ändern, rechts die, die gleich bleiben. Modus wortart: Karte wählen,
 // dann Fach wählen. Modus merkmal: je markierter Karte einen Wert wählen. Modus bilden: die Form für die Lücke
 // wählen. Die Logik ist in WortartenRegal.ts; „Prüfen“ und Rückmeldung zeichnet die Runtime.
-import { computed, ref, useId } from "vue";
+import { computed, ref, useId, watch } from "vue";
 import { generate, type Answer } from "./WortartenRegal.ts";
 
 const props = defineProps<{
@@ -103,6 +103,15 @@ const nach = computed(() => new Map(task.value.satz.luecken.map((l) => [l.nach, 
 const platz = ref<string[]>(task.value.markiert.map(() => ""));
 const form = ref("");
 const gewaehlt = ref(-1);
+// eine neue Aufgabe (neuer Seed) leert die Eingabe; nie beim „Prüfen“
+watch(
+  () => props.seed,
+  () => {
+    platz.value = task.value.markiert.map(() => "");
+    form.value = "";
+    gewaehlt.value = -1;
+  },
+);
 const fachName = (f: string) => task.value.faecher.find((x) => x.id === f)?.text ?? t("regal.kein-fach");
 
 const zeige = (s: string) => (task.value.klein ? s.toLowerCase() : s);

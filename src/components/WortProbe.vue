@@ -3,7 +3,7 @@
 // docs/konzepte/K-03-proben.md im Branch konzepte/deutsch von lernapps/app-templates. Kopien nennen diese Herkunft.
 // Oben der Satz mit dem befragten Wort (Rahmen und fett), darunter erst die Probe, dann der Schluss. Die Logik ist
 // in WortProbe.ts; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
-import { computed, ref, useId } from "vue";
+import { computed, ref, useId, watch } from "vue";
 import { generate, type Answer } from "./WortProbe.ts";
 
 const props = defineProps<{
@@ -92,6 +92,14 @@ const emit = defineEmits<{ answer: [Answer | undefined] }>();
 const task = computed(() => generate(props.seed, props));
 const ergebnis = ref("");
 const schluss = ref("");
+// eine neue Aufgabe (neuer Seed) leert die Eingabe; nie beim „Prüfen“
+watch(
+  () => props.seed,
+  () => {
+    ergebnis.value = "";
+    schluss.value = "";
+  },
+);
 const id = useId();
 const t = (key: string) => props.texte.find((x) => x.id === key)?.text ?? key;
 const zeige = (s: string) => (props.klein ? s.toLowerCase() : s);
