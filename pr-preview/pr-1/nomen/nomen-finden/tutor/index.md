@@ -50,7 +50,7 @@ Mit der Artikelprobe Nomen im Satz finden: das erste Fach im Wortarten-Regal.
 
 ### Das erste Fach
 
-Unten steht ein Satz als Reihe von Wortkarten. Darunter steht das **Wortarten-Regal**. Links stehen
+Unten steht das **Wortarten-Regal**. Darunter liegt ein Satz als Reihe von Wortkarten. Links stehen
 Wortarten, die ihre Form ändern können, rechts die, die immer gleich bleiben. Gestrichelte Fächer sind noch
 zu. Heute ist nur ein Fach offen: **Nomen**.
 
