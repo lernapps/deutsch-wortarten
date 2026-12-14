@@ -148,6 +148,47 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
 <template>
   <div class="regal">
     <p class="regal-auftrag">{{ task.auftrag }}</p>
+    <!-- erst das Modell (das Regal), dann die Wortkarten (README der Konzepte) -->
+    <template v-if="task.modus === 'wortart'">
+      <div class="regal-gestell" role="group" :aria-label="t('regal.name')">
+        <div
+          v-for="s in ['links', 'rechts', 'rest'].filter((x) => seite(x).length > 0)"
+          :key="s"
+          class="regal-seite"
+          :class="`regal-${s}`"
+        >
+          <p v-if="s !== 'rest'" class="regal-seitenname">{{ t(`regal.${s}`) }}</p>
+          <div class="regal-faecher">
+            <div v-for="f in seite(s)" :key="f.id" class="regal-fach" :class="{ 'regal-zu': !f.offen }">
+              <button v-if="f.offen" type="button" class="regal-fachknopf" @click="lege(f.id)">{{ f.text }}</button>
+              <p v-else class="regal-fachname">
+                {{ f.text }} <span class="regal-zuhinweis">({{ f.hinweis }})</span>
+              </p>
+              <ul
+                v-if="platz.some((p) => p === f.id)"
+                class="regal-inhalt"
+                :aria-label="t('regal.im-fach', { fach: f.text })"
+              >
+                <template v-for="(p, j) in platz" :key="j">
+                  <li v-if="p === f.id">
+                    <button
+                      type="button"
+                      class="regal-karte"
+                      :aria-label="
+                        t('regal.zurueck', { wort: zeige(task.satz.woerter[task.markiert[j] ?? -1]?.text ?? '') })
+                      "
+                      @click="zurueck(j)"
+                    >
+                      {{ zeige(task.satz.woerter[task.markiert[j] ?? -1]?.text ?? "") }}
+                    </button>
+                  </li>
+                </template>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
     <ul class="regal-satz" :aria-label="t('regal.karten')">
       <template v-for="w in task.satz.woerter" :key="w.i">
         <li v-if="task.luecke.includes(w.i)" v-show="w.i === task.luecke[0]" class="regal-luecke">
@@ -191,7 +232,6 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
         <li v-else class="regal-wort">{{ zeige(w.text) }}{{ nach.get(w.i) ?? "" }}</li>
       </template>
     </ul>
-
     <template v-if="task.modus === 'wortart'">
       <p class="regal-hinweis" aria-live="polite">
         {{
@@ -200,44 +240,6 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
             : t("regal.waehlen")
         }}
       </p>
-      <div class="regal-gestell" role="group" :aria-label="t('regal.name')">
-        <div
-          v-for="s in ['links', 'rechts', 'rest'].filter((x) => seite(x).length > 0)"
-          :key="s"
-          class="regal-seite"
-          :class="`regal-${s}`"
-        >
-          <p v-if="s !== 'rest'" class="regal-seitenname">{{ t(`regal.${s}`) }}</p>
-          <div class="regal-faecher">
-            <div v-for="f in seite(s)" :key="f.id" class="regal-fach" :class="{ 'regal-zu': !f.offen }">
-              <button v-if="f.offen" type="button" class="regal-fachknopf" @click="lege(f.id)">{{ f.text }}</button>
-              <p v-else class="regal-fachname">
-                {{ f.text }} <span class="regal-zuhinweis">({{ f.hinweis }})</span>
-              </p>
-              <ul
-                v-if="platz.some((p) => p === f.id)"
-                class="regal-inhalt"
-                :aria-label="t('regal.im-fach', { fach: f.text })"
-              >
-                <template v-for="(p, j) in platz" :key="j">
-                  <li v-if="p === f.id">
-                    <button
-                      type="button"
-                      class="regal-karte"
-                      :aria-label="
-                        t('regal.zurueck', { wort: zeige(task.satz.woerter[task.markiert[j] ?? -1]?.text ?? '') })
-                      "
-                      @click="zurueck(j)"
-                    >
-                      {{ zeige(task.satz.woerter[task.markiert[j] ?? -1]?.text ?? "") }}
-                    </button>
-                  </li>
-                </template>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
     </template>
 
     <fieldset v-if="task.modus === 'bilden'" class="regal-schublade">
@@ -325,6 +327,7 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
   font-weight: 700;
 }
 .regal-gestell {
+  margin-bottom: 0.75rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
