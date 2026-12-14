@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Bestimmte und unbestimmte Artikel"
+description: "Artikel erkennen und bestimmte von unbestimmten Artikeln unterscheiden: das zweite Fach im Regal."
+competencies: ["nomen-und-artikel"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Zwei Sätze, ein Unterschied"
+    blocks:
+      - type: "text"
+        text: "Lies die zwei Sätze: „Im Garten sitzt **ein** Igel.“ und „**Der** Igel frisst eine Schnecke.“ Beim ersten Mal ist der\nIgel neu. Beim zweiten Mal weißt du schon, welcher Igel gemeint ist. Das zeigt das kleine Wort vor dem Nomen: der\n**Artikel**. Heute öffnet sich sein Fach im Regal, direkt neben dem Fach Nomen."
+      - type: "vue-component"
+        id: "regal-artikel"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel"]
+          plaene: ["nominal", "adjektiv-attribut"]
+          markieren: ["nomen", "artikel", "verb", "adjektiv"]
+          anzahl: 6
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["artikel", "nomen", "rest", "artikel", "nomen", "nomen"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen", "rest", "artikel", "nomen", "nomen"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Der Artikel begleitet das Nomen"
+    blocks:
+      - type: "definition"
+        term: "Artikel"
+        explanation: "Ein Artikel begleitet ein Nomen und steht vor ihm: **der** Igel, **eine** Schnecke. Er ist ein Begleiter des Nomens."
+      - type: "definition"
+        term: "bestimmter Artikel"
+        explanation: "„der“, „die“, „das“: Du weißt schon, wer oder was gemeint ist."
+      - type: "definition"
+        term: "unbestimmter Artikel"
+        explanation: "„ein“, „eine“: Jemand oder etwas ist neu oder nicht genau bestimmt."
+      - type: "table"
+        caption: "Die Artikel im Nominativ"
+        header: ["Genus", "bestimmt", "unbestimmt"]
+        rows:
+          - ["Maskulinum", "der Igel", "ein Igel"]
+          - ["Femininum", "die Schnecke", "eine Schnecke"]
+          - ["Neutrum", "das Pferd", "ein Pferd"]
+          - ["Plural", "die Pferde", "Pferde (kein Artikel)"]
+      - type: "text"
+        text: "Artikel ändern ihre Form: der Igel, den Igel, dem Igel, einem Igel. Darum stehen sie links im Regal. Mehr dazu in Kapitel 2."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "artikelart"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal", "faelle-ohne"]
+          frage: "artikelart"
+          anzahl: 3
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["bestimmt", "bestimmt"]
+              seed: 1
+          rejected:
+            - answer: ["unbestimmt", "bestimmt"]
+              seed: 1
+      - type: "single-choice"
+        id: "igel-erzaehlen"
+        text: "Lena erzählt: „Im Garten sitzt ___ Igel. ___ Igel ist ganz klein.“ Welche Artikel passen in die Lücken?"
+        options:
+          - text: "ein … Der"
+            correct: true
+            info: "Richtig. Der Igel ist erst neu (unbestimmt), dann bekannt (bestimmt)."
+          - text: "der … Ein"
+            correct: false
+            info: "Beim ersten Mal ist der Igel neu. Dafür nimmt man den unbestimmten Artikel."
+          - text: "der … Der"
+            correct: false
+            info: "Beim ersten Mal kennt der Zuhörer den Igel noch nicht. Dann passt „ein“."
+          - text: "ein … Ein"
+            correct: false
+            info: "Beim zweiten Mal ist der Igel schon bekannt. Dann passt der bestimmte Artikel."
+        explanation: "Was neu ist, bekommt den unbestimmten Artikel. Was schon bekannt ist, bekommt den bestimmten Artikel."
+      - type: "multiple-choice"
+        id: "welche-artikel"
+        text: "Welche dieser Wörter sind Artikel?"
+        options:
+          - text: "dem"
+            correct: true
+            info: "„dem“ ist eine Form von „der“ oder „das“: dem Igel."
+          - text: "eine"
+            correct: true
+            info: "„eine“ ist der unbestimmte Artikel: eine Schnecke."
+          - text: "Igel"
+            correct: false
+            info: "„Igel“ ist ein Nomen. Der Artikel steht davor."
+          - text: "klein"
+            correct: false
+            info: "„klein“ beschreibt etwas. Es ist kein Artikel."
+          - text: "einen"
+            correct: true
+            info: "„einen“ ist eine Form von „ein“: einen Igel."
+        explanation: "Artikel sind „der“, „die“, „das“ und „ein“, „eine“ in all ihren Formen."
+      - type: "vue-component"
+        id: "regal-artikel-2"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel"]
+          plaene: ["faelle-ohne", "adjektiv-attribut"]
+          markieren: ["nomen", "artikel", "verb", "adjektiv"]
+          anzahl: 7
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["artikel", "nomen", "rest", "artikel", "nomen", "nomen"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen", "rest", "artikel", "nomen", "nomen"]
+              seed: 1
+      - type: "text"
+        text: "Jetzt stehen zwei Fächer. Auf der nächsten Seite bestimmst du das Geschlecht eines Nomens."

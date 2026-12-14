@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Genus: das grammatische Geschlecht"
+description: "Das Genus eines Nomens bestimmen: Maskulinum, Femininum oder Neutrum."
+competencies: ["genus-und-numerus"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Ist ein Mädchen weiblich?"
+    blocks:
+      - type: "text"
+        text: "Ein Mädchen ist ein Mensch, der weiblich ist. Trotzdem sagt man „**das** Mädchen“ mit dem Artikel „das“. Die Sprache\nhat ein eigenes Geschlecht für Wörter. Es heißt **Genus**."
+      - type: "single-choice"
+        id: "maedchen"
+        text: "Welches Genus hat „Mädchen“?"
+        options:
+          - text: "Neutrum, denn es heißt „das Mädchen“."
+            correct: true
+            info: "Richtig. Der Artikel vor der Grundform zeigt das Genus."
+          - text: "Femininum, denn ein Mädchen ist weiblich."
+            correct: false
+            info: "Das ist das natürliche Geschlecht. Das Genus zeigt der Artikel: das Mädchen."
+          - text: "Maskulinum, denn es endet auf -en."
+            correct: false
+            info: "Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen."
+        explanation: "Das grammatische Geschlecht muss nicht zum natürlichen passen. Es steht am Artikel."
+  - type: "section"
+    id: "probe"
+    title: "Der Artikel zeigt das Genus"
+    blocks:
+      - type: "definition"
+        term: "Genus"
+        explanation: "Das grammatische Geschlecht eines Nomens: Maskulinum (männlich, **der**), Femininum (weiblich, **die**) oder Neutrum (sächlich, **das**)."
+      - type: "text"
+        text: "So findest du das Genus: Setz das Nomen in die Grundform, wie es im Wörterbuch steht. Sag „der“, „die“ oder „das“\ndavor. Aus „dem Pferd“ wird „das Pferd“: Neutrum."
+      - type: "note"
+        title: "Merke"
+        blocks:
+          - type: "text"
+            text: "Im Plural heißt der Artikel in der Grundform immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "genus"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal", "faelle-ohne"]
+          frage: "genus"
+          anzahl: 3
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["n", "m", "f"]
+              seed: 1
+          rejected:
+            - answer: ["m", "m", "f"]
+              seed: 1
+      - type: "vue-component"
+        id: "genus-artikel"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal", "adjektiv-attribut"]
+          frage: "artikel"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "der"
+              seed: 1
+          rejected:
+            - answer: "die"
+              seed: 1
+      - type: "matching"
+        id: "genus-paare"
+        text: "Ordne jedes Nomen seinem Genus zu."
+        pairs:
+          - left: "Löffel"
+            right: "Maskulinum"
+          - left: "Gabel"
+            right: "Femininum"
+          - left: "Messer"
+            right: "Neutrum"
+        explanation: "der Löffel, die Gabel, das Messer: Der Artikel vor der Grundform zeigt das Genus."
+      - type: "true-false"
+        id: "plural-genus"
+        text: "Am Artikel „die“ in „die Hunde“ siehst du: „Hund“ ist ein Femininum."
+        answer: false
+        explanation: "Im Plural heißt der Artikel immer „die“. Im Singular heißt es „der Hund“: Maskulinum."
+      - type: "text"
+        text: "Als Nächstes zählst du: ein Nomen oder viele?"

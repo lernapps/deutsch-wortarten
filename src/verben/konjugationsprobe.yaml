@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Konjugationsprobe"
+description: "Verben mit der Konjugationsprobe finden und Infinitiv und Personalform unterscheiden."
+competencies: ["verb-konjugieren"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "ich, du, er …"
+    blocks:
+      - type: "text"
+        text: "Ein neues Fach öffnet sich: **Verb**. Verben verraten sich, wenn du „ich“, „du“ oder „er“ davorsetzt: ich lache, du\nlachst, er lacht. Das Wort ändert dabei seine Form."
+      - type: "vue-component"
+        id: "konj-einstieg"
+        component: "WortProbe"
+        props:
+          probe: "konjugation"
+          plaene: ["konjugation", "adjektiv-attribut"]
+          schluesse: ["verb", "rest"]
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer:
+                ergebnis: "nein"
+                schluss: "rest"
+              seed: 1
+          rejected:
+            - answer:
+                ergebnis: "nein"
+                schluss: "verb"
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Grundform und Personalform"
+    blocks:
+      - type: "definition"
+        term: "Konjugationsprobe"
+        explanation: "Du setzt „ich“, „du“, „er“ vor ein Wort. Lässt es sich so verändern (ich lache, du lachst), ist es ein Verb."
+      - type: "definition"
+        term: "Infinitiv"
+        explanation: "Die Grundform des Verbs, wie im Wörterbuch: lachen, lesen, wandern."
+      - type: "definition"
+        term: "Personalform"
+        explanation: "Die Form des Verbs, die zur Person passt: ich lache, du lachst. Sie heißt auch gebeugtes Verb."
+      - type: "text"
+        text: "Im Satz „Wir gehen schwimmen.“ ist „gehen“ die Personalform: Sie passt zu „wir“. „schwimmen“ ist der Infinitiv."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "verb-regal"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel", "praeposition", "verb"]
+          plaene: ["konjugation", "praep"]
+          markieren: ["nomen", "verb", "adjektiv", "praeposition"]
+          anzahl: 6
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["verb", "nomen"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen"]
+              seed: 1
+      - type: "vue-component"
+        id: "finit"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation"]
+          frage: "finit"
+          anzahl: 2
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["finit"]
+              seed: 1
+          rejected:
+            - answer: ["infinit"]
+              seed: 1
+      - type: "single-choice"
+        id: "infinitiv-liest"
+        text: "Wie heißt der Infinitiv von „liest“?"
+        options:
+          - text: "lesen"
+            correct: true
+            info: "Richtig. So steht das Verb im Wörterbuch."
+          - text: "liest"
+            correct: false
+            info: "„liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n."
+          - text: "lies"
+            correct: false
+            info: "„lies!“ ist eine Aufforderung. Der Infinitiv ist die Grundform: lesen."
+          - text: "lest"
+            correct: false
+            info: "„lest“ passt zu „ihr“. Der Infinitiv ist die Grundform: lesen."
+        explanation: "Der Infinitiv ist die Grundform: lesen. „liest“ ist die Personalform zu „er, sie, es“."
+      - type: "vue-component"
+        id: "konjugation"
+        component: "WortProbe"
+        props:
+          probe: "konjugation"
+          plaene: ["konjugation", "nominal"]
+          schluesse: ["nomen", "verb", "rest"]
+          klein: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer:
+                ergebnis: "nein"
+                schluss: "nomen"
+              seed: 1
+          rejected:
+            - answer:
+                ergebnis: "nein"
+                schluss: "verb"
+              seed: 1
+      - type: "text"
+        text: "Als Nächstes bestimmst du, zu welcher Person eine Personalform passt."

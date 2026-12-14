@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Wortarten
+intro: |
+  Zu welcher Wortart gehört ein Wort? Du musst nicht raten. Du kannst das Wort befragen, zum Beispiel: Passt
+  „der“, „die“ oder „das“ davor? Jede solche Frage heißt **Probe**. Mit den Proben sortierst du Wörter in ein
+  **Wortarten-Regal**. Jedes Kapitel öffnet ein neues Fach, bis das Regal voll ist. Die Sätze baut die App immer
+  neu. Manche sind ein bisschen verrückt: „Eine Giraffe putzt das Klavier.“ Das ist Absicht. Die Wortart hängt am
+  Bau des Satzes, nicht am Sinn.
+languages: [de]
+chapters: [nomen, faelle, verben, adjektive, konjunktionen, pronomen]
+tutor:
+  rules: |
+    Die App übt Wortarten mit Proben (Artikelprobe, Konjugationsprobe, Steigerungsprobe, Beugeprobe, Frageprobe
+    nach dem Fall, Ersatzprobe). Hilf dem Kind, die Probe selbst auszuführen, statt die Wortart zu nennen. Die
+    Fachwörter sind Nomen (nicht Substantiv), Artikel, Verb, Adjektiv, Pronomen, Präposition, Konjunktion, Adverb.
+    „mein“ und „dieser“ vor einem Nomen heißen hier Pronomen (Begleiter); manche Bücher nennen sie Artikel.

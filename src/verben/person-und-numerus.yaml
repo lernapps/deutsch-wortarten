@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Person und Numerus"
+description: "Person und Numerus einer Personalform bestimmen und die passende Form bilden."
+competencies: ["verb-konjugieren"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Wer tut etwas?"
+    blocks:
+      - type: "text"
+        text: "Die Personalform passt immer zum **Subjekt**: dem Wort oder der Wortgruppe, die sagt, wer oder was etwas tut. Wer spielt? Ich spiele, du spielst, wir spielen."
+      - type: "definition"
+        term: "Subjekt"
+        explanation: "Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm."
+      - type: "vue-component"
+        id: "person-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation-regel"]
+          frage: "person"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["1.sg"]
+              seed: 1
+          rejected:
+            - answer: ["2.sg"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Die Konjugationstabelle"
+    blocks:
+      - type: "table"
+        caption: "spielen im Präsens"
+        header: ["Person", "Singular", "Plural"]
+        rows:
+          - ["1. Person", "ich spiele", "wir spielen"]
+          - ["2. Person", "du spielst", "ihr spielt"]
+          - ["3. Person", "er, sie, es spielt", "sie spielen"]
+      - type: "definition"
+        term: "Person"
+        explanation: "Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie)."
+      - type: "text"
+        text: "Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie „er spielt“, „Die Hunde spielen“ wie „sie spielen“."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "personalform"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation-regel"]
+          frage: "personalform"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "kaufe"
+              seed: 1
+          rejected:
+            - answer: "kauft"
+              seed: 1
+      - type: "vue-component"
+        id: "person"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation-regel", "nominal"]
+          frage: "person"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["1.sg"]
+              seed: 1
+          rejected:
+            - answer: ["2.sg"]
+              seed: 1
+      - type: "matching"
+        id: "sein"
+        text: "Das Verb „sein“ ist unregelmäßig. Welche Form passt zu welcher Person?"
+        pairs:
+          - left: "ich"
+            right: "bin"
+          - left: "du"
+            right: "bist"
+          - left: "er, sie, es"
+            right: "ist"
+          - left: "ihr"
+            right: "seid"
+        explanation: "ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+        distractors: ["sind"]
+      - type: "true-false"
+        id: "hunde-person"
+        text: "In „Die Hunde bellen.“ steht „bellen“ in der 3. Person Plural."
+        answer: true
+        explanation: "„Die Hunde“ kannst du durch „sie“ ersetzen: sie bellen. Das ist die 3. Person Plural."
+      - type: "text"
+        text: "Manche Verben ändern im Präsens auch ihren Vokal. Das kommt auf der nächsten Seite."

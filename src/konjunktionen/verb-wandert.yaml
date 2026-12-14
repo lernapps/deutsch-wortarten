@@ -1,0 +1,160 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Wohin wandert das Verb?"
+description: "Nebenordnende und unterordnende Konjunktionen an der Stellung des gebeugten Verbs unterscheiden."
+competencies: ["konjunktionen"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "denn oder weil"
+    blocks:
+      - type: "text"
+        text: "**Erinnerung (Kapitel 3):** Die Personalform ist das gebeugte Verb. Sie passt zum Subjekt.\n\nVergleiche: „Die Kuh lacht, **denn** das Sofa **tanzt**.“ – „Die Kuh lacht, **weil** das Sofa **tanzt**.“ Gleich? Erweitere die\nSätze: „…, denn das Sofa **tanzt** im Garten.“ – „…, weil das Sofa im Garten **tanzt**.“ Nach „weil“ wandert das\ngebeugte Verb ans Ende."
+      - type: "vue-component"
+        id: "konjart-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["verbunden-neben", "verbunden-unter"]
+          frage: "konjart"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["nebenordnend"]
+              seed: 1
+          rejected:
+            - answer: ["unterordnend"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Zwei Arten von Konjunktionen"
+    blocks:
+      - type: "definition"
+        term: "Konjunktion"
+        explanation: "Ein Wort, das Sätze oder Satzteile verbindet: und, aber, weil, dass. Es bleibt immer gleich."
+      - type: "table"
+        caption: "Wo steht das gebeugte Verb?"
+        header: ["Konjunktion", "Beispiel", "Verb"]
+        rows:
+          - ["denn", "…, denn das Sofa **schläft** jetzt.", "an zweiter Stelle"]
+          - ["weil", "…, weil das Sofa jetzt **schläft**.", "am Ende"]
+      - type: "definition"
+        term: "Hauptsatz"
+        explanation: "Ein Satz, der allein stehen kann. Das gebeugte Verb steht an zweiter Stelle: Das Sofa schläft jetzt."
+      - type: "definition"
+        term: "Nebensatz"
+        explanation: "Ein Satz, der nicht allein stehen kann. Er hängt an einem Hauptsatz, und das gebeugte Verb steht am Ende: …, weil das Sofa jetzt schläft."
+      - type: "definition"
+        term: "nebenordnende Konjunktion"
+        explanation: "Sie verbindet zwei Hauptsätze. Das gebeugte Verb bleibt an zweiter Stelle: und, oder, aber, denn, sondern."
+      - type: "definition"
+        term: "unterordnende Konjunktion"
+        explanation: "Sie leitet einen Nebensatz ein. Das gebeugte Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "konj-regal"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv", "adverb", "konjunktion"]
+          plaene: ["verbunden-neben", "verbunden-unter", "verbunden-dass"]
+          markieren: ["konjunktion", "verb", "nomen", "artikel", "adjektiv"]
+          anzahl: 7
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["artikel", "nomen", "verb", "nomen", "konjunktion", "nomen", "verb"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen", "verb", "nomen", "konjunktion", "nomen", "verb"]
+              seed: 1
+      - type: "vue-component"
+        id: "konjart"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["verbunden-neben", "verbunden-unter", "verbunden-dass", "verbunden-ob"]
+          frage: "konjart"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["nebenordnend"]
+              seed: 1
+          rejected:
+            - answer: ["unterordnend"]
+              seed: 1
+      - type: "multiple-choice"
+        id: "verb-ende"
+        text: "Welche Sätze sind richtig gebaut?"
+        options:
+          - text: "Ich bleibe drinnen, weil es regnet."
+            correct: true
+            info: "Richtig: Nach „weil“ steht das gebeugte Verb am Ende."
+          - text: "Ich bleibe drinnen, weil es regnet heute."
+            correct: false
+            info: "Nach „weil“ gehört das gebeugte Verb ans Ende: weil es heute regnet."
+          - text: "Ich bleibe drinnen, denn es regnet heute."
+            correct: true
+            info: "Richtig: Nach „denn“ bleibt das Verb an zweiter Stelle."
+          - text: "Ich bleibe drinnen, denn es heute regnet."
+            correct: false
+            info: "Nach „denn“ steht das Verb an zweiter Stelle: denn es regnet heute."
+        explanation: "Nach einer unterordnenden Konjunktion steht das gebeugte Verb am Ende, nach einer nebenordnenden an zweiter Stelle."
+      - type: "true-false"
+        id: "aber-neben"
+        text: "„aber“ ist eine unterordnende Konjunktion."
+        answer: false
+        explanation: "Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber das Sofa schläft jetzt. „aber“ ist nebenordnend."
+      - type: "text"
+        text: "Auf der nächsten Seite verbindest du selbst Sätze mit der passenden Konjunktion."

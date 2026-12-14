@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Verben konjugieren"
+summary: "Das Fach Verb öffnet sich. Mit der Konjugationsprobe findest du Verben und bildest ihre Formen im Präsens."
+pages: ["konjugationsprobe", "person-und-numerus", "besonderheiten"]
+selfAssessment:
+  pages:
+    - exercises:
+        - /verben/konjugationsprobe/#konjugation
+        - /verben/konjugationsprobe/#finit
+    - exercises:
+        - /verben/person-und-numerus/#personalform
+        - /verben/besonderheiten/#besonders

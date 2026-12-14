@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Numerus: Singular und Plural"
+description: "Den Numerus eines Nomens bestimmen und den Plural bilden."
+competencies: ["genus-und-numerus"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Eins oder viele?"
+    blocks:
+      - type: "text"
+        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und die Artikel „eine“ und „das“ fehlen. Im Plural gibt es keinen unbestimmten Artikel."
+      - type: "vue-component"
+        id: "numerus-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal"]
+          frage: "numerus"
+          anzahl: 3
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["sg", "pl"]
+              seed: 1
+          rejected:
+            - answer: ["pl", "pl"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Singular und Plural"
+    blocks:
+      - type: "definition"
+        term: "Numerus"
+        explanation: "Die Zahl eines Nomens: **Singular** (Einzahl: ein Hund) oder **Plural** (Mehrzahl: zwei Hunde)."
+      - type: "text"
+        text: "So findest du den Plural: Sag „ein …“ und „zwei …“. Der Plural hat viele Endungen. Manchmal ändert sich auch der\nVokal, und manchmal bleibt das Wort gleich."
+      - type: "table"
+        caption: "Plural-Formen"
+        header: ["Singular", "Plural", "So entsteht er"]
+        rows:
+          - ["der Hund", "die Hunde", "-e"]
+          - ["das Buch", "die Bücher", "Umlaut und -er"]
+          - ["die Katze", "die Katzen", "-n"]
+          - ["das Sofa", "die Sofas", "-s"]
+          - ["der Igel", "die Igel", "gleich"]
+      - type: "note"
+        title: "Merke"
+        blocks:
+          - type: "text"
+            text: "Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Plural in der Grundform immer „die“."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "plural-bilden"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal", "faelle-ohne", "adjektiv-attribut"]
+          frage: "plural"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "Bananen"
+              seed: 1
+          rejected:
+            - answer: "Banane"
+              seed: 1
+      - type: "vue-component"
+        id: "numerus"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["faelle-ohne", "adjektiv-attribut"]
+          frage: "numerus"
+          anzahl: 3
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["sg", "pl"]
+              seed: 1
+          rejected:
+            - answer: ["pl", "pl"]
+              seed: 1
+      - type: "single-choice"
+        id: "plural-artikel"
+        text: "Wie heißt „ein Klavier“ im Plural?"
+        options:
+          - text: "Klaviere"
+            correct: true
+            info: "Richtig. Im Plural fällt der unbestimmte Artikel weg."
+          - text: "eine Klaviere"
+            correct: false
+            info: "„eine“ gibt es nur im Singular. Im Plural fällt der unbestimmte Artikel weg."
+          - text: "ein Klaviere"
+            correct: false
+            info: "„ein“ steht nur im Singular. Im Plural steht kein unbestimmter Artikel."
+          - text: "Klaviers"
+            correct: false
+            info: "Den Plural von „Klavier“ bildest du mit -e: Klaviere."
+        explanation: "Ein unbestimmter Artikel steht nur vor einem Nomen im Singular."
+      - type: "true-false"
+        id: "die-plural"
+        text: "Wenn vor einem Nomen „die“ steht, ist es immer Plural."
+        answer: false
+        explanation: "„die“ steht auch vor Feminina im Singular: die Kuh, die Katze. Sag „ein …“ und „zwei …“, um es zu prüfen."
+      - type: "text"
+        text: "Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vier Schubladen: die Fälle."

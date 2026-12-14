@@ -1,0 +1,168 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Frageprobe"
+description: "Mit der Frageprobe den Fall einer Nominalgruppe bestimmen: Nominativ, Genitiv, Dativ, Akkusativ."
+competencies: ["kasus"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Wem schenkt der Pinguin etwas?"
+    blocks:
+      - type: "text"
+        text: "**Erinnerung (Kapitel 1):** Ein Nomen erkennst du mit der Artikelprobe. Sein Artikel zeigt Genus und Numerus.\n\nLies: „Der Pinguin schenkt dem Kaktus einen Schal.“ Drei Nominalgruppen, drei verschiedene Artikel: der, dem,\neinen. Warum? Jede Gruppe steht in einem anderen **Fall**. Den Fall findest du mit einer Frage."
+      - type: "vue-component"
+        id: "fall-einstieg"
+        component: "WortProbe"
+        props:
+          probe: "fall"
+          plaene: ["faelle-ohne"]
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer:
+                ergebnis: "dat"
+                schluss: "dat"
+              seed: 1
+          rejected:
+            - answer:
+                ergebnis: "dat"
+                schluss: "nom"
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Vier Fälle, vier Fragen"
+    blocks:
+      - type: "definition"
+        term: "Nominalgruppe"
+        explanation: "Ein Nomen mit seinen Begleitern: „der Pinguin“, „einen Schal“, „die gelbe Banane“."
+      - type: "definition"
+        term: "Kasus"
+        explanation: "Der Fall einer Nominalgruppe. Es gibt vier: Nominativ, Genitiv, Dativ, Akkusativ."
+      - type: "table"
+        caption: "Die Frageprobe"
+        header: ["Fall", "Frage", "Beispiel"]
+        rows:
+          - ["Nominativ", "Wer oder was?", "**Der Pinguin** schenkt …"]
+          - ["Genitiv", "Wessen?", "die Mütze **des Opas**"]
+          - ["Dativ", "Wem?", "… schenkt **dem Kaktus** …"]
+          - ["Akkusativ", "Wen oder was?", "… schenkt … **einen Schal**."]
+      - type: "text"
+        text: "So geht die **Frageprobe**: Nimm das Verb und frag: „Wem schenkt der Pinguin einen Schal?“ – „Dem Kaktus.“ Die Frage\n„Wem?“ zeigt den Dativ. Nach dem Genitiv fragst du mit „Wessen?“: „Wessen Mütze? – Die des Opas.“"
+      - type: "definition"
+        term: "Frageprobe"
+        explanation: "Du fragst mit dem Verb nach einer Nominalgruppe. Die Frage (Wer oder was? Wessen? Wem? Wen oder was?) zeigt den Fall."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "kasus"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["faelle-ohne"]
+          frage: "kasus"
+          anzahl: 3
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["nom", "dat", "akk"]
+              seed: 1
+          rejected:
+            - answer: ["gen", "dat", "akk"]
+              seed: 1
+      - type: "matching"
+        id: "fragen-faelle"
+        text: "Welche Frage gehört zu welchem Fall?"
+        pairs:
+          - left: "Wer oder was?"
+            right: "Nominativ"
+          - left: "Wessen?"
+            right: "Genitiv"
+          - left: "Wem?"
+            right: "Dativ"
+          - left: "Wen oder was?"
+            right: "Akkusativ"
+        explanation: "Die vier Fragen der Frageprobe gehören zu den vier Fällen."
+      - type: "single-choice"
+        id: "dem-kind"
+        text: "„Die Oma liest dem Kind ein Buch vor.“ In welchem Fall steht „dem Kind“?"
+        options:
+          - text: "Dativ"
+            correct: true
+            info: "Richtig: Wem liest die Oma vor? Dem Kind."
+          - text: "Akkusativ"
+            correct: false
+            info: "Frag: Wen oder was liest die Oma vor? Ein Buch. „dem Kind“ antwortet auf eine andere Frage."
+          - text: "Nominativ"
+            correct: false
+            info: "Wer oder was liest vor? Die Oma. „dem Kind“ ist nicht das, was liest."
+          - text: "Genitiv"
+            correct: false
+            info: "Wessen? passt hier nicht. Frag mit dem Verb: Wem liest die Oma vor?"
+        explanation: "Frag mit dem Verb: Wem liest die Oma vor? – Dem Kind. Also Dativ."
+      - type: "vue-component"
+        id: "fall"
+        component: "WortProbe"
+        props:
+          probe: "fall"
+          plaene: ["faelle-ohne", "nominal"]
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer:
+                ergebnis: "dat"
+                schluss: "dat"
+              seed: 1
+          rejected:
+            - answer:
+                ergebnis: "dat"
+                schluss: "nom"
+              seed: 1
+      - type: "text"
+        text: "Auf der nächsten Seite setzt du Nominalgruppen selbst in den richtigen Fall."

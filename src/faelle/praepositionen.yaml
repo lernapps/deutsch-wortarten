@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Präpositionen und ihr Fall"
+description: "Präpositionen erkennen und den Fall bestimmen, den sie verlangen."
+competencies: ["praepositionen"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Ein kleines Wort bestimmt den Fall"
+    blocks:
+      - type: "text"
+        text: "„Der Hund läuft **durch** den Park.“ – „Der Hund spielt **mit** dem Ball.“ – „**Wegen** des Regens bleibt er drinnen.“\nDie fett gedruckten Wörter stehen vor einer Nominalgruppe. Sie heißen **Präpositionen**. Ihr Fach steht rechts im\nRegal, denn sie ändern ihre Form nie."
+      - type: "vue-component"
+        id: "praep-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel", "praeposition"]
+          plaene: ["praep"]
+          markieren: ["nomen", "artikel", "praeposition", "verb"]
+          anzahl: 6
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["artikel", "nomen", "artikel", "nomen", "praeposition", "nomen"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen", "artikel", "nomen", "praeposition", "nomen"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Welchen Fall verlangt die Präposition?"
+    blocks:
+      - type: "definition"
+        term: "Präposition"
+        explanation: "Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, bleibt immer gleich und bestimmt ihren Fall."
+      - type: "table"
+        caption: "Präpositionen und ihr Fall"
+        header: ["Fall", "Präpositionen", "Beispiel"]
+        rows:
+          - ["Akkusativ", "durch, für, gegen, ohne, um", "für den Opa"]
+          - ["Dativ", "aus, bei, mit, nach, seit, von, zu", "mit dem Opa"]
+          - ["Genitiv", "wegen, trotz, während", "wegen des Regens"]
+      - type: "text"
+        text: "Die Frageprobe hilft hier nicht. Die Präposition bestimmt den Fall. Den Fall lernst du mit der Präposition zusammen: „mit dem“, „für den“."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "regiert"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["praep"]
+          frage: "regiert"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["akk"]
+              seed: 1
+          rejected:
+            - answer: ["dat"]
+              seed: 1
+      - type: "matching"
+        id: "praep-fall"
+        text: "Welchen Fall verlangt die Präposition?"
+        pairs:
+          - left: "für"
+            right: "Akkusativ"
+          - left: "mit"
+            right: "Dativ"
+          - left: "wegen"
+            right: "Genitiv"
+        explanation: "für den, mit dem, wegen des: Die Präposition bestimmt den Fall."
+        distractors: ["Nominativ"]
+      - type: "single-choice"
+        id: "wegen"
+        text: "Welche Form ist richtig?"
+        options:
+          - text: "wegen des Regens"
+            correct: true
+            info: "Richtig. „wegen“ verlangt den Genitiv."
+          - text: "wegen dem Regen"
+            correct: false
+            info: "So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens."
+          - text: "wegen den Regen"
+            correct: false
+            info: "„den Regen“ ist Akkusativ. „wegen“ verlangt den Genitiv."
+          - text: "wegen der Regen"
+            correct: false
+            info: "„der Regen“ ist Nominativ. „wegen“ verlangt den Genitiv: wegen des Regens."
+        explanation: "Nach „wegen“, „trotz“ und „während“ steht der Genitiv."
+      - type: "vue-component"
+        id: "praepfall"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["praep"]
+          frage: "praepfall"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "die Hüte"
+              seed: 1
+          rejected:
+            - answer: "den Hüten"
+              seed: 1
+      - type: "text"
+        text: "Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst du auf der nächsten Seite."

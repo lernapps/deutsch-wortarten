@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Wo oder wohin?"
+description: "Bei Wechselpräpositionen den Fall mit „Wo?“ oder „Wohin?“ bestimmen."
+competencies: ["praepositionen"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Auf dem Tisch oder auf den Tisch?"
+    blocks:
+      - type: "text"
+        text: "„Das Buch liegt **auf dem** Tisch.“ – „Die Oma legt das Buch **auf den** Tisch.“ Dieselbe Präposition, zwei Fälle.\nWas ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten kommt es an einen neuen Ort."
+      - type: "vue-component"
+        id: "lage-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["wechsel-wo", "wechsel-wohin"]
+          frage: "lage"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["wo"]
+              seed: 1
+          rejected:
+            - answer: ["wohin"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Wo? oder Wohin?"
+    blocks:
+      - type: "definition"
+        term: "Wechselpräposition"
+        explanation: "Eine Präposition, die mal den Dativ, mal den Akkusativ verlangt: an, auf, hinter, in, neben, über, unter, vor, zwischen."
+      - type: "table"
+        caption: "Wo und wohin"
+        header: ["Frage", "Fall", "Beispiel"]
+        rows:
+          - ["Wo?", "Dativ", "Das Kissen liegt **auf dem** Sofa."]
+          - ["Wohin?", "Akkusativ", "Die Oma legt das Kissen **auf das** Sofa."]
+      - type: "note"
+        title: "Merke"
+        blocks:
+          - type: "text"
+            text: "Frag mit dem Verb: Wo liegt das Kissen? Dann steht der Dativ. Wohin legt die Oma das Kissen? Kommt etwas an einen neuen Ort, steht der Akkusativ. Vorsicht bei „springen“ oder „laufen“: „Die Katze springt auf dem Sofa herum“ bleibt auf dem Sofa, also Dativ."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "wechsel-bilden"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["wechsel-wo", "wechsel-wohin"]
+          frage: "praepfall"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "der Küche"
+              seed: 1
+          rejected:
+            - answer: "die Küche"
+              seed: 1
+      - type: "matching"
+        id: "wo-wohin"
+        text: "Ordne zu: Wo? (Dativ) oder Wohin? (Akkusativ)"
+        pairs:
+          - left: "Der Ball liegt unter dem Bett."
+            right: "Wo? – Dativ"
+          - left: "Der Hund legt den Ball unter das Bett."
+            right: "Wohin? – Akkusativ"
+        explanation: "Bleibt etwas an seinem Ort, fragst du „Wo?“: Dativ. Kommt es an einen neuen Ort, fragst du „Wohin?“: Akkusativ."
+      - type: "single-choice"
+        id: "sofa"
+        text: "„Die Oma stellt die Lampe neben ___ Sofa.“ Was passt?"
+        options:
+          - text: "das"
+            correct: true
+            info: "Richtig: Wohin stellt die Oma die Lampe? Neben das Sofa. Die Lampe kommt an einen neuen Ort: Akkusativ."
+          - text: "dem"
+            correct: false
+            info: "„dem“ ist Dativ und passt zu „Wo?“. Die Lampe kommt aber an einen neuen Ort: Wohin?"
+          - text: "des"
+            correct: false
+            info: "„des“ ist Genitiv. Nach „neben“ steht Dativ oder Akkusativ."
+        explanation: "Kommt etwas an einen neuen Ort, frag „Wohin?“. Dann steht der Akkusativ."
+      - type: "vue-component"
+        id: "lage-fall"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["wechsel-wo", "wechsel-wohin"]
+          frage: "regiert"
+          anzahl: 1
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["dat"]
+              seed: 1
+          rejected:
+            - answer: ["akk"]
+              seed: 1
+      - type: "text"
+        text: "Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb."

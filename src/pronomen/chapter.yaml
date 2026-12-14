@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Pronomen"
+summary: "Das letzte Fach öffnet sich: Pronomen stehen für ein Nomen oder begleiten es. Am Ende ist das Regal voll."
+pages: ["personalpronomen", "begleiter", "relativpronomen", "volles-regal"]
+selfAssessment:
+  pages:
+    - exercises:
+        - /pronomen/personalpronomen/#ersatz
+        - /pronomen/begleiter/#pronart
+        - /pronomen/relativpronomen/#das
+    - exercises:
+        - /pronomen/relativpronomen/#pronart-rel
+        - /pronomen/volles-regal/#voll-2

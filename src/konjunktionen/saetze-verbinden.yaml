@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Sätze verbinden"
+description: "Zwei Sätze mit einer passenden Konjunktion verbinden: Grund, Gegensatz, Bedingung, Zeit."
+competencies: ["konjunktionen"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Was soll die Verbindung sagen?"
+    blocks:
+      - type: "text"
+        text: "Eine Konjunktion verbindet nicht nur. Sie sagt auch, wie die Sätze zusammenhängen: Ist es ein Grund? Ein Gegensatz? Eine Bedingung? Eine Zeit?"
+      - type: "vue-component"
+        id: "konj-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["verbunden-gg-unter"]
+          frage: "konjunktion"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "weil"
+              seed: 1
+          rejected:
+            - answer: "wenn"
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Konjunktionen und ihre Bedeutung"
+    blocks:
+      - type: "table"
+        caption: "Was eine Konjunktion ausdrückt"
+        header: ["Bedeutung", "Konjunktionen", "Beispiel"]
+        rows:
+          - ["Grund", "weil, denn", "Ich lache, weil der Hund tanzt."]
+          - ["Gegensatz, Einräumung", "aber, obwohl", "Ich lache, obwohl ich müde bin."]
+          - ["Bedingung", "wenn", "Ich lache, wenn der Hund tanzt."]
+          - ["Zeit", "bevor, nachdem, als", "Ich lache, bevor der Hund tanzt."]
+      - type: "text"
+        text: "„weil“ und „denn“ sagen beide einen Grund. Nach „weil“ steht das Verb aber am Ende, nach „denn“ an zweiter Stelle."
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "konj-bilden"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["verbunden-gg-unter", "verbunden-gg-neben"]
+          frage: "konjunktion"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "weil"
+              seed: 1
+          rejected:
+            - answer: "wenn"
+              seed: 1
+      - type: "matching"
+        id: "bedeutung"
+        text: "Was drückt die Konjunktion aus?"
+        pairs:
+          - left: "weil"
+            right: "Grund"
+          - left: "obwohl"
+            right: "Einräumung (trotzdem)"
+          - left: "wenn"
+            right: "Bedingung"
+          - left: "bevor"
+            right: "Zeit"
+        explanation: "weil: Grund; obwohl: Einräumung, also ein Gegensatz mit „trotzdem“; wenn: Bedingung; bevor: Zeit."
+      - type: "single-choice"
+        id: "dass-ob"
+        text: "„Die Kuh fragt, ___ das Sofa tanzt.“ Was passt?"
+        options:
+          - text: "ob"
+            correct: true
+            info: "Richtig. Nach „fragen“ steht „ob“."
+          - text: "dass"
+            correct: false
+            info: "„dass“ steht nach Verben wie „sagen“ oder „glauben“. Nach „fragen“ passt „ob“."
+          - text: "denn"
+            correct: false
+            info: "Nach „denn“ stünde das Verb an zweiter Stelle. Hier steht es am Ende."
+        explanation: "Eine Frage leitest du mit „ob“ ein: Sie fragt, ob …"
+      - type: "vue-component"
+        id: "konj-alle"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv", "adverb", "konjunktion"]
+          plaene: ["verbunden-unter", "verbunden-ob"]
+          markieren: ["konjunktion", "verb", "nomen", "artikel", "adverb"]
+          anzahl: 7
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["artikel", "nomen", "verb", "nomen", "konjunktion", "nomen", "verb"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen", "verb", "nomen", "konjunktion", "nomen", "verb"]
+              seed: 1
+      - type: "text"
+        text: "Jetzt fehlt nur noch ein Fach im Regal: das Pronomen."

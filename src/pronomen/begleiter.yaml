@@ -1,0 +1,164 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Possessiv- und Demonstrativpronomen"
+description: "Possessivpronomen (mein, dein) und Demonstrativpronomen (dieser) als Begleiter des Nomens erkennen."
+competencies: ["pronomen"]
+blocks:
+  - type: "section"
+    id: "einstieg"
+    title: "Wem gehört das?"
+    blocks:
+      - type: "text"
+        text: "„**Mein** Hund spielt mit **diesem** Ball.“ Die fett gedruckten Wörter begleiten ein Nomen, wie ein Artikel. „mein“ zeigt, wem der Hund gehört. „diesem“ zeigt auf einen bestimmten Ball."
+      - type: "vue-component"
+        id: "pronart-einstieg"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["begleiter"]
+          frage: "pronomenart"
+          anzahl: 2
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["possessiv", "demonstrativ"]
+              seed: 1
+          rejected:
+            - answer: ["personal", "demonstrativ"]
+              seed: 1
+  - type: "section"
+    id: "probe"
+    title: "Pronomen als Begleiter"
+    blocks:
+      - type: "definition"
+        term: "Possessivpronomen"
+        explanation: "Es zeigt, wem etwas gehört: mein, dein, sein, ihr, unser, euer. Frag: Wem gehört es?"
+      - type: "definition"
+        term: "Demonstrativpronomen"
+        explanation: "Es zeigt auf etwas Bestimmtes: dieser, jener, der da. „Das gehört mir.“"
+      - type: "table"
+        caption: "Wem gehört es?"
+        header: ["Besitzer", "Possessivpronomen"]
+        rows:
+          - ["ich", "mein Hund"]
+          - ["du", "dein Hund"]
+          - ["er, es / sie", "sein Hund / ihr Hund"]
+          - ["wir", "unser Hund"]
+          - ["ihr", "euer Hund"]
+      - type: "note"
+        title: "Gut zu wissen"
+        blocks:
+          - type: "text"
+            text: "Manche Bücher nennen „mein“ und „dieser“ vor einem Nomen Possessivartikel und Demonstrativartikel. Hier heißen sie Pronomen, weil sie auch allein stehen können: „Das ist meiner.“"
+  - type: "section"
+    id: "uebung"
+    title: "Übung"
+    blocks:
+      - type: "vue-component"
+        id: "pronart"
+        component: "WortartenRegal"
+        props:
+          modus: "merkmal"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["begleiter", "demonstrativ"]
+          frage: "pronomenart"
+          anzahl: 2
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["possessiv", "demonstrativ"]
+              seed: 1
+          rejected:
+            - answer: ["personal", "demonstrativ"]
+              seed: 1
+      - type: "matching"
+        id: "besitzer"
+        text: "Wem gehört der Ball? Ordne zu."
+        pairs:
+          - left: "mein Ball"
+            right: "ich"
+          - left: "dein Ball"
+            right: "du"
+          - left: "unser Ball"
+            right: "wir"
+          - left: "euer Ball"
+            right: "ihr"
+        explanation: "Das Possessivpronomen zeigt den Besitzer: mein – ich, dein – du, unser – wir, euer – ihr."
+      - type: "single-choice"
+        id: "euer"
+        text: "„Das ist euer Ball.“ Wem gehört der Ball?"
+        options:
+          - text: "mehreren Leuten, mit denen man spricht"
+            correct: true
+            info: "Richtig: „euer“ gehört zu „ihr“."
+          - text: "mir"
+            correct: false
+            info: "Dann hieße es „mein Ball“. „euer“ gehört zu „ihr“."
+          - text: "einem Jungen, über den man spricht"
+            correct: false
+            info: "Dann hieße es „sein Ball“. „euer“ gehört zu „ihr“."
+        explanation: "„euer“ ist das Possessivpronomen zu „ihr“."
+      - type: "vue-component"
+        id: "begleiter-regal"
+        component: "WortartenRegal"
+        props:
+          modus: "wortart"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["begleiter"]
+          markieren: ["pronomen", "artikel", "nomen", "verb"]
+          anzahl: 7
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: ["pronomen", "nomen", "verb", "pronomen", "nomen", "pronomen", "nomen"]
+              seed: 1
+          rejected:
+            - answer: ["nomen", "nomen", "verb", "pronomen", "nomen", "pronomen", "nomen"]
+              seed: 1
+      - type: "text"
+        text: "Auf der nächsten Seite leitet ein Pronomen einen ganzen Nebensatz ein."
