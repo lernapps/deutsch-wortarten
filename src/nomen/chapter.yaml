@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Nomen und ihre Begleiter"
-summary: "Die ersten Fächer im Regal: Nomen und Artikel. Mit der Artikelprobe findest du Nomen. Dann bestimmst du ihr Genus und ihren Numerus."
+summary: "Die ersten Fächer im Regal: Nomen und Artikel. Mit der Artikelprobe findest du Nomen. Dann bestimmst du das Genus und den Numerus."
 pages: ["nomen-finden", "artikel", "genus", "numerus"]
 selfAssessment:
   pages:
