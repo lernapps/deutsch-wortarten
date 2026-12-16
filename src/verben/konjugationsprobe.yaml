@@ -181,4 +181,4 @@ blocks:
                 schluss: "verb"
               seed: 1
       - type: "text"
-        text: "Als Nächstes bestimmst du, zu welcher Person eine Personalform passt."
+        text: "Als Nächstes bestimmst du Person und Numerus einer Personalform."

@@ -8,7 +8,7 @@ blocks:
     title: "Eins oder viele?"
     blocks:
       - type: "text"
-        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und die Artikel „eine“ und „das“ fehlen. Im Plural gibt es keinen unbestimmten Artikel."
+        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Die Nomen haben andere\nFormen, und die Artikel „eine“ und „das“ fehlen. Im Plural gibt es keinen unbestimmten Artikel."
       - type: "vue-component"
         id: "numerus-einstieg"
         component: "WortartenRegal"
@@ -152,6 +152,6 @@ blocks:
         id: "die-plural"
         text: "Wenn vor einem Nomen „die“ steht, ist es immer Plural."
         answer: false
-        explanation: "„die“ steht auch vor Feminina im Singular: die Kuh, die Katze. Sag „ein …“ und „zwei …“, um es zu prüfen."
+        explanation: "„die“ steht auch vor weiblichen Nomen im Singular: die Kuh, die Katze. Sag „ein …“ und „zwei …“, um es zu prüfen."
       - type: "text"
         text: "Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vier Schubladen: die Fälle."

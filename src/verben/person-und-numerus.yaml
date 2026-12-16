@@ -11,7 +11,7 @@ blocks:
         text: "Die Personalform passt immer zum **Subjekt**: dem Wort oder der Wortgruppe, die sagt, wer oder was etwas tut. Wer spielt? Ich spiele, du spielst, wir spielen."
       - type: "definition"
         term: "Subjekt"
-        explanation: "Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm."
+        explanation: "Die Nominalgruppe oder das Pronomen (Wörter wie „ich“, „du“, „er“), nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm."
       - type: "vue-component"
         id: "person-einstieg"
         component: "WortartenRegal"
@@ -48,6 +48,9 @@ blocks:
     id: "probe"
     title: "Die Konjugationstabelle"
     blocks:
+      - type: "definition"
+        term: "Präsens"
+        explanation: "Die Gegenwart. Was jetzt passiert oder immer gilt: ich spiele, du spielst, er spielt."
       - type: "table"
         caption: "spielen im Präsens"
         header: ["Person", "Singular", "Plural"]

@@ -56,7 +56,7 @@ blocks:
           - ["Dativ", "aus, bei, mit, nach, seit, von, zu", "mit dem Opa"]
           - ["Genitiv", "wegen, trotz, während", "wegen des Regens"]
       - type: "text"
-        text: "Die Frageprobe hilft hier nicht. Die Präposition bestimmt den Fall. Den Fall lernst du mit der Präposition zusammen: „mit dem“, „für den“."
+        text: "Die Frageprobe hilft hier nicht. Die Präposition bestimmt den Fall. Den Fall lernst du zusammen mit der Präposition: „mit dem“, „für den“."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -114,7 +114,7 @@ blocks:
             info: "Richtig. „wegen“ verlangt den Genitiv."
           - text: "wegen dem Regen"
             correct: false
-            info: "So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens."
+            info: "So spricht man oft. Aber „wegen“ verlangt den Genitiv: wegen des Regens."
           - text: "wegen den Regen"
             correct: false
             info: "„den Regen“ ist Akkusativ. „wegen“ verlangt den Genitiv."

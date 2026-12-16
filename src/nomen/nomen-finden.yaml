@@ -10,8 +10,8 @@ blocks:
       - type: text
         text: |
           Unten steht das **Wortarten-Regal**. Darunter liegt ein Satz als Reihe von Wortkarten. Links stehen
-          Wortarten, die ihre Form ändern können, rechts die, die immer gleich bleiben. Gestrichelte Fächer sind noch
-          zu. Heute ist nur ein Fach offen: **Nomen**.
+          Wortarten, die ihre Form ändern können. Rechts stehen Wortarten, die immer gleich bleiben.
+          Gestrichelte Fächer sind noch zu. Heute ist nur ein Fach offen: **Nomen**.
 
           Probier es aus, ganz ohne Regel: Wähl eine markierte Karte und leg sie ins Fach Nomen oder in „Noch kein
           Fach“. Danach lernst du eine Probe, mit der du jedes Nomen sicher findest.
@@ -48,7 +48,8 @@ blocks:
           eine **Probe**: Du fragst das Wort, wie es gebaut ist.
 
           Nimm das Wort so, wie es im Satz steht. Setz „der“, „die“ oder „das“ davor. Wird daraus eine Wortgruppe wie
-          „die Giraffe“? Dann ist das Wort ein Nomen. Im Plural passt immer „die“: die Kakteen.
+          „die Giraffe“? Dann ist das Wort ein Nomen. Auch im Plural, in der Mehrzahl, passt immer „die“: die
+          Kakteen.
       - type: definition
         term: Artikelprobe
         explanation: |
@@ -73,10 +74,11 @@ blocks:
         blocks:
           - type: text
             text: |
-              Der Artikel gehört zum Nomen, nicht zum Wort dazwischen. In „die kalten Suppen“ gehört „die“ zu
-              „Suppen“. „die kalten“ allein ist keine Wortgruppe. Also ist „kalten“ kein Nomen.
+              „der“, „die“ und „das“ heißen **Artikel**. Der Artikel gehört zum Nomen, nicht zum Wort dazwischen.
+              In „die kalten Suppen“ gehört „die“ zu „Suppen“. „die kalten“ allein ist keine Wortgruppe. Also ist
+              „kalten“ kein Nomen.
 
-              Nomen sind auch nicht nur Dinge zum Anfassen. Gefühle, Ideen und Zeiten sind auch Nomen.
+              Nomen sind nicht nur Dinge zum Anfassen. Gefühle, Ideen und Zeiten sind auch Nomen.
       - type: definition
         term: Nomen
         explanation: |
@@ -158,7 +160,7 @@ blocks:
             info: "Der Artikel steht zwar davor, gehört aber zum Nomen „Suppen“. Prüf, ob „die kalten“ allein eine Wortgruppe ist."
           - text: Tim hat recht, denn „kalten“ ist lang.
             correct: false
-            info: Die Länge eines Wortes sagt nichts über seine Wortart. Mach die Artikelprobe.
+            info: Ein langes Wort ist noch kein Nomen. Mach die Artikelprobe.
         explanation: Ein Artikel gehört immer zu seinem Nomen. Wörter dazwischen sind keine Nomen.
       - type: vue-component
         id: regal-satz

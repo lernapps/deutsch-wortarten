@@ -54,6 +54,8 @@ blocks:
       - type: "definition"
         term: "unbestimmter Artikel"
         explanation: "„ein“, „eine“: Jemand oder etwas ist neu oder nicht genau bestimmt."
+      - type: "text"
+        text: "Jedes Nomen hat ein Geschlecht: männlich (Maskulinum), weiblich (Femininum) oder sächlich (Neutrum). Die letzte Zeile zeigt den Plural, die Mehrzahl. Die Artikel in der Tabelle stehen im Nominativ."
       - type: "table"
         caption: "Die Artikel im Nominativ"
         header: ["Genus", "bestimmt", "unbestimmt"]

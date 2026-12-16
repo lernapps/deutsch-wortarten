@@ -8,7 +8,7 @@ blocks:
     title: "Wem schenkt der Pinguin etwas?"
     blocks:
       - type: "text"
-        text: "**Erinnerung (Kapitel 1):** Ein Nomen erkennst du mit der Artikelprobe. Sein Artikel zeigt Genus und Numerus.\n\nLies: „Der Pinguin schenkt dem Kaktus einen Schal.“ Drei Nominalgruppen, drei verschiedene Artikel: der, dem,\neinen. Warum? Jede Gruppe steht in einem anderen **Fall**. Den Fall findest du mit einer Frage."
+        text: "**Erinnerung (Kapitel 1):** Ein Nomen erkennst du mit der Artikelprobe. Sein Artikel zeigt Genus und Numerus.\n\nLies: „Der Pinguin schenkt dem Kaktus einen Schal.“ Drei Wortgruppen, drei verschiedene Artikel: der, dem,\neinen. Warum? Jede Gruppe steht in einem anderen **Fall**. Den Fall findest du mit einer Frage."
       - type: "vue-component"
         id: "fall-einstieg"
         component: "WortProbe"
