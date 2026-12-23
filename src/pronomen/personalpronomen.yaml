@@ -53,7 +53,7 @@ blocks:
         explanation: "Ein Pronomen, das für eine Person oder Sache steht: ich, du, er, sie, es, wir, ihr, sie."
       - type: "definition"
         term: "Ersatzprobe"
-        explanation: "Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe."
+        explanation: "Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe. Umgekehrt: Kannst du „er“ durch „der Hund“ ersetzen, ist „er“ ein Pronomen."
       - type: "table"
         caption: "Personalpronomen in der 3. Person"
         header: ["Fall", "Singular (m / f / n)", "Plural"]

@@ -105,7 +105,7 @@ blocks:
         id: "oma-vorne"
         text: "„Der Oma schmeckt der Kuchen.“ Tim sagt: „‚Der Oma‘ ist Nominativ, weil es vorne steht.“ Was stimmt?"
         options:
-          - text: "Tim hat recht: Was vorne steht, ist das Subjekt."
+          - text: "Tim hat recht: Was vorne steht, ist immer Nominativ."
             correct: false
             info: "Die Stellung entscheidet nicht. Frag mit dem Verb: Wer oder was schmeckt? Der Kuchen."
           - text: "Tim irrt sich: Wem schmeckt der Kuchen? Der Oma. Also Dativ."

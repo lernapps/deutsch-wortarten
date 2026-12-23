@@ -128,9 +128,12 @@
 - { id: nicht.rest, text: "„{wort}“ hat schon ein offenes Fach. {probe}" }
 # Welche Probe ein Wort prüft (ohne Ergebnis), für „Noch kein Fach“
 - { id: pruefe.nomen, text: "Mach mit „{wort}“ die Artikelprobe: Passt „der“, „die“ oder „das“ davor?" }
-- { id: pruefe.artikel, text: "Schau, ob „{wort}“ ein Nomen begleitet, das gleich danach kommt." }
+- {
+    id: pruefe.artikel,
+    text: "Schau, ob „{wort}“ ein Nomen begleitet, das danach kommt (auch mit einem Adjektiv dazwischen).",
+  }
 - { id: pruefe.verb, text: "Mach mit „{wort}“ die Konjugationsprobe: Setz „ich“, „du“, „er“ davor." }
-- { id: pruefe.adjektiv, text: "Mach mit „{wort}“ die Beugeprobe: Passt es zwischen Artikel und Nomen?" }
+- { id: pruefe.adjektiv, text: "Mach mit „{wort}“ die Steigerungsprobe: …er, am …sten?" }
 - {
     id: pruefe.pronomen,
     text: "Frag bei „{wort}“: Steht es für ein Nomen, zeigt es einen Besitzer oder zeigt es auf etwas?",
@@ -170,7 +173,7 @@
 - { id: tipp.ersatz, text: "Das Pronomen übernimmt Genus, Numerus und Fall der Nominalgruppe." }
 - {
     id: tipp.personalform,
-    text: "Schau auf das Subjekt und häng die passende Endung an den Stamm. Denk an den Vokalwechsel.",
+    text: "Schau, wer etwas tut: Welche Person ist es? Häng die Endung an, wie in der Konjugationstabelle.",
   }
 - { id: tipp.steigerung, text: "Steigere selbst: …, …er, am …sten. Denk an Umlaut und unregelmäßige Formen." }
 - { id: tipp.konjunktion, text: "Achte auf die Bedeutung und darauf, wo das gebeugte Verb steht." }

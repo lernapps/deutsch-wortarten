@@ -81,6 +81,11 @@ Funde an Vorlage/Werkzeug (T, an den Orchestrator): T1 Runtime mischt Single-Cho
 
 Funde an der Lernlandkarte (L, an den Orchestrator): L1 `konjunktionen` ohne `requires` (braucht `verb-konjugieren`). L2 `pronomen` braucht auch `kasus` und `konjunktionen`. L3 `practisedBy` von `kasus`/`konjunktionen` nur zum Teil geübt. L4 `adjektiv-und-steigerung` ohne `nomen-und-artikel`.
 
+### Prüfungen nach den Korrekturen (2026-12-23)
+
+- **Fachprüfung (Sub-Agent):** keine ungrammatischen Sätze in rund 1 600 Stichproben. Behoben: Konjugationsprobe erklärte echte Verbformen für unmöglich („ich wünsche“, „ich heiße“); Artikelprobe bei Plural gleich Singular („Lehrer“); „obwohl“ als Gegensatz statt Einräumung; „Es ändert seine Form nie“ beim Adverb; Lösung „Artikel begleitet ‚lustige Lehrerin‘“; Frageprobe beim Genitiv; „nebenordnend“ auch für Satzteile; „die gerne Katze“; neue Fragen statt trivialer (Genus im Plural, „Der Oma schmeckt …“, „sein“ mit zwei Personen). Offen: Genitiv bildet der Generator nicht (nur feste Frage); Sätze mit Unsinnsergänzung („putzen … zu einem Freund“) bleiben selten.
+- **Lernenden-Prüfung (Sub-Agent, nach Nutzungslimit fortgesetzt):** Behoben: Artikelprobe in der Lösung wie auf „Nomen finden“ (im Plural „die“ + Wort im Satz); „gleich danach“ beim Artikel; Probe beim Adjektiv im Regal jetzt die Steigerungsprobe; „Vokalwechsel“, „Stamm“, „Subjekt“ vor ihrer Seite in neuen Texten entfernt; Zuordnung Steigerung ohne „als/wie“; Checklisten ohne Satzbau späterer Kapitel; warum „oft“ rechts im Regal steht; Ersatzprobe in beiden Richtungen; Artikel in der Probentabelle; „sein/ihr“ nur am Subjekt („Das Kind schickt ihren Lehrern …“ verwirrte). Offen (aus der ersten Fassung, nicht Teil dieses Auftrags): „Verb“ und „Frag mit dem Verb“ schon in Kapitel 2; „Plural“, „Genus“, „Nominativ“ vor ihrer Seite in Kapitel 1; „Präsens“, „Wortgruppe“, „Umlaut“ nicht im Glossar; Tim und Lena ohne Vorstellung; „vier Schubladen“ im Regal nicht sichtbar.
+
 ## Explore
 
 <!--

@@ -553,7 +553,10 @@ class Bauer {
       });
       beugung = art === "bestimmt" ? "schwach" : "gemischt";
     } else if (begleiter === "possessiv") {
-      const besitzer = this.z.wahl(["ich", "du", "er", "sie", "wir", "ihr"]);
+      // „sein“, „ihr“ (3. Person) nur am Subjekt: an einem Objekt läse man sie auf das Subjekt bezogen
+      const besitzer = this.z.wahl(
+        g.rolle === "subjekt" ? ["ich", "du", "er", "sie", "wir", "ihr"] : ["ich", "du", "wir", "ihr"],
+      );
       woerter.push({
         text: possessiv(besitzer, kasus, gn(genus, numerus)),
         grund: POSSESSIV[besitzer] ?? "mein",

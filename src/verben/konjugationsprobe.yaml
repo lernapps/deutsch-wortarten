@@ -61,7 +61,7 @@ blocks:
         title: "Typischer Fehler"
         blocks:
           - type: "text"
-            text: "Im Satz „Wir gehen schwimmen.“ sehen beide Verben aus wie der Infinitiv. Aber nur „schwimmen“ ist der Infinitiv. „gehen“ ist die Personalform: Sie passt zu „wir“. Probe: Setz „ich“ als Subjekt ein. „Ich **gehe** schwimmen.“ Nur die Personalform ändert sich."
+            text: "Im Satz „Wir gehen schwimmen.“ sehen beide Verben aus wie der Infinitiv. Aber nur „schwimmen“ ist der Infinitiv. „gehen“ ist die Personalform: Sie passt zu „wir“. Probe: Setz „ich“ statt „wir“ ein. „Ich **gehe** schwimmen.“ Nur die Personalform ändert sich."
   - type: "section"
     id: "uebung"
     title: "Übung"

@@ -170,7 +170,7 @@ blocks:
             source: "/faelle/wo-oder-wohin/#probe"
           - text: "Du hast für jeden Satz mit dem Verb gefragt: Wo? oder Wohin?"
             source: "/faelle/wo-oder-wohin/#probe"
-          - text: "Jeder Satz hat ein Verb an zweiter Stelle und endet mit einem Punkt."
+          - text: "Jeder Satz beginnt groß und endet mit einem Punkt."
             kind: "form"
         solution: "Zum Beispiel: „Die Socken liegen **unter dem** Bett. Ich lege sie **in den** Korb. Das Buch steht **neben der** Lampe.\nIch stelle es **in das** Regal.“ Wo liegen die Socken? Unter dem Bett: Dativ. Wohin lege ich sie? In den Korb:\nAkkusativ."
       - type: "text"

@@ -209,7 +209,12 @@ const zeige = (w: Wort, t: Task) => (t.klein ? w.text.toLowerCase() : w.text);
 function ausgefuehrt(w: Wort, satz: Satz, d: Props, wort: string): string {
   const lex = lexikon(d);
   const werte: Record<string, string> = { wort, grund: w.grund };
-  if (w.wortart === "nomen") werte["artikel"] = artikelVon(lex, w);
+  // Artikelprobe wie auf der Seite „Nomen finden“: das Wort, wie es im Satz steht; im Plural „die“
+  if (w.wortart === "nomen") {
+    const pl = w.merkmale.numerus === "pl";
+    werte["artikel"] = pl ? "die" : artikelVon(lex, w);
+    werte["grund"] = pl ? wort : w.grund;
+  }
   if (w.wortart === "verb") Object.assign(werte, ichDu(lex, w));
   if (w.wortart === "adjektiv") {
     const a = lex.adjektive.find((x) => x.id === w.lex);

@@ -165,7 +165,7 @@ blocks:
             source: "/konjunktionen/verb-wandert/#probe"
           - text: "Jede Konjunktion sagt, was du meinst: Grund, Gegensatz, Bedingung, Zeit."
             source: "/konjunktionen/saetze-verbinden/#probe"
-          - text: "Vor „weil“, „dass“, „aber“, „denn“ steht ein Komma."
+          - text: "Zwischen den verbundenen Sätzen steht ein Komma, wie in allen Beispielen dieser Seite (…, weil …)."
             kind: "form"
         solution: "Zum Beispiel: „Wir fahren an den See, **weil** die Sonne scheint. Ich nehme mein Buch mit, **aber** ich lese nicht.\nWir baden, **obwohl** das Wasser kalt ist. Mama fragt, **ob** wir Hunger haben, **denn** es ist schon Mittag.“\nweil, obwohl, ob: unterordnend, das Verb steht am Ende (scheint, ist, haben). aber, denn: nebenordnend, das Verb\nbleibt an zweiter Stelle (lese, ist)."
       - type: "text"

@@ -50,6 +50,7 @@ blocks:
         header: ["Frage an das Wort", "Probe", "Fach"]
         rows:
           - ["Passt der, die, das davor?", "Artikelprobe", "Nomen"]
+          - ["Ist es der, die, das, ein, eine und begleitet ein Nomen danach?", "Artikelprobe am Nomen", "Artikel"]
           - ["Kann ich ich, du, er davorsetzen?", "Konjugationsprobe", "Verb"]
           - ["Lässt es sich steigern?", "Steigerungsprobe", "oft Adjektiv"]
           - ["Passt es gebeugt zwischen Artikel und Nomen?", "Beugeprobe", "Adjektiv"]
