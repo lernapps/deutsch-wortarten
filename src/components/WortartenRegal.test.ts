@@ -89,6 +89,8 @@ test("jeder Modus: Lösung richtig, falsche Antwort falsch, Meldungen fertig", (
         for (const o of task.optionen) if (!task.loesung.includes(o.id)) fertig(reason(task, o.id, props));
       } else expect(task.markiert.length, ort).toBe(task.loesung.length);
       if (props.modus === "merkmal") for (const p of task.proben) fertig(p);
+      // „Lösung zeigen“ nennt je Wort die ausgeführte Probe (Fable-Prüfung A11)
+      if (props.modus !== "bilden") for (const l of task.loesungen) fertig(l);
     }
   }
 }, 120_000);
@@ -108,5 +110,32 @@ test("Meldung im Modus wortart: nennt, was am gewählten Fach nicht passt", () =
     const antwort = task.loesung.map((l) => (l === "nomen" ? "rest" : "nomen"));
     const r = reason(task, antwort, props) ?? "";
     expect(r).toMatch(/kein Nomen|offenes Fach/);
+  }
+});
+
+test("Form tippen: Lösung richtig, falsche Formen mit Meldung, Großschreibung eigens gemeldet", () => {
+  for (const frage of ["plural", "fall", "ersatz", "personalform", "steigerung"]) {
+    const props = { ...(faelle.find((p) => p.modus === "bilden" && p.frage === frage) as Props), tippen: true };
+    for (let seed = 1; seed <= 80; seed++) {
+      const task = generate(seed, props);
+      expect(task.tippen).toBe(true);
+      expect(check(task, ` ${solution(task) as string} `)).toBe(true);
+      fertig(reason(task, "xyz", props));
+      fertig(reason(task, "", props));
+      const l = solution(task) as string;
+      if (l !== l.toLowerCase()) expect(reason(task, l.toLowerCase(), props)).toMatch(/Großschreibung/);
+    }
+  }
+});
+
+test("Konjunktionsart: nur Teilsätze mit mindestens drei Gliedern (sonst entscheidet die Probe nichts)", () => {
+  const props = faelle.find((p) => p.frage === "konjart") as Props;
+  for (let seed = 1; seed <= 150; seed++) {
+    const task = generate(seed, props);
+    const k = task.satz.woerter[task.markiert[0] ?? -1];
+    const teil = task.satz.teilsaetze[task.satz.karten[k?.karte ?? -1]?.teilsatz ?? -1];
+    expect(teil?.karten.filter((i) => task.satz.karten[i]?.rolle !== "konjunktion").length ?? 0).toBeGreaterThanOrEqual(
+      3,
+    );
   }
 });

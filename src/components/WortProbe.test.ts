@@ -76,3 +76,14 @@ test("Steigerungsprobe an „gern“: gelingt, der Schluss Adjektiv bekommt den 
   }
   expect(gefunden).toBe(true);
 });
+
+// Fable-Prüfung (A3): Die Zahl der Angebote darf die Lösung nicht verraten.
+test("Konjugations- und Steigerungsprobe: immer gleich viele Angebote, alle verschieden", () => {
+  for (const props of faelle.filter((p) => p.probe === "konjugation" || p.probe === "steigerung")) {
+    for (let seed = 1; seed <= 300; seed++) {
+      const task = generate(seed, props);
+      expect(task.ergebnisse.length, `${props.probe} ${seed}`).toBe(4);
+      expect(new Set(task.ergebnisse.map((o) => o.text)).size).toBe(4);
+    }
+  }
+});

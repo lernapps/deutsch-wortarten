@@ -31,6 +31,7 @@ const props = defineProps<{
     dat?: string[];
     lage?: string;
     satz?: string;
+    nachGehen?: boolean;
   }[];
   adjektive: {
     id: string;

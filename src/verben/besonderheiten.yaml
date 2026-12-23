@@ -13,15 +13,15 @@ blocks:
         id: "liest"
         text: "„du ___ (lesen)“: Welche Form passt?"
         options:
+          - text: "lesst"
+            correct: false
+            info: "So gibt es das Wort nicht. Bei „du“ heißt es „liest“."
           - text: "liest"
             correct: true
             info: "Richtig. Bei „lesen“ wird das e zu ie: du liest, er liest."
           - text: "lest"
             correct: false
             info: "„lest“ passt zu „ihr“. Bei „du“ ändert sich bei „lesen“ der Vokal."
-          - text: "lesst"
-            correct: false
-            info: "So gibt es das Wort nicht. Bei „du“ heißt es „liest“."
         explanation: "Bei „lesen“ ändert sich bei „du“ und „er, sie, es“ der Vokal: du liest, er liest."
   - type: "section"
     id: "probe"
@@ -113,9 +113,6 @@ blocks:
         id: "vokal"
         text: "Welche Formen sind richtig?"
         options:
-          - text: "er isst"
-            correct: true
-            info: "Richtig: essen – er isst."
           - text: "du trägst"
             correct: true
             info: "Richtig: tragen – du trägst."
@@ -125,9 +122,25 @@ blocks:
           - text: "ihr lest"
             correct: true
             info: "Richtig: Bei „ihr“ bleibt der Vokal: ihr lest."
-          - text: "du fangst"
+          - text: "er tragt"
             correct: false
-            info: "Bei „fangen“ heißt es „du fängst“."
+            info: "Bei „tragen“ wechselt der Vokal: er trägt."
+          - text: "er isst"
+            correct: true
+            info: "Richtig: essen – er isst."
         explanation: "Der Vokal wechselt bei „du“ und „er, sie, es“, nicht bei „ihr“."
+      - type: "open-task"
+        id: "verben-text"
+        task: "Schreib vier Sätze darüber, was du und andere am Wochenende tun. Nimm vier verschiedene Personen (ich, du, sie\n(Plural), ihr …) und mindestens ein Verb mit Vokalwechsel (lesen, essen, tragen, helfen, schlafen, fahren)."
+        points:
+          - text: "Jede Personalform passt zu ihrem Subjekt (ich spiele, du spielst …)."
+            source: "/verben/person-und-numerus/#probe"
+          - text: "Beim Vokalwechsel ändert sich der Vokal nur bei „du“ und „er, sie, es“."
+            source: "/verben/besonderheiten/#probe"
+          - text: "Du hast mit der Konjugationsprobe geprüft, welche Wörter Verben sind."
+            source: "/verben/konjugationsprobe/#probe"
+          - text: "Jeder Satz endet mit einem Punkt."
+            kind: "form"
+        solution: "Zum Beispiel: „Am Samstag **schlafe** ich lange. Du **liest** ein Buch. Meine Eltern **fahren** zum Markt. Ihr **helft**\nim Garten.“ schlafe: 1. Person Singular. liest: 2. Person Singular, mit Vokalwechsel (lesen → liest). fahren:\n3. Person Plural. helft: 2. Person Plural, ohne Vokalwechsel."
       - type: "text"
         text: "Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer."

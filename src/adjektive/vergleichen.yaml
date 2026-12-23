@@ -74,12 +74,15 @@ blocks:
             - answer: "lauter"
               seed: 1
           rejected:
-            - answer: "am lautesten"
+            - answer: "mehr laut"
               seed: 1
       - type: "multiple-choice"
         id: "superlative"
         text: "Welche Superlative sind richtig?"
         options:
+          - text: "am meisten"
+            correct: true
+            info: "Richtig: viel, mehr, am meisten."
           - text: "am besten"
             correct: true
             info: "Richtig: gut, besser, am besten."
@@ -92,10 +95,39 @@ blocks:
           - text: "am hochsten"
             correct: false
             info: "Bei „hoch“ kommt ein Umlaut dazu: am höchsten."
-          - text: "am meisten"
-            correct: true
-            info: "Richtig: viel, mehr, am meisten."
         explanation: "gut, viel und hoch werden unregelmäßig gesteigert."
+      - type: "vue-component"
+        id: "steigerung-tippen"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["adjektiv-sein"]
+          frage: "steigerung"
+          tippen: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "lauter"
+              seed: 1
+          rejected:
+            - answer: "mehr laut"
+              seed: 1
       - type: "true-false"
         id: "so-wie"
         text: "„Die Giraffe ist so groß wie der Elefant.“ In diesem Satz steht ein Komparativ."

@@ -15,7 +15,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["wechsel-wo", "wechsel-wohin"]
+          plaene: ["wechsel-wo", "wechsel-wohin", "wechsel-wohin-ohne"]
           frage: "lage"
           anzahl: 1
           nomen:
@@ -69,7 +69,7 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["wechsel-wo", "wechsel-wohin"]
+          plaene: ["wechsel-wo", "wechsel-wohin", "wechsel-wohin-ohne"]
           frage: "praepfall"
           nomen:
             data: "nomen"
@@ -94,28 +94,39 @@ blocks:
           rejected:
             - answer: "die Küche"
               seed: 1
-      - type: "matching"
+      - type: "multiple-choice"
         id: "wo-wohin"
-        text: "Ordne zu: Wo? (Dativ) oder Wohin? (Akkusativ)"
-        pairs:
-          - left: "Der Ball liegt unter dem Bett."
-            right: "Wo? – Dativ"
-          - left: "Der Hund legt den Ball unter das Bett."
-            right: "Wohin? – Akkusativ"
-        explanation: "Bleibt etwas an seinem Ort, fragst du „Wo?“: Dativ. Kommt es an einen neuen Ort, fragst du „Wohin?“: Akkusativ."
+        text: "In welchen Sätzen kommt etwas an einen neuen Ort (Wohin?)?"
+        options:
+          - text: "Der Hund läuft in den Garten."
+            correct: true
+            info: "Richtig: Wohin läuft der Hund? In den Garten."
+          - text: "Die Katze springt auf das Sofa."
+            correct: true
+            info: "Richtig: Wohin springt die Katze? Auf das Sofa. Sie kommt an einen neuen Ort."
+          - text: "Die Katze springt auf dem Sofa herum."
+            correct: false
+            info: "Wo springt die Katze herum? Auf dem Sofa. Sie bleibt dort: Dativ."
+          - text: "Opa hängt das Bild an die Wand."
+            correct: true
+            info: "Richtig: Wohin hängt Opa das Bild? An die Wand."
+          - text: "Das Bild hängt an der Wand."
+            correct: false
+            info: "Wo hängt das Bild? An der Wand. Es bleibt an seinem Ort: Dativ."
+        explanation: "Frag mit dem Verb. Kommt etwas an einen neuen Ort, passt „Wohin?“, und es steht der Akkusativ."
       - type: "single-choice"
         id: "sofa"
         text: "„Die Oma stellt die Lampe neben ___ Sofa.“ Was passt?"
         options:
+          - text: "des"
+            correct: false
+            info: "„des“ ist Genitiv. Nach „neben“ steht Dativ oder Akkusativ."
           - text: "das"
             correct: true
             info: "Richtig: Wohin stellt die Oma die Lampe? Neben das Sofa. Die Lampe kommt an einen neuen Ort: Akkusativ."
           - text: "dem"
             correct: false
             info: "„dem“ ist Dativ und passt zu „Wo?“. Die Lampe kommt aber an einen neuen Ort: Wohin?"
-          - text: "des"
-            correct: false
-            info: "„des“ ist Genitiv. Nach „neben“ steht Dativ oder Akkusativ."
         explanation: "Kommt etwas an einen neuen Ort, frag „Wohin?“. Dann steht der Akkusativ."
       - type: "vue-component"
         id: "lage-fall"
@@ -123,7 +134,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["wechsel-wo", "wechsel-wohin"]
+          plaene: ["wechsel-wo", "wechsel-wohin", "wechsel-wohin-ohne"]
           frage: "regiert"
           anzahl: 1
           nomen:
@@ -149,5 +160,18 @@ blocks:
           rejected:
             - answer: ["akk"]
               seed: 1
+      - type: "open-task"
+        id: "zimmer-wo-wohin"
+        task: "Beschreib in vier Sätzen, wie du dein Zimmer aufräumst. Zwei Sätze sagen, wo etwas liegt oder steht. Zwei Sätze sagen,\nwohin du etwas legst oder stellst. Nimm Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen."
+        points:
+          - text: "In den Wo-Sätzen steht nach der Präposition der Dativ (dem, der, einem)."
+            source: "/faelle/wo-oder-wohin/#probe"
+          - text: "In den Wohin-Sätzen steht nach der Präposition der Akkusativ (den, die, das, einen)."
+            source: "/faelle/wo-oder-wohin/#probe"
+          - text: "Du hast für jeden Satz mit dem Verb gefragt: Wo? oder Wohin?"
+            source: "/faelle/wo-oder-wohin/#probe"
+          - text: "Jeder Satz hat ein Verb an zweiter Stelle und endet mit einem Punkt."
+            kind: "form"
+        solution: "Zum Beispiel: „Die Socken liegen **unter dem** Bett. Ich lege sie **in den** Korb. Das Buch steht **neben der** Lampe.\nIch stelle es **in das** Regal.“ Wo liegen die Socken? Unter dem Bett: Dativ. Wohin lege ich sie? In den Korb:\nAkkusativ."
       - type: "text"
         text: "Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb."

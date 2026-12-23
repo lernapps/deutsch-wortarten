@@ -81,6 +81,8 @@ export type VerbEintrag = {
   dat?: string[] | undefined;
   lage?: string | undefined;
   satz?: string | undefined;
+  /** Passt als Infinitiv nach „gehen“ (wir gehen schwimmen). */
+  nachGehen?: boolean | undefined;
   praet?: string | undefined;
   partizip2?: string | undefined;
   hilfsverb?: string | undefined;
@@ -551,7 +553,7 @@ class Bauer {
       });
       beugung = art === "bestimmt" ? "schwach" : "gemischt";
     } else if (begleiter === "possessiv") {
-      const besitzer = this.z.wahl(["ich", "du", "wir", "ihr"]);
+      const besitzer = this.z.wahl(["ich", "du", "er", "sie", "wir", "ihr"]);
       woerter.push({
         text: possessiv(besitzer, kasus, gn(genus, numerus)),
         grund: POSSESSIV[besitzer] ?? "mein",
@@ -745,7 +747,7 @@ function baueTeil(
   const praedikat: KartenEntwurf = { rolle: "praedikat", form: "verb", pflicht: true, woerter: [finit] };
   let infinitivKarte: KartenEntwurf | undefined;
   if (infinitiv) {
-    const ohneObjekt = b.lex.verben.filter((v) => v.valenz.length === 0 && !v.lage && !v.satz);
+    const ohneObjekt = b.lex.verben.filter((v) => v.nachGehen);
     const passend = ohneObjekt.filter((v) => v.subjekt.includes(gruppen["subjekt"]?.eintrag.gruppe ?? "person"));
     if (passend.length === 0) b.absurd = true;
     const inf = passend.length > 0 ? passend : ohneObjekt;

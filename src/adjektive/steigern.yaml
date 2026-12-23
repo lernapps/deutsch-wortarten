@@ -135,22 +135,22 @@ blocks:
               seed: 1
       - type: "matching"
         id: "stufen"
-        text: "Ordne jede Form ihrer Stufe zu."
+        text: "In welcher Stufe steht das Adjektiv? Ordne jeden Satz zu."
         pairs:
-          - left: "gelb"
+          - left: "Die Banane ist so krumm wie die Gurke."
             right: "Positiv"
-          - left: "gelber"
+          - left: "Der Kaktus ist stacheliger als der Igel."
             right: "Komparativ"
-          - left: "am gelbsten"
+          - left: "Am lautesten singt die Kuh."
             right: "Superlativ"
-        explanation: "gelb ist die Grundform (Positiv), gelber der Komparativ, am gelbsten der Superlativ."
+        explanation: "„so krumm wie“: Positiv, die Grundform. „stacheliger als“: Komparativ. „am lautesten“: Superlativ."
       - type: "vue-component"
         id: "steigerung"
         component: "WortProbe"
         props:
           probe: "steigerung"
-          plaene: ["adjektiv-attribut", "nominal"]
-          woerter: ["adjektiv", "nomen", "verb"]
+          plaene: ["adjektiv-attribut", "adjektiv-attribut", "nominal"]
+          woerter: ["adjektiv", "verb"]
           schluesse: ["adjektiv", "rest"]
           klein: true
           nomen:

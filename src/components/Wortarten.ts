@@ -151,3 +151,26 @@ export function fallEindeutig(satz: Satz, w: Wort, lex: Lexikon): boolean {
   );
   return andere.every((x) => x.merkmale.numerus !== w.merkmale.numerus || verschieden(x));
 }
+
+const UMLAUT: Record<string, string> = { a: "ä", o: "ö", u: "ü" };
+
+/** Komparativ und Superlativ nach der Regel, ohne Umlaut; `esten` erzwingt oder verbietet das -e-. */
+function nachRegel(wort: string, esten?: boolean): string {
+  const zisch = /(d|t|s|ß|x|z|sch)$/.test(wort);
+  const e = wort.endsWith("e") ? "" : "e";
+  const mitE = esten ?? zisch;
+  return `${wort}${e}r, am ${wort}${mitE ? e : ""}sten`;
+}
+
+/** Drei Versuche, ein Wort zu steigern: nach der Regel, mit Umlaut (sonst mit anderem -sten), mit „mehr“. */
+export function unsinnSteigerung(wort: string): string[] {
+  const zisch = /(d|t|s|ß|x|z|sch)$/.test(wort);
+  const m = /^(.*?)([aou])([^aeiouäöü]*e?)$/.exec(wort);
+  const vorher = m?.[1] ?? "";
+  const umlaut =
+    m && !vorher.endsWith("a") && !vorher.endsWith("e")
+      ? nachRegel(`${vorher}${UMLAUT[m[2] ?? ""] ?? ""}${m[3] ?? ""}`)
+      : nachRegel(wort, !zisch);
+  const ohneE = wort.endsWith("e") ? `${wort}r, am ${wort.slice(0, -1)}sten` : nachRegel(wort, !zisch);
+  return [nachRegel(wort), umlaut, ohneE, `mehr ${wort}, am meisten ${wort}`];
+}

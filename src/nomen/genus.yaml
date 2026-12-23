@@ -13,15 +13,15 @@ blocks:
         id: "maedchen"
         text: "Welches Genus hat „Mädchen“?"
         options:
+          - text: "Maskulinum, denn es endet auf -en."
+            correct: false
+            info: "Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen."
           - text: "Neutrum, denn es heißt „das Mädchen“."
             correct: true
             info: "Richtig. Der Artikel vor der Grundform zeigt das Genus."
           - text: "Femininum, denn ein Mädchen ist weiblich."
             correct: false
             info: "Das ist das natürliche Geschlecht. Das Genus zeigt der Artikel: das Mädchen."
-          - text: "Maskulinum, denn es endet auf -en."
-            correct: false
-            info: "Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen."
         explanation: "Das grammatische Geschlecht muss nicht zum natürlichen passen. Es steht am Artikel."
   - type: "section"
     id: "probe"

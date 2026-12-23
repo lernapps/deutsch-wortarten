@@ -1,7 +1,8 @@
 # Verben des Satzbaukastens (K-15). Felder: id, inf (Infinitiv), du und er (Präsens mit Vokalwechsel, sonst
 # Regel), praesens (alle sechs Formen, nur bei unregelmäßigen Verben), valenz (Ergänzungen außer dem Subjekt:
 # akk, dat, mit ? frei; ort: eine Angabe wo oder wohin ist Pflicht), subjekt (Sachgruppen, die alltagsnah Subjekt sein können), akk und dat (Sachgruppen der
-# Objekte), lage (wo: Verb der Lage, wohin: Verb der Richtung), satz (dass, ob: Verb mit Nebensatz).
+# Objekte), lage (wo: Verb der Lage, wohin: Verb der Richtung), satz (dass, ob: Verb mit Nebensatz), nachGehen (passt
+# als Infinitiv nach „gehen“: wir gehen schwimmen).
 # Trennbare Verben und Verben mit schwankendem Hilfsverb fehlen mit Absicht.
 # mit Akkusativ
 - { id: putzen, inf: putzen, valenz: [akk], subjekt: [person, tier], akk: [ding, moebel] }
@@ -31,6 +32,15 @@
     subjekt: [person, tier],
     akk: [tier, ding, person, pflanze],
   }
+- {
+    id: vergessen,
+    inf: vergessen,
+    du: vergisst,
+    er: vergisst,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [gedanke, ding, papier],
+  }
 - { id: holen, inf: holen, valenz: [akk], subjekt: [person, tier], akk: [ding, essen, papier] }
 - { id: bauen, inf: bauen, valenz: [akk], subjekt: [person], akk: [moebel] }
 - { id: reparieren, inf: reparieren, valenz: [akk], subjekt: [person], akk: [ding, moebel] }
@@ -58,6 +68,7 @@
     dat: [person, tier],
   }
 - { id: zeigen, inf: zeigen, valenz: [dat, akk], subjekt: [person], akk: [ding, tier, papier, pflanze], dat: [person] }
+- { id: erzaehlen, inf: erzählen, valenz: [dat, akk], subjekt: [person], akk: [gedanke], dat: [person, tier] }
 - { id: bringen, inf: bringen, valenz: [dat, akk], subjekt: [person, tier], akk: [ding, essen, papier], dat: [person] }
 - { id: leihen, inf: leihen, valenz: [dat, akk], subjekt: [person], akk: [ding, papier], dat: [person] }
 - { id: schicken, inf: schicken, valenz: [dat, akk], subjekt: [person], akk: [papier, ding], dat: [person] }
@@ -77,12 +88,12 @@
 - { id: winken, inf: winken, valenz: [dat], subjekt: [person], dat: [person, tier] }
 # ohne Objekt
 - { id: lachen, inf: lachen, valenz: [], subjekt: [person] }
-- { id: singen, inf: singen, valenz: [], subjekt: [person] }
-- { id: tanzen, inf: tanzen, valenz: [], subjekt: [person] }
+- { id: singen, inf: singen, nachGehen: true, valenz: [], subjekt: [person] }
+- { id: tanzen, inf: tanzen, nachGehen: true, valenz: [], subjekt: [person] }
 - { id: laecheln, inf: lächeln, valenz: [], subjekt: [person] }
-- { id: wandern, inf: wandern, valenz: [], subjekt: [person] }
-- { id: spielen, inf: spielen, valenz: [], subjekt: [person, tier] }
-- { id: schwimmen, inf: schwimmen, valenz: [], subjekt: [person, tier] }
+- { id: wandern, inf: wandern, nachGehen: true, valenz: [], subjekt: [person] }
+- { id: spielen, inf: spielen, nachGehen: true, valenz: [], subjekt: [person, tier] }
+- { id: schwimmen, inf: schwimmen, nachGehen: true, valenz: [], subjekt: [person, tier] }
 - { id: traeumen, inf: träumen, valenz: [], subjekt: [person, tier] }
 # Lage (wo?) und Richtung (wohin?)
 - { id: schlafen, inf: schlafen, du: schläfst, er: schläft, valenz: [], subjekt: [person, tier], lage: wo }

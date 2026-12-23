@@ -10,14 +10,14 @@ blocks:
       - type: "text"
         text: "„**Mein** Hund spielt mit **diesem** Ball.“ Die fett gedruckten Wörter begleiten ein Nomen, wie ein Artikel. „mein“ zeigt, wem der Hund gehört. „diesem“ zeigt auf einen bestimmten Ball."
       - type: "vue-component"
-        id: "pronart-einstieg"
+        id: "begleiter-einstieg"
         component: "WortartenRegal"
         props:
-          modus: "merkmal"
+          modus: "wortart"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
           plaene: ["begleiter"]
-          frage: "pronomenart"
-          anzahl: 2
+          markieren: ["pronomen", "artikel", "nomen", "verb"]
+          anzahl: 5
           nomen:
             data: "nomen"
           verben:
@@ -36,10 +36,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["possessiv", "demonstrativ"]
+            - answer: ["pronomen", "nomen", "verb", "pronomen", "nomen"]
               seed: 1
           rejected:
-            - answer: ["personal", "demonstrativ"]
+            - answer: ["nomen", "nomen", "verb", "pronomen", "nomen"]
               seed: 1
   - type: "section"
     id: "probe"
@@ -50,7 +50,7 @@ blocks:
         explanation: "Es zeigt, wem etwas gehört: mein, dein, sein, ihr, unser, euer. Frag: Wem gehört es?"
       - type: "definition"
         term: "Demonstrativpronomen"
-        explanation: "Es zeigt auf etwas Bestimmtes: dieser, jener, der da. „Das gehört mir.“"
+        explanation: "Es zeigt auf etwas Bestimmtes: dieser, diese, dieses. Es kann ein Nomen begleiten („dieser Ball“) oder allein stehen („Dieser gehört mir.“)."
       - type: "table"
         caption: "Wem gehört es?"
         header: ["Besitzer", "Possessivpronomen"]
@@ -75,7 +75,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["begleiter", "demonstrativ"]
+          plaene: ["begleiter"]
           frage: "pronomenart"
           anzahl: 2
           nomen:
@@ -118,15 +118,18 @@ blocks:
         id: "euer"
         text: "„Das ist euer Ball.“ Wem gehört der Ball?"
         options:
-          - text: "mehreren Leuten, mit denen man spricht"
-            correct: true
-            info: "Richtig: „euer“ gehört zu „ihr“."
-          - text: "mir"
+          - text: "den Leuten, über die ich spreche"
             correct: false
-            info: "Dann hieße es „mein Ball“. „euer“ gehört zu „ihr“."
-          - text: "einem Jungen, über den man spricht"
+            info: "Dann hieße es „ihr Ball“. „euer“ gehört zu „ihr“, also zu den Leuten, mit denen du sprichst."
+          - text: "dem Jungen, über den ich spreche"
             correct: false
             info: "Dann hieße es „sein Ball“. „euer“ gehört zu „ihr“."
+          - text: "mir und den anderen, also uns"
+            correct: false
+            info: "Dann hieße es „unser Ball“. „euer“ gehört zu „ihr“."
+          - text: "den Leuten, mit denen ich spreche"
+            correct: true
+            info: "Richtig: „euer“ gehört zu „ihr“."
         explanation: "„euer“ ist das Possessivpronomen zu „ihr“."
       - type: "vue-component"
         id: "begleiter-regal"

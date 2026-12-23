@@ -16,11 +16,10 @@ blocks:
         id: "person-einstieg"
         component: "WortartenRegal"
         props:
-          modus: "merkmal"
+          modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
           plaene: ["konjugation-regel"]
-          frage: "person"
-          anzahl: 1
+          frage: "personalform"
           nomen:
             data: "nomen"
           verben:
@@ -39,10 +38,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["1.sg"]
+            - answer: "kaufe"
               seed: 1
           rejected:
-            - answer: ["2.sg"]
+            - answer: "kauft"
               seed: 1
   - type: "section"
     id: "probe"
@@ -60,6 +59,8 @@ blocks:
         explanation: "Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie)."
       - type: "text"
         text: "Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie „er spielt“, „Die Hunde spielen“ wie „sie spielen“."
+      - type: "text"
+        text: "Das Verb „sein“ ist unregelmäßig. Seine Formen musst du dir merken: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -70,8 +71,40 @@ blocks:
         props:
           modus: "bilden"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-regel"]
+          plaene: ["konjugation-regel", "konjugation"]
           frage: "personalform"
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "kaufe"
+              seed: 1
+          rejected:
+            - answer: "kauft"
+              seed: 1
+      - type: "vue-component"
+        id: "personalform-tippen"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["konjugation-regel", "konjugation"]
+          frage: "personalform"
+          tippen: true
           nomen:
             data: "nomen"
           verben:

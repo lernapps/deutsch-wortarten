@@ -16,7 +16,7 @@ blocks:
           modus: "wortart"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
           plaene: ["relativ", "begleiter", "praep", "adverb"]
-          anzahl: 8
+          anzahl: 16
           nomen:
             data: "nomen"
           verben:
@@ -35,10 +35,11 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["pronomen", "nomen", "verb", "artikel", "pronomen", "adverb", "nomen", "verb"]
+            - answer:
+                ["pronomen", "nomen", "verb", "artikel", "nomen", "pronomen", "adverb", "artikel", "nomen", "verb"]
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "pronomen", "adverb", "nomen", "verb"]
+            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "pronomen", "adverb", "artikel", "nomen", "verb"]
               seed: 1
   - type: "section"
     id: "probe"
@@ -52,9 +53,17 @@ blocks:
           - ["Kann ich ich, du, er davorsetzen?", "Konjugationsprobe", "Verb"]
           - ["Lässt es sich steigern?", "Steigerungsprobe", "oft Adjektiv"]
           - ["Passt es gebeugt zwischen Artikel und Nomen?", "Beugeprobe", "Adjektiv"]
-          - ["Steht es für ein Nomen oder begleitet es eins?", "Ersatzprobe", "Pronomen"]
+          - [
+              "Kannst du statt des Wortes ein Nomen einsetzen, oder begleitet es ein Nomen wie ein Artikel?",
+              "Ersatzprobe",
+              "Pronomen",
+            ]
           - ["Sagt es wann, wo, wie, und die Beugeprobe geht nicht?", "Beugeprobe", "Adverb"]
-          - ["Bestimmt es den Fall der Gruppe danach?", "Frageprobe", "Präposition"]
+          - [
+              "Steht es vor einer Nominalgruppe, bestimmt ihren Fall und ändert sich nie?",
+              "keine Probe: Stellung und Fall",
+              "Präposition",
+            ]
           - ["Verbindet es Sätze oder Satzteile?", "Stellung des Verbs", "Konjunktion"]
   - type: "section"
     id: "uebung"
@@ -67,7 +76,7 @@ blocks:
           modus: "wortart"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
           plaene: ["verbunden-unter", "relativ-ding", "wechsel-wo", "adjektiv-sein"]
-          anzahl: 8
+          anzahl: 16
           nomen:
             data: "nomen"
           verben:
@@ -86,10 +95,10 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "konjunktion", "nomen", "verb"]
+            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "konjunktion", "nomen", "verb"]
+            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
               seed: 1
       - type: "matching"
         id: "probe-fach"
@@ -106,15 +115,15 @@ blocks:
         id: "gern-probe"
         text: "Welche Probe entscheidet, ob „gern“ ein Adjektiv oder ein Adverb ist?"
         options:
-          - text: "die Beugeprobe"
-            correct: true
-            info: "Richtig: „die gerne Katze“ geht nicht. Also ist „gern“ ein Adverb."
           - text: "die Steigerungsprobe"
             correct: false
             info: "„gern, lieber“ lässt sich steigern, ist aber kein Adjektiv. Die Steigerung allein entscheidet nicht."
           - text: "die Artikelprobe"
             correct: false
             info: "Die Artikelprobe trennt Nomen von anderen Wörtern, nicht Adjektiv von Adverb."
+          - text: "die Beugeprobe"
+            correct: true
+            info: "Richtig: „die gerne Katze“ geht nicht. Also ist „gern“ ein Adverb."
         explanation: "Zwischen Adjektiv und Adverb entscheidet die Beugeprobe."
       - type: "vue-component"
         id: "voll-3"
@@ -123,7 +132,7 @@ blocks:
           modus: "wortart"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
           plaene: ["verbunden-neben", "personalpronomen", "faelle", "adverb-mitte"]
-          anzahl: 8
+          anzahl: 16
           klein: true
           nomen:
             data: "nomen"
@@ -143,10 +152,25 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "konjunktion", "nomen", "verb"]
+            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "konjunktion", "nomen", "verb"]
+            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
               seed: 1
+      - type: "open-task"
+        id: "eigener-satz"
+        task: "Schreib einen langen Satz, in dem alle acht Wortarten vorkommen. Schreib danach unter jedes Wort seine Wortart und\ndie Probe, mit der du sie gefunden hast."
+        points:
+          - text: "Nomen: Die Artikelprobe klappt. Verb: Die Konjugationsprobe klappt."
+            source: "/pronomen/volles-regal/#probe"
+          - text: "Adjektiv und Adverb hast du mit der Beugeprobe getrennt."
+            source: "/adjektive/adverbien/#probe"
+          - text: "Die Konjunktion verbindet zwei Teilsätze, und das Verb steht richtig."
+            source: "/konjunktionen/verb-wandert/#probe"
+          - text: "Das Pronomen steht für ein Nomen oder begleitet es."
+            source: "/pronomen/personalpronomen/#probe"
+          - text: "Alle acht Wortarten kommen vor."
+            kind: "form"
+        solution: "Zum Beispiel: „**Heute** (Adverb) **spielt** (Verb) **mein** (Pronomen) **kleiner** (Adjektiv) **Bruder** (Nomen)\n**auf** (Präposition) **der** (Artikel) **Wiese** (Nomen), **weil** (Konjunktion) **die** (Artikel) **Sonne** (Nomen)\n**scheint** (Verb).“ Proben: der Bruder, die Wiese, die Sonne (Artikelprobe); er spielt, sie scheint\n(Konjugationsprobe); der kleine Bruder (Beugeprobe: Adjektiv); die heute Sonne geht nicht (Adverb); nach „weil“\nsteht „scheint“ am Ende (unterordnende Konjunktion)."
       - type: "text"
         text: "Geschafft: Das Regal ist voll. Du kannst jedes Wort befragen und in sein Fach legen."

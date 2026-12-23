@@ -8,7 +8,7 @@ blocks:
     title: "Wem schenkt der Pinguin etwas?"
     blocks:
       - type: "text"
-        text: "**Erinnerung (Kapitel 1):** Ein Nomen erkennst du mit der Artikelprobe. Sein Artikel zeigt Genus und Numerus.\n\nLies: „Der Pinguin schenkt dem Kaktus einen Schal.“ Drei Nominalgruppen, drei verschiedene Artikel: der, dem,\neinen. Warum? Jede Gruppe steht in einem anderen **Fall**. Den Fall findest du mit einer Frage."
+        text: "**Erinnerung (Kapitel 1):** Ein Nomen erkennst du mit der Artikelprobe. Sein Artikel zeigt Genus und Numerus.\n\nLies: „Der Pinguin schenkt dem Kaktus einen Schal.“ Drei Nominalgruppen, drei verschiedene Artikel: der, dem,\neinen. Warum? Jede Gruppe steht in einem anderen **Fall**. Den Fall findest du mit einer Frage an das Verb: „Wer oder\nwas?“ zeigt den **Nominativ**, „Wem?“ den **Dativ**, „Wen oder was?“ den **Akkusativ**. Probier es aus."
       - type: "vue-component"
         id: "fall-einstieg"
         component: "WortProbe"
@@ -118,9 +118,6 @@ blocks:
         id: "dem-kind"
         text: "„Die Oma liest dem Kind ein Buch vor.“ In welchem Fall steht „dem Kind“?"
         options:
-          - text: "Dativ"
-            correct: true
-            info: "Richtig: Wem liest die Oma vor? Dem Kind."
           - text: "Akkusativ"
             correct: false
             info: "Frag: Wen oder was liest die Oma vor? Ein Buch. „dem Kind“ antwortet auf eine andere Frage."
@@ -130,6 +127,9 @@ blocks:
           - text: "Genitiv"
             correct: false
             info: "Wessen? passt hier nicht. Frag mit dem Verb: Wem liest die Oma vor?"
+          - text: "Dativ"
+            correct: true
+            info: "Richtig: Wem liest die Oma vor? Dem Kind."
         explanation: "Frag mit dem Verb: Wem liest die Oma vor? – Dem Kind. Also Dativ."
       - type: "vue-component"
         id: "fall"

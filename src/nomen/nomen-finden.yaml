@@ -116,12 +116,12 @@ blocks:
         id: angst
         text: "Im Satz „hast du angst vor dem gewitter?“ ist alles klein geschrieben. Ist „angst“ ein Nomen?"
         options:
-          - text: Ja, denn „die Angst“ passt als Wortgruppe.
-            correct: true
-            info: Richtig. Vor „angst“ passt „die“. Also ist es ein Nomen und wird großgeschrieben.
           - text: Nein, denn Angst kann man nicht anfassen.
             correct: false
             info: "Das ist ein Urteil nach dem Sinn. Die Probe entscheidet: „die Angst“ passt."
+          - text: Ja, denn „die Angst“ passt als Wortgruppe.
+            correct: true
+            info: Richtig. Vor „angst“ passt „die“. Also ist es ein Nomen und wird großgeschrieben.
           - text: Nein, denn es ist ein Gefühl.
             correct: false
             info: "Auch Gefühle können Nomen sein. Mach die Artikelprobe: „die Angst“ passt."
@@ -150,15 +150,15 @@ blocks:
         id: fehler-finden
         text: "Tim sagt: „kalten“ ist ein Nomen, denn im Satz „die kalten Suppen“ steht „die“ davor. Was stimmt?"
         options:
-          - text: Tim irrt sich. „die“ gehört zu „Suppen“.
-            correct: true
-            info: "Richtig. Die Wortgruppe heißt „die Suppen“. „die kalten“ allein ist keine."
           - text: Tim hat recht, denn ein Artikel steht davor.
             correct: false
             info: "Der Artikel steht zwar davor, gehört aber zum Nomen „Suppen“. Prüf, ob „die kalten“ allein eine Wortgruppe ist."
-          - text: Tim hat recht, denn „kalten“ ist lang.
+          - text: Beide, „kalten“ und „Suppen“, sind Nomen.
             correct: false
-            info: Die Länge eines Wortes sagt nichts über seine Wortart. Mach die Artikelprobe.
+            info: "Ein Artikel begleitet nur ein Nomen. Hier ist es „Suppen“: die Suppen. „die kalten“ allein ist keine Wortgruppe."
+          - text: Tim irrt sich. „die“ gehört zu „Suppen“.
+            correct: true
+            info: "Richtig. Die Wortgruppe heißt „die Suppen“. „die kalten“ allein ist keine."
         explanation: Ein Artikel gehört immer zu seinem Nomen. Wörter dazwischen sind keine Nomen.
       - type: vue-component
         id: regal-satz

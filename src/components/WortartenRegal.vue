@@ -19,6 +19,8 @@ const props = defineProps<{
   anzahl?: number;
   /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
   klein?: boolean;
+  /** Modus bilden: Das Kind tippt die Form, statt sie zu wählen. */
+  tippen?: boolean;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -35,6 +37,7 @@ const props = defineProps<{
     dat?: string[];
     lage?: string;
     satz?: string;
+    nachGehen?: boolean;
   }[];
   adjektive: {
     id: string;
@@ -215,23 +218,20 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
         <li v-else-if="markiertIndex(w.i) >= 0" class="regal-merkmal">
           <span class="regal-karte regal-markiert">{{ zeige(w.text) }}</span
           >{{ nach.get(w.i) ?? "" }}
-          <fieldset v-if="task.modus === 'merkmal'" class="regal-schublade">
-            <legend class="regal-sr">{{ zeige(w.text) }}</legend>
-            <label v-for="o in task.optionen" :key="o.id" class="regal-option">
-              <input
-                v-model="platz[markiertIndex(w.i)]"
-                type="radio"
-                :name="`${id}-${w.i}`"
-                :value="o.id"
-                @change="melde"
-              />
-              <span>{{ o.text }}</span>
-            </label>
-          </fieldset>
         </li>
         <li v-else class="regal-wort">{{ zeige(w.text) }}{{ nach.get(w.i) ?? "" }}</li>
       </template>
     </ul>
+    <!-- Modus merkmal: erst der ganze Satz, darunter je markiertem Wort die Wahl (auch am Handy lesbar) -->
+    <div v-if="task.modus === 'merkmal'" class="regal-wahlen">
+      <fieldset v-for="(i, j) in task.markiert" :key="i" class="regal-schublade">
+        <legend class="regal-wahlwort">{{ zeige(task.satz.woerter[i]?.text ?? "") }}</legend>
+        <label v-for="o in task.optionen" :key="o.id" class="regal-option">
+          <input v-model="platz[j]" type="radio" :name="`${id}-${i}`" :value="o.id" @change="melde" />
+          <span>{{ o.text }}</span>
+        </label>
+      </fieldset>
+    </div>
     <template v-if="task.modus === 'wortart'">
       <p class="regal-hinweis" aria-live="polite">
         {{
@@ -242,7 +242,19 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
       </p>
     </template>
 
-    <fieldset v-if="task.modus === 'bilden'" class="regal-schublade">
+    <p v-if="task.modus === 'bilden' && task.tippen" class="regal-tippen">
+      <label :for="`${id}-tippen`">{{ t("bilden.feld") }}</label>
+      <input
+        :id="`${id}-tippen`"
+        v-model="form"
+        type="text"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        @input="melde"
+      />
+    </p>
+    <fieldset v-else-if="task.modus === 'bilden'" class="regal-schublade">
       <legend>{{ t("bilden.feld") }}</legend>
       <label v-for="o in task.optionen" :key="o.id" class="regal-option">
         <input v-model="form" type="radio" :name="`${id}-form`" :value="o.id" @change="melde" />
@@ -296,10 +308,27 @@ const markiertIndex = (i: number) => task.value.markiert.indexOf(i);
   font-weight: 400;
   color: var(--page-muted);
 }
-.regal-merkmal {
+.regal-tippen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+.regal-tippen input {
+  font: inherit;
+  padding: 0.3rem 0.5rem;
+  min-width: 12rem;
+  max-width: 100%;
+}
+.regal-wahlen {
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.regal-wahlwort {
+  font-weight: bold;
+  padding: 0 0.3rem;
 }
 .regal-schublade {
   border: 1px solid var(--page-border);
