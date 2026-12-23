@@ -62,7 +62,7 @@ blocks:
         explanation: "Ein Satz, der nicht allein stehen kann. Er hängt an einem Hauptsatz, und das gebeugte Verb steht am Ende: …, weil das Sofa jetzt schläft."
       - type: "definition"
         term: "nebenordnende Konjunktion"
-        explanation: "Sie verbindet zwei Hauptsätze. Das gebeugte Verb bleibt an zweiter Stelle: und, oder, aber, denn, sondern."
+        explanation: "Sie verbindet zwei Hauptsätze oder zwei Satzteile (Hund und Katze). Im Hauptsatz danach bleibt das gebeugte Verb an zweiter Stelle: und, oder, aber, denn, sondern."
       - type: "definition"
         term: "unterordnende Konjunktion"
         explanation: "Sie leitet einen Nebensatz ein. Das gebeugte Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem."

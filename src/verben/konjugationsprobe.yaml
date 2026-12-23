@@ -36,13 +36,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "rest"
+                ergebnis: "ja"
+                schluss: "verb"
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "verb"
+                ergebnis: "ja"
+                schluss: "rest"
               seed: 1
   - type: "section"
     id: "probe"
@@ -175,13 +175,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "nomen"
+                ergebnis: "ja"
+                schluss: "verb"
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "verb"
+                ergebnis: "ja"
+                schluss: "nomen"
               seed: 1
       - type: "text"
         text: "Als Nächstes bestimmst du, zu welcher Person eine Personalform passt."

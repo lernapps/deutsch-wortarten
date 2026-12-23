@@ -47,7 +47,7 @@ Die veröffentlichte App besteht die Fable-Prüfung (Nachtrag 4 der Epic-Regeln)
 - Keine neuen Kompetenzen. Umfang: Funde der Fable-Prüfung an den bestehenden 20 Seiten und den Komponenten.
 
 - Didaktischer Ansatz bleibt der der ersten Version (Regal, Proben in zwei Schritten). Neu: je Kapitel eine offene Aufgabe am Ende, Formen auch tippen, die Lösung zeigt die ausgeführte Probe.
-- Formen der neuen Nomen und Verben (Idee, Wunsch, Traum, Geheimnis, Geschichte; erzählen, vergessen) nicht online am Wörterbuch geprüft: ungeprüft.
+- Formen der neuen Nomen und Verben an de.wiktionary.org geprüft (2026-12-23): Idee, Wunsch, Traum, Geheimnis, Geschichte (Genus, Plural, Genitiv Singular mit Varianten); erzählen, vergessen (ich, du, er). Plural-Personen dort nicht angegeben, regelmäßig gebildet. Keine Abweichung.
 
 ### Bericht des Fable-Prüfers (2026-12-23, gekürzt)
 

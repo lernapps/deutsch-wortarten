@@ -160,20 +160,23 @@ blocks:
           rejected:
             - answer: ["2.sg"]
               seed: 1
-      - type: "matching"
+      - type: "single-choice"
         id: "sein"
-        text: "Das Verb „sein“ ist unregelmäßig. Welche Form passt zu welcher Person?"
-        pairs:
-          - left: "ich"
-            right: "bin"
-          - left: "du"
-            right: "bist"
-          - left: "er, sie, es"
-            right: "ist"
-          - left: "ihr"
-            right: "seid"
-        explanation: "ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
-        distractors: ["sind"]
+        text: "„Die Oma und der Opa ___ müde.“ Welche Form von „sein“ passt?"
+        options:
+          - text: "bin"
+            correct: false
+            info: "„bin“ passt zu „ich“."
+          - text: "ist"
+            correct: false
+            info: "„ist“ passt zu einer Person (er, sie, es). Hier sind es zwei: die Oma und der Opa."
+          - text: "seid"
+            correct: false
+            info: "„seid“ passt zu „ihr“. Über die Oma und den Opa sprichst du: sie."
+          - text: "sind"
+            correct: true
+            info: "Richtig: Die Oma und der Opa, das sind zwei, also „sie“: sie sind."
+        explanation: "Zwei Personen mit „und“ ersetzt du durch „sie“ (Plural): sie sind."
       - type: "true-false"
         id: "hunde-person"
         text: "In „Die Hunde bellen.“ steht „bellen“ in der 3. Person Plural."

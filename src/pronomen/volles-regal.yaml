@@ -123,7 +123,7 @@ blocks:
             info: "Die Artikelprobe trennt Nomen von anderen Wörtern, nicht Adjektiv von Adverb."
           - text: "die Beugeprobe"
             correct: true
-            info: "Richtig: „die gerne Katze“ geht nicht. Also ist „gern“ ein Adverb."
+            info: "Richtig: „die gerne Katze“ geht nicht, auch nicht mit anderer Endung. Also ist „gern“ ein Adverb."
         explanation: "Zwischen Adjektiv und Adverb entscheidet die Beugeprobe."
       - type: "vue-component"
         id: "voll-3"

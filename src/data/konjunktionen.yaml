@@ -10,7 +10,7 @@
 - { id: dass, wort: dass, art: unterordnend, bedeutung: inhalt, braucht: dass }
 - { id: wenn, wort: wenn, art: unterordnend, bedeutung: bedingung }
 - { id: ob, wort: ob, art: unterordnend, bedeutung: inhalt, braucht: ob }
-- { id: obwohl, wort: obwohl, art: unterordnend, bedeutung: gegensatz }
+- { id: obwohl, wort: obwohl, art: unterordnend, bedeutung: einraeumung }
 - { id: bevor, wort: bevor, art: unterordnend, bedeutung: zeit }
 - { id: als, wort: als, art: unterordnend, bedeutung: zeit, meiden: true }
 - { id: nachdem, wort: nachdem, art: unterordnend, bedeutung: zeit, meiden: true }

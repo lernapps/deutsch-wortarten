@@ -71,7 +71,7 @@ const FALL_FRAGE: Record<string, string> = { nom: "frage.nom", gen: "frage.gen",
 /** Versuche „ich …“ an einem Wort, das kein Verb ist: das Wort, mit -e, mit -t. */
 export function unsinnKonjugation(wort: string): string[] {
   const stamm = wort.replace(/e$/, "");
-  return [wort, wort.endsWith("e") ? `${stamm}en` : `${stamm}e`, `${stamm}t`];
+  return [wort, `${stamm}t`, `${stamm}st`];
 }
 
 /** Ob die Probe an diesem Wort etwas entscheidet. */
@@ -91,7 +91,10 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
     return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv" && satz.karten[w.karte]?.rolle === "praedikativ";
   }
   if (probe === "steigerung" && w.wortart === "adjektiv") return w.merkmale.stufe === "positiv";
-  // kein Versuch „ich …“ darf eine echte Verbform sein („Spiel“ → „ich spiele“)
+  // kein Versuch „ich …“ darf eine echte Verbform sein („Spiel“ → „ich spiele“, „Wünsche“ → „ich wünsche“):
+  // keine Wörter mit Endungen, die auch Verben haben
+  if (probe === "konjugation" && w.wortart !== "verb" && /(e|en|n|t|st|le|re)$/.test(w.text.toLowerCase()))
+    return false;
   if (probe === "konjugation" && w.wortart !== "verb") {
     const echt = new Set(
       lex.verben.flatMap((v) => [v.inf, ...[1, 2, 3].map((p) => haupt(praesens(v, p as 1 | 2 | 3, "sg")))]),
@@ -102,6 +105,9 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
   if (probe === "steigerung" && w.wortart === "verb" && w.lex === "sein") return false;
   if (probe === "artikel") {
     // Nomen: nur in der Grundform oder im Plural (Nominativ, Akkusativ), damit der Artikel eindeutig ist
+    // Plural, der wie der Singular aussieht („Lehrer“): „der“ und „die“ passen beide, die Probe entscheidet nicht
+    const n = w.wortart === "nomen" ? lex.nomen.find((x) => x.id === w.lex) : undefined;
+    if (n && w.merkmale.numerus === "pl" && w.text === n.grund) return false;
     if (w.wortart === "nomen")
       return w.merkmale.numerus === "pl"
         ? w.merkmale.kasus === "nom" || w.merkmale.kasus === "akk"

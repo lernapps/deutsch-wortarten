@@ -218,10 +218,12 @@ function ausgefuehrt(w: Wort, satz: Satz, d: Props, wort: string): string {
   if (w.wortart === "artikel" || w.wortart === "praeposition") {
     const nomen = satz.woerter.find((x) => x.i > w.i && x.karte === w.karte && x.wortart === "nomen");
     werte["gruppe"] = nomen ? zeigeText(satz, w.i, nomen.i) : "";
+    werte["nomen"] = nomen ? zeige1(nomen.text, satz) : "";
   }
   if (w.wortart === "pronomen") werte["art"] = text(d, `wert.${w.merkmale.pronomenart ?? "personal"}`);
   return text(d, `loesung.${w.wortart}`, werte);
 }
+const zeige1 = (t: string, _satz: Satz) => t;
 const zeigeText = (satz: Satz, von: number, bis: number) =>
   satz.woerter
     .slice(von + 1, bis + 1)

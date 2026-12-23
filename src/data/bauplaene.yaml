@@ -177,7 +177,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, einraeumung, zeit], teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-dass
   satzart: aussage
@@ -365,7 +365,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, einraeumung], teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-gg-neben
   satzart: aussage

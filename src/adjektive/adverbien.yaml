@@ -50,13 +50,13 @@ blocks:
         explanation: "Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt: Seine Form passt sich keinem Nomen an."
       - type: "definition"
         term: "Beugeprobe"
-        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die gerne Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung."
+        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die ofte Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung."
       - type: "table"
         caption: "Adjektiv oder Adverb?"
         header: ["Wort", "Beugeprobe", "Wortart"]
         rows:
           - ["gelb", "die gelbe Katze ✓", "Adjektiv"]
-          - ["gern", "die gerne Katze ✗", "Adverb"]
+          - ["oft", "die ofte Katze ✗", "Adverb"]
           - ["dort", "die dorte Katze ✗", "Adverb"]
       - type: "note"
         title: "Merke"

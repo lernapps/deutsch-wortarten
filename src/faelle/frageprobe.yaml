@@ -64,7 +64,7 @@ blocks:
         text: "So geht die **Frageprobe**: Nimm das Verb und frag: „Wem schenkt der Pinguin einen Schal?“ – „Dem Kaktus.“ Die Frage\n„Wem?“ zeigt den Dativ. Nach dem Genitiv fragst du mit „Wessen?“: „Wessen Mütze? – Die des Opas.“"
       - type: "definition"
         term: "Frageprobe"
-        explanation: "Du fragst mit dem Verb nach einer Nominalgruppe. Die Frage (Wer oder was? Wessen? Wem? Wen oder was?) zeigt den Fall."
+        explanation: "Du fragst mit dem Verb nach einer Nominalgruppe (Wer oder was? Wem? Wen oder was?). Hängt die Gruppe an einem Nomen, fragst du mit dem Nomen: Wessen Mütze? Die Frage zeigt den Fall."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -101,19 +101,23 @@ blocks:
           rejected:
             - answer: ["gen", "dat", "akk"]
               seed: 1
-      - type: "matching"
-        id: "fragen-faelle"
-        text: "Welche Frage gehört zu welchem Fall?"
-        pairs:
-          - left: "Wer oder was?"
-            right: "Nominativ"
-          - left: "Wessen?"
-            right: "Genitiv"
-          - left: "Wem?"
-            right: "Dativ"
-          - left: "Wen oder was?"
-            right: "Akkusativ"
-        explanation: "Die vier Fragen der Frageprobe gehören zu den vier Fällen."
+      - type: "single-choice"
+        id: "oma-vorne"
+        text: "„Der Oma schmeckt der Kuchen.“ Tim sagt: „‚Der Oma‘ ist Nominativ, weil es vorne steht.“ Was stimmt?"
+        options:
+          - text: "Tim hat recht: Was vorne steht, ist das Subjekt."
+            correct: false
+            info: "Die Stellung entscheidet nicht. Frag mit dem Verb: Wer oder was schmeckt? Der Kuchen."
+          - text: "Tim irrt sich: Wem schmeckt der Kuchen? Der Oma. Also Dativ."
+            correct: true
+            info: "Richtig. Die Frageprobe entscheidet, nicht die Stellung im Satz."
+          - text: "Tim irrt sich: „der Oma“ ist Genitiv, wegen „der“."
+            correct: false
+            info: "„der“ kann zu mehreren Fällen gehören. Frag mit dem Verb: Wem schmeckt der Kuchen?"
+          - text: "Tim irrt sich: „der Oma“ ist Akkusativ."
+            correct: false
+            info: "Frag: Wen oder was schmeckt …? Das passt nicht. Wem schmeckt der Kuchen? Der Oma: Dativ."
+        explanation: "Die Frageprobe entscheidet: Wem schmeckt der Kuchen? Der Oma, also Dativ. „Der Kuchen“ ist der Nominativ."
       - type: "single-choice"
         id: "dem-kind"
         text: "„Die Oma liest dem Kind ein Buch vor.“ In welchem Fall steht „dem Kind“?"

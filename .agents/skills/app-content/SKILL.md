@@ -38,8 +38,12 @@ Kapitel 5 an Kapitel 3.
 - Das Modell ist das **Wortarten-Regal**: links die Wortarten, die ihre Form ändern (Nomen, Artikel, Verb,
   Adjektiv, Pronomen), rechts die, die gleich bleiben (Adverb, Präposition, Konjunktion). Jedes Kapitel öffnet ein
   oder zwei Fächer. Bis alle acht offen sind, gibt es das Fach „Noch kein Fach“.
-- Sektionen je Seite (ids gleich, Titel passend zur Seite): `einstieg` (erste Aufgabe vor der Erklärung),
-  `probe` (die Probe, mit Beispiel), `merke` (wo nötig: typischer Fehler), `uebung` (Komponenten und feste Frage).
+- Sektionen je Seite (ids gleich, Titel passend zur Seite): `einstieg` (Text und eine erste Aufgabe vor der
+  Erklärung; jeder Fachbegriff, den die Aufgabe abfragt, steht schon im Einstiegstext), `probe` (die Probe, mit
+  Beispiel), `merke` oder eine Box „Typischer Fehler“ (wo nötig), `uebung` (Komponenten und feste Fragen).
+- Die letzte Seite jedes Kapitels endet mit einer **offenen Aufgabe** (`open-task`): ein eigener Text oder Satz, 4–5
+  Punkte zum Selbstprüfen (Inhaltspunkte mit `source` auf die Sektion `probe` der Seite, ein Punkt `kind: form`) und
+  eine Musterlösung, die die Proben ausführt (Fable-Prüfung 2026-12-23).
 - Höchstens 350 Wörter Text je Seite, mindestens vier Übungen, nicht alle von einer Art.
 - Anker: keiner. Die Sprache ist der Gegenstand. Keine Figuren, keine Geschichte.
 
@@ -52,7 +56,8 @@ Kapitel 5 an Kapitel 3.
 - Proben: Artikelprobe, Konjugationsprobe, Steigerungsprobe, Beugeprobe, Frageprobe (nach dem Fall), Ersatzprobe.
 - App-Wörter: „Wortarten-Regal“, „Fach“, „Wortkarte“, „Probe“, „Schluss“.
 - „mein“, „dieser“ vor einem Nomen sind **Pronomen als Begleiter** (Orchestrator 2026-12-13). Die Seite `begleiter`
-  sagt in einem Satz, dass manche Bücher sie Possessiv- und Demonstrativartikel nennen; beide Namen im Glossar.
+  sagt in einem Satz (Box „Gut zu wissen“), dass manche Bücher sie Possessiv- und Demonstrativartikel nennen; im
+  Glossar stehen nur Possessivpronomen und Demonstrativpronomen.
   „kein“ und „jeder“ kommen nicht vor.
 - Anrede „du“, einfache Sprache, kurze Sätze.
 
@@ -71,19 +76,27 @@ Großschreibung ein Nomen verraten würde (Orchestrator, 2026-12-13). Beispiele 
   regiert, lage, pronomenart, konjart, das. Beispiel: `faelle/frageprobe`, `kasus`.
 - **Form bilden** (`modus: bilden`, `frage`): plural, fall, praepfall, ersatz, personalform, steigerung,
   konjunktion, artikel. Beispiel: `faelle/deklinieren`, `fall-bilden`.
+- **Form tippen** (`modus: bilden`, `tippen: true`): dieselbe Aufgabe mit Textfeld. Richtig sind alle erlaubten
+  Formen; eine bekannte Fehlform bekommt ihren Grund (`grund.*`), eine unbekannte die Probe (`tipp.<frage>`),
+  ein klein geschriebenes Nomen `falsch.gross`. Je Seite nach der Auswahl-Fassung. Beispiel: `nomen/numerus`,
+  `plural-tippen`. (`language-task` geht nicht: Er verlangt eine Fremdsprache als Zielsprache.)
 - **Probe ausführen** (`WortProbe`, `probe`, `plaene`, `woerter`, `schluesse`; Schluss `rest` = „eine andere
   Wortart“): artikel, konjugation, steigerung, beugen, fall. Beispiel: `nomen/nomen-finden`, `probe-artikel`.
 - **Pflichtfrage** je Seite: feste Frage zur Probe oder zum typischen Fehler, jede Option mit `info`; die Art wechselt
-  (single-choice, multiple-choice, true-false, matching).
+  (single-choice, multiple-choice, true-false, matching, ordering). Die richtige Option steht an wechselnder Stelle
+  (die Runtime mischt nicht), Ablenker sind etwa gleich lang und echte Fehler der Altersstufe.
 - **Rückmeldung**: nennt Wort und Probe, aber nie das Ergebnis oder die Lösung (Regel `quiz-feedback-explains`, K-03
-  geändert am 2026-12-13). Die ausgeführte Probe mit Schluss zeigt „Lösung zeigen“. Alle Texte stehen in
-  `src/data/meldungen.yaml`.
+  geändert am 2026-12-13). „Lösung zeigen“ zeigt die ausgeführte Probe mit Ergebnis: in WortProbe die `erklaerung`,
+  im Regal je Wort `loesung.*`. Alle Texte stehen in `src/data/meldungen.yaml`.
+- **Angebote verraten nichts**: Konjugations- und Steigerungsprobe zeigen immer drei Versuche und „geht nicht“
+  (Test in `WortProbe.test.ts`). Bei Übungen mit Verteilung (Beugeprobe, Konjunktionsart) die Baupläne so mischen,
+  dass keine Lösung über etwa zwei Drittel kommt; ein Bauplan darf dazu mehrfach in `plaene` stehen.
 
 ## Figures
 
-- Das Regal selbst ist die Komponente. Statische Figuren nur, wo eine Seite etwas zeigt, das keine Aufgabe ist
-  (Verb wandert ans Ende), als eigenes SVG in `src/images/`, mit `alt`, ohne eigene Farben außer den Variablen der
-  Runtime.
+- Das Regal selbst ist die Komponente. Die App hat keine statischen Figuren; die Stellung des Verbs zeigen Tabellen
+  mit fett gesetztem Verb. Braucht eine Seite eine Figur: eigenes SVG in `src/images/`, mit `alt`, ohne eigene Farben
+  außer den Variablen der Runtime.
 
 ## Sources
 
@@ -109,3 +122,7 @@ Großschreibung ein Nomen verraten würde (Orchestrator, 2026-12-13). Beispiele 
 - Großschreibung verrät das Nomen: Übungen, die Nomen erkennen lassen, mit `klein: true`.
 - Kein Dativ Plural ohne Artikel („schenkt Mädchen die Banane“): mehrdeutig für Kinder.
 - `reason` nennt die Probe, nie ihr Ergebnis.
+- Fable-Prüfung (2026-12-23): Konjunktionsart nur an Teilsätzen mit drei Gliedern; „das“-Übung nie mit einem Nomen
+  ohne Artikel direkt hinter dem Pronomen; allein stehendes „Die …“ (Demonstrativ) erst auf der Seite
+  `relativpronomen`, wo es erklärt ist; Präpositionalgruppen nach Wechselpräpositionen im Singular; Infinitiv nach
+  „gehen“ nur bei Verben mit `nachGehen: true`.

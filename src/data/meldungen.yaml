@@ -89,6 +89,7 @@
 - { id: bilden.luecke, text: Lücke }
 - { id: bedeutung.grund, text: ein Grund }
 - { id: bedeutung.gegensatz, text: ein Gegensatz }
+- { id: bedeutung.einraeumung, text: "eine Einräumung: etwas geschieht trotzdem" }
 - { id: bedeutung.bedingung, text: eine Bedingung }
 - { id: bedeutung.zeit, text: eine Zeit }
 - { id: bedeutung.reihe, text: eine Aufzählung }
@@ -134,16 +135,19 @@
     id: pruefe.pronomen,
     text: "Frag bei „{wort}“: Steht es für ein Nomen, zeigt es einen Besitzer oder zeigt es auf etwas?",
   }
-- { id: pruefe.adverb, text: "Prüf bei „{wort}“: Ändert es je seine Form? Sagt es, wann, wo, wie oder warum?" }
+- { id: pruefe.adverb, text: "Mach mit „{wort}“ die Beugeprobe: Passt es mit Endung zwischen Artikel und Nomen?" }
 - { id: pruefe.praeposition, text: "Prüf bei „{wort}“: Steht es vor einer Nominalgruppe und ändert sich nie?" }
 - { id: pruefe.konjunktion, text: "Prüf bei „{wort}“: Verbindet es zwei Sätze?" }
 # „Lösung zeigen“ im Regal: die ausgeführte Probe mit Ergebnis
 - { id: loesung.nomen, text: "Artikelprobe: „{artikel} {grund}“." }
-- { id: loesung.artikel, text: "Es begleitet „{gruppe}“." }
+- { id: loesung.artikel, text: "Es begleitet das Nomen „{nomen}“." }
 - { id: loesung.verb, text: "Konjugationsprobe: „ich {ich}, du {du}“." }
 - { id: loesung.adjektiv, text: "Steigerungsprobe: „{grund}, {komp}, {sup}“." }
 - { id: loesung.pronomen, text: "Es ist ein {art}." }
-- { id: loesung.adverb, text: "Es ändert seine Form nie und sagt, wann, wo, wie oder warum etwas geschieht." }
+- {
+    id: loesung.adverb,
+    text: "Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet.",
+  }
 - { id: loesung.praeposition, text: "Es steht vor „{gruppe}“ und ändert sich nie." }
 - { id: loesung.konjunktion, text: "Es verbindet zwei Sätze." }
 - { id: loesung.rest, text: "Es gehört ins Fach „{fach}“, das hier noch zu ist." }

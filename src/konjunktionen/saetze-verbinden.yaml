@@ -50,7 +50,7 @@ blocks:
         rows:
           - ["Grund", "weil, denn", "Ich lache, weil der Hund tanzt."]
           - ["Gegensatz", "aber", "Ich bin müde, aber ich lache."]
-          - ["Einräumung (trotzdem)", "obwohl", "Ich lache, obwohl ich müde bin."]
+          - ["Einräumung: etwas geschieht trotzdem", "obwohl", "Ich lache, obwohl ich müde bin."]
           - ["Bedingung", "wenn", "Ich lache, wenn der Hund tanzt."]
           - ["Zeit", "bevor, nachdem, als", "Ich lache, bevor der Hund tanzt."]
           - ["Inhalt: was jemand sagt oder fragt", "dass, ob", "Ich weiß, dass er tanzt. Ich frage, ob er tanzt."]
