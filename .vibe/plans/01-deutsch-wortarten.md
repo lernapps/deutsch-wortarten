@@ -412,15 +412,16 @@ page, which a link. -->
 - [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
       Creator: Mensch über den Orchestrator, 2026-12-14: Deine App darf online gehen. PR #1 per Squash nach main mergen, Deploy abwarten, App prüfen, melden.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Den Katalogeintrag hat der Orchestrator angelegt (Auftrag #1477); die Listing-Prüfung hat bestanden.) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] (skipped: Orchestrator: Der Plan muss nicht auf main; die Listing-Prüfung hat den Eintrag ohne ihn bestanden.) Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator, 2026-12-14: Wortarten ist live geprüft. Die Listing-Prüfung hat den Eintrag bestanden (Listing-PR vom Orchestrator).
+- [x] (skipped: Der Plan bleibt auf work (Orchestrator).) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -431,16 +432,30 @@ page, which a link. -->
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche, Plan, Musterseite und Veröffentlichen bestätigt; veröffentlicht (main 678a8e5, live unter
+https://lernapps.net/deutsch-wortarten/ geprüft). Den Squash-Merge und den Katalogeintrag hat der Orchestrator
+gemacht: Der Merge war in dieser Session nicht erlaubt (Rechteprüfung), der Eintrag ist laut Auftrag seine Aufgabe.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Der Orchestrator antwortete für den Creator. Nach der Bestätigung des Plans 8 Nachrichten:
+1. Nachtrag 3 (Daten und Texte über Props), 2. Antwort Musterseite (`klein` bestätigt, `reason` ohne Ergebnis),
+3. Fund „leider“ (Kommentaradverb), 4. zwei Kern-Funde aus E02 (kein Nomen doppelt, Singular nach
+Genitivpräpositionen), 5. Regel „Eingabe nur bei neuem Seed leeren“, 6. Rückmeldung des Menschen „erst das Modell,
+dann die Karten“, 7. Freigabe zum Veröffentlichen, 8. Abschluss (Plan nicht auf main, Retrospektive füllen).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Seitenschnitt (20 Seiten, 2 bis 4 je Kapitel) und die Art der festen Pflichtfrage je Seite: selbst gewählt, beim
+  Plan bestätigt.
+- Satzbau-Regeln, die im Konzept fehlten (Valenz `ort`, Verschmelzung „im/zum“ meiden, kein Dativ Plural ohne
+  Artikel, Genitivattribut nur mit „des“, Mehrdeutigkeit meiden): aus den Funden der Prüfer, dem Orchestrator
+  gemeldet.
+- Adverbien, Präpositionen und Konjunktionen nicht einzeln am Wörterbuch geprüft (geschlossene Wortarten; der Fall der
+  Präpositionen folgt dem Issue).
+- Die Steigerungsstufe nach „sein“ bleibt an „am“ und „als“ erkennbar (der Generator baut keine gesteigerten
+  attributiven Adjektive).
+- Plan-Aufgaben Katalogeintrag und „Plan auf main“: übersprungen, weil der Orchestrator sie übernimmt bzw. nicht
+  braucht.

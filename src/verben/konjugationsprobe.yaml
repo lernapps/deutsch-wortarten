@@ -36,13 +36,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "rest"
+                ergebnis: "ja"
+                schluss: "verb"
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "verb"
+                ergebnis: "ja"
+                schluss: "rest"
               seed: 1
   - type: "section"
     id: "probe"
@@ -57,8 +57,11 @@ blocks:
       - type: "definition"
         term: "Personalform"
         explanation: "Die Form des Verbs, die zur Person passt: ich lache, du lachst. Sie heißt auch gebeugtes Verb."
-      - type: "text"
-        text: "Im Satz „Wir gehen schwimmen.“ ist „gehen“ die Personalform: Sie passt zu „wir“. „schwimmen“ ist der Infinitiv."
+      - type: "note"
+        title: "Typischer Fehler"
+        blocks:
+          - type: "text"
+            text: "Im Satz „Wir gehen schwimmen.“ sehen beide Verben aus wie der Infinitiv. Aber nur „schwimmen“ ist der Infinitiv. „gehen“ ist die Personalform: Sie passt zu „wir“. Probe: Setz „ich“ statt „wir“ ein. „Ich **gehe** schwimmen.“ Nur die Personalform ändert sich."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -102,7 +105,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation"]
+          plaene: ["konjugation-inf", "konjugation-inf", "konjugation"]
           frage: "finit"
           anzahl: 2
           nomen:
@@ -123,27 +126,27 @@ blocks:
             data: "meldungen"
         examples:
           accepted:
-            - answer: ["finit"]
+            - answer: ["finit", "infinit"]
               seed: 1
           rejected:
-            - answer: ["infinit"]
+            - answer: ["infinit", "infinit"]
               seed: 1
       - type: "single-choice"
         id: "infinitiv-liest"
         text: "Wie heißt der Infinitiv von „liest“?"
         options:
-          - text: "lesen"
-            correct: true
-            info: "Richtig. So steht das Verb im Wörterbuch."
-          - text: "liest"
-            correct: false
-            info: "„liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n."
           - text: "lies"
             correct: false
             info: "„lies!“ ist eine Aufforderung. Der Infinitiv ist die Grundform: lesen."
           - text: "lest"
             correct: false
             info: "„lest“ passt zu „ihr“. Der Infinitiv ist die Grundform: lesen."
+          - text: "lesen"
+            correct: true
+            info: "Richtig. So steht das Verb im Wörterbuch."
+          - text: "liest"
+            correct: false
+            info: "„liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n."
         explanation: "Der Infinitiv ist die Grundform: lesen. „liest“ ist die Personalform zu „er, sie, es“."
       - type: "vue-component"
         id: "konjugation"
@@ -172,13 +175,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "nomen"
+                ergebnis: "ja"
+                schluss: "verb"
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "verb"
+                ergebnis: "ja"
+                schluss: "nomen"
               seed: 1
       - type: "text"
         text: "Als Nächstes bestimmst du, zu welcher Person eine Personalform passt."

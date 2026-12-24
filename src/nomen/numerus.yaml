@@ -8,7 +8,7 @@ blocks:
     title: "Eins oder viele?"
     blocks:
       - type: "text"
-        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und die Artikel „eine“ und „das“ fehlen. Im Plural gibt es keinen unbestimmten Artikel."
+        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und die Artikel „eine“ und „das“ fehlen. Eins heißt **Singular**, viele heißt **Plural**. Bestimme bei den\nmarkierten Nomen: Singular oder Plural?"
       - type: "vue-component"
         id: "numerus-einstieg"
         component: "WortartenRegal"
@@ -135,9 +135,6 @@ blocks:
         id: "plural-artikel"
         text: "Wie heißt „ein Klavier“ im Plural?"
         options:
-          - text: "Klaviere"
-            correct: true
-            info: "Richtig. Im Plural fällt der unbestimmte Artikel weg."
           - text: "eine Klaviere"
             correct: false
             info: "„eine“ gibt es nur im Singular. Im Plural fällt der unbestimmte Artikel weg."
@@ -147,11 +144,59 @@ blocks:
           - text: "Klaviers"
             correct: false
             info: "Den Plural von „Klavier“ bildest du mit -e: Klaviere."
+          - text: "Klaviere"
+            correct: true
+            info: "Richtig. Im Plural fällt der unbestimmte Artikel weg."
         explanation: "Ein unbestimmter Artikel steht nur vor einem Nomen im Singular."
       - type: "true-false"
         id: "die-plural"
         text: "Wenn vor einem Nomen „die“ steht, ist es immer Plural."
         answer: false
         explanation: "„die“ steht auch vor Feminina im Singular: die Kuh, die Katze. Sag „ein …“ und „zwei …“, um es zu prüfen."
+      - type: "vue-component"
+        id: "plural-tippen"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal", "faelle-ohne", "adjektiv-attribut"]
+          frage: "plural"
+          tippen: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "Bananen"
+              seed: 1
+          rejected:
+            - answer: "Banane"
+              seed: 1
+      - type: "open-task"
+        id: "nomen-text"
+        task: "Schreib drei Sätze über dein Zimmer oder deine Klasse. Unterstreiche danach jedes Nomen (im Heft oder in Gedanken)\nund schreib dahinter: Genus und Numerus, zum Beispiel „Tisch: Maskulinum, Singular“."
+        points:
+          - text: "Jedes Nomen besteht die Artikelprobe (der, die, das davor)."
+            source: "/nomen/nomen-finden/#probe"
+          - text: "Das Genus steht am Artikel der Grundform, nicht am Plural."
+            source: "/nomen/genus/#probe"
+          - text: "Den Numerus prüfst du mit „ein …, zwei …“."
+            source: "/nomen/numerus/#probe"
+          - text: "Nomen schreibst du groß."
+            kind: "form"
+        solution: "Zum Beispiel: „In meinem **Zimmer** steht ein **Bett**. Auf dem **Regal** liegen viele **Bücher**. Meine **Katze**\nschläft gern auf dem **Teppich**.“ Zimmer: Neutrum, Singular. Bett: Neutrum, Singular. Regal: Neutrum, Singular.\nBücher: Neutrum (das Buch), Plural. Katze: Femininum, Singular. Teppich: Maskulinum, Singular."
       - type: "text"
         text: "Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vier Schubladen: die Fälle."

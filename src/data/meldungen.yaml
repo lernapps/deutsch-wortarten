@@ -89,6 +89,7 @@
 - { id: bilden.luecke, text: Lücke }
 - { id: bedeutung.grund, text: ein Grund }
 - { id: bedeutung.gegensatz, text: ein Gegensatz }
+- { id: bedeutung.einraeumung, text: "eine Einräumung: etwas geschieht trotzdem" }
 - { id: bedeutung.bedingung, text: eine Bedingung }
 - { id: bedeutung.zeit, text: eine Zeit }
 - { id: bedeutung.reihe, text: eine Aufzählung }
@@ -124,10 +125,59 @@
     id: nicht.konjunktion,
     text: "„{wort}“ ist keine Konjunktion: Eine Konjunktion verbindet Sätze, steht aber für kein Nomen und vor keiner Nominalgruppe.",
   }
-- { id: nicht.rest, text: "„{wort}“ gehört in ein offenes Fach. Prüf noch einmal, wohin es passt." }
+- { id: nicht.rest, text: "„{wort}“ hat schon ein offenes Fach. {probe}" }
+# Welche Probe ein Wort prüft (ohne Ergebnis), für „Noch kein Fach“
+- { id: pruefe.nomen, text: "Mach mit „{wort}“ die Artikelprobe: Passt „der“, „die“ oder „das“ davor?" }
+- {
+    id: pruefe.artikel,
+    text: "Schau, ob „{wort}“ ein Nomen begleitet, das danach kommt (auch mit einem Adjektiv dazwischen).",
+  }
+- { id: pruefe.verb, text: "Mach mit „{wort}“ die Konjugationsprobe: Setz „ich“, „du“, „er“ davor." }
+- { id: pruefe.adjektiv, text: "Mach mit „{wort}“ die Steigerungsprobe: …er, am …sten?" }
+- {
+    id: pruefe.pronomen,
+    text: "Frag bei „{wort}“: Steht es für ein Nomen, zeigt es einen Besitzer oder zeigt es auf etwas?",
+  }
+- { id: pruefe.adverb, text: "Mach mit „{wort}“ die Beugeprobe: Passt es mit Endung zwischen Artikel und Nomen?" }
+- { id: pruefe.praeposition, text: "Prüf bei „{wort}“: Steht es vor einer Nominalgruppe und ändert sich nie?" }
+- { id: pruefe.konjunktion, text: "Prüf bei „{wort}“: Verbindet es zwei Sätze?" }
+# „Lösung zeigen“ im Regal: die ausgeführte Probe mit Ergebnis
+- { id: loesung.nomen, text: "Artikelprobe: „{artikel} {grund}“." }
+- { id: loesung.artikel, text: "Es begleitet das Nomen „{nomen}“." }
+- { id: loesung.verb, text: "Konjugationsprobe: „ich {ich}, du {du}“." }
+- { id: loesung.adjektiv, text: "Steigerungsprobe: „{grund}, {komp}, {sup}“." }
+- { id: loesung.pronomen, text: "Es ist ein {art}." }
+- {
+    id: loesung.adverb,
+    text: "Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet.",
+  }
+- { id: loesung.praeposition, text: "Es steht vor „{gruppe}“ und ändert sich nie." }
+- { id: loesung.konjunktion, text: "Es verbindet zwei Sätze." }
+- { id: loesung.rest, text: "Es gehört ins Fach „{fach}“, das hier noch zu ist." }
+- { id: loesung.genus, text: "„{artikel} {grund}“: Der Artikel in der Grundform zeigt das Genus." }
+- { id: loesung.kasus, text: "„{frage} {verb} …?“ führt zu „{gruppe}“." }
+- { id: loesung.stufe, text: "„{grund}, {komp}, {sup}“: Im Satz steht „{wort}“." }
+- { id: loesung.merkmal, text: "{probe}" }
 - { id: fehlt.wortart, text: Leg zuerst jede markierte Wortkarte in ein Fach. }
 - { id: fehlt.merkmal, text: Wähl zuerst für jedes markierte Wort etwas aus. }
 - { id: fehlt.bilden, text: Wähl zuerst eine Form. }
+- { id: fehlt.tippen, text: Schreib zuerst eine Form in das Feld. }
+- { id: falsch.gross, text: "„{form}“ ist fast richtig. Achte auf die Großschreibung: Nomen schreibst du groß." }
+- { id: falsch.getippt, text: "„{form}“ passt nicht in die Lücke. {probe}" }
+- { id: tipp.plural, text: "Sag „ein …, zwei …“ und hör auf die Endung." }
+- {
+    id: tipp.fall,
+    text: "Frag mit dem Verb nach der Lücke: Wem? oder Wen oder was? Die Frage zeigt den Fall, der Fall den Artikel.",
+  }
+- { id: tipp.praepfall, text: "Die Präposition bestimmt den Fall. Bei an, auf, in … frag: Wo? oder Wohin?" }
+- { id: tipp.ersatz, text: "Das Pronomen übernimmt Genus, Numerus und Fall der Nominalgruppe." }
+- {
+    id: tipp.personalform,
+    text: "Schau, wer etwas tut: Welche Person ist es? Häng die Endung an, wie in der Konjugationstabelle.",
+  }
+- { id: tipp.steigerung, text: "Steigere selbst: …, …er, am …sten. Denk an Umlaut und unregelmäßige Formen." }
+- { id: tipp.konjunktion, text: "Achte auf die Bedeutung und darauf, wo das gebeugte Verb steht." }
+- { id: tipp.artikel, text: "Sag das Nomen in der Grundform mit „der“, „die“ oder „das“." }
 # Rückmeldungen zu Merkmalen und Formen: die Probe für dieses Wort
 - {
     id: probe.genus,
@@ -149,6 +199,10 @@
     text: "„{wort}“: Schau auf das Subjekt „{gruppe}“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.",
   }
 - {
+    id: probe.person-pronomen,
+    text: "„{wort}“: Das Subjekt „{gruppe}“ ist schon ein Pronomen. Welche Person ist es, und ist es eine oder sind es mehrere? Die Endung von „{wort}“ hilft.",
+  }
+- {
     id: probe.finit,
     text: "„{wort}“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.",
   }
@@ -163,7 +217,7 @@
   }
 - {
     id: probe.pronomenart,
-    text: "„{wort}“: Steht es für ein Nomen? Zeigt es einen Besitzer? Zeigt es auf etwas? Leitet es einen Nebensatz ein?",
+    text: "„{wort}“: Zeigt es einen Besitzer (mein, dein)? Leitet es nach einem Komma einen Nebensatz ein, und kannst du „welcher“ einsetzen? Zeigt es auf etwas, und kannst du „dieser“ einsetzen? Sonst steht es für ein Nomen wie „er“, „sie“, „es“.",
   }
 - {
     id: probe.konjart,
@@ -171,18 +225,27 @@
   }
 - {
     id: probe.das,
-    text: "„{wort}“: Folgt ein Nomen, ist es ein Artikel. Kannst du „dieses“ einsetzen, ist es ein Demonstrativpronomen. Kannst du „welches“ einsetzen, ist es ein Relativpronomen.",
+    text: "„{wort}“: Folgt sein Nomen direkt, ist es ein Artikel. Kannst du „{dieser}“ einsetzen, ist es ein Demonstrativpronomen. Kannst du „{welcher}“ einsetzen, ist es ein Relativpronomen.",
   }
 - { id: falsch.form, text: "„{form}“ passt nicht: {grund}" }
 - { id: grund.plural, text: "Das ist nicht der Plural von „{nomen}“. Sag „{grund}, zwei …“." }
 - { id: grund.fall, text: "Das ist der {wert}. Frag mit dem Verb nach der Lücke." }
+- {
+    id: grund.fall-nomen,
+    text: "Der Artikel stimmt, aber auch das Nomen „{nomen}“ bekommt in diesem Fall eine Endung.",
+  }
 - { id: grund.personalform, text: "Diese Form passt zu „{wert}“, nicht zum Subjekt „{gruppe}“." }
 - { id: grund.vokalwechsel, text: "Bei „{grund}“ ändert sich bei „du“ und „er, sie, es“ der Vokal." }
 - { id: grund.steigerung, text: "So wird „{grund}“ nicht gesteigert. Achte auf Umlaut und unregelmäßige Formen." }
 - { id: grund.ersatz, text: "Das Pronomen muss im selben Fall stehen wie „{gruppe}“ und Genus und Numerus übernehmen." }
+- { id: grund.konjunktion, text: "Gesucht ist {wert}. Diese Konjunktion sagt etwas anderes." }
 - {
-    id: grund.konjunktion,
-    text: "Gesucht ist {wert}. Diese Konjunktion passt in der Bedeutung nicht, oder das Verb müsste an einer anderen Stelle stehen.",
+    id: grund.konjunktion-nebenordnend,
+    text: "Nach „{wort}“ stünde das gebeugte Verb an zweiter Stelle. Hier steht es am Ende.",
+  }
+- {
+    id: grund.konjunktion-unterordnend,
+    text: "Nach „{wort}“ stünde das gebeugte Verb am Ende. Hier steht es an zweiter Stelle.",
   }
 - { id: grund.artikel, text: "Sag das Nomen im Nominativ Singular laut: Welcher Artikel klingt richtig?" }
 # WortProbe (K-03)

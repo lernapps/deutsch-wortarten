@@ -135,22 +135,22 @@ blocks:
               seed: 1
       - type: "matching"
         id: "stufen"
-        text: "Ordne jede Form ihrer Stufe zu."
+        text: "In welcher Stufe steht das Adjektiv? Ordne jeden Satz zu."
         pairs:
-          - left: "gelb"
+          - left: "Der Igel ist stachelig."
             right: "Positiv"
-          - left: "gelber"
+          - left: "Der Kaktus ist noch stacheliger."
             right: "Komparativ"
-          - left: "am gelbsten"
+          - left: "Am lautesten singt die Kuh."
             right: "Superlativ"
-        explanation: "gelb ist die Grundform (Positiv), gelber der Komparativ, am gelbsten der Superlativ."
+        explanation: "„stachelig“: Positiv, die Grundform. „stacheliger“: Komparativ. „am lautesten“: Superlativ."
       - type: "vue-component"
         id: "steigerung"
         component: "WortProbe"
         props:
           probe: "steigerung"
-          plaene: ["adjektiv-attribut", "nominal"]
-          woerter: ["adjektiv", "nomen", "verb"]
+          plaene: ["adjektiv-attribut", "adjektiv-attribut", "nominal"]
+          woerter: ["adjektiv", "verb"]
           schluesse: ["adjektiv", "rest"]
           klein: true
           nomen:

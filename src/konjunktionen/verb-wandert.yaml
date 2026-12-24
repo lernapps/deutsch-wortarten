@@ -8,7 +8,7 @@ blocks:
     title: "denn oder weil"
     blocks:
       - type: "text"
-        text: "**Erinnerung (Kapitel 3):** Die Personalform ist das gebeugte Verb. Sie passt zum Subjekt.\n\nVergleiche: „Die Kuh lacht, **denn** das Sofa **tanzt**.“ – „Die Kuh lacht, **weil** das Sofa **tanzt**.“ Gleich? Erweitere die\nSätze: „…, denn das Sofa **tanzt** im Garten.“ – „…, weil das Sofa im Garten **tanzt**.“ Nach „weil“ wandert das\ngebeugte Verb ans Ende."
+        text: "**Erinnerung (Kapitel 3):** Die Personalform ist das gebeugte Verb. Sie passt zum Subjekt.\n\nVergleiche: „Die Kuh lacht, **denn** das Sofa **tanzt**.“ – „Die Kuh lacht, **weil** das Sofa **tanzt**.“ Gleich? Erweitere die\nSätze: „…, denn das Sofa **tanzt** im Garten.“ – „…, weil das Sofa im Garten **tanzt**.“ Nach „weil“ wandert das\ngebeugte Verb ans Ende. Konjunktionen wie „denn“, nach denen das Verb an zweiter Stelle bleibt, heißen\n**nebenordnend**. Konjunktionen wie „weil“, nach denen es ans Ende rückt, heißen **unterordnend**."
       - type: "vue-component"
         id: "konjart-einstieg"
         component: "WortartenRegal"
@@ -62,7 +62,7 @@ blocks:
         explanation: "Ein Satz, der nicht allein stehen kann. Er hängt an einem Hauptsatz, und das gebeugte Verb steht am Ende: …, weil das Sofa jetzt schläft."
       - type: "definition"
         term: "nebenordnende Konjunktion"
-        explanation: "Sie verbindet zwei Hauptsätze. Das gebeugte Verb bleibt an zweiter Stelle: und, oder, aber, denn, sondern."
+        explanation: "Sie verbindet zwei Hauptsätze oder zwei Satzteile (Hund und Katze). Im Hauptsatz danach bleibt das gebeugte Verb an zweiter Stelle: und, oder, aber, denn, sondern."
       - type: "definition"
         term: "unterordnende Konjunktion"
         explanation: "Sie leitet einen Nebensatz ein. Das gebeugte Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem."
@@ -108,7 +108,7 @@ blocks:
         props:
           modus: "merkmal"
           faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-neben", "verbunden-unter", "verbunden-dass", "verbunden-ob"]
+          plaene: ["verbunden-neben", "verbunden-unter", "verbunden-neben", "verbunden-dass"]
           frage: "konjart"
           anzahl: 1
           nomen:

@@ -109,18 +109,18 @@ blocks:
         id: "wegen"
         text: "Welche Form ist richtig?"
         options:
-          - text: "wegen des Regens"
-            correct: true
-            info: "Richtig. „wegen“ verlangt den Genitiv."
-          - text: "wegen dem Regen"
-            correct: false
-            info: "So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens."
           - text: "wegen den Regen"
             correct: false
             info: "„den Regen“ ist Akkusativ. „wegen“ verlangt den Genitiv."
           - text: "wegen der Regen"
             correct: false
             info: "„der Regen“ ist Nominativ. „wegen“ verlangt den Genitiv: wegen des Regens."
+          - text: "wegen des Regens"
+            correct: true
+            info: "Richtig. „wegen“ verlangt den Genitiv."
+          - text: "wegen dem Regen"
+            correct: false
+            info: "So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens."
         explanation: "Nach „wegen“, „trotz“ und „während“ steht der Genitiv."
       - type: "vue-component"
         id: "praepfall"

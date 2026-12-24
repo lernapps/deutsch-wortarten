@@ -53,7 +53,7 @@ blocks:
         explanation: "Ein Pronomen, das für eine Person oder Sache steht: ich, du, er, sie, es, wir, ihr, sie."
       - type: "definition"
         term: "Ersatzprobe"
-        explanation: "Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe."
+        explanation: "Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe. Umgekehrt: Kannst du „er“ durch „der Hund“ ersetzen, ist „er“ ein Pronomen."
       - type: "table"
         caption: "Personalpronomen in der 3. Person"
         header: ["Fall", "Singular (m / f / n)", "Plural"]
@@ -102,6 +102,9 @@ blocks:
         id: "ihn"
         text: "„Die Oma ruft den Hund. Sie ruft ___ zum Essen.“ Welches Pronomen passt?"
         options:
+          - text: "es"
+            correct: false
+            info: "„es“ passt zu einem Neutrum. „Hund“ ist ein Maskulinum → ihn."
           - text: "ihn"
             correct: true
             info: "Richtig: den Hund (Akkusativ, Maskulinum) → ihn."
@@ -111,9 +114,6 @@ blocks:
           - text: "er"
             correct: false
             info: "„er“ ist Nominativ. „den Hund“ steht im Akkusativ → ihn."
-          - text: "es"
-            correct: false
-            info: "„es“ passt zu einem Neutrum. „Hund“ ist ein Maskulinum → ihn."
         explanation: "Das Pronomen übernimmt Genus, Numerus und Fall: den Hund → ihn."
       - type: "vue-component"
         id: "pron-regal"
@@ -152,5 +152,37 @@ blocks:
         text: "„Ich helfe den Kindern.“ wird zu „Ich helfe ihnen.“"
         answer: true
         explanation: "„den Kindern“ ist Dativ Plural. Das passende Pronomen ist „ihnen“."
+      - type: "vue-component"
+        id: "ersatz-tippen"
+        component: "WortartenRegal"
+        props:
+          modus: "bilden"
+          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
+          plaene: ["nominal", "faelle-ohne"]
+          frage: "ersatz"
+          tippen: true
+          nomen:
+            data: "nomen"
+          verben:
+            data: "verben"
+          adjektive:
+            data: "adjektive"
+          adverbien:
+            data: "adverbien"
+          praepositionen:
+            data: "praepositionen"
+          konjunktionen:
+            data: "konjunktionen"
+          bauplaene:
+            data: "bauplaene"
+          texte:
+            data: "meldungen"
+        examples:
+          accepted:
+            - answer: "ihm"
+              seed: 1
+          rejected:
+            - answer: "sie"
+              seed: 1
       - type: "text"
         text: "Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite."

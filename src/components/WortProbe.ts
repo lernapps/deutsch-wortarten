@@ -5,7 +5,7 @@
 //
 // Ein Wort in seinem Satz (aus dem Satzbaukasten, K-15) und eine Probe. Das Kind führt die Probe aus (ergebnis)
 // und zieht den Schluss (schluss). check vergleicht mit dem Satz, reason zeigt die richtig ausgeführte Probe.
-import { adjektivForm, haupt, type Satz, type Wort, zufall } from "./Satzbaukasten.ts";
+import { adjektivForm, haupt, praesens, type Satz, type Wort, zufall } from "./Satzbaukasten.ts";
 import {
   artikelVon,
   type Daten,
@@ -19,6 +19,7 @@ import {
   mische,
   satzFuer,
   text,
+  unsinnSteigerung,
 } from "./Wortarten.ts";
 
 export interface Props extends Daten {
@@ -67,6 +68,12 @@ const STANDARD: Record<string, { woerter: string[]; schluesse: string[] }> = {
 };
 const FALL_FRAGE: Record<string, string> = { nom: "frage.nom", gen: "frage.gen", dat: "frage.dat", akk: "frage.akk" };
 
+/** Versuche „ich …“ an einem Wort, das kein Verb ist: das Wort, mit -e, mit -t. */
+export function unsinnKonjugation(wort: string): string[] {
+  const stamm = wort.replace(/e$/, "");
+  return [wort, `${stamm}t`, `${stamm}st`];
+}
+
 /** Ob die Probe an diesem Wort etwas entscheidet. */
 function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
   if (!fragbar(w)) return false;
@@ -84,10 +91,23 @@ function befragbar(probe: string, satz: Satz, w: Wort, d: Props): boolean {
     return w.wortart === "adjektiv" && w.merkmale.stufe === "positiv" && satz.karten[w.karte]?.rolle === "praedikativ";
   }
   if (probe === "steigerung" && w.wortart === "adjektiv") return w.merkmale.stufe === "positiv";
+  // kein Versuch „ich …“ darf eine echte Verbform sein („Spiel“ → „ich spiele“, „Wünsche“ → „ich wünsche“):
+  // keine Wörter mit Endungen, die auch Verben haben
+  if (probe === "konjugation" && w.wortart !== "verb" && /(e|en|n|t|st|le|re)$/.test(w.text.toLowerCase()))
+    return false;
+  if (probe === "konjugation" && w.wortart !== "verb") {
+    const echt = new Set(
+      lex.verben.flatMap((v) => [v.inf, ...[1, 2, 3].map((p) => haupt(praesens(v, p as 1 | 2 | 3, "sg")))]),
+    );
+    if (unsinnKonjugation(w.text.toLowerCase()).some((f) => echt.has(f))) return false;
+  }
   // „sein“ befragt die Steigerungsprobe nicht („seiner, am seinsten“ verwirrt)
   if (probe === "steigerung" && w.wortart === "verb" && w.lex === "sein") return false;
   if (probe === "artikel") {
     // Nomen: nur in der Grundform oder im Plural (Nominativ, Akkusativ), damit der Artikel eindeutig ist
+    // Plural, der wie der Singular aussieht („Lehrer“): „der“ und „die“ passen beide, die Probe entscheidet nicht
+    const n = w.wortart === "nomen" ? lex.nomen.find((x) => x.id === w.lex) : undefined;
+    if (n && w.merkmale.numerus === "pl" && w.text === n.grund) return false;
     if (w.wortart === "nomen")
       return w.merkmale.numerus === "pl"
         ? w.merkmale.kasus === "nom" || w.merkmale.kasus === "akk"
@@ -150,19 +170,20 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
       erklaerung = t("ergebnis.artikel.ja", { wort: anzeige(w.text), artikel: ergebnis });
     } else erklaerung = t("ergebnis.artikel.nein", { wort: klein });
   } else if (d.probe === "konjugation") {
+    // immer drei Versuche und „geht nicht“: Die Zahl der Angebote verrät nichts
+    const versuche: string[] = [];
     if (w.wortart === "verb") {
       const { ich, du } = ichDu(lex, w);
       const v = lex.verben.find((x) => x.id === w.lex);
-      ergebnisse = [{ id: "ja", text: `ich ${ich}` }];
-      if (v && v.inf !== ich) ergebnisse.push({ id: "inf", text: `ich ${v.inf}` });
-      const er = haupt(v?.er ?? "") || "";
-      if (er && er !== ich) ergebnisse.push({ id: "er", text: `ich ${er}` });
+      versuche.push(ich, v?.inf ?? "", haupt(v?.er ?? ""), du);
       ergebnis = "ja";
       erklaerung = t("ergebnis.konjugation.ja", { wort: klein, ich, du });
     } else {
-      ergebnisse = [{ id: "x", text: `ich ${klein}` }];
+      versuche.push(...unsinnKonjugation(w.text.toLowerCase()));
       erklaerung = t("ergebnis.konjugation.nein", { wort: klein });
     }
+    const formen = [...new Set(versuche.filter((x) => x))].slice(0, 3);
+    ergebnisse = formen.map((f, i) => ({ id: i === 0 && w.wortart === "verb" ? "ja" : `x${i}`, text: `ich ${f}` }));
     ergebnisse.push(nein);
   } else if (d.probe === "steigerung") {
     const adj = w.wortart === "adjektiv" ? lex.adjektive.find((a) => a.id === w.lex) : undefined;
@@ -172,17 +193,15 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
       : adv?.komp && adv.sup
         ? { grund: adv.wort, komp: adv.komp, sup: adv.sup }
         : undefined;
+    // immer drei Versuche und „geht nicht“; die falschen Versuche sind typische Fehler
+    const basis = formen ? formen.grund : w.text.toLowerCase();
+    const versuche = unsinnSteigerung(basis);
     if (formen) {
       const komp = haupt(formen.komp);
       const sup = haupt(formen.sup);
-      // Ablenker: ein typischer Fehler (ohne Umlaut, regelmäßig statt unregelmäßig, falsches -esten)
-      const regel = `${formen.grund}er, am ${formen.grund}sten`;
-      const alt = /(d|t|s|ß|x|z)$/.test(formen.grund)
-        ? `${komp}, am ${formen.grund}sten`
-        : `${komp}, am ${formen.grund}esten`;
-      ergebnisse = [{ id: "ja", text: `${komp}, ${sup}` }];
-      const ablenker = [regel, alt].find((x) => x !== `${komp}, ${sup}` && !x.includes(sup.replace("am ", "")));
-      if (ablenker) ergebnisse.push({ id: "x", text: ablenker });
+      const richtig = `${komp}, ${sup}`;
+      const andere = [...new Set(versuche)].filter((x) => x !== richtig);
+      ergebnisse = [{ id: "ja", text: richtig }, ...andere.slice(0, 2).map((x, i) => ({ id: `x${i}`, text: x }))];
       ergebnis = "ja";
       erklaerung = t("ergebnis.steigerung.ja", { grund: formen.grund, komp, sup });
       if (adv) {
@@ -190,8 +209,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
         erklaerung = `${erklaerung} ${t("ergebnis.steigerung.adverb", { wort: klein })}`;
       }
     } else {
-      const g = w.grund.toLowerCase().replace(/e$/, "");
-      ergebnisse = [{ id: "x", text: `${g}er, am ${g}sten` }];
+      ergebnisse = [...new Set(versuche)].slice(0, 3).map((x, i) => ({ id: `x${i}`, text: x }));
       erklaerung = t("ergebnis.steigerung.nein", { wort: klein });
     }
     ergebnisse.push(nein);

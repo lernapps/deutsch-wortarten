@@ -50,19 +50,19 @@ blocks:
         explanation: "Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt: Seine Form passt sich keinem Nomen an."
       - type: "definition"
         term: "Beugeprobe"
-        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die gerne Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung."
+        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die ofte Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung."
       - type: "table"
         caption: "Adjektiv oder Adverb?"
         header: ["Wort", "Beugeprobe", "Wortart"]
         rows:
           - ["gelb", "die gelbe Katze ✓", "Adjektiv"]
-          - ["gern", "die gerne Katze ✗", "Adverb"]
+          - ["oft", "die ofte Katze ✗", "Adverb"]
           - ["dort", "die dorte Katze ✗", "Adverb"]
       - type: "note"
         title: "Merke"
         blocks:
           - type: "text"
-            text: "Auch manche Adverbien lassen sich steigern: oft, öfter; gern, lieber. Die Steigerungsprobe allein entscheidet deshalb nicht. Die Beugeprobe entscheidet. Und „laut“ in „Sie singt laut.“? Das ist ein Adjektiv, denn es lässt sich beugen: das laute Lied."
+            text: "Auch manche Adverbien lassen sich steigern: oft, öfter; gern, lieber. Die Steigerungsprobe allein entscheidet deshalb nicht. Die Beugeprobe entscheidet. Darum steht das Adverb im Regal rechts: Es lässt sich nie beugen, also nie mit Endung vor ein Nomen stellen. Und „laut“ in „Sie singt laut.“? Das ist ein Adjektiv, denn es lässt sich beugen: das laute Lied."
   - type: "section"
     id: "uebung"
     title: "Übung"
@@ -72,7 +72,7 @@ blocks:
         component: "WortProbe"
         props:
           probe: "beugen"
-          plaene: ["adverb", "adverb-mitte", "adjektiv-sein"]
+          plaene: ["adverb-sein", "adjektiv-sein", "adverb", "adjektiv-sein", "adjektiv-sein"]
           nomen:
             data: "nomen"
           verben:
@@ -110,7 +110,7 @@ blocks:
         component: "WortProbe"
         props:
           probe: "beugen"
-          plaene: ["adjektiv-sein", "adverb-mitte"]
+          plaene: ["adjektiv-sein", "adverb-sein", "adverb-mitte", "adjektiv-sein", "adjektiv-sein"]
           nomen:
             data: "nomen"
           verben:
@@ -130,13 +130,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                ergebnis: "ja"
-                schluss: "adjektiv"
+                ergebnis: "nein"
+                schluss: "adverb"
               seed: 1
           rejected:
             - answer:
-                ergebnis: "ja"
-                schluss: "adverb"
+                ergebnis: "nein"
+                schluss: "adjektiv"
               seed: 1
       - type: "vue-component"
         id: "adv-regal"
@@ -170,5 +170,18 @@ blocks:
           rejected:
             - answer: ["nomen", "adjektiv", "nomen", "verb", "adverb", "adjektiv", "nomen"]
               seed: 1
+      - type: "open-task"
+        id: "adjektiv-adverb-text"
+        task: "Beschreib ein Tier in drei Sätzen. Nimm mindestens zwei Adjektive (eines zwischen Artikel und Nomen, eines nach\n„ist“), einen Vergleich mit „als“ und ein Adverb (heute, dort, oft, gern …)."
+        points:
+          - text: "Das Adjektiv zwischen Artikel und Nomen hat eine Endung (der kleine Hund)."
+            source: "/adjektive/steigern/#probe"
+          - text: "Nach einem Komparativ steht „als“."
+            source: "/adjektive/vergleichen/#probe"
+          - text: "Das Adverb besteht die Beugeprobe nicht."
+            source: "/adjektive/adverbien/#probe"
+          - text: "Jeder Satz hat ein Verb und endet mit einem Punkt."
+            kind: "form"
+        solution: "Zum Beispiel: „Die **kleine** Katze schläft **heute** auf dem Sofa. Sie ist **müde**. Sie ist **schneller als** der\nHund.“ kleine: Adjektiv mit Endung. müde: Adjektiv nach „ist“ (die müde Katze geht). schneller als: Komparativ.\nheute: Adverb (die heute Katze geht nicht)."
       - type: "text"
         text: "Kapitel 4 ist geschafft. Im nächsten Kapitel verbindest du Sätze."

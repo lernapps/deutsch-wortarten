@@ -123,3 +123,9 @@
 - { id: abend, grund: Abend, genus: m, plural: Abende, genSg: Abends, gruppe: zeit }
 - { id: laerm, grund: Lärm, genus: m, genSg: Lärms|Lärmes, gruppe: wetter }
 - { id: fruehstueck, grund: Frühstück, genus: n, plural: Frühstücke, genSg: Frühstücks, gruppe: zeit }
+# Gedanken: abstrakte Nomen (Seite nomen-finden)
+- { id: idee, grund: Idee, genus: f, plural: Ideen, genSg: Idee, gruppe: gedanke }
+- { id: wunsch, grund: Wunsch, genus: m, plural: Wünsche, genSg: Wunsches|Wunschs, gruppe: gedanke }
+- { id: traum, grund: Traum, genus: m, plural: Träume, genSg: Traumes|Traums, gruppe: gedanke }
+- { id: geheimnis, grund: Geheimnis, genus: n, plural: Geheimnisse, genSg: Geheimnisses, gruppe: gedanke }
+- { id: geschichte, grund: Geschichte, genus: f, plural: Geschichten, genSg: Geschichte, gruppe: gedanke }

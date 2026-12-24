@@ -41,7 +41,7 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], numerus: [sg] }
 - id: wechsel-wohin
   satzart: aussage
   verbstellung: zweit
@@ -51,7 +51,16 @@
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
-    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], numerus: [sg] }
+- id: wechsel-wohin-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { lage: wohin }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], numerus: [sg] }
 
 # Kapitel 3: Präsens mit Subjekt in jeder Person, manchmal ein zweites Verb im Infinitiv
 - id: konjugation
@@ -62,6 +71,14 @@
     - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: konjugation-inf
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [pl, pl, sg] }
+    - { rolle: praedikat, form: [verb], infinitiv: 1 }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit], vielleicht: 0.5 }
 
 # Kapitel 4: Adjektive als Attribut, nach „sein“, im Vergleich; Adverbien
 - id: adjektiv-attribut
@@ -82,6 +99,16 @@
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt], numerus: [sg] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: praedikativ, form: [adjektiv], stufe: [positiv, komparativ, komparativ, superlativ], vergleich: 0.8 }
+- id: adverb-sein
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { satz: kopula }
+  absurd: 0
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort] }
 - id: adverb
   satzart: aussage
   verbstellung: zweit
@@ -150,7 +177,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, einraeumung, zeit], teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-dass
   satzart: aussage
@@ -338,7 +365,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, einraeumung], teile: [einfach, einfach] }
   glieder: []
 - id: verbunden-gg-neben
   satzart: aussage

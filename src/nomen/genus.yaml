@@ -13,15 +13,15 @@ blocks:
         id: "maedchen"
         text: "Welches Genus hat „Mädchen“?"
         options:
+          - text: "Maskulinum, denn es endet auf -en."
+            correct: false
+            info: "Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen."
           - text: "Neutrum, denn es heißt „das Mädchen“."
             correct: true
             info: "Richtig. Der Artikel vor der Grundform zeigt das Genus."
           - text: "Femininum, denn ein Mädchen ist weiblich."
             correct: false
             info: "Das ist das natürliche Geschlecht. Das Genus zeigt der Artikel: das Mädchen."
-          - text: "Maskulinum, denn es endet auf -en."
-            correct: false
-            info: "Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen."
         explanation: "Das grammatische Geschlecht muss nicht zum natürlichen passen. Es steht am Artikel."
   - type: "section"
     id: "probe"
@@ -106,15 +106,15 @@ blocks:
               seed: 1
       - type: "matching"
         id: "genus-paare"
-        text: "Ordne jedes Nomen seinem Genus zu."
+        text: "Welches Genus hat das Nomen? Achte darauf: Alle stehen im Plural."
         pairs:
-          - left: "Löffel"
+          - left: "die Kakteen"
             right: "Maskulinum"
-          - left: "Gabel"
-            right: "Femininum"
-          - left: "Messer"
+          - left: "die Betten"
             right: "Neutrum"
-        explanation: "der Löffel, die Gabel, das Messer: Der Artikel vor der Grundform zeigt das Genus."
+          - left: "die Gabeln"
+            right: "Femininum"
+        explanation: "Setz jedes Nomen in die Grundform: der Kaktus, das Bett, die Gabel. Der Artikel der Grundform zeigt das Genus."
       - type: "true-false"
         id: "plural-genus"
         text: "Am Artikel „die“ in „die Hunde“ siehst du: „Hund“ ist ein Femininum."

@@ -29,6 +29,7 @@ import {
   satzFuer,
   subjektVon,
   text,
+  unsinnSteigerung,
 } from "./Wortarten.ts";
 
 export interface Props extends Daten {
@@ -44,11 +45,15 @@ export interface Props extends Daten {
   anzahl?: number | undefined;
   /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
   klein?: boolean | undefined;
+  /** Modus bilden: Das Kind tippt die Form, statt sie zu wählen. */
+  tippen?: boolean | undefined;
 }
 export type Option = { id: string; text: string };
 export type Fach = { id: string; text: string; offen: boolean; hinweis: string; seite: "links" | "rechts" | "rest" };
 export interface Task {
   modus: string;
+  /** Modus bilden: Die Form wird getippt. */
+  tippen: boolean;
   /** Der Satz wird klein geschrieben gezeigt. */
   klein: boolean;
   frage: string;
@@ -64,6 +69,8 @@ export interface Task {
   /** Modus merkmal: je markiertem Wort die Probe als Text. Modus bilden: je Option, warum sie nicht passt. */
   proben: string[];
   gruende: Record<string, string>;
+  /** Je markiertem Wort die ausgeführte Probe mit ihrem Ergebnis, für „Lösung zeigen“. */
+  loesungen: string[];
 }
 /** wortart und merkmal: je markiertem Wort ein Fach oder Wert ("" = noch keins); bilden: die gewählte Form. */
 export type Answer = string[] | string;
@@ -116,11 +123,18 @@ function wert(frage: string, w: Wort, satz: Satz, d: Props): string | undefined 
       return w.wortart === "praeposition" ? m.lage : undefined;
     case "pronomenart":
       return w.wortart === "pronomen" ? m.pronomenart : undefined;
-    case "konjart":
-      return w.wortart === "konjunktion" ? m.konjart : undefined;
+    case "konjart": {
+      if (w.wortart !== "konjunktion") return undefined;
+      // nur wenn der Teilsatz danach drei Glieder hat: Sonst steht das Verb an zweiter Stelle und am Ende zugleich
+      const teil = satz.teilsaetze[satz.karten[w.karte]?.teilsatz ?? -1];
+      if (!teil || teil.karten.filter((i) => satz.karten[i]?.rolle !== "konjunktion").length < 3) return undefined;
+      return m.konjart;
+    }
     case "das": {
       if (!["das", "die", "der"].includes(w.text.toLowerCase())) return undefined;
       if (w.wortart === "artikel") return "artikel";
+      // „den Babys, die Tanten suchen“: Folgt ein Nomen ohne Artikel, sähe das Pronomen wie ein Artikel aus
+      if (satz.woerter[w.i + 1]?.wortart === "nomen") return undefined;
       return w.wortart === "pronomen" && m.pronomenart !== "personal" ? m.pronomenart : undefined;
     }
   }
@@ -156,7 +170,15 @@ function probe(frage: string, w: Wort, satz: Satz, d: Props): string {
     werte["verb"] = finitVon(satz, w)?.text.toLowerCase() ?? "";
     return text(d, "probe.kasus", werte);
   }
-  if (frage === "person") werte["gruppe"] = subjektVon(satz, w);
+  if (frage === "person") {
+    werte["gruppe"] = subjektVon(satz, w);
+    const subjekt = satz.woerter.find(
+      (x) =>
+        satz.karten[x.karte]?.rolle === "subjekt" && satz.karten[x.karte]?.teilsatz === satz.karten[w.karte]?.teilsatz,
+    );
+    if (subjekt?.wortart === "pronomen" && subjekt.merkmale.pronomenart === "personal")
+      return text(d, "probe.person-pronomen", werte);
+  }
   if (frage === "stufe") {
     const a = lex.adjektive.find((x) => x.id === w.lex);
     werte["komp"] = haupt(a?.komp ?? "");
@@ -171,8 +193,47 @@ function probe(frage: string, w: Wort, satz: Satz, d: Props): string {
     const t = satz.teilsaetze[k?.teilsatz ?? 0];
     werte["verb"] = t ? (satz.woerter[t.finit]?.text ?? "") : "";
   }
+  if (frage === "das") {
+    const w0 = w.text.toLowerCase();
+    const endung = { der: "er", die: "e", das: "es", den: "en", dem: "em" }[w0] ?? "es";
+    werte["dieser"] = `dies${endung}`;
+    werte["welcher"] = `welch${endung}`;
+  }
   return text(d, `probe.${frage}`, werte);
 }
+
+/** Ein Wort, wie der Satz es zeigt (klein, wenn die Aufgabe klein schreibt). */
+const zeige = (w: Wort, t: Task) => (t.klein ? w.text.toLowerCase() : w.text);
+
+/** Die Probe für die Wortart eines Wortes, ausgeführt, mit ihrem Ergebnis. */
+function ausgefuehrt(w: Wort, satz: Satz, d: Props, wort: string): string {
+  const lex = lexikon(d);
+  const werte: Record<string, string> = { wort, grund: w.grund };
+  // Artikelprobe wie auf der Seite „Nomen finden“: das Wort, wie es im Satz steht; im Plural „die“
+  if (w.wortart === "nomen") {
+    const pl = w.merkmale.numerus === "pl";
+    werte["artikel"] = pl ? "die" : artikelVon(lex, w);
+    werte["grund"] = pl ? wort : w.grund;
+  }
+  if (w.wortart === "verb") Object.assign(werte, ichDu(lex, w));
+  if (w.wortart === "adjektiv") {
+    const a = lex.adjektive.find((x) => x.id === w.lex);
+    Object.assign(werte, { komp: haupt(a?.komp ?? ""), sup: haupt(a?.sup ?? "") });
+  }
+  if (w.wortart === "artikel" || w.wortart === "praeposition") {
+    const nomen = satz.woerter.find((x) => x.i > w.i && x.karte === w.karte && x.wortart === "nomen");
+    werte["gruppe"] = nomen ? zeigeText(satz, w.i, nomen.i) : "";
+    werte["nomen"] = nomen ? zeige1(nomen.text, satz) : "";
+  }
+  if (w.wortart === "pronomen") werte["art"] = text(d, `wert.${w.merkmale.pronomenart ?? "personal"}`);
+  return text(d, `loesung.${w.wortart}`, werte);
+}
+const zeige1 = (t: string, _satz: Satz) => t;
+const zeigeText = (satz: Satz, von: number, bis: number) =>
+  satz.woerter
+    .slice(von + 1, bis + 1)
+    .map((x) => x.text)
+    .join(" ");
 
 function faecherFuer(d: Props): Fach[] {
   const alleOffen = WORTARTEN.every((w) => d.faecher.includes(w));
@@ -218,6 +279,7 @@ export function generate(seed: number, d: Props): Task {
 function basis(satz: Satz, d: Props, auftrag: string): Task {
   return {
     modus: d.modus,
+    tippen: d.tippen === true,
     klein: d.klein === true,
     frage: d.frage ?? "",
     satz,
@@ -229,6 +291,7 @@ function basis(satz: Satz, d: Props, auftrag: string): Task {
     loesung: [],
     proben: [],
     gruende: {},
+    loesungen: [],
   };
 }
 
@@ -251,6 +314,12 @@ function wortartAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   const t = basis(satz, d, text(d, "auftrag.wortart"));
   t.markiert = gewaehlt.map((w) => w.i);
   t.loesung = gewaehlt.map((w) => (d.faecher.includes(w.wortart) ? w.wortart : "rest"));
+  t.proben = gewaehlt.map((w) => text(d, `pruefe.${w.wortart}`, { wort: zeige(w, t) }));
+  t.loesungen = gewaehlt.map((w) =>
+    d.faecher.includes(w.wortart)
+      ? ausgefuehrt(w, satz, d, zeige(w, t))
+      : text(d, "loesung.rest", { wort: zeige(w, t), fach: text(d, `wortart.${w.wortart}`) }),
+  );
   return t;
 }
 
@@ -264,6 +333,30 @@ function merkmalAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   t.loesung = gewaehlt.map((w) => wert(frage, w, satz, d) ?? "");
   t.optionen = (WERTE[frage] ?? []).map((v) => ({ id: v, text: text(d, `wert.${v}`) }));
   t.proben = gewaehlt.map((w) => probe(frage, w, satz, d));
+  t.loesungen = gewaehlt.map((w, i) => {
+    const wert = text(d, `wert.${t.loesung[i] ?? ""}`);
+    const lex = lexikon(d);
+    if (frage === "genus")
+      return text(d, "loesung.genus", { wort: w.text, artikel: artikelVon(lex, w), grund: w.grund, wert });
+    if (frage === "kasus" && !(t.proben[i] ?? "").includes("Präposition") && !(t.proben[i] ?? "").includes("hängt an"))
+      return text(d, "loesung.kasus", {
+        frage: FRAGE[w.merkmale.kasus ?? "nom"] ?? "",
+        verb: finitVon(satz, w)?.text.toLowerCase() ?? "",
+        gruppe: gruppeVon(satz, w),
+        wert,
+      });
+    if (frage === "stufe") {
+      const a = lex.adjektive.find((x) => x.id === w.lex);
+      return text(d, "loesung.stufe", {
+        wort: w.text,
+        grund: w.grund,
+        komp: haupt(a?.komp ?? ""),
+        sup: haupt(a?.sup ?? ""),
+        wert,
+      });
+    }
+    return text(d, "loesung.merkmal", { probe: t.proben[i] ?? "", wert });
+  });
   return t;
 }
 
@@ -311,12 +404,8 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
         return false;
       const e = lex.nomen.find((x) => x.id === w.lex);
       if (frage === "fall")
-        // nur Lücken, in denen der Fall die Form wirklich ändert: Dativ, oder Akkusativ Maskulinum Singular
-        return (
-          !e?.obl &&
-          (w.merkmale.kasus === "dat" ||
-            (w.merkmale.kasus === "akk" && e?.genus === "m" && w.merkmale.numerus === "sg"))
-        );
+        // Dativ und Akkusativ, auch wo sich die Form nicht ändert: Dann ist die Grundform die richtige Antwort
+        return (w.merkmale.kasus === "dat" || w.merkmale.kasus === "akk") && !!e;
       // Ersatzprobe: ein Akkusativpronomen stünde hinter einem Dativobjekt aus Nomen falsch („bringt der Lehrerin sie“)
       if (w.merkmale.kasus === "akk")
         return !satz.karten.some(
@@ -333,8 +422,16 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
     if (frage === "fall") {
       richtig = [gruppe];
       t.auftrag = text(d, "bilden.fall", { gruppe: nom });
-      for (const f of falsch(satz, "kasus", seed, lex).filter((f) => f.wort === n.i && f.wert !== "gen"))
+      for (const f of falsch(satz, "kasus", seed, lex).filter((f) => f.wort === n.i))
         optionen.push({ text: f.text, grund: falschGrund("grund.fall", { wert: text(d, `wert.${f.wert}`) }) });
+      // typischer Fehler: nur der Artikel wechselt, das Nomen bleibt in der Grundform („den Affe“, „den Kinder“)
+      const e = lex.nomen.find((x) => x.id === n.lex);
+      const kopf = gruppe.split(" ");
+      const nomFormen = nom.split(" ");
+      if (e && kopf.length === nomFormen.length && kopf[kopf.length - 1] !== nomFormen[nomFormen.length - 1]) {
+        const halb = [...kopf.slice(0, -1), nomFormen[nomFormen.length - 1]].join(" ");
+        optionen.unshift({ text: halb, grund: falschGrund("grund.fall-nomen", { nomen: e.grund }) });
+      }
     } else {
       const g = (lex.nomen.find((x) => x.id === n.lex)?.genus ?? "m") as "m" | "f" | "n";
       const pl = n.merkmale.numerus === "pl";
@@ -409,8 +506,10 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
     t.luecke = a.merkmale.stufe === "superlativ" && am?.extra?.["ohneFach"] ? [a.i - 1, a.i] : [a.i];
     richtig = varianten(a.merkmale.stufe === "superlativ" ? e.sup : e.komp);
     t.auftrag = text(d, "bilden.steigerung", { grund: e.grund, wert: text(d, `wert.${a.merkmale.stufe}`) });
-    for (const f of falsch(satz, "stufe", seed, lex).filter((f) => f.wort === a.i && f.wert === a.merkmale.stufe))
-      optionen.push({ text: f.text, grund: falschGrund("grund.steigerung", { grund: e.grund }) });
+    // Ablenker: typische Fehler beim Steigern (ohne Umlaut, falsches -sten, „mehr …“)
+    const teil = a.merkmale.stufe === "superlativ" ? 1 : 0;
+    for (const v of unsinnSteigerung(e.grund))
+      optionen.push({ text: v.split(", ")[teil] ?? "", grund: falschGrund("grund.steigerung", { grund: e.grund }) });
     const andereStufe = a.merkmale.stufe === "superlativ" ? "komparativ" : "superlativ";
     const andere = a.merkmale.stufe === "superlativ" ? haupt(e.komp) : haupt(e.sup);
     optionen.push({
@@ -438,7 +537,11 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
       if (!x.meiden && !richtig.includes(x.wort) && !x.braucht && !(e.bedeutung === "zeit" && x.wort === "wenn"))
         optionen.push({
           text: x.wort,
-          grund: falschGrund("grund.konjunktion", { wert: text(d, `bedeutung.${e.bedeutung}`) }),
+          // zwei Gründe getrennt: Das Verb stünde anders, oder die Bedeutung passt nicht
+          grund:
+            x.art !== e.art
+              ? falschGrund(`grund.konjunktion-${x.art}`, { wort: x.wort })
+              : falschGrund("grund.konjunktion", { wert: text(d, `bedeutung.${e.bedeutung}`) }),
         });
   } else if (frage === "artikel") {
     // nicht, wenn der gesuchte Artikel schon vor dem Nomen steht
@@ -471,7 +574,8 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined) return false;
-  if (task.modus === "bilden") return typeof answer === "string" && task.loesung.includes(answer.trim());
+  if (task.modus === "bilden")
+    return typeof answer === "string" && task.loesung.includes(answer.trim().replace(/\s+/g, " "));
   return Array.isArray(answer) && task.loesung.every((l, i) => answer[i] === l);
 }
 
@@ -491,8 +595,14 @@ export function wrong(task: Task): Answer {
 /** Die Meldung: was am gewählten Fach nicht passt, die Probe für das Wort, oder warum die Form nicht passt. */
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (task.modus === "bilden") {
-    if (typeof answer !== "string" || !answer) return text(props, "fehlt.bilden");
-    return task.gruende[answer.trim()];
+    if (typeof answer !== "string" || !answer.trim()) return text(props, task.tippen ? "fehlt.tippen" : "fehlt.bilden");
+    const a = answer.trim().replace(/\s+/g, " ");
+    if (task.loesung.includes(a)) return undefined;
+    const bekannt = task.gruende[a];
+    if (bekannt) return bekannt;
+    // getippt: Großschreibung, sonst die Probe zur Frage
+    if (task.loesung.some((l) => l.toLowerCase() === a.toLowerCase())) return text(props, "falsch.gross", { form: a });
+    return text(props, "falsch.getippt", { form: a, probe: text(props, `tipp.${task.frage}`) });
   }
   if (!Array.isArray(answer) || task.loesung.some((_, i) => !answer[i]))
     return text(props, task.modus === "wortart" ? "fehlt.wortart" : "fehlt.merkmal");
@@ -504,7 +614,11 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (!w) return;
     const klein = w.wortart === "nomen" && !task.klein ? w.text : w.text.toLowerCase();
     meldungen.push(
-      task.modus === "wortart" ? text(props, `nicht.${answer[i]}`, { wort: klein }) : (task.proben[i] ?? ""),
+      task.modus === "wortart"
+        ? answer[i] === "rest"
+          ? text(props, "nicht.rest", { wort: klein, probe: task.proben[i] ?? "" })
+          : text(props, `nicht.${answer[i]}`, { wort: klein })
+        : (task.proben[i] ?? ""),
     );
   });
   return meldungen.length > 0 ? meldungen.join(" ") : undefined;
@@ -537,7 +651,9 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
   const satz = satzText(task);
   if (task.modus === "bilden")
     return {
-      task: `${task.auftrag}\n\n${satz}\n\nAngebote: ${task.optionen.map((o) => o.text).join(" · ")}`,
+      task: task.tippen
+        ? `${task.auftrag}\n\n${satz}`
+        : `${task.auftrag}\n\n${satz}\n\nAngebote: ${task.optionen.map((o) => o.text).join(" · ")}`,
       solution: `In die Lücke passt „${task.loesung[0] ?? ""}“.`,
     };
   const namen = (id: string) =>
@@ -551,8 +667,11 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
   return {
     task: `${task.auftrag}\n\n${satz}\n\nZur Wahl: ${offen.join(" · ")}`,
     solution: task.markiert
-      .map((i, j) => `„${task.satz.woerter[i]?.text ?? ""}“: ${namen(task.loesung[j] ?? "")}`)
-      .join("; "),
+      .map(
+        (i, j) =>
+          `- „${task.satz.woerter[i]?.text ?? ""}“: ${namen(task.loesung[j] ?? "")}. ${task.loesungen[j] ?? ""}`,
+      )
+      .join("\n"),
   };
 }
 
