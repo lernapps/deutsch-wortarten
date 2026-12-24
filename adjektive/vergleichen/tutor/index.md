@@ -74,6 +74,8 @@ Nach einem Komparativ steht „als“: kälter als. Gleiches vergleichst du mit 
 
 - Aufgabe `superlative` (unten)
 
+- Aufgabe `steigerung-tippen` (unten)
+
 - Aufgabe `so-wie` (unten)
 
 Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: das Adverb.
@@ -100,87 +102,165 @@ Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: 
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?steigerung-bilden=n&via=tutor#steigerung-bilden`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Form von „laut“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___ als der Igel. Angebote: lauter · am lautesten · lauterer → Lösung: In die Lücke passt „lauter“.
-  - Nr. 2: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Superlativ. Der Nachbar ist ___. Angebote: besser · am besten · am bessersten · am gutesten → Lösung: In die Lücke passt „am besten“.
-  - Nr. 3: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Suppe ist ___. Angebote: am süßesten · süßer · süßerer → Lösung: In die Lücke passt „süßer“.
-  - Nr. 4: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Komparativ. Die Gitarre ist ___ als das Bild. Angebote: grüner · grünerer · am grünsten → Lösung: In die Lücke passt „grüner“.
-  - Nr. 5: Welche Form von „kalt“ passt in die Lücke? Gesucht ist der Komparativ. Der Apfel ist ___. Angebote: kalter · kälterer · am kältesten · kälter → Lösung: In die Lücke passt „kälter“.
-  - Nr. 6: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Die Tasse ist ___ als die Kiste. Angebote: teurer · teurerer · teuerer · am teuersten → Lösung: In die Lücke passt „teurer“.
-  - Nr. 7: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___. Angebote: müderer · am müdesten · müder · müdeer → Lösung: In die Lücke passt „müder“.
-  - Nr. 8: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Baby ist ___. Angebote: älter · am ältesten · älterer · alter → Lösung: In die Lücke passt „älter“.
-  - Nr. 9: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Der Schnee ist ___ als der Lärm. Angebote: stärkerer · starker · am stärksten · stärker → Lösung: In die Lücke passt „stärker“.
-  - Nr. 10: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___ als die Mäuse. Angebote: kleiner · kleinerer · am kleinsten → Lösung: In die Lücke passt „kleiner“.
-  - Nr. 11: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Das Klavier ist ___ als die Mütze. Angebote: langer · längerer · am längsten · länger → Lösung: In die Lücke passt „länger“.
-  - Nr. 12: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Superlativ. Der Baum ist ___. Angebote: kleiner · am kleinersten · am kleinsten → Lösung: In die Lücke passt „am kleinsten“.
-  - Nr. 13: Welche Form von „warm“ passt in die Lücke? Gesucht ist der Komparativ. Die Suppe ist ___ als der Kakao. Angebote: wärmerer · am wärmsten · warmer · wärmer → Lösung: In die Lücke passt „wärmer“.
-  - Nr. 14: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Die Giraffe ist ___. Angebote: stärker · am stärksten · starker · stärkerer → Lösung: In die Lücke passt „stärker“.
-  - Nr. 15: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Krokodil ist ___ als die Hamster. Angebote: am ältesten · älterer · älter · alter → Lösung: In die Lücke passt „älter“.
-  - Nr. 16: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Superlativ. Die Suppe ist ___. Angebote: grüner · am grünsten · am grünersten → Lösung: In die Lücke passt „am grünsten“.
-  - Nr. 17: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Komparativ. Die Rose ist ___ als der Baum. Angebote: am gelbsten · gelberer · gelber → Lösung: In die Lücke passt „gelber“.
-  - Nr. 18: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Das Kissen ist ___ als die Tassen. Angebote: am längsten · länger · langer · längerer → Lösung: In die Lücke passt „länger“.
-  - Nr. 19: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Komparativ. Der Opa ist ___ als der Freund. Angebote: lustigerer · am lustigsten · lustiger → Lösung: In die Lücke passt „lustiger“.
-  - Nr. 20: Welche Form von „langsam“ passt in die Lücke? Gesucht ist der Superlativ. Der Onkel ist ___. Angebote: am langsamersten · am langsamsten · langsamer → Lösung: In die Lücke passt „am langsamsten“.
-  - Nr. 21: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Die Ziege ist ___ als die Eule. Angebote: am leisesten · leiser · leiseer · leiserer → Lösung: In die Lücke passt „leiser“.
-  - Nr. 22: Welche Form von „laut“ passt in die Lücke? Gesucht ist der Superlativ. Der Rucksack ist ___. Angebote: am lautersten · lauter · am lautesten → Lösung: In die Lücke passt „am lautesten“.
-  - Nr. 23: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Die Möhre ist ___. Angebote: besserer · besser · am besten · guter → Lösung: In die Lücke passt „besser“.
-  - Nr. 24: Welche Form von „schön“ passt in die Lücke? Gesucht ist der Superlativ. Das Regal ist ___. Angebote: am schönersten · schöner · am schönsten → Lösung: In die Lücke passt „am schönsten“.
-  - Nr. 25: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Das Klavier ist ___. Angebote: besserer · besser · guter · am besten → Lösung: In die Lücke passt „besser“.
-  - Nr. 26: Welche Form von „hart“ passt in die Lücke? Gesucht ist der Superlativ. Das Ei ist ___. Angebote: am hartesten · am härtesten · härter · am härtersten → Lösung: In die Lücke passt „am härtesten“.
-  - Nr. 27: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Der Pinguin ist ___ als die Giraffen. Angebote: müder · müdeer · müderer · am müdesten → Lösung: In die Lücke passt „müder“.
-  - Nr. 28: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Das Baby ist ___. Angebote: am stärksten · stärkerer · starker · stärker → Lösung: In die Lücke passt „stärker“.
-  - Nr. 29: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Der Igel ist ___ als der Pinguin. Angebote: leiserer · leiser · leiseer · am leisesten → Lösung: In die Lücke passt „leiser“.
-  - Nr. 30: Welche Form von „bunt“ passt in die Lücke? Gesucht ist der Superlativ. Die Zeitung ist ___. Angebote: am buntersten · bunter · am buntesten → Lösung: In die Lücke passt „am buntesten“.
-  - Nr. 31: Welche Form von „bunt“ passt in die Lücke? Gesucht ist der Superlativ. Der Stuhl ist ___. Angebote: am buntersten · am buntesten · bunter → Lösung: In die Lücke passt „am buntesten“.
-  - Nr. 32: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Der Frosch ist ___ als der Elefant. Angebote: stärker · am stärksten · starker · stärkerer → Lösung: In die Lücke passt „stärker“.
-  - Nr. 33: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Superlativ. Das Kind ist ___. Angebote: am stärksten · am stärkersten · stärker · am starksten → Lösung: In die Lücke passt „am stärksten“.
-  - Nr. 34: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Superlativ. Der Lehrer ist ___. Angebote: am lustigersten · am lustigsten · lustiger → Lösung: In die Lücke passt „am lustigsten“.
-  - Nr. 35: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Das Gewitter ist ___ als der Wind. Angebote: stärkerer · stärker · starker · am stärksten → Lösung: In die Lücke passt „stärker“.
-  - Nr. 36: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Superlativ. Der Apfel ist ___. Angebote: am gelbersten · gelber · am gelbsten → Lösung: In die Lücke passt „am gelbsten“.
-  - Nr. 37: Welche Form von „jung“ passt in die Lücke? Gesucht ist der Superlativ. Der Lehrer ist ___. Angebote: am jungsten · am jüngsten · jünger · am jüngersten → Lösung: In die Lücke passt „am jüngsten“.
-  - Nr. 38: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Superlativ. Die Lehrerin ist ___. Angebote: am müdersten · am müdesten · müder → Lösung: In die Lücke passt „am müdesten“.
-  - Nr. 39: Welche Form von „dunkel“ passt in die Lücke? Gesucht ist der Komparativ. Die Wolke ist ___ als der Regen. Angebote: dunkeler · dunkler · am dunkelsten · dunklerer → Lösung: In die Lücke passt „dunkler“.
-  - Nr. 40: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Der Freund ist ___ als der Bruder. Angebote: am besten · besserer · guter · besser → Lösung: In die Lücke passt „besser“.
-  - Nr. 41: Welche Form von „kalt“ passt in die Lücke? Gesucht ist der Superlativ. Der Lärm ist ___. Angebote: am kältesten · kälter · am kältersten · am kaltesten → Lösung: In die Lücke passt „am kältesten“.
-  - Nr. 42: Welche Form von „kurz“ passt in die Lücke? Gesucht ist der Superlativ. Die Zeitung ist ___. Angebote: am kürzesten · am kurzesten · am kürzersten · kürzer → Lösung: In die Lücke passt „am kürzesten“.
-  - Nr. 43: Welche Form von „langsam“ passt in die Lücke? Gesucht ist der Komparativ. Die Oma ist ___ als das Baby. Angebote: langsamerer · langsamer · am langsamsten → Lösung: In die Lücke passt „langsamer“.
-  - Nr. 44: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Das Kissen ist ___ als die Tasse. Angebote: leiser · leiseer · am leisesten · leiserer → Lösung: In die Lücke passt „leiser“.
-  - Nr. 45: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Katze ist ___. Angebote: am süßesten · süßer · süßerer → Lösung: In die Lücke passt „süßer“.
-  - Nr. 46: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Das Krokodil ist ___ als der Hund. Angebote: am müdesten · müderer · müdeer · müder → Lösung: In die Lücke passt „müder“.
-  - Nr. 47: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Buch ist ___ als der Brief. Angebote: am ältesten · älterer · älter · alter → Lösung: In die Lücke passt „älter“.
-  - Nr. 48: Welche Form von „groß“ passt in die Lücke? Gesucht ist der Komparativ. Die Wiese ist ___ als die Schule. Angebote: größerer · großer · größer · am größten → Lösung: In die Lücke passt „größer“.
-  - Nr. 49: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Superlativ. Die Maus ist ___. Angebote: älter · am ältersten · am altesten · am ältesten → Lösung: In die Lücke passt „am ältesten“.
-  - Nr. 50: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Der Onkel ist ___ als die Lehrerin. Angebote: älter · am ältesten · alter · älterer → Lösung: In die Lücke passt „älter“.
-  - Nr. 51: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Superlativ. Die Maus ist ___. Angebote: stärker · am stärksten · am stärkersten · am starksten → Lösung: In die Lücke passt „am stärksten“.
-  - Nr. 52: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Der Kühlschrank ist ___ als die Tische. Angebote: teuerer · teurer · teurerer · am teuersten → Lösung: In die Lücke passt „teurer“.
-  - Nr. 53: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Komparativ. Der Ball ist ___ als die Kiste. Angebote: grüner · am grünsten · grünerer → Lösung: In die Lücke passt „grüner“.
-  - Nr. 54: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Der Toaster ist ___ als die Lampe. Angebote: älter · älterer · am ältesten · alter → Lösung: In die Lücke passt „älter“.
-  - Nr. 55: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Komparativ. Der Ball ist ___. Angebote: kleinerer · kleiner · am kleinsten → Lösung: In die Lücke passt „kleiner“.
-  - Nr. 56: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Komparativ. Der Rucksack ist ___ als der Ball. Angebote: gelberer · gelber · am gelbsten → Lösung: In die Lücke passt „gelber“.
-  - Nr. 57: Welche Form von „weich“ passt in die Lücke? Gesucht ist der Komparativ. Die Tomate ist ___ als die Brote. Angebote: weicherer · weicher · am weichsten → Lösung: In die Lücke passt „weicher“.
-  - Nr. 58: Welche Form von „dunkel“ passt in die Lücke? Gesucht ist der Komparativ. Die Wiese ist ___ als das Haus. Angebote: dunklerer · am dunkelsten · dunkler · dunkeler → Lösung: In die Lücke passt „dunkler“.
-  - Nr. 59: Welche Form von „warm“ passt in die Lücke? Gesucht ist der Komparativ. Der Wind ist ___. Angebote: am wärmsten · wärmer · warmer · wärmerer → Lösung: In die Lücke passt „wärmer“.
-  - Nr. 60: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Superlativ. Der Hamster ist ___. Angebote: müder · am müdersten · am müdesten → Lösung: In die Lücke passt „am müdesten“.
-  - Nr. 61: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Der Brief ist ___ als die Bücher. Angebote: länger · am längsten · langer · längerer → Lösung: In die Lücke passt „länger“.
-  - Nr. 62: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Schnecke ist ___ als der Pinguin. Angebote: am süßesten · süßer · süßerer → Lösung: In die Lücke passt „süßer“.
-  - Nr. 63: Welche Form von „groß“ passt in die Lücke? Gesucht ist der Superlativ. Der Opa ist ___. Angebote: am großesten · am größten · größer · am größersten → Lösung: In die Lücke passt „am größten“.
-  - Nr. 64: Welche Form von „schön“ passt in die Lücke? Gesucht ist der Komparativ. Das Haus ist ___ als die Küchen. Angebote: schönerer · schöner · am schönsten → Lösung: In die Lücke passt „schöner“.
-  - Nr. 65: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Superlativ. Der Bruder ist ___. Angebote: am lustigersten · lustiger · am lustigsten → Lösung: In die Lücke passt „am lustigsten“.
-  - Nr. 66: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Das Fahrrad ist ___ als die Kisten. Angebote: leiseer · leiserer · am leisesten · leiser → Lösung: In die Lücke passt „leiser“.
-  - Nr. 67: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Das Regal ist ___ als die Badewannen. Angebote: teurer · teuerer · am teuersten · teurerer → Lösung: In die Lücke passt „teurer“.
+  - Nr. 1: Welche Form von „laut“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___ als der Igel. Angebote: lauter · mehr laut · am lautesten → Lösung: In die Lücke passt „lauter“.
+  - Nr. 2: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Superlativ. Der Nachbar ist ___. Angebote: am gütesten · am besten · am gutesten · besser → Lösung: In die Lücke passt „am besten“.
+  - Nr. 3: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Suppe ist ___. Angebote: am süßesten · süßer · mehr süß → Lösung: In die Lücke passt „süßer“.
+  - Nr. 4: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Komparativ. Die Gitarre ist ___ als das Bild. Angebote: grüner · am grünsten · mehr grün → Lösung: In die Lücke passt „grüner“.
+  - Nr. 5: Welche Form von „kalt“ passt in die Lücke? Gesucht ist der Komparativ. Der Apfel ist ___. Angebote: kalter · mehr kalt · am kältesten · kälter → Lösung: In die Lücke passt „kälter“.
+  - Nr. 6: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Die Tasse ist ___ als die Kiste. Angebote: teurer · teuerer · am teuersten · mehr teuer → Lösung: In die Lücke passt „teurer“.
+  - Nr. 7: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___. Angebote: mehr müde · müder · am müdesten → Lösung: In die Lücke passt „müder“.
+  - Nr. 8: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Baby ist ___. Angebote: älter · mehr alt · am ältesten · alter → Lösung: In die Lücke passt „älter“.
+  - Nr. 9: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Der Schnee ist ___ als der Lärm. Angebote: starker · am stärksten · mehr stark · stärker → Lösung: In die Lücke passt „stärker“.
+  - Nr. 10: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___ als die Mäuse. Angebote: kleiner · mehr klein · am kleinsten → Lösung: In die Lücke passt „kleiner“.
+  - Nr. 11: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Das Klavier ist ___ als die Mütze. Angebote: am längsten · mehr lang · langer · länger → Lösung: In die Lücke passt „länger“.
+  - Nr. 12: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Superlativ. Der Baum ist ___. Angebote: am kleinesten · am meisten klein · kleiner · am kleinsten → Lösung: In die Lücke passt „am kleinsten“.
+  - Nr. 13: Welche Form von „warm“ passt in die Lücke? Gesucht ist der Komparativ. Die Suppe ist ___ als der Kakao. Angebote: am wärmsten · mehr warm · warmer · wärmer → Lösung: In die Lücke passt „wärmer“.
+  - Nr. 14: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Die Giraffe ist ___. Angebote: stärker · am stärksten · mehr stark · starker → Lösung: In die Lücke passt „stärker“.
+  - Nr. 15: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Krokodil ist ___ als die Hamster. Angebote: mehr alt · alter · älter · am ältesten → Lösung: In die Lücke passt „älter“.
+  - Nr. 16: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Superlativ. Die Suppe ist ___. Angebote: am meisten grün · grüner · am grünsten · am grünesten → Lösung: In die Lücke passt „am grünsten“.
+  - Nr. 17: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Komparativ. Die Rose ist ___ als der Baum. Angebote: mehr gelb · am gelbsten · gelber → Lösung: In die Lücke passt „gelber“.
+  - Nr. 18: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Das Kissen ist ___ als die Tassen. Angebote: am längsten · länger · langer · mehr lang → Lösung: In die Lücke passt „länger“.
+  - Nr. 19: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Komparativ. Der Opa ist ___ als der Freund. Angebote: am lustigsten · mehr lustig · lustiger → Lösung: In die Lücke passt „lustiger“.
+  - Nr. 20: Welche Form von „langsam“ passt in die Lücke? Gesucht ist der Superlativ. Der Onkel ist ___. Angebote: langsamer · am langsamsten · am meisten langsam · am langsamesten → Lösung: In die Lücke passt „am langsamsten“.
+  - Nr. 21: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Die Ziege ist ___ als die Eule. Angebote: leiser · am leisesten · mehr leise → Lösung: In die Lücke passt „leiser“.
+  - Nr. 22: Welche Form von „laut“ passt in die Lücke? Gesucht ist der Superlativ. Der Rucksack ist ___. Angebote: lauter · am lautsten · am meisten laut · am lautesten → Lösung: In die Lücke passt „am lautesten“.
+  - Nr. 23: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Die Möhre ist ___. Angebote: guter · besser · güter · mehr gut → Lösung: In die Lücke passt „besser“.
+  - Nr. 24: Welche Form von „schön“ passt in die Lücke? Gesucht ist der Superlativ. Das Regal ist ___. Angebote: schöner · am meisten schön · am schönsten · am schönesten → Lösung: In die Lücke passt „am schönsten“.
+  - Nr. 25: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Das Klavier ist ___. Angebote: am besten · besser · guter · mehr gut → Lösung: In die Lücke passt „besser“.
+  - Nr. 26: Welche Form von „hart“ passt in die Lücke? Gesucht ist der Superlativ. Das Ei ist ___. Angebote: am hartesten · am härtesten · härter · am hartsten → Lösung: In die Lücke passt „am härtesten“.
+  - Nr. 27: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Der Pinguin ist ___ als die Giraffen. Angebote: am müdesten · müder · mehr müde → Lösung: In die Lücke passt „müder“.
+  - Nr. 28: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Das Baby ist ___. Angebote: mehr stark · starker · am stärksten · stärker → Lösung: In die Lücke passt „stärker“.
+  - Nr. 29: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Der Igel ist ___ als der Pinguin. Angebote: am leisesten · leiser · mehr leise → Lösung: In die Lücke passt „leiser“.
+  - Nr. 30: Welche Form von „bunt“ passt in die Lücke? Gesucht ist der Superlativ. Die Zeitung ist ___. Angebote: am büntesten · bunter · am meisten bunt · am buntesten → Lösung: In die Lücke passt „am buntesten“.
+  - Nr. 31: Welche Form von „bunt“ passt in die Lücke? Gesucht ist der Superlativ. Der Stuhl ist ___. Angebote: bunter · am buntesten · am meisten bunt · am büntesten → Lösung: In die Lücke passt „am buntesten“.
+  - Nr. 32: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Der Frosch ist ___ als der Elefant. Angebote: stärker · starker · mehr stark · am stärksten → Lösung: In die Lücke passt „stärker“.
+  - Nr. 33: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Superlativ. Das Kind ist ___. Angebote: am stärksten · am meisten stark · am starkesten · am starksten → Lösung: In die Lücke passt „am stärksten“.
+  - Nr. 34: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Superlativ. Der Lehrer ist ___. Angebote: am meisten lustig · am lustigesten · am lustigsten · lustiger → Lösung: In die Lücke passt „am lustigsten“.
+  - Nr. 35: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Das Gewitter ist ___ als der Wind. Angebote: am stärksten · stärker · starker · mehr stark → Lösung: In die Lücke passt „stärker“.
+  - Nr. 36: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Superlativ. Der Apfel ist ___. Angebote: am gelbesten · am gelbsten · gelber · am meisten gelb → Lösung: In die Lücke passt „am gelbsten“.
+  - Nr. 37: Welche Form von „jung“ passt in die Lücke? Gesucht ist der Superlativ. Der Lehrer ist ___. Angebote: am meisten jung · am jüngsten · jünger · am jungsten → Lösung: In die Lücke passt „am jüngsten“.
+  - Nr. 38: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Superlativ. Die Lehrerin ist ___. Angebote: am müdesten · am müdsten · am meisten müde · müder → Lösung: In die Lücke passt „am müdesten“.
+  - Nr. 39: Welche Form von „dunkel“ passt in die Lücke? Gesucht ist der Komparativ. Die Wolke ist ___ als der Regen. Angebote: dunkeler · dunkler · am dunkelsten · mehr dunkel → Lösung: In die Lücke passt „dunkler“.
+  - Nr. 40: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Der Freund ist ___ als der Bruder. Angebote: güter · am besten · guter · besser → Lösung: In die Lücke passt „besser“.
+  - Nr. 41: Welche Form von „kalt“ passt in die Lücke? Gesucht ist der Superlativ. Der Lärm ist ___. Angebote: am kältesten · kälter · am kaltsten · am meisten kalt → Lösung: In die Lücke passt „am kältesten“.
+  - Nr. 42: Welche Form von „kurz“ passt in die Lücke? Gesucht ist der Superlativ. Die Zeitung ist ___. Angebote: am kürzesten · am kurzesten · am meisten kurz · am kurzsten → Lösung: In die Lücke passt „am kürzesten“.
+  - Nr. 43: Welche Form von „langsam“ passt in die Lücke? Gesucht ist der Komparativ. Die Oma ist ___ als das Baby. Angebote: langsamer · mehr langsam · langsämer · am langsamsten → Lösung: In die Lücke passt „langsamer“.
+  - Nr. 44: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Das Kissen ist ___ als die Tasse. Angebote: leiser · am leisesten · mehr leise → Lösung: In die Lücke passt „leiser“.
+  - Nr. 45: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Katze ist ___. Angebote: am süßesten · süßer · mehr süß → Lösung: In die Lücke passt „süßer“.
+  - Nr. 46: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Das Krokodil ist ___ als der Hund. Angebote: mehr müde · am müdesten · müder → Lösung: In die Lücke passt „müder“.
+  - Nr. 47: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Buch ist ___ als der Brief. Angebote: mehr alt · alter · älter · am ältesten → Lösung: In die Lücke passt „älter“.
+  - Nr. 48: Welche Form von „groß“ passt in die Lücke? Gesucht ist der Komparativ. Die Wiese ist ___ als die Schule. Angebote: großer · mehr groß · größer · am größten → Lösung: In die Lücke passt „größer“.
+  - Nr. 49: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Superlativ. Die Maus ist ___. Angebote: am altesten · am meisten alt · am altsten · am ältesten → Lösung: In die Lücke passt „am ältesten“.
+  - Nr. 50: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Der Onkel ist ___ als die Lehrerin. Angebote: älter · am ältesten · mehr alt · alter → Lösung: In die Lücke passt „älter“.
+  - Nr. 51: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Superlativ. Die Maus ist ___. Angebote: am meisten stark · am stärksten · am starksten · am starkesten → Lösung: In die Lücke passt „am stärksten“.
+  - Nr. 52: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Der Kühlschrank ist ___ als die Tische. Angebote: teuerer · teurer · am teuersten · mehr teuer → Lösung: In die Lücke passt „teurer“.
+  - Nr. 53: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Komparativ. Der Ball ist ___ als die Kiste. Angebote: grüner · am grünsten · mehr grün → Lösung: In die Lücke passt „grüner“.
+  - Nr. 54: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Der Toaster ist ___ als die Lampe. Angebote: älter · am ältesten · mehr alt · alter → Lösung: In die Lücke passt „älter“.
+  - Nr. 55: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Komparativ. Der Ball ist ___. Angebote: mehr klein · kleiner · am kleinsten → Lösung: In die Lücke passt „kleiner“.
+  - Nr. 56: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Komparativ. Der Rucksack ist ___ als der Ball. Angebote: am gelbsten · gelber · mehr gelb → Lösung: In die Lücke passt „gelber“.
+  - Nr. 57: Welche Form von „weich“ passt in die Lücke? Gesucht ist der Komparativ. Die Tomate ist ___ als die Brote. Angebote: mehr weich · weicher · am weichsten → Lösung: In die Lücke passt „weicher“.
+  - Nr. 58: Welche Form von „dunkel“ passt in die Lücke? Gesucht ist der Komparativ. Die Wiese ist ___ als das Haus. Angebote: am dunkelsten · mehr dunkel · dunkler · dunkeler → Lösung: In die Lücke passt „dunkler“.
+  - Nr. 59: Welche Form von „warm“ passt in die Lücke? Gesucht ist der Komparativ. Der Wind ist ___. Angebote: mehr warm · wärmer · warmer · am wärmsten → Lösung: In die Lücke passt „wärmer“.
+  - Nr. 60: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Superlativ. Der Hamster ist ___. Angebote: am meisten müde · am müdsten · müder · am müdesten → Lösung: In die Lücke passt „am müdesten“.
+  - Nr. 61: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Der Brief ist ___ als die Bücher. Angebote: länger · mehr lang · langer · am längsten → Lösung: In die Lücke passt „länger“.
+  - Nr. 62: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Schnecke ist ___ als der Pinguin. Angebote: mehr süß · süßer · am süßesten → Lösung: In die Lücke passt „süßer“.
+  - Nr. 63: Welche Form von „groß“ passt in die Lücke? Gesucht ist der Superlativ. Der Opa ist ___. Angebote: größer · am größten · am größesten · am meisten groß → Lösung: In die Lücke passt „am größten“.
+  - Nr. 64: Welche Form von „schön“ passt in die Lücke? Gesucht ist der Komparativ. Das Haus ist ___ als die Küchen. Angebote: mehr schön · schöner · am schönsten → Lösung: In die Lücke passt „schöner“.
+  - Nr. 65: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Superlativ. Der Bruder ist ___. Angebote: am lustigesten · lustiger · am lustigsten · am meisten lustig → Lösung: In die Lücke passt „am lustigsten“.
+  - Nr. 66: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Das Fahrrad ist ___ als die Kisten. Angebote: mehr leise · am leisesten · leiser → Lösung: In die Lücke passt „leiser“.
+  - Nr. 67: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Das Regal ist ___ als die Badewannen. Angebote: teurer · am teuersten · teuerer · mehr teuer → Lösung: In die Lücke passt „teurer“.
 
 ### Aufgabe superlative
 
 - Aufgabe: Welche Superlative sind richtig?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ am meisten – Richtig: viel, mehr, am meisten.
   - ✓ am besten – Richtig: gut, besser, am besten.
   - ✗ am gutesten – „gut“ wird unregelmäßig gesteigert: am besten.
   - ✓ am höchsten – Richtig: hoch, höher, am höchsten.
   - ✗ am hochsten – Bei „hoch“ kommt ein Umlaut dazu: am höchsten.
-  - ✓ am meisten – Richtig: viel, mehr, am meisten.
-- Lösung: am besten; am höchsten; am meisten
+- Lösung: am meisten; am besten; am höchsten
 - Erklärung: gut, viel und hoch werden unregelmäßig gesteigert.
 - Link: [../?via=tutor#superlative](../?via=tutor#superlative)
+
+### Aufgabe steigerung-tippen
+
+- Was zu tun ist: Ein Satz liegt als Reihe von Wortkarten vor dem Wortarten-Regal. Je nach Aufgabe legt das Kind die markierten Karten in die offenen Fächer (Nomen, Artikel, Verb, Adjektiv, Pronomen links; Adverb, Präposition, Konjunktion rechts; „Noch kein Fach“ für Wörter, deren Fach noch zu ist), bestimmt ein Merkmal (Genus, Numerus, Fall, Person, Steigerungsstufe …) oder wählt die Form, die in eine Lücke passt. Danach drückt es „Prüfen“.
+- Antwortformat: Je markierter Karte ein Fach oder ein Merkmal, oder eine Form für die Lücke.
+- Was als richtig zählt: Richtig, wenn jede Karte im Fach ihrer Wortart liegt, jedes Merkmal stimmt oder die Form in die Lücke passt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Die Wortart nach dem Sinn bestimmt statt mit der Probe (zum Beispiel „Freude“ nicht als Nomen erkannt).
+  - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
+- Link zu Nummer n: `../?steigerung-tippen=n&via=tutor#steigerung-tippen`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Welche Form von „laut“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___ als der Igel. → Lösung: In die Lücke passt „lauter“.
+  - Nr. 2: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Superlativ. Der Nachbar ist ___. → Lösung: In die Lücke passt „am besten“.
+  - Nr. 3: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Suppe ist ___. → Lösung: In die Lücke passt „süßer“.
+  - Nr. 4: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Komparativ. Die Gitarre ist ___ als das Bild. → Lösung: In die Lücke passt „grüner“.
+  - Nr. 5: Welche Form von „kalt“ passt in die Lücke? Gesucht ist der Komparativ. Der Apfel ist ___. → Lösung: In die Lücke passt „kälter“.
+  - Nr. 6: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Die Tasse ist ___ als die Kiste. → Lösung: In die Lücke passt „teurer“.
+  - Nr. 7: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___. → Lösung: In die Lücke passt „müder“.
+  - Nr. 8: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Baby ist ___. → Lösung: In die Lücke passt „älter“.
+  - Nr. 9: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Der Schnee ist ___ als der Lärm. → Lösung: In die Lücke passt „stärker“.
+  - Nr. 10: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Komparativ. Der Hund ist ___ als die Mäuse. → Lösung: In die Lücke passt „kleiner“.
+  - Nr. 11: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Das Klavier ist ___ als die Mütze. → Lösung: In die Lücke passt „länger“.
+  - Nr. 12: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Superlativ. Der Baum ist ___. → Lösung: In die Lücke passt „am kleinsten“.
+  - Nr. 13: Welche Form von „warm“ passt in die Lücke? Gesucht ist der Komparativ. Die Suppe ist ___ als der Kakao. → Lösung: In die Lücke passt „wärmer“.
+  - Nr. 14: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Die Giraffe ist ___. → Lösung: In die Lücke passt „stärker“.
+  - Nr. 15: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Krokodil ist ___ als die Hamster. → Lösung: In die Lücke passt „älter“.
+  - Nr. 16: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Superlativ. Die Suppe ist ___. → Lösung: In die Lücke passt „am grünsten“.
+  - Nr. 17: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Komparativ. Die Rose ist ___ als der Baum. → Lösung: In die Lücke passt „gelber“.
+  - Nr. 18: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Das Kissen ist ___ als die Tassen. → Lösung: In die Lücke passt „länger“.
+  - Nr. 19: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Komparativ. Der Opa ist ___ als der Freund. → Lösung: In die Lücke passt „lustiger“.
+  - Nr. 20: Welche Form von „langsam“ passt in die Lücke? Gesucht ist der Superlativ. Der Onkel ist ___. → Lösung: In die Lücke passt „am langsamsten“.
+  - Nr. 21: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Die Ziege ist ___ als die Eule. → Lösung: In die Lücke passt „leiser“.
+  - Nr. 22: Welche Form von „laut“ passt in die Lücke? Gesucht ist der Superlativ. Der Rucksack ist ___. → Lösung: In die Lücke passt „am lautesten“.
+  - Nr. 23: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Die Möhre ist ___. → Lösung: In die Lücke passt „besser“.
+  - Nr. 24: Welche Form von „schön“ passt in die Lücke? Gesucht ist der Superlativ. Das Regal ist ___. → Lösung: In die Lücke passt „am schönsten“.
+  - Nr. 25: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Das Klavier ist ___. → Lösung: In die Lücke passt „besser“.
+  - Nr. 26: Welche Form von „hart“ passt in die Lücke? Gesucht ist der Superlativ. Das Ei ist ___. → Lösung: In die Lücke passt „am härtesten“.
+  - Nr. 27: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Der Pinguin ist ___ als die Giraffen. → Lösung: In die Lücke passt „müder“.
+  - Nr. 28: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Das Baby ist ___. → Lösung: In die Lücke passt „stärker“.
+  - Nr. 29: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Der Igel ist ___ als der Pinguin. → Lösung: In die Lücke passt „leiser“.
+  - Nr. 30: Welche Form von „bunt“ passt in die Lücke? Gesucht ist der Superlativ. Die Zeitung ist ___. → Lösung: In die Lücke passt „am buntesten“.
+  - Nr. 31: Welche Form von „bunt“ passt in die Lücke? Gesucht ist der Superlativ. Der Stuhl ist ___. → Lösung: In die Lücke passt „am buntesten“.
+  - Nr. 32: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Der Frosch ist ___ als der Elefant. → Lösung: In die Lücke passt „stärker“.
+  - Nr. 33: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Superlativ. Das Kind ist ___. → Lösung: In die Lücke passt „am stärksten“.
+  - Nr. 34: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Superlativ. Der Lehrer ist ___. → Lösung: In die Lücke passt „am lustigsten“.
+  - Nr. 35: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Komparativ. Das Gewitter ist ___ als der Wind. → Lösung: In die Lücke passt „stärker“.
+  - Nr. 36: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Superlativ. Der Apfel ist ___. → Lösung: In die Lücke passt „am gelbsten“.
+  - Nr. 37: Welche Form von „jung“ passt in die Lücke? Gesucht ist der Superlativ. Der Lehrer ist ___. → Lösung: In die Lücke passt „am jüngsten“.
+  - Nr. 38: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Superlativ. Die Lehrerin ist ___. → Lösung: In die Lücke passt „am müdesten“.
+  - Nr. 39: Welche Form von „dunkel“ passt in die Lücke? Gesucht ist der Komparativ. Die Wolke ist ___ als der Regen. → Lösung: In die Lücke passt „dunkler“.
+  - Nr. 40: Welche Form von „gut“ passt in die Lücke? Gesucht ist der Komparativ. Der Freund ist ___ als der Bruder. → Lösung: In die Lücke passt „besser“.
+  - Nr. 41: Welche Form von „kalt“ passt in die Lücke? Gesucht ist der Superlativ. Der Lärm ist ___. → Lösung: In die Lücke passt „am kältesten“.
+  - Nr. 42: Welche Form von „kurz“ passt in die Lücke? Gesucht ist der Superlativ. Die Zeitung ist ___. → Lösung: In die Lücke passt „am kürzesten“.
+  - Nr. 43: Welche Form von „langsam“ passt in die Lücke? Gesucht ist der Komparativ. Die Oma ist ___ als das Baby. → Lösung: In die Lücke passt „langsamer“.
+  - Nr. 44: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Das Kissen ist ___ als die Tasse. → Lösung: In die Lücke passt „leiser“.
+  - Nr. 45: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Katze ist ___. → Lösung: In die Lücke passt „süßer“.
+  - Nr. 46: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Komparativ. Das Krokodil ist ___ als der Hund. → Lösung: In die Lücke passt „müder“.
+  - Nr. 47: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Das Buch ist ___ als der Brief. → Lösung: In die Lücke passt „älter“.
+  - Nr. 48: Welche Form von „groß“ passt in die Lücke? Gesucht ist der Komparativ. Die Wiese ist ___ als die Schule. → Lösung: In die Lücke passt „größer“.
+  - Nr. 49: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Superlativ. Die Maus ist ___. → Lösung: In die Lücke passt „am ältesten“.
+  - Nr. 50: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Der Onkel ist ___ als die Lehrerin. → Lösung: In die Lücke passt „älter“.
+  - Nr. 51: Welche Form von „stark“ passt in die Lücke? Gesucht ist der Superlativ. Die Maus ist ___. → Lösung: In die Lücke passt „am stärksten“.
+  - Nr. 52: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Der Kühlschrank ist ___ als die Tische. → Lösung: In die Lücke passt „teurer“.
+  - Nr. 53: Welche Form von „grün“ passt in die Lücke? Gesucht ist der Komparativ. Der Ball ist ___ als die Kiste. → Lösung: In die Lücke passt „grüner“.
+  - Nr. 54: Welche Form von „alt“ passt in die Lücke? Gesucht ist der Komparativ. Der Toaster ist ___ als die Lampe. → Lösung: In die Lücke passt „älter“.
+  - Nr. 55: Welche Form von „klein“ passt in die Lücke? Gesucht ist der Komparativ. Der Ball ist ___. → Lösung: In die Lücke passt „kleiner“.
+  - Nr. 56: Welche Form von „gelb“ passt in die Lücke? Gesucht ist der Komparativ. Der Rucksack ist ___ als der Ball. → Lösung: In die Lücke passt „gelber“.
+  - Nr. 57: Welche Form von „weich“ passt in die Lücke? Gesucht ist der Komparativ. Die Tomate ist ___ als die Brote. → Lösung: In die Lücke passt „weicher“.
+  - Nr. 58: Welche Form von „dunkel“ passt in die Lücke? Gesucht ist der Komparativ. Die Wiese ist ___ als das Haus. → Lösung: In die Lücke passt „dunkler“.
+  - Nr. 59: Welche Form von „warm“ passt in die Lücke? Gesucht ist der Komparativ. Der Wind ist ___. → Lösung: In die Lücke passt „wärmer“.
+  - Nr. 60: Welche Form von „müde“ passt in die Lücke? Gesucht ist der Superlativ. Der Hamster ist ___. → Lösung: In die Lücke passt „am müdesten“.
+  - Nr. 61: Welche Form von „lang“ passt in die Lücke? Gesucht ist der Komparativ. Der Brief ist ___ als die Bücher. → Lösung: In die Lücke passt „länger“.
+  - Nr. 62: Welche Form von „süß“ passt in die Lücke? Gesucht ist der Komparativ. Die Schnecke ist ___ als der Pinguin. → Lösung: In die Lücke passt „süßer“.
+  - Nr. 63: Welche Form von „groß“ passt in die Lücke? Gesucht ist der Superlativ. Der Opa ist ___. → Lösung: In die Lücke passt „am größten“.
+  - Nr. 64: Welche Form von „schön“ passt in die Lücke? Gesucht ist der Komparativ. Das Haus ist ___ als die Küchen. → Lösung: In die Lücke passt „schöner“.
+  - Nr. 65: Welche Form von „lustig“ passt in die Lücke? Gesucht ist der Superlativ. Der Bruder ist ___. → Lösung: In die Lücke passt „am lustigsten“.
+  - Nr. 66: Welche Form von „leise“ passt in die Lücke? Gesucht ist der Komparativ. Das Fahrrad ist ___ als die Kisten. → Lösung: In die Lücke passt „leiser“.
+  - Nr. 67: Welche Form von „teuer“ passt in die Lücke? Gesucht ist der Komparativ. Das Regal ist ___ als die Badewannen. → Lösung: In die Lücke passt „teurer“.
 
 ### Aufgabe so-wie
 

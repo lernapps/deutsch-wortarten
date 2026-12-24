@@ -58,12 +58,12 @@ Im Satz fehlt eine Nominalgruppe. Welche Form passt in die Lücke? Frag mit dem 
 
 - **deklinieren**: Ein Nomen mit seinem Begleiter in einen Fall setzen. Dabei ändert sich vor allem der Artikel: der Hund, des Hundes, dem Hund, den Hund.
 
-Zwei Nomen in vier Fällen:
-- Fall | Singular | Plural
-- Nominativ | der Hund | die Hunde
-- Genitiv | des Hundes | der Hunde
-- Dativ | dem Hund | den Hunden
-- Akkusativ | den Hund | die Hunde
+Drei Nomen in vier Fällen (Singular und Plural):
+- Fall | der Hund | die Hunde | der Löwe
+- Nominativ | der Hund | die Hunde | der Löwe
+- Genitiv | des Hundes | der Hunde | des Löwen
+- Dativ | dem Hund | den Hunden | dem Löwen
+- Akkusativ | den Hund | die Hunde | den Löwen
 
 **Merke: Merke**
 
@@ -72,6 +72,10 @@ Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s end
 ### Übung
 
 - Aufgabe `fall-bilden` (unten)
+
+- Aufgabe `fall-tippen` (unten)
+
+- Aufgabe `genitiv-affe` (unten)
 
 - Aufgabe `kasus-2` (unten)
 
@@ -89,73 +93,53 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?fall-einstieg=n&via=tutor#fall-einstieg`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Ein Freund schenkt ___ den Kakao. Angebote: den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
-  - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: die Krokodile · den Krokodilen → Lösung: In die Lücke passt „den Krokodilen“.
-  - Nr. 3: Setz „ein Baum“ in den passenden Fall. Welche Form passt in die Lücke? Die Nachbarin gießt ___. Angebote: ein Baum · einen Baum · einem Baum → Lösung: In die Lücke passt „einen Baum“.
-  - Nr. 4: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Ein Buch schickt ___ die Fahrräder. Angebote: den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
-  - Nr. 5: Setz „der Brief“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma bringt den Nachbarinnen ___. Angebote: der Brief · dem Brief · den Brief → Lösung: In die Lücke passt „den Brief“.
-  - Nr. 6: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern zeigen ___ die Maus. Angebote: einem Kind · ein Kind → Lösung: In die Lücke passt „einem Kind“.
-  - Nr. 7: Setz „eine Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Die Nachbarinnen kaufen ___ Toaster. Angebote: eine Lehrerin · einer Lehrerin → Lösung: In die Lücke passt „einer Lehrerin“.
-  - Nr. 8: Setz „ein Mädchen“ in den passenden Fall. Welche Form passt in die Lücke? Eine Tante bringt ___ die Gitarre. Angebote: einem Mädchen · ein Mädchen → Lösung: In die Lücke passt „einem Mädchen“.
-  - Nr. 9: Setz „die Babys“ in den passenden Fall. Welche Form passt in die Lücke? Opas zeigen ___ die Ziege. Angebote: die Babys · den Babys → Lösung: In die Lücke passt „den Babys“.
-  - Nr. 10: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Die Kinder zeigen ___ eine Mütze. Angebote: einem Lehrer · ein Lehrer · einen Lehrer → Lösung: In die Lücke passt „einem Lehrer“.
-  - Nr. 11: Setz „eine Freundin“ in den passenden Fall. Welche Form passt in die Lücke? Das Ei zeigt ___ Zeitungen. Angebote: eine Freundin · einer Freundin → Lösung: In die Lücke passt „einer Freundin“.
-  - Nr. 12: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa streichelt ___. Angebote: ein Esel · einem Esel · einen Esel → Lösung: In die Lücke passt „einen Esel“.
-  - Nr. 13: Setz „die Schwestern“ in den passenden Fall. Welche Form passt in die Lücke? Eine Nachbarin schenkt ___ den Kaktus. Angebote: die Schwestern · den Schwestern → Lösung: In die Lücke passt „den Schwestern“.
-  - Nr. 14: Setz „ein Hut“ in den passenden Fall. Welche Form passt in die Lücke? Der Onkel fängt ___. Angebote: ein Hut · einen Hut · einem Hut → Lösung: In die Lücke passt „einen Hut“.
-  - Nr. 15: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester kauft ___ die Rose. Angebote: den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
-  - Nr. 16: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Eier bringen ___ die Suppe. Angebote: der Lehrerin · die Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 17: Setz „die Tanten“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ eine Eule. Angebote: die Tanten · den Tanten → Lösung: In die Lücke passt „den Tanten“.
-  - Nr. 18: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Ein Tisch zeigt ___ den Hund. Angebote: den Nachbarinnen · die Nachbarinnen → Lösung: In die Lücke passt „den Nachbarinnen“.
-  - Nr. 19: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Die Onkel kaufen ___ Schuhe. Angebote: die Lehrer · den Lehrern → Lösung: In die Lücke passt „den Lehrern“.
-  - Nr. 20: Setz „eine Giraffe“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby gibt ___ die Schuhe. Angebote: eine Giraffe · einer Giraffe → Lösung: In die Lücke passt „einer Giraffe“.
-  - Nr. 21: Setz „eine Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Ein Esel schenkt ___ eine Möhre. Angebote: einer Lehrerin · eine Lehrerin → Lösung: In die Lücke passt „einer Lehrerin“.
-  - Nr. 22: Setz „eine Tante“ in den passenden Fall. Welche Form passt in die Lücke? Der Lehrer schickt ___ die Mützen. Angebote: eine Tante · einer Tante → Lösung: In die Lücke passt „einer Tante“.
-  - Nr. 23: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Schuhe schenken ___ die Nudel. Angebote: einem Kind · ein Kind → Lösung: In die Lücke passt „einem Kind“.
-  - Nr. 24: Setz „ein Krokodil“ in den passenden Fall. Welche Form passt in die Lücke? Eine Schwester gibt ___ eine Suppe. Angebote: ein Krokodil · einem Krokodil → Lösung: In die Lücke passt „einem Krokodil“.
+  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: dem Nachbar · dem Nachbarn · der Nachbar · des Nachbarn → Lösung: In die Lücke passt „dem Nachbarn“.
+  - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: den Krokodile · den Krokodilen · der Krokodile · die Krokodile → Lösung: In die Lücke passt „den Krokodilen“.
+  - Nr. 3: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Ein Hund baut ___. Angebote: Kühlschränke · Kühlschränken → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 4: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin findet ___. Angebote: ein Esel · einen Esel · einem Esel · eines Esels → Lösung: In die Lücke passt „einen Esel“.
+  - Nr. 5: Setz „der Brief“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma bringt den Nachbarinnen ___. Angebote: der Brief · des Briefes · dem Brief · den Brief → Lösung: In die Lücke passt „den Brief“.
+  - Nr. 6: Setz „ein Kuchen“ in den passenden Fall. Welche Form passt in die Lücke? Eine Nachbarin findet ___. Angebote: einen Kuchen · einem Kuchen · eines Kuchens · ein Kuchen → Lösung: In die Lücke passt „einen Kuchen“.
+  - Nr. 7: Setz „die Briefe“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin sucht ___. Angebote: der Briefe · die Briefe · den Briefen → Lösung: In die Lücke passt „die Briefe“.
+  - Nr. 8: Setz „die Gitarre“ in den passenden Fall. Welche Form passt in die Lücke? Eine Tante bringt einem Mädchen ___. Angebote: die Gitarre · der Gitarre → Lösung: In die Lücke passt „die Gitarre“.
+  - Nr. 9: Setz „eine Rose“ in den passenden Fall. Welche Form passt in die Lücke? Der Bruder gießt ___. Angebote: einer Rose · eine Rose → Lösung: In die Lücke passt „eine Rose“.
+  - Nr. 10: Setz „die Kuh“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma sucht ___. Angebote: die Kuh · der Kuh → Lösung: In die Lücke passt „die Kuh“.
+  - Nr. 11: Setz „die Suppe“ in den passenden Fall. Welche Form passt in die Lücke? Ein Pinguin isst ___. Angebote: der Suppe · die Suppe → Lösung: In die Lücke passt „die Suppe“.
+  - Nr. 12: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa streichelt ___. Angebote: eines Esels · einem Esel · ein Esel · einen Esel → Lösung: In die Lücke passt „einen Esel“.
+  - Nr. 13: Setz „ein Bett“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa baut ___. Angebote: eines Bettes · einem Bett · ein Bett → Lösung: In die Lücke passt „ein Bett“.
+  - Nr. 14: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Die Ziegen putzen ___. Angebote: Kühlschränke · Kühlschränken → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 15: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester schenkt ___ die Rose. Angebote: der Omas · den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
+  - Nr. 16: Setz „das Sofa“ in den passenden Fall. Welche Form passt in die Lücke? Freundinnen bauen ___. Angebote: dem Sofa · das Sofa · des Sofas → Lösung: In die Lücke passt „das Sofa“.
+  - Nr. 17: Setz „eine Giraffe“ in den passenden Fall. Welche Form passt in die Lücke? Die Nudel streichelt ___. Angebote: einer Giraffe · eine Giraffe → Lösung: In die Lücke passt „eine Giraffe“.
+  - Nr. 18: Setz „die Eulen“ in den passenden Fall. Welche Form passt in die Lücke? Ein Tisch erzählt ___ die Idee. Angebote: den Eulen · der Eulen · die Eulen → Lösung: In die Lücke passt „den Eulen“.
+  - Nr. 19: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Tassen waschen ___. Angebote: einer Lampe · eine Lampe → Lösung: In die Lücke passt „eine Lampe“.
+  - Nr. 20: Setz „die Hamster“ in den passenden Fall. Welche Form passt in die Lücke? Die Kinder waschen ___. Angebote: den Hamstern · die Hamster · der Hamster → Lösung: In die Lücke passt „die Hamster“.
+  - Nr. 21: Setz „eine Möhre“ in den passenden Fall. Welche Form passt in die Lücke? Ein Esel schenkt einer Lehrerin ___. Angebote: eine Möhre · einer Möhre → Lösung: In die Lücke passt „eine Möhre“.
+  - Nr. 22: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Ein Bruder sieht ___. Angebote: der Freund · des Freundes · dem Freund · den Freund → Lösung: In die Lücke passt „den Freund“.
+  - Nr. 23: Setz „die Nudel“ in den passenden Fall. Welche Form passt in die Lücke? Schuhe schenken einem Kind ___. Angebote: die Nudel · der Nudel → Lösung: In die Lücke passt „die Nudel“.
+  - Nr. 24: Setz „die Kiste“ in den passenden Fall. Welche Form passt in die Lücke? Ein Baby vergisst ___. Angebote: der Kiste · die Kiste → Lösung: In die Lücke passt „die Kiste“.
   - Nr. 25: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Omas kaufen ___ einen Brief. Angebote: der Schwester · die Schwester → Lösung: In die Lücke passt „der Schwester“.
-  - Nr. 26: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern leihen ___ die Gitarren. Angebote: einem Lehrer · einen Lehrer · ein Lehrer → Lösung: In die Lücke passt „einem Lehrer“.
-  - Nr. 27: Setz „eine Tante“ in den passenden Fall. Welche Form passt in die Lücke? Ein Onkel bringt ___ die Gitarre. Angebote: einer Tante · eine Tante → Lösung: In die Lücke passt „einer Tante“.
-  - Nr. 28: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Eine Ziege isst ___. Angebote: dem Kakao · der Kakao · den Kakao → Lösung: In die Lücke passt „den Kakao“.
-  - Nr. 29: Setz „der Rucksack“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin putzt ___. Angebote: der Rucksack · den Rucksack · dem Rucksack → Lösung: In die Lücke passt „den Rucksack“.
-  - Nr. 30: Setz „ein Kuchen“ in den passenden Fall. Welche Form passt in die Lücke? Eine Katze kocht ___. Angebote: ein Kuchen · einem Kuchen · einen Kuchen → Lösung: In die Lücke passt „einen Kuchen“.
+  - Nr. 26: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern leihen ___ die Gitarren. Angebote: ein Lehrer · einem Lehrer · eines Lehrers · einen Lehrer → Lösung: In die Lücke passt „einem Lehrer“.
+  - Nr. 27: Setz „das Bild“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer putzt ___. Angebote: dem Bild · das Bild · des Bildes → Lösung: In die Lücke passt „das Bild“.
+  - Nr. 28: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Eine Ziege isst ___. Angebote: des Kakaos · der Kakao · dem Kakao · den Kakao → Lösung: In die Lücke passt „den Kakao“.
+  - Nr. 29: Setz „der Rucksack“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin putzt ___. Angebote: der Rucksack · den Rucksack · des Rucksackes · dem Rucksack → Lösung: In die Lücke passt „den Rucksack“.
+  - Nr. 30: Setz „ein Igel“ in den passenden Fall. Welche Form passt in die Lücke? Eine Katze füttert ___. Angebote: einem Igel · ein Igel · eines Igels · einen Igel → Lösung: In die Lücke passt „einen Igel“.
   - Nr. 31: Setz „eine Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Maus bringt ___ die Kiste. Angebote: eine Schwester · einer Schwester → Lösung: In die Lücke passt „einer Schwester“.
-  - Nr. 32: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Kinder leihen ___ eine Tasse. Angebote: dem Freund · der Freund · den Freund → Lösung: In die Lücke passt „dem Freund“.
-  - Nr. 33: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Die Tante bringt ___ die Suppe. Angebote: die Nachbarinnen · den Nachbarinnen → Lösung: In die Lücke passt „den Nachbarinnen“.
+  - Nr. 32: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Kinder leihen ___ eine Tasse. Angebote: dem Freund · des Freundes · den Freund · der Freund → Lösung: In die Lücke passt „dem Freund“.
+  - Nr. 33: Setz „eine Mütze“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern vergessen ___. Angebote: einer Mütze · eine Mütze → Lösung: In die Lücke passt „eine Mütze“.
   - Nr. 34: Setz „eine Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester gibt ___ den Toaster. Angebote: eine Nachbarin · einer Nachbarin → Lösung: In die Lücke passt „einer Nachbarin“.
-  - Nr. 35: Setz „ein Baby“ in den passenden Fall. Welche Form passt in die Lücke? Die Schränke schicken ___ die Gitarren. Angebote: ein Baby · einem Baby → Lösung: In die Lücke passt „einem Baby“.
-  - Nr. 36: Setz „der Tisch“ in den passenden Fall. Welche Form passt in die Lücke? Die Opas bauen ___. Angebote: der Tisch · dem Tisch · den Tisch → Lösung: In die Lücke passt „den Tisch“.
-  - Nr. 37: Setz „der Rucksack“ in den passenden Fall. Welche Form passt in die Lücke? Der Ball putzt ___. Angebote: den Rucksack · der Rucksack · dem Rucksack → Lösung: In die Lücke passt „den Rucksack“.
-  - Nr. 38: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind schickt ___ die Bälle. Angebote: den Lehrern · die Lehrer → Lösung: In die Lücke passt „den Lehrern“.
-  - Nr. 39: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Der Freund bringt ___ die Äpfel. Angebote: der Lehrerin · die Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 40: Setz „eine Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Der Onkel schickt ___ Rucksäcke. Angebote: eine Lehrerin · einer Lehrerin → Lösung: In die Lücke passt „einer Lehrerin“.
-  - Nr. 41: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Die Omas kaufen ___. Angebote: dem Kakao · den Kakao · der Kakao → Lösung: In die Lücke passt „den Kakao“.
-  - Nr. 42: Setz „der Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Ein Nachbar leiht einer Nachbarin ___. Angebote: den Toaster · dem Toaster · der Toaster → Lösung: In die Lücke passt „den Toaster“.
-  - Nr. 43: Setz „die Lehrerinnen“ in den passenden Fall. Welche Form passt in die Lücke? Der Lehrer schickt ___ die Toaster. Angebote: den Lehrerinnen · die Lehrerinnen → Lösung: In die Lücke passt „den Lehrerinnen“.
-  - Nr. 44: Setz „die Kinder“ in den passenden Fall. Welche Form passt in die Lücke? Brüder zeigen ___ eine Maus. Angebote: die Kinder · den Kindern → Lösung: In die Lücke passt „den Kindern“.
-  - Nr. 45: Setz „der Frosch“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin malt ___. Angebote: der Frosch · den Frosch · dem Frosch → Lösung: In die Lücke passt „den Frosch“.
-  - Nr. 46: Setz „der Ball“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder malen ___. Angebote: der Ball · dem Ball · den Ball → Lösung: In die Lücke passt „den Ball“.
-  - Nr. 47: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ das Kaninchen. Angebote: der Schwester · die Schwester → Lösung: In die Lücke passt „der Schwester“.
-  - Nr. 48: Setz „der Ball“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester wirft ___. Angebote: der Ball · den Ball · dem Ball → Lösung: In die Lücke passt „den Ball“.
-  - Nr. 49: Setz „ein Opa“ in den passenden Fall. Welche Form passt in die Lücke? Ein Buch sucht ___. Angebote: einem Opa · ein Opa · einen Opa → Lösung: In die Lücke passt „einen Opa“.
-  - Nr. 50: Setz „ein Kaktus“ in den passenden Fall. Welche Form passt in die Lücke? Die Nachbarin schenkt einer Oma ___. Angebote: einen Kaktus · ein Kaktus · einem Kaktus → Lösung: In die Lücke passt „einen Kaktus“.
-  - Nr. 51: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Esel suchen ___. Angebote: den Kakao · dem Kakao · der Kakao → Lösung: In die Lücke passt „den Kakao“.
-  - Nr. 52: Setz „ein Schuh“ in den passenden Fall. Welche Form passt in die Lücke? Die Igel putzen ___. Angebote: einen Schuh · einem Schuh · ein Schuh → Lösung: In die Lücke passt „einen Schuh“.
-  - Nr. 53: Setz „der Apfel“ in den passenden Fall. Welche Form passt in die Lücke? Der Onkel kocht ___. Angebote: den Apfel · der Apfel · dem Apfel → Lösung: In die Lücke passt „den Apfel“.
-  - Nr. 54: Setz „das Krokodil“ in den passenden Fall. Welche Form passt in die Lücke? Eine Oma gibt ___ das Brot. Angebote: das Krokodil · dem Krokodil → Lösung: In die Lücke passt „dem Krokodil“.
-  - Nr. 55: Setz „die Schwestern“ in den passenden Fall. Welche Form passt in die Lücke? Tanten zeigen ___ Gitarren. Angebote: die Schwestern · den Schwestern → Lösung: In die Lücke passt „den Schwestern“.
-  - Nr. 56: Setz „die Tante“ in den passenden Fall. Welche Form passt in die Lücke? Ein Nachbar zeigt ___ Tassen. Angebote: der Tante · die Tante → Lösung: In die Lücke passt „der Tante“.
-  - Nr. 57: Setz „ein Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Ein Mädchen schickt den Lehrern ___. Angebote: einem Toaster · einen Toaster · ein Toaster → Lösung: In die Lücke passt „einen Toaster“.
-  - Nr. 58: Setz „ein Schuh“ in den passenden Fall. Welche Form passt in die Lücke? Die Kinder reparieren ___. Angebote: einem Schuh · einen Schuh · ein Schuh → Lösung: In die Lücke passt „einen Schuh“.
-  - Nr. 59: Setz „ein Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder schenken den Kindern ___. Angebote: einen Toaster · ein Toaster · einem Toaster → Lösung: In die Lücke passt „einen Toaster“.
-  - Nr. 60: Setz „der Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Der Igel schenkt ___ eine Kiste. Angebote: der Lehrer · den Lehrer · dem Lehrer → Lösung: In die Lücke passt „dem Lehrer“.
-  - Nr. 61: Setz „die Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester zeigt ___ eine Rose. Angebote: der Nachbarin · die Nachbarin → Lösung: In die Lücke passt „der Nachbarin“.
-  - Nr. 62: Setz „die Freundin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester kauft ___ Tassen. Angebote: der Freundin · die Freundin → Lösung: In die Lücke passt „der Freundin“.
-  - Nr. 63: Setz „der Onkel“ in den passenden Fall. Welche Form passt in die Lücke? Die Mädchen schenken ___ eine Tasse. Angebote: den Onkel · dem Onkel · der Onkel → Lösung: In die Lücke passt „dem Onkel“.
-  - Nr. 64: Setz „das Baby“ in den passenden Fall. Welche Form passt in die Lücke? Eine Lehrerin schickt ___ die Mütze. Angebote: dem Baby · das Baby → Lösung: In die Lücke passt „dem Baby“.
-  - Nr. 65: Setz „die Mädchen“ in den passenden Fall. Welche Form passt in die Lücke? Der Bruder schenkt ___ die Banane. Angebote: die Mädchen · den Mädchen → Lösung: In die Lücke passt „den Mädchen“.
-  - Nr. 66: Setz „der Hut“ in den passenden Fall. Welche Form passt in die Lücke? Der Stuhl repariert ___. Angebote: der Hut · dem Hut · den Hut → Lösung: In die Lücke passt „den Hut“.
-  - Nr. 67: Setz „die Freundinnen“ in den passenden Fall. Welche Form passt in die Lücke? Igel bringen ___ ein Bild. Angebote: den Freundinnen · die Freundinnen → Lösung: In die Lücke passt „den Freundinnen“.
+  - Nr. 35: Setz „die Kuchen“ in den passenden Fall. Welche Form passt in die Lücke? Eine Zeitung isst ___. Angebote: die Kuchen · der Kuchen · den Kuchen → Lösung: In die Lücke passt „die Kuchen“.
+  - Nr. 36: Setz „das Klavier“ in den passenden Fall. Welche Form passt in die Lücke? Die Esel holen ___. Angebote: des Klaviers · dem Klavier · das Klavier → Lösung: In die Lücke passt „das Klavier“.
+  - Nr. 37: Setz „die Bücher“ in den passenden Fall. Welche Form passt in die Lücke? Die Opas lesen ___. Angebote: die Bücher · der Bücher · den Büchern → Lösung: In die Lücke passt „die Bücher“.
+  - Nr. 38: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind schickt ___ die Bälle. Angebote: den Lehrern · den Lehrer · der Lehrer · die Lehrer → Lösung: In die Lücke passt „den Lehrern“.
+  - Nr. 39: Setz „die Geheimnisse“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby erzählt der Tante ___. Angebote: die Geheimnisse · der Geheimnisse · den Geheimnissen → Lösung: In die Lücke passt „die Geheimnisse“.
+  - Nr. 40: Setz „die Suppe“ in den passenden Fall. Welche Form passt in die Lücke? Mäuse essen ___. Angebote: der Suppe · die Suppe → Lösung: In die Lücke passt „die Suppe“.
+  - Nr. 41: Setz „die Blumen“ in den passenden Fall. Welche Form passt in die Lücke? Lehrer gießen ___. Angebote: den Blumen · die Blumen · der Blumen → Lösung: In die Lücke passt „die Blumen“.
+  - Nr. 42: Setz „die Löwen“ in den passenden Fall. Welche Form passt in die Lücke? Die Lehrer füttern ___. Angebote: die Löwen · den Löwen · der Löwen → Lösung: In die Lücke passt „die Löwen“.
+  - Nr. 43: Setz „eine Zeitung“ in den passenden Fall. Welche Form passt in die Lücke? Die Tasse vergisst ___. Angebote: eine Zeitung · einer Zeitung → Lösung: In die Lücke passt „eine Zeitung“.
+  - Nr. 44: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Brüder erzählen ___ einen Wunsch. Angebote: den Omas · die Omas · der Omas → Lösung: In die Lücke passt „den Omas“.
+  - Nr. 45: Setz „Bälle“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa malt ___. Angebote: Bälle · Bällen → Lösung: In die Lücke passt „Bälle“.
+  - Nr. 46: Setz „der Ball“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder malen ___. Angebote: dem Ball · der Ball · des Balles · den Ball → Lösung: In die Lücke passt „den Ball“.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fall-bilden
 
@@ -167,73 +151,125 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?fall-bilden=n&via=tutor#fall-bilden`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Ein Freund schenkt ___ den Kakao des Kaninchens. Angebote: den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
-  - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: die Krokodile · den Krokodilen → Lösung: In die Lücke passt „den Krokodilen“.
-  - Nr. 3: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Die Nachbarin schickt ___ Bilder. Angebote: einem Kind · ein Kind → Lösung: In die Lücke passt „einem Kind“.
-  - Nr. 4: Setz „die Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Ein Onkel zeigt ___ Frösche. Angebote: der Nachbarin · die Nachbarin → Lösung: In die Lücke passt „der Nachbarin“.
-  - Nr. 5: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma bringt ___ den Brief des Freundes. Angebote: die Nachbarinnen · den Nachbarinnen → Lösung: In die Lücke passt „den Nachbarinnen“.
-  - Nr. 6: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern zeigen ___ die Maus des Affen. Angebote: einem Kind · ein Kind → Lösung: In die Lücke passt „einem Kind“.
-  - Nr. 7: Setz „ein Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Die Tomate bringt dem Mädchen ___. Angebote: ein Toaster · einen Toaster · einem Toaster → Lösung: In die Lücke passt „einen Toaster“.
-  - Nr. 8: Setz „ein Mädchen“ in den passenden Fall. Welche Form passt in die Lücke? Eine Tante bringt ___ die Gitarre. Angebote: einem Mädchen · ein Mädchen → Lösung: In die Lücke passt „einem Mädchen“.
-  - Nr. 9: Setz „die Babys“ in den passenden Fall. Welche Form passt in die Lücke? Opas zeigen ___ die Ziege. Angebote: die Babys · den Babys → Lösung: In die Lücke passt „den Babys“.
-  - Nr. 10: Setz „eine Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Die Nachbarin gibt ___ ein Buch. Angebote: einer Lehrerin · eine Lehrerin → Lösung: In die Lücke passt „einer Lehrerin“.
-  - Nr. 11: Setz „eine Freundin“ in den passenden Fall. Welche Form passt in die Lücke? Das Ei zeigt ___ Zeitungen. Angebote: eine Freundin · einer Freundin → Lösung: In die Lücke passt „einer Freundin“.
+  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: dem Nachbar · dem Nachbarn · der Nachbar · des Nachbarn → Lösung: In die Lücke passt „dem Nachbarn“.
+  - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: den Krokodile · den Krokodilen · der Krokodile · die Krokodile → Lösung: In die Lücke passt „den Krokodilen“.
+  - Nr. 3: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Ein Hund baut ___. Angebote: Kühlschränke · Kühlschränken → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 4: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin findet ___. Angebote: ein Esel · einen Esel · einem Esel · eines Esels → Lösung: In die Lücke passt „einen Esel“.
+  - Nr. 5: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma bringt ___ den Brief des Freundes. Angebote: die Nachbarinnen · der Nachbarinnen · den Nachbarinnen → Lösung: In die Lücke passt „den Nachbarinnen“.
+  - Nr. 6: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern zeigen ___ die Maus des Affen. Angebote: ein Kind · einem Kind · eines Kindes → Lösung: In die Lücke passt „einem Kind“.
+  - Nr. 7: Setz „die Briefe“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin sucht ___. Angebote: der Briefe · die Briefe · den Briefen → Lösung: In die Lücke passt „die Briefe“.
+  - Nr. 8: Setz „die Gitarre“ in den passenden Fall. Welche Form passt in die Lücke? Eine Tante bringt einem Mädchen ___. Angebote: die Gitarre · der Gitarre → Lösung: In die Lücke passt „die Gitarre“.
+  - Nr. 9: Setz „eine Rose“ in den passenden Fall. Welche Form passt in die Lücke? Der Bruder gießt ___. Angebote: einer Rose · eine Rose → Lösung: In die Lücke passt „eine Rose“.
+  - Nr. 10: Setz „die Kuh“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma sucht ___. Angebote: die Kuh · der Kuh → Lösung: In die Lücke passt „die Kuh“.
+  - Nr. 11: Setz „die Zeitungen“ in den passenden Fall. Welche Form passt in die Lücke? Omas kaufen den Onkeln ___. Angebote: der Zeitungen · den Zeitungen · die Zeitungen → Lösung: In die Lücke passt „die Zeitungen“.
   - Nr. 12: Setz „eine Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa leiht ___ einen Toaster. Angebote: eine Nachbarin · einer Nachbarin → Lösung: In die Lücke passt „einer Nachbarin“.
-  - Nr. 13: Setz „die Schwestern“ in den passenden Fall. Welche Form passt in die Lücke? Eine Nachbarin schenkt ___ den Kaktus des Löwen. Angebote: die Schwestern · den Schwestern → Lösung: In die Lücke passt „den Schwestern“.
-  - Nr. 14: Setz „die Opas“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby schickt ___ die Gitarre des Pinguins. Angebote: den Opas · die Opas → Lösung: In die Lücke passt „den Opas“.
-  - Nr. 15: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester kauft ___ die Rose. Angebote: den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
-  - Nr. 16: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Eier bringen ___ die Suppe des Mädchens. Angebote: der Lehrerin · die Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 17: Setz „die Tanten“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ eine Eule des Igels. Angebote: die Tanten · den Tanten → Lösung: In die Lücke passt „den Tanten“.
-  - Nr. 18: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Ein Tisch zeigt ___ den Hund. Angebote: den Nachbarinnen · die Nachbarinnen → Lösung: In die Lücke passt „den Nachbarinnen“.
-  - Nr. 19: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Die Onkel kaufen ___ Schuhe. Angebote: die Lehrer · den Lehrern → Lösung: In die Lücke passt „den Lehrern“.
-  - Nr. 20: Setz „eine Giraffe“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby gibt ___ die Schuhe. Angebote: eine Giraffe · einer Giraffe → Lösung: In die Lücke passt „einer Giraffe“.
+  - Nr. 13: Setz „die Schwestern“ in den passenden Fall. Welche Form passt in die Lücke? Eine Nachbarin schenkt ___ den Kaktus des Löwen. Angebote: die Schwestern · der Schwestern · den Schwestern → Lösung: In die Lücke passt „den Schwestern“.
+  - Nr. 14: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Die Ziegen putzen ___. Angebote: Kühlschränke · Kühlschränken → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 15: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester schenkt ___ die Rose. Angebote: der Omas · den Omas · die Omas → Lösung: In die Lücke passt „den Omas“.
+  - Nr. 16: Setz „das Sofa“ in den passenden Fall. Welche Form passt in die Lücke? Freundinnen bauen ___. Angebote: dem Sofa · das Sofa · des Sofas → Lösung: In die Lücke passt „das Sofa“.
+  - Nr. 17: Setz „eine Giraffe“ in den passenden Fall. Welche Form passt in die Lücke? Die Nudel streichelt ___. Angebote: einer Giraffe · eine Giraffe → Lösung: In die Lücke passt „eine Giraffe“.
+  - Nr. 18: Setz „die Eulen“ in den passenden Fall. Welche Form passt in die Lücke? Ein Tisch erzählt ___ die Idee. Angebote: den Eulen · der Eulen · die Eulen → Lösung: In die Lücke passt „den Eulen“.
+  - Nr. 19: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Tassen waschen ___. Angebote: einer Lampe · eine Lampe → Lösung: In die Lücke passt „eine Lampe“.
+  - Nr. 20: Setz „die Hamster“ in den passenden Fall. Welche Form passt in die Lücke? Die Kinder waschen ___. Angebote: den Hamstern · die Hamster · der Hamster → Lösung: In die Lücke passt „die Hamster“.
   - Nr. 21: Setz „eine Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Ein Esel schenkt ___ eine Möhre des Freundes. Angebote: einer Lehrerin · eine Lehrerin → Lösung: In die Lücke passt „einer Lehrerin“.
-  - Nr. 22: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind zeigt ___ die Blume des Babys. Angebote: die Lehrerin · der Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 23: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Schuhe schenken ___ die Nudel. Angebote: einem Kind · ein Kind → Lösung: In die Lücke passt „einem Kind“.
+  - Nr. 22: Setz „die Tante“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind erzählt ___ die Geschichte des Babys. Angebote: die Tante · der Tante → Lösung: In die Lücke passt „der Tante“.
+  - Nr. 23: Setz „die Nudel“ in den passenden Fall. Welche Form passt in die Lücke? Schuhe schenken einem Kind ___. Angebote: die Nudel · der Nudel → Lösung: In die Lücke passt „die Nudel“.
   - Nr. 24: Setz „die Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Ein Freund bringt ___ eine Tomate. Angebote: die Nachbarin · der Nachbarin → Lösung: In die Lücke passt „der Nachbarin“.
   - Nr. 25: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Omas kaufen ___ einen Brief. Angebote: der Schwester · die Schwester → Lösung: In die Lücke passt „der Schwester“.
-  - Nr. 26: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern leihen ___ die Gitarren. Angebote: einem Lehrer · einen Lehrer · ein Lehrer → Lösung: In die Lücke passt „einem Lehrer“.
-  - Nr. 27: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Eine Freundin kauft ___ Fahrräder. Angebote: der Lehrerin · die Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 28: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Eine Ziege isst ___. Angebote: dem Kakao · der Kakao · den Kakao → Lösung: In die Lücke passt „den Kakao“.
-  - Nr. 29: Setz „ein Regenschirm“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby kauft der Lehrerin ___. Angebote: ein Regenschirm · einen Regenschirm · einem Regenschirm → Lösung: In die Lücke passt „einen Regenschirm“.
-  - Nr. 30: Setz „ein Opa“ in den passenden Fall. Welche Form passt in die Lücke? Eine Katze zeigt ___ die Fahrräder. Angebote: ein Opa · einen Opa · einem Opa → Lösung: In die Lücke passt „einem Opa“.
+  - Nr. 26: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern leihen ___ die Gitarren. Angebote: ein Lehrer · einem Lehrer · eines Lehrers · einen Lehrer → Lösung: In die Lücke passt „einem Lehrer“.
+  - Nr. 27: Setz „Fahrräder“ in den passenden Fall. Welche Form passt in die Lücke? Eine Freundin kauft der Lehrerin ___. Angebote: Fahrräder · Fahrrädern → Lösung: In die Lücke passt „Fahrräder“.
+  - Nr. 28: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Eine Ziege isst ___. Angebote: des Kakaos · der Kakao · dem Kakao · den Kakao → Lösung: In die Lücke passt „den Kakao“.
+  - Nr. 29: Setz „ein Regenschirm“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby kauft der Lehrerin ___. Angebote: ein Regenschirm · einen Regenschirm · eines Regenschirms · einem Regenschirm → Lösung: In die Lücke passt „einen Regenschirm“.
+  - Nr. 30: Setz „ein Opa“ in den passenden Fall. Welche Form passt in die Lücke? Eine Katze zeigt ___ die Fahrräder. Angebote: ein Opa · eines Opas · einen Opa · einem Opa → Lösung: In die Lücke passt „einem Opa“.
   - Nr. 31: Setz „eine Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Maus bringt ___ die Kiste. Angebote: eine Schwester · einer Schwester → Lösung: In die Lücke passt „einer Schwester“.
-  - Nr. 32: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Kinder leihen ___ eine Tasse. Angebote: dem Freund · der Freund · den Freund → Lösung: In die Lücke passt „dem Freund“.
-  - Nr. 33: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Die Tante bringt ___ die Suppe. Angebote: die Nachbarinnen · den Nachbarinnen → Lösung: In die Lücke passt „den Nachbarinnen“.
+  - Nr. 32: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Kinder leihen ___ eine Tasse. Angebote: dem Freund · des Freundes · den Freund · der Freund → Lösung: In die Lücke passt „dem Freund“.
+  - Nr. 33: Setz „eine Mütze“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern vergessen ___. Angebote: einer Mütze · eine Mütze → Lösung: In die Lücke passt „eine Mütze“.
   - Nr. 34: Setz „eine Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester gibt ___ den Toaster. Angebote: eine Nachbarin · einer Nachbarin → Lösung: In die Lücke passt „einer Nachbarin“.
-  - Nr. 35: Setz „die Mäuse“ in den passenden Fall. Welche Form passt in die Lücke? Ein Krokodil gibt ___ eine Möhre. Angebote: die Mäuse · den Mäusen → Lösung: In die Lücke passt „den Mäusen“.
-  - Nr. 36: Setz „der Tisch“ in den passenden Fall. Welche Form passt in die Lücke? Die Opas bauen ___. Angebote: der Tisch · dem Tisch · den Tisch → Lösung: In die Lücke passt „den Tisch“.
-  - Nr. 37: Setz „die Mäuse“ in den passenden Fall. Welche Form passt in die Lücke? Die Opas geben ___ eine Lampe. Angebote: den Mäusen · die Mäuse → Lösung: In die Lücke passt „den Mäusen“.
-  - Nr. 38: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind schickt ___ die Bälle. Angebote: den Lehrern · die Lehrer → Lösung: In die Lücke passt „den Lehrern“.
-  - Nr. 39: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Der Freund bringt ___ die Äpfel. Angebote: der Lehrerin · die Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 40: Setz „die Opas“ in den passenden Fall. Welche Form passt in die Lücke? Die Lampe zeigt ___ Elefanten. Angebote: die Opas · den Opas → Lösung: In die Lücke passt „den Opas“.
-  - Nr. 41: Setz „eine Oma“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder schenken ___ Toaster. Angebote: einer Oma · eine Oma → Lösung: In die Lücke passt „einer Oma“.
-  - Nr. 42: Setz „der Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Ein Nachbar leiht einer Nachbarin ___. Angebote: den Toaster · dem Toaster · der Toaster → Lösung: In die Lücke passt „den Toaster“.
-  - Nr. 43: Setz „die Lehrerinnen“ in den passenden Fall. Welche Form passt in die Lücke? Der Lehrer schickt ___ die Toaster. Angebote: den Lehrerinnen · die Lehrerinnen → Lösung: In die Lücke passt „den Lehrerinnen“.
-  - Nr. 44: Setz „die Kinder“ in den passenden Fall. Welche Form passt in die Lücke? Brüder zeigen ___ eine Maus. Angebote: die Kinder · den Kindern → Lösung: In die Lücke passt „den Kindern“.
-  - Nr. 45: Setz „die Freundinnen“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern kaufen ___ Schuhe. Angebote: den Freundinnen · die Freundinnen → Lösung: In die Lücke passt „den Freundinnen“.
-  - Nr. 46: Setz „die Freundin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern leihen ___ die Kisten. Angebote: die Freundin · der Freundin → Lösung: In die Lücke passt „der Freundin“.
-  - Nr. 47: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ das Kaninchen. Angebote: der Schwester · die Schwester → Lösung: In die Lücke passt „der Schwester“.
-  - Nr. 48: Setz „eine Oma“ in den passenden Fall. Welche Form passt in die Lücke? Freundinnen zeigen ___ die Mütze des Onkels. Angebote: einer Oma · eine Oma → Lösung: In die Lücke passt „einer Oma“.
-  - Nr. 49: Setz „ein Bruder“ in den passenden Fall. Welche Form passt in die Lücke? Ein Esel kauft ___ Bananen. Angebote: einen Bruder · ein Bruder · einem Bruder → Lösung: In die Lücke passt „einem Bruder“.
-  - Nr. 50: Setz „ein Kaktus“ in den passenden Fall. Welche Form passt in die Lücke? Die Nachbarin schenkt einer Oma ___. Angebote: einen Kaktus · ein Kaktus · einem Kaktus → Lösung: In die Lücke passt „einen Kaktus“.
-  - Nr. 51: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Esel suchen ___. Angebote: den Kakao · dem Kakao · der Kakao → Lösung: In die Lücke passt „den Kakao“.
-  - Nr. 52: Setz „das Mädchen“ in den passenden Fall. Welche Form passt in die Lücke? Eine Ziege bringt ___ die Suppe. Angebote: dem Mädchen · das Mädchen → Lösung: In die Lücke passt „dem Mädchen“.
-  - Nr. 53: Setz „der Apfel“ in den passenden Fall. Welche Form passt in die Lücke? Der Onkel kocht ___. Angebote: den Apfel · der Apfel · dem Apfel → Lösung: In die Lücke passt „den Apfel“.
-  - Nr. 54: Setz „das Krokodil“ in den passenden Fall. Welche Form passt in die Lücke? Eine Oma gibt ___ das Brot des Mädchens. Angebote: das Krokodil · dem Krokodil → Lösung: In die Lücke passt „dem Krokodil“.
-  - Nr. 55: Setz „ein Bruder“ in den passenden Fall. Welche Form passt in die Lücke? Opas zeigen ___ einen Baum des Pferdes. Angebote: einen Bruder · einem Bruder · ein Bruder → Lösung: In die Lücke passt „einem Bruder“.
-  - Nr. 56: Setz „die Tante“ in den passenden Fall. Welche Form passt in die Lücke? Ein Nachbar zeigt ___ Tassen. Angebote: der Tante · die Tante → Lösung: In die Lücke passt „der Tante“.
-  - Nr. 57: Setz „ein Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Ein Mädchen schickt den Lehrern ___. Angebote: einem Toaster · einen Toaster · ein Toaster → Lösung: In die Lücke passt „einen Toaster“.
-  - Nr. 58: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby schickt ___ die Lampen. Angebote: einen Lehrer · einem Lehrer · ein Lehrer → Lösung: In die Lücke passt „einem Lehrer“.
-  - Nr. 59: Setz „ein Toaster“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder schenken den Kindern ___. Angebote: einen Toaster · ein Toaster · einem Toaster → Lösung: In die Lücke passt „einen Toaster“.
-  - Nr. 60: Setz „der Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Der Igel schenkt ___ eine Kiste des Bruders. Angebote: den Lehrer · der Lehrer · dem Lehrer → Lösung: In die Lücke passt „dem Lehrer“.
-  - Nr. 61: Setz „die Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester zeigt ___ eine Rose. Angebote: der Nachbarin · die Nachbarin → Lösung: In die Lücke passt „der Nachbarin“.
-  - Nr. 62: Setz „die Freundin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester kauft ___ Tassen. Angebote: der Freundin · die Freundin → Lösung: In die Lücke passt „der Freundin“.
-  - Nr. 63: Setz „der Onkel“ in den passenden Fall. Welche Form passt in die Lücke? Die Mädchen schenken ___ eine Tasse des Affen. Angebote: den Onkel · dem Onkel · der Onkel → Lösung: In die Lücke passt „dem Onkel“.
-  - Nr. 64: Setz „das Baby“ in den passenden Fall. Welche Form passt in die Lücke? Eine Lehrerin schickt ___ die Mütze des Mädchens. Angebote: dem Baby · das Baby → Lösung: In die Lücke passt „dem Baby“.
-  - Nr. 65: Setz „die Mädchen“ in den passenden Fall. Welche Form passt in die Lücke? Der Bruder schenkt ___ die Banane des Löwen. Angebote: die Mädchen · den Mädchen → Lösung: In die Lücke passt „den Mädchen“.
-  - Nr. 66: Setz „die Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ eine Katze des Onkels. Angebote: die Lehrerin · der Lehrerin → Lösung: In die Lücke passt „der Lehrerin“.
-  - Nr. 67: Setz „die Freundinnen“ in den passenden Fall. Welche Form passt in die Lücke? Igel bringen ___ ein Bild. Angebote: den Freundinnen · die Freundinnen → Lösung: In die Lücke passt „den Freundinnen“.
+  - Nr. 35: Setz „eine Möhre“ in den passenden Fall. Welche Form passt in die Lücke? Ein Krokodil gibt den Mäusen ___. Angebote: einer Möhre · eine Möhre → Lösung: In die Lücke passt „eine Möhre“.
+  - Nr. 36: Setz „das Klavier“ in den passenden Fall. Welche Form passt in die Lücke? Die Esel holen ___. Angebote: des Klaviers · dem Klavier · das Klavier → Lösung: In die Lücke passt „das Klavier“.
+  - Nr. 37: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Die Opas geben den Mäusen ___. Angebote: eine Lampe · einer Lampe → Lösung: In die Lücke passt „eine Lampe“.
+  - Nr. 38: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind schickt ___ die Bälle. Angebote: den Lehrern · den Lehrer · der Lehrer · die Lehrer → Lösung: In die Lücke passt „den Lehrern“.
+  - Nr. 39: Setz „die Geheimnisse“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby erzählt der Tante ___. Angebote: die Geheimnisse · der Geheimnisse · den Geheimnissen → Lösung: In die Lücke passt „die Geheimnisse“.
+  - Nr. 40: Setz „die Opas“ in den passenden Fall. Welche Form passt in die Lücke? Die Lampe zeigt ___ Elefanten. Angebote: die Opas · der Opas · den Opas → Lösung: In die Lücke passt „den Opas“.
+  - Nr. 41: Setz „die Blumen“ in den passenden Fall. Welche Form passt in die Lücke? Lehrer gießen ___. Angebote: den Blumen · die Blumen · der Blumen → Lösung: In die Lücke passt „die Blumen“.
+  - Nr. 42: Setz „die Löwen“ in den passenden Fall. Welche Form passt in die Lücke? Die Lehrer füttern ___. Angebote: die Löwen · den Löwen · der Löwen → Lösung: In die Lücke passt „die Löwen“.
+  - Nr. 43: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Freunde putzen ___. Angebote: eine Lampe · einer Lampe → Lösung: In die Lücke passt „eine Lampe“.
+  - Nr. 44: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Brüder erzählen ___ einen Wunsch. Angebote: den Omas · die Omas · der Omas → Lösung: In die Lücke passt „den Omas“.
+  - Nr. 45: Setz „Bälle“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa malt ___. Angebote: Bälle · Bällen → Lösung: In die Lücke passt „Bälle“.
+  - Nr. 46: Setz „die Kisten“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern leihen der Freundin ___. Angebote: der Kisten · den Kisten · die Kisten → Lösung: In die Lücke passt „die Kisten“.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe fall-tippen
+
+- Was zu tun ist: Ein Satz liegt als Reihe von Wortkarten vor dem Wortarten-Regal. Je nach Aufgabe legt das Kind die markierten Karten in die offenen Fächer (Nomen, Artikel, Verb, Adjektiv, Pronomen links; Adverb, Präposition, Konjunktion rechts; „Noch kein Fach“ für Wörter, deren Fach noch zu ist), bestimmt ein Merkmal (Genus, Numerus, Fall, Person, Steigerungsstufe …) oder wählt die Form, die in eine Lücke passt. Danach drückt es „Prüfen“.
+- Antwortformat: Je markierter Karte ein Fach oder ein Merkmal, oder eine Form für die Lücke.
+- Was als richtig zählt: Richtig, wenn jede Karte im Fach ihrer Wortart liegt, jedes Merkmal stimmt oder die Form in die Lücke passt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Die Wortart nach dem Sinn bestimmt statt mit der Probe (zum Beispiel „Freude“ nicht als Nomen erkannt).
+  - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
+- Link zu Nummer n: `../?fall-tippen=n&via=tutor#fall-tippen`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. → Lösung: In die Lücke passt „dem Nachbarn“.
+  - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. → Lösung: In die Lücke passt „den Krokodilen“.
+  - Nr. 3: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Ein Hund baut ___. → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 4: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin findet ___. → Lösung: In die Lücke passt „einen Esel“.
+  - Nr. 5: Setz „die Nachbarinnen“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma bringt ___ den Brief des Freundes. → Lösung: In die Lücke passt „den Nachbarinnen“.
+  - Nr. 6: Setz „ein Kind“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern zeigen ___ die Maus des Affen. → Lösung: In die Lücke passt „einem Kind“.
+  - Nr. 7: Setz „die Briefe“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin sucht ___. → Lösung: In die Lücke passt „die Briefe“.
+  - Nr. 8: Setz „die Gitarre“ in den passenden Fall. Welche Form passt in die Lücke? Eine Tante bringt einem Mädchen ___. → Lösung: In die Lücke passt „die Gitarre“.
+  - Nr. 9: Setz „eine Rose“ in den passenden Fall. Welche Form passt in die Lücke? Der Bruder gießt ___. → Lösung: In die Lücke passt „eine Rose“.
+  - Nr. 10: Setz „die Kuh“ in den passenden Fall. Welche Form passt in die Lücke? Die Oma sucht ___. → Lösung: In die Lücke passt „die Kuh“.
+  - Nr. 11: Setz „die Mützen“ in den passenden Fall. Welche Form passt in die Lücke? Pferde putzen ___. → Lösung: In die Lücke passt „die Mützen“.
+  - Nr. 12: Setz „eine Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa leiht ___ einen Toaster. → Lösung: In die Lücke passt „einer Nachbarin“.
+  - Nr. 13: Setz „ein Bett“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa baut ___. → Lösung: In die Lücke passt „ein Bett“.
+  - Nr. 14: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Die Ziegen putzen ___. → Lösung: In die Lücke passt „Kühlschränke“.
+  - Nr. 15: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester schenkt ___ die Rose. → Lösung: In die Lücke passt „den Omas“.
+  - Nr. 16: Setz „das Sofa“ in den passenden Fall. Welche Form passt in die Lücke? Freundinnen bauen ___. → Lösung: In die Lücke passt „das Sofa“.
+  - Nr. 17: Setz „eine Giraffe“ in den passenden Fall. Welche Form passt in die Lücke? Die Nudel streichelt ___. → Lösung: In die Lücke passt „eine Giraffe“.
+  - Nr. 18: Setz „die Eulen“ in den passenden Fall. Welche Form passt in die Lücke? Ein Tisch erzählt ___ die Idee. → Lösung: In die Lücke passt „den Eulen“.
+  - Nr. 19: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Tassen waschen ___. → Lösung: In die Lücke passt „eine Lampe“.
+  - Nr. 20: Setz „die Hamster“ in den passenden Fall. Welche Form passt in die Lücke? Die Kinder waschen ___. → Lösung: In die Lücke passt „die Hamster“.
+  - Nr. 21: Setz „eine Lehrerin“ in den passenden Fall. Welche Form passt in die Lücke? Ein Esel schenkt ___ eine Möhre des Freundes. → Lösung: In die Lücke passt „einer Lehrerin“.
+  - Nr. 22: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Ein Bruder sieht ___. → Lösung: In die Lücke passt „den Freund“.
+  - Nr. 23: Setz „die Nudel“ in den passenden Fall. Welche Form passt in die Lücke? Schuhe schenken einem Kind ___. → Lösung: In die Lücke passt „die Nudel“.
+  - Nr. 24: Setz „die Kiste“ in den passenden Fall. Welche Form passt in die Lücke? Ein Baby vergisst ___. → Lösung: In die Lücke passt „die Kiste“.
+  - Nr. 25: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Omas kaufen ___ einen Brief. → Lösung: In die Lücke passt „der Schwester“.
+  - Nr. 26: Setz „ein Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Schwestern leihen ___ die Gitarren. → Lösung: In die Lücke passt „einem Lehrer“.
+  - Nr. 27: Setz „Fahrräder“ in den passenden Fall. Welche Form passt in die Lücke? Eine Freundin kauft der Lehrerin ___. → Lösung: In die Lücke passt „Fahrräder“.
+  - Nr. 28: Setz „der Kakao“ in den passenden Fall. Welche Form passt in die Lücke? Eine Ziege isst ___. → Lösung: In die Lücke passt „den Kakao“.
+  - Nr. 29: Setz „ein Regenschirm“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby kauft der Lehrerin ___. → Lösung: In die Lücke passt „einen Regenschirm“.
+  - Nr. 30: Setz „ein Igel“ in den passenden Fall. Welche Form passt in die Lücke? Eine Katze füttert ___. → Lösung: In die Lücke passt „einen Igel“.
+  - Nr. 31: Setz „eine Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Maus bringt ___ die Kiste. → Lösung: In die Lücke passt „einer Schwester“.
+  - Nr. 32: Setz „der Freund“ in den passenden Fall. Welche Form passt in die Lücke? Kinder leihen ___ eine Tasse. → Lösung: In die Lücke passt „dem Freund“.
+  - Nr. 33: Setz „eine Mütze“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern vergessen ___. → Lösung: In die Lücke passt „eine Mütze“.
+  - Nr. 34: Setz „eine Nachbarin“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwester gibt ___ den Toaster. → Lösung: In die Lücke passt „einer Nachbarin“.
+  - Nr. 35: Setz „eine Möhre“ in den passenden Fall. Welche Form passt in die Lücke? Ein Krokodil gibt den Mäusen ___. → Lösung: In die Lücke passt „eine Möhre“.
+  - Nr. 36: Setz „das Klavier“ in den passenden Fall. Welche Form passt in die Lücke? Die Esel holen ___. → Lösung: In die Lücke passt „das Klavier“.
+  - Nr. 37: Setz „die Bücher“ in den passenden Fall. Welche Form passt in die Lücke? Die Opas lesen ___. → Lösung: In die Lücke passt „die Bücher“.
+  - Nr. 38: Setz „die Lehrer“ in den passenden Fall. Welche Form passt in die Lücke? Ein Kind schickt ___ die Bälle. → Lösung: In die Lücke passt „den Lehrern“.
+  - Nr. 39: Setz „die Geheimnisse“ in den passenden Fall. Welche Form passt in die Lücke? Das Baby erzählt der Tante ___. → Lösung: In die Lücke passt „die Geheimnisse“.
+  - Nr. 40: Setz „die Suppe“ in den passenden Fall. Welche Form passt in die Lücke? Mäuse essen ___. → Lösung: In die Lücke passt „die Suppe“.
+  - Nr. 41: Setz „die Blumen“ in den passenden Fall. Welche Form passt in die Lücke? Lehrer gießen ___. → Lösung: In die Lücke passt „die Blumen“.
+  - Nr. 42: Setz „die Löwen“ in den passenden Fall. Welche Form passt in die Lücke? Die Lehrer füttern ___. → Lösung: In die Lücke passt „die Löwen“.
+  - Nr. 43: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Freunde putzen ___. → Lösung: In die Lücke passt „eine Lampe“.
+  - Nr. 44: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Brüder erzählen ___ einen Wunsch. → Lösung: In die Lücke passt „den Omas“.
+  - Nr. 45: Setz „Bälle“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa malt ___. → Lösung: In die Lücke passt „Bälle“.
+  - Nr. 46: Setz „der Ball“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder malen ___. → Lösung: In die Lücke passt „den Ball“.
+  - Nr. 47: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ das Kaninchen. → Lösung: In die Lücke passt „der Schwester“.
+- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe genitiv-affe
+
+- Aufgabe: „Das ist die Banane ___.“ (der Affe) Welche Form passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ des Affes – „Affe“ endet im Genitiv auf -n, wie „Löwe“: des Löwen, des Affen.
+  - ✓ des Affen – Richtig: Wessen Banane? Die Banane des Affen. „Affe“ geht wie „Löwe“.
+  - ✗ der Affe – „der Affe“ ist Nominativ. Frag: Wessen Banane? Dann steht der Genitiv.
+  - ✗ dem Affen – „dem Affen“ ist Dativ. Frag: Wessen Banane? Dann steht der Genitiv.
+- Lösung: des Affen
+- Erklärung: Wessen Banane? Des Affen. Nomen wie „Affe“ und „Löwe“ enden außer im Nominativ Singular auf -n.
+- Link: [../?via=tutor#genitiv-affe](../?via=tutor#genitiv-affe)
 
 ### Aufgabe kasus-2
 
@@ -245,84 +281,65 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?kasus-2=n&via=tutor#kasus-2`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: In welchem Fall steht jedes markierte Nomen? Das **Pferd** kauft dem **Nachbarn** **Bananen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Pferd“: Nominativ; „Nachbarn“: Dativ; „Bananen“: Akkusativ
-  - Nr. 2: In welchem Fall steht jedes markierte Nomen? Ein **Lehrer** gibt den **Krokodilen** den **Kuchen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Lehrer“: Nominativ; „Krokodilen“: Dativ; „Kuchen“: Akkusativ
-  - Nr. 3: In welchem Fall steht jedes markierte Nomen? Ein **Hund** baut **Kühlschränke**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Hund“: Nominativ; „Kühlschränke“: Akkusativ
-  - Nr. 4: In welchem Fall steht jedes markierte Nomen? Der **Freund** füttert eine **Kuh**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freund“: Nominativ; „Kuh“: Akkusativ
-  - Nr. 5: In welchem Fall steht jedes markierte Nomen? Die **Oma** bringt den **Nachbarinnen** den **Brief** des **Freundes**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Oma“: Nominativ; „Nachbarinnen“: Dativ; „Brief“: Akkusativ; „Freundes“: Genitiv
-  - Nr. 6: In welchem Fall steht jedes markierte Nomen? Ein **Mädchen** füttert einen **Affen** des **Kaninchens**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Mädchen“: Nominativ; „Affen“: Akkusativ; „Kaninchens“: Genitiv
-  - Nr. 7: In welchem Fall steht jedes markierte Nomen? Die **Freundin** sucht die **Briefe**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freundin“: Nominativ; „Briefe“: Akkusativ
-  - Nr. 8: In welchem Fall steht jedes markierte Nomen? Eine Tante bringt einem **Mädchen** die Gitarre. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Mädchen“: Dativ
-  - Nr. 9: In welchem Fall steht jedes markierte Nomen? Der **Bruder** gießt eine **Rose**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Bruder“: Nominativ; „Rose“: Akkusativ
-  - Nr. 10: In welchem Fall steht jedes markierte Nomen? Die Nachbarin gibt einer **Lehrerin** ein Buch. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Lehrerin“: Dativ
-  - Nr. 11: In welchem Fall steht jedes markierte Nomen? Das **Ei** zeigt einer **Freundin** **Zeitungen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Ei“: Nominativ; „Freundin“: Dativ; „Zeitungen“: Akkusativ
-  - Nr. 12: In welchem Fall steht jedes markierte Nomen? Der **Opa** leiht einer **Nachbarin** einen **Toaster**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Opa“: Nominativ; „Nachbarin“: Dativ; „Toaster“: Akkusativ
-  - Nr. 13: In welchem Fall steht jedes markierte Nomen? Der **Opa** baut ein **Bett**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Opa“: Nominativ; „Bett“: Akkusativ
-  - Nr. 14: In welchem Fall steht jedes markierte Nomen? Das Baby schickt den **Opas** die Gitarre des **Pinguins**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Opas“: Dativ; „Pinguins“: Genitiv
-  - Nr. 15: In welchem Fall steht jedes markierte Nomen? Die Schwester kauft den **Omas** die Rose. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Omas“: Dativ
-  - Nr. 16: In welchem Fall steht jedes markierte Nomen? **Freundinnen** bauen das **Sofa**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freundinnen“: Nominativ; „Sofa“: Akkusativ
-  - Nr. 17: In welchem Fall steht jedes markierte Nomen? Die **Freunde** zeigen den **Tanten** eine **Eule** des **Igels**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freunde“: Nominativ; „Tanten“: Dativ; „Eule“: Akkusativ; „Igels“: Genitiv
-  - Nr. 18: In welchem Fall steht jedes markierte Nomen? Ein **Tisch** zeigt den **Nachbarinnen** den **Hund**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Tisch“: Nominativ; „Nachbarinnen“: Dativ; „Hund“: Akkusativ
-  - Nr. 19: In welchem Fall steht jedes markierte Nomen? **Tassen** waschen eine **Lampe**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Tassen“: Nominativ; „Lampe“: Akkusativ
-  - Nr. 20: In welchem Fall steht jedes markierte Nomen? Das **Baby** gibt einer **Giraffe** die **Schuhe**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Baby“: Nominativ; „Giraffe“: Dativ; „Schuhe“: Akkusativ
-  - Nr. 21: In welchem Fall steht jedes markierte Nomen? Ein **Esel** schenkt einer **Lehrerin** eine **Möhre** des **Freundes**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Esel“: Nominativ; „Lehrerin“: Dativ; „Möhre“: Akkusativ; „Freundes“: Genitiv
-  - Nr. 22: In welchem Fall steht jedes markierte Nomen? Ein **Bruder** findet die **Mütze**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Bruder“: Nominativ; „Mütze“: Akkusativ
-  - Nr. 23: In welchem Fall steht jedes markierte Nomen? **Schuhe** schenken einem **Kind** die **Nudel**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Schuhe“: Nominativ; „Kind“: Dativ; „Nudel“: Akkusativ
-  - Nr. 24: In welchem Fall steht jedes markierte Nomen? Ein **Freund** holt die **Gitarre**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freund“: Nominativ; „Gitarre“: Akkusativ
-  - Nr. 25: In welchem Fall steht jedes markierte Nomen? Die **Omas** kaufen der **Schwester** einen **Brief**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Omas“: Nominativ; „Schwester“: Dativ; „Brief“: Akkusativ
-  - Nr. 26: In welchem Fall steht jedes markierte Nomen? Schwestern leihen einem **Lehrer** die Gitarren. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Lehrer“: Dativ
-  - Nr. 27: In welchem Fall steht jedes markierte Nomen? Eine **Freundin** kauft der **Lehrerin** **Fahrräder**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freundin“: Nominativ; „Lehrerin“: Dativ; „Fahrräder“: Akkusativ
-  - Nr. 28: In welchem Fall steht jedes markierte Nomen? Eine **Ziege** isst den **Kakao**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Ziege“: Nominativ; „Kakao“: Akkusativ
-  - Nr. 29: In welchem Fall steht jedes markierte Nomen? Das **Baby** kauft der **Lehrerin** einen **Regenschirm**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Baby“: Nominativ; „Lehrerin“: Dativ; „Regenschirm“: Akkusativ
-  - Nr. 30: In welchem Fall steht jedes markierte Nomen? Eine **Katze** kocht einen **Kuchen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Katze“: Nominativ; „Kuchen“: Akkusativ
-  - Nr. 31: In welchem Fall steht jedes markierte Nomen? Die Maus bringt einer **Schwester** die Kiste. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Schwester“: Dativ
-  - Nr. 32: In welchem Fall steht jedes markierte Nomen? Der **Kakao** kauft **Rosen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Kakao“: Nominativ; „Rosen“: Akkusativ
-  - Nr. 33: In welchem Fall steht jedes markierte Nomen? Die **Löwen** holen ein **Buch**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Löwen“: Nominativ; „Buch“: Akkusativ
-  - Nr. 34: In welchem Fall steht jedes markierte Nomen? Die **Schwester** gibt einer **Nachbarin** den **Toaster**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Schwester“: Nominativ; „Nachbarin“: Dativ; „Toaster“: Akkusativ
-  - Nr. 35: In welchem Fall steht jedes markierte Nomen? Ein Krokodil gibt den **Mäusen** eine Möhre. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Mäusen“: Dativ
-  - Nr. 36: In welchem Fall steht jedes markierte Nomen? Die **Opas** bauen den **Tisch**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Opas“: Nominativ; „Tisch“: Akkusativ
-  - Nr. 37: In welchem Fall steht jedes markierte Nomen? Der **Ball** putzt den **Rucksack**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Ball“: Nominativ; „Rucksack“: Akkusativ
-  - Nr. 38: In welchem Fall steht jedes markierte Nomen? Ein **Kind** schickt den **Lehrern** die **Bälle**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Kind“: Nominativ; „Lehrern“: Dativ; „Bälle“: Akkusativ
-  - Nr. 39: In welchem Fall steht jedes markierte Nomen? Der **Freund** bringt der **Lehrerin** die **Äpfel**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freund“: Nominativ; „Lehrerin“: Dativ; „Äpfel“: Akkusativ
-  - Nr. 40: In welchem Fall steht jedes markierte Nomen? Die **Lampe** füttert **Katzen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Lampe“: Nominativ; „Katzen“: Akkusativ
-  - Nr. 41: In welchem Fall steht jedes markierte Nomen? Ein **Buch** findet einen **Löwen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Buch“: Nominativ; „Löwen“: Akkusativ
-  - Nr. 42: In welchem Fall steht jedes markierte Nomen? Ein **Nachbar** leiht einer **Nachbarin** den **Toaster**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Nachbar“: Nominativ; „Nachbarin“: Dativ; „Toaster“: Akkusativ
-  - Nr. 43: In welchem Fall steht jedes markierte Nomen? Das Bett holt ein Fahrrad des **Affen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Affen“: Genitiv
-  - Nr. 44: In welchem Fall steht jedes markierte Nomen? **Brüder** zeigen den **Kindern** eine **Maus**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Brüder“: Nominativ; „Kindern“: Dativ; „Maus“: Akkusativ
-  - Nr. 45: In welchem Fall steht jedes markierte Nomen? Der **Esel** sucht **Zeitungen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Esel“: Nominativ; „Zeitungen“: Akkusativ
-  - Nr. 46: In welchem Fall steht jedes markierte Nomen? Die **Brüder** malen den **Ball**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Brüder“: Nominativ; „Ball“: Akkusativ
-  - Nr. 47: In welchem Fall steht jedes markierte Nomen? Die **Freunde** zeigen der **Schwester** das **Kaninchen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freunde“: Nominativ; „Schwester“: Dativ; „Kaninchen“: Akkusativ
-  - Nr. 48: In welchem Fall steht jedes markierte Nomen? Eine **Tante** streichelt **Affen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Tante“: Nominativ; „Affen“: Akkusativ
-  - Nr. 49: In welchem Fall steht jedes markierte Nomen? Das **Kissen** sucht einen **Löwen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Kissen“: Nominativ; „Löwen“: Akkusativ
-  - Nr. 50: In welchem Fall steht jedes markierte Nomen? Die **Nachbarin** schenkt einer **Oma** einen **Kaktus**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Nachbarin“: Nominativ; „Oma“: Dativ; „Kaktus“: Akkusativ
-  - Nr. 51: In welchem Fall steht jedes markierte Nomen? **Esel** suchen den **Kakao**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Esel“: Nominativ; „Kakao“: Akkusativ
-  - Nr. 52: In welchem Fall steht jedes markierte Nomen? Eine Ziege bringt dem **Mädchen** die Suppe. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Mädchen“: Dativ
-  - Nr. 53: In welchem Fall steht jedes markierte Nomen? Der **Onkel** kocht den **Apfel**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Onkel“: Nominativ; „Apfel“: Akkusativ
-  - Nr. 54: In welchem Fall steht jedes markierte Nomen? Eine Oma gibt dem **Krokodil** das Brot des **Mädchens**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Krokodil“: Dativ; „Mädchens“: Genitiv
-  - Nr. 55: In welchem Fall steht jedes markierte Nomen? **Opas** zeigen einem **Bruder** einen **Baum** des **Pferdes**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Opas“: Nominativ; „Bruder“: Dativ; „Baum“: Akkusativ; „Pferdes“: Genitiv
-  - Nr. 56: In welchem Fall steht jedes markierte Nomen? **Elefanten** putzen eine **Tasse**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Elefanten“: Nominativ; „Tasse“: Akkusativ
-  - Nr. 57: In welchem Fall steht jedes markierte Nomen? **Babys** reparieren ein **Kissen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Babys“: Nominativ; „Kissen“: Akkusativ
-  - Nr. 58: In welchem Fall steht jedes markierte Nomen? Ein **Bruder** holt **Bücher**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Bruder“: Nominativ; „Bücher“: Akkusativ
-  - Nr. 59: In welchem Fall steht jedes markierte Nomen? Ein **Igel** gießt **Kakteen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Igel“: Nominativ; „Kakteen“: Akkusativ
-  - Nr. 60: In welchem Fall steht jedes markierte Nomen? Der **Igel** schenkt dem **Lehrer** eine **Kiste** des **Bruders**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Igel“: Nominativ; „Lehrer“: Dativ; „Kiste“: Akkusativ; „Bruders“: Genitiv
-  - Nr. 61: In welchem Fall steht jedes markierte Nomen? Die Schwester zeigt der **Nachbarin** eine Rose. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Nachbarin“: Dativ
-  - Nr. 62: In welchem Fall steht jedes markierte Nomen? Die **Schwester** kauft der **Freundin** **Tassen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Schwester“: Nominativ; „Freundin“: Dativ; „Tassen“: Akkusativ
-  - Nr. 63: In welchem Fall steht jedes markierte Nomen? Die **Mädchen** schenken dem **Onkel** eine **Tasse**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Mädchen“: Nominativ; „Onkel“: Dativ; „Tasse“: Akkusativ
-  - Nr. 64: In welchem Fall steht jedes markierte Nomen? Eine Lehrerin schickt dem **Baby** die Mütze des **Mädchens**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Baby“: Dativ; „Mädchens“: Genitiv
-  - Nr. 65: In welchem Fall steht jedes markierte Nomen? Der **Bruder** schenkt den **Mädchen** die **Banane**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Bruder“: Nominativ; „Mädchen“: Dativ; „Banane“: Akkusativ
-  - Nr. 66: In welchem Fall steht jedes markierte Nomen? Die **Freunde** zeigen der **Lehrerin** eine **Katze** des **Onkels**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Freunde“: Nominativ; „Lehrerin“: Dativ; „Katze“: Akkusativ; „Onkels“: Genitiv
-  - Nr. 67: In welchem Fall steht jedes markierte Nomen? **Igel** bringen den **Freundinnen** ein **Bild**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: „Igel“: Nominativ; „Freundinnen“: Dativ; „Bild“: Akkusativ
+  - Nr. 1: In welchem Fall steht jedes markierte Nomen? Das **Pferd** kauft dem **Nachbarn** **Bananen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Pferd“: Nominativ. „Wer oder was kauft …?“ führt zu „Das Pferd“. - „Nachbarn“: Dativ. „Wem kauft …?“ führt zu „dem Nachbarn“. - „Bananen“: Akkusativ. „Wen oder was kauft …?“ führt zu „Bananen“.
+  - Nr. 2: In welchem Fall steht jedes markierte Nomen? Ein **Lehrer** gibt den **Krokodilen** den **Kuchen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Lehrer“: Nominativ. „Wer oder was gibt …?“ führt zu „Ein Lehrer“. - „Krokodilen“: Dativ. „Wem gibt …?“ führt zu „den Krokodilen“. - „Kuchen“: Akkusativ. „Wen oder was gibt …?“ führt zu „den Kuchen“.
+  - Nr. 3: In welchem Fall steht jedes markierte Nomen? Ein **Hund** baut **Kühlschränke**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Hund“: Nominativ. „Wer oder was baut …?“ führt zu „Ein Hund“. - „Kühlschränke“: Akkusativ. „Wen oder was baut …?“ führt zu „Kühlschränke“.
+  - Nr. 4: In welchem Fall steht jedes markierte Nomen? Die **Freundin** findet einen **Esel**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freundin“: Nominativ. „Wer oder was findet …?“ führt zu „Die Freundin“. - „Esel“: Akkusativ. „Wen oder was findet …?“ führt zu „einen Esel“.
+  - Nr. 5: In welchem Fall steht jedes markierte Nomen? Die **Oma** bringt den **Nachbarinnen** den **Brief** des **Freundes**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Oma“: Nominativ. „Wer oder was bringt …?“ führt zu „Die Oma“. - „Nachbarinnen“: Dativ. „Wem bringt …?“ führt zu „den Nachbarinnen“. - „Brief“: Akkusativ. „Wen oder was bringt …?“ führt zu „den Brief“. - „Freundes“: Genitiv. „des Freundes“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Freundes“?
+  - Nr. 6: In welchem Fall steht jedes markierte Nomen? Eine **Nachbarin** findet einen **Kuchen** des **Kaninchens**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Nachbarin“: Nominativ. „Wer oder was findet …?“ führt zu „Eine Nachbarin“. - „Kuchen“: Akkusativ. „Wen oder was findet …?“ führt zu „einen Kuchen“. - „Kaninchens“: Genitiv. „des Kaninchens“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Kaninchens“?
+  - Nr. 7: In welchem Fall steht jedes markierte Nomen? Die **Freundin** sucht die **Briefe**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freundin“: Nominativ. „Wer oder was sucht …?“ führt zu „Die Freundin“. - „Briefe“: Akkusativ. „Wen oder was sucht …?“ führt zu „die Briefe“.
+  - Nr. 8: In welchem Fall steht jedes markierte Nomen? Eine Tante bringt einem **Mädchen** die Gitarre. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Mädchen“: Dativ. „Wem bringt …?“ führt zu „einem Mädchen“.
+  - Nr. 9: In welchem Fall steht jedes markierte Nomen? Der **Bruder** gießt eine **Rose**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Bruder“: Nominativ. „Wer oder was gießt …?“ führt zu „Der Bruder“. - „Rose“: Akkusativ. „Wen oder was gießt …?“ führt zu „eine Rose“.
+  - Nr. 10: In welchem Fall steht jedes markierte Nomen? Die Nachbarin zeigt einer **Freundin** ein Pferd. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freundin“: Dativ. „Wem zeigt …?“ führt zu „einer Freundin“.
+  - Nr. 11: In welchem Fall steht jedes markierte Nomen? Das **Ei** zeigt einer **Freundin** **Zeitungen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Ei“: Nominativ. „Wer oder was zeigt …?“ führt zu „Das Ei“. - „Freundin“: Dativ. „Wem zeigt …?“ führt zu „einer Freundin“. - „Zeitungen“: Akkusativ. „Wen oder was zeigt …?“ führt zu „Zeitungen“.
+  - Nr. 12: In welchem Fall steht jedes markierte Nomen? Der **Opa** leiht einer **Nachbarin** einen **Toaster**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Opa“: Nominativ. „Wer oder was leiht …?“ führt zu „Der Opa“. - „Nachbarin“: Dativ. „Wem leiht …?“ führt zu „einer Nachbarin“. - „Toaster“: Akkusativ. „Wen oder was leiht …?“ führt zu „einen Toaster“.
+  - Nr. 13: In welchem Fall steht jedes markierte Nomen? Der **Opa** baut ein **Bett**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Opa“: Nominativ. „Wer oder was baut …?“ führt zu „Der Opa“. - „Bett“: Akkusativ. „Wen oder was baut …?“ führt zu „ein Bett“.
+  - Nr. 14: In welchem Fall steht jedes markierte Nomen? Das Baby schickt den **Opas** die Gitarre des **Pinguins**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Opas“: Dativ. „Wem schickt …?“ führt zu „den Opas“. - „Pinguins“: Genitiv. „des Pinguins“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Pinguins“?
+  - Nr. 15: In welchem Fall steht jedes markierte Nomen? Die Schwester schenkt den **Omas** die Rose. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Omas“: Dativ. „Wem schenkt …?“ führt zu „den Omas“.
+  - Nr. 16: In welchem Fall steht jedes markierte Nomen? **Freundinnen** bauen das **Sofa**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freundinnen“: Nominativ. „Wer oder was bauen …?“ führt zu „Freundinnen“. - „Sofa“: Akkusativ. „Wen oder was bauen …?“ führt zu „das Sofa“.
+  - Nr. 17: In welchem Fall steht jedes markierte Nomen? Die **Freunde** erzählen den **Pinguinen** einen **Wunsch** des **Hundes**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freunde“: Nominativ. „Wer oder was erzählen …?“ führt zu „Die Freunde“. - „Pinguinen“: Dativ. „Wem erzählen …?“ führt zu „den Pinguinen“. - „Wunsch“: Akkusativ. „Wen oder was erzählen …?“ führt zu „einen Wunsch“. - „Hundes“: Genitiv. „des Hundes“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Hundes“?
+  - Nr. 18: In welchem Fall steht jedes markierte Nomen? Ein **Tisch** erzählt den **Eulen** die **Idee**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Tisch“: Nominativ. „Wer oder was erzählt …?“ führt zu „Ein Tisch“. - „Eulen“: Dativ. „Wem erzählt …?“ führt zu „den Eulen“. - „Idee“: Akkusativ. „Wen oder was erzählt …?“ führt zu „die Idee“.
+  - Nr. 19: In welchem Fall steht jedes markierte Nomen? **Tassen** waschen eine **Lampe**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Tassen“: Nominativ. „Wer oder was waschen …?“ führt zu „Tassen“. - „Lampe“: Akkusativ. „Wen oder was waschen …?“ führt zu „eine Lampe“.
+  - Nr. 20: In welchem Fall steht jedes markierte Nomen? Das **Baby** gibt einer **Giraffe** die **Schuhe**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Baby“: Nominativ. „Wer oder was gibt …?“ führt zu „Das Baby“. - „Giraffe“: Dativ. „Wem gibt …?“ führt zu „einer Giraffe“. - „Schuhe“: Akkusativ. „Wen oder was gibt …?“ führt zu „die Schuhe“.
+  - Nr. 21: In welchem Fall steht jedes markierte Nomen? Ein **Esel** schenkt einer **Lehrerin** eine **Möhre** des **Freundes**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Esel“: Nominativ. „Wer oder was schenkt …?“ führt zu „Ein Esel“. - „Lehrerin“: Dativ. „Wem schenkt …?“ führt zu „einer Lehrerin“. - „Möhre“: Akkusativ. „Wen oder was schenkt …?“ führt zu „eine Möhre“. - „Freundes“: Genitiv. „des Freundes“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Freundes“?
+  - Nr. 22: In welchem Fall steht jedes markierte Nomen? Ein **Bruder** sieht den **Freund**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Bruder“: Nominativ. „Wer oder was sieht …?“ führt zu „Ein Bruder“. - „Freund“: Akkusativ. „Wen oder was sieht …?“ führt zu „den Freund“.
+  - Nr. 23: In welchem Fall steht jedes markierte Nomen? **Schuhe** schenken einem **Kind** die **Nudel**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Schuhe“: Nominativ. „Wer oder was schenken …?“ führt zu „Schuhe“. - „Kind“: Dativ. „Wem schenken …?“ führt zu „einem Kind“. - „Nudel“: Akkusativ. „Wen oder was schenken …?“ führt zu „die Nudel“.
+  - Nr. 24: In welchem Fall steht jedes markierte Nomen? Ein **Kind** vergisst einen **Traum** des **Pinguins**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Kind“: Nominativ. „Wer oder was vergisst …?“ führt zu „Ein Kind“. - „Traum“: Akkusativ. „Wen oder was vergisst …?“ führt zu „einen Traum“. - „Pinguins“: Genitiv. „des Pinguins“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Pinguins“?
+  - Nr. 25: In welchem Fall steht jedes markierte Nomen? Die **Omas** kaufen der **Schwester** einen **Brief**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Omas“: Nominativ. „Wer oder was kaufen …?“ führt zu „Die Omas“. - „Schwester“: Dativ. „Wem kaufen …?“ führt zu „der Schwester“. - „Brief“: Akkusativ. „Wen oder was kaufen …?“ führt zu „einen Brief“.
+  - Nr. 26: In welchem Fall steht jedes markierte Nomen? Schwestern leihen einem **Lehrer** die Gitarren. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Lehrer“: Dativ. „Wem leihen …?“ führt zu „einem Lehrer“.
+  - Nr. 27: In welchem Fall steht jedes markierte Nomen? Eine **Freundin** kauft der **Lehrerin** **Fahrräder**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freundin“: Nominativ. „Wer oder was kauft …?“ führt zu „Eine Freundin“. - „Lehrerin“: Dativ. „Wem kauft …?“ führt zu „der Lehrerin“. - „Fahrräder“: Akkusativ. „Wen oder was kauft …?“ führt zu „Fahrräder“.
+  - Nr. 28: In welchem Fall steht jedes markierte Nomen? Eine **Ziege** isst den **Kakao**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Ziege“: Nominativ. „Wer oder was isst …?“ führt zu „Eine Ziege“. - „Kakao“: Akkusativ. „Wen oder was isst …?“ führt zu „den Kakao“.
+  - Nr. 29: In welchem Fall steht jedes markierte Nomen? Das **Baby** kauft der **Lehrerin** einen **Regenschirm**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Baby“: Nominativ. „Wer oder was kauft …?“ führt zu „Das Baby“. - „Lehrerin“: Dativ. „Wem kauft …?“ führt zu „der Lehrerin“. - „Regenschirm“: Akkusativ. „Wen oder was kauft …?“ führt zu „einen Regenschirm“.
+  - Nr. 30: In welchem Fall steht jedes markierte Nomen? Eine **Katze** füttert einen **Igel**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Katze“: Nominativ. „Wer oder was füttert …?“ führt zu „Eine Katze“. - „Igel“: Akkusativ. „Wen oder was füttert …?“ führt zu „einen Igel“.
+  - Nr. 31: In welchem Fall steht jedes markierte Nomen? Die Maus bringt einer **Schwester** die Kiste. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Schwester“: Dativ. „Wem bringt …?“ führt zu „einer Schwester“.
+  - Nr. 32: In welchem Fall steht jedes markierte Nomen? Der **Kakao** kauft **Rosen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Kakao“: Nominativ. „Wer oder was kauft …?“ führt zu „Der Kakao“. - „Rosen“: Akkusativ. „Wen oder was kauft …?“ führt zu „Rosen“.
+  - Nr. 33: In welchem Fall steht jedes markierte Nomen? Die **Schwestern** vergessen eine **Mütze**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Schwestern“: Nominativ. „Wer oder was vergessen …?“ führt zu „Die Schwestern“. - „Mütze“: Akkusativ. „Wen oder was vergessen …?“ führt zu „eine Mütze“.
+  - Nr. 34: In welchem Fall steht jedes markierte Nomen? Die **Schwester** gibt einer **Nachbarin** den **Toaster**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Schwester“: Nominativ. „Wer oder was gibt …?“ führt zu „Die Schwester“. - „Nachbarin“: Dativ. „Wem gibt …?“ führt zu „einer Nachbarin“. - „Toaster“: Akkusativ. „Wen oder was gibt …?“ führt zu „den Toaster“.
+  - Nr. 35: In welchem Fall steht jedes markierte Nomen? Ein Krokodil gibt den **Mäusen** eine Möhre. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Mäusen“: Dativ. „Wem gibt …?“ führt zu „den Mäusen“.
+  - Nr. 36: In welchem Fall steht jedes markierte Nomen? Die **Esel** holen das **Klavier**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Esel“: Nominativ. „Wer oder was holen …?“ führt zu „Die Esel“. - „Klavier“: Akkusativ. „Wen oder was holen …?“ führt zu „das Klavier“.
+  - Nr. 37: In welchem Fall steht jedes markierte Nomen? Der **Ball** putzt den **Rucksack**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Ball“: Nominativ. „Wer oder was putzt …?“ führt zu „Der Ball“. - „Rucksack“: Akkusativ. „Wen oder was putzt …?“ führt zu „den Rucksack“.
+  - Nr. 38: In welchem Fall steht jedes markierte Nomen? Ein **Kind** schickt den **Lehrern** die **Bälle**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Kind“: Nominativ. „Wer oder was schickt …?“ führt zu „Ein Kind“. - „Lehrern“: Dativ. „Wem schickt …?“ führt zu „den Lehrern“. - „Bälle“: Akkusativ. „Wen oder was schickt …?“ führt zu „die Bälle“.
+  - Nr. 39: In welchem Fall steht jedes markierte Nomen? Das **Baby** erzählt der **Tante** die **Geheimnisse**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Baby“: Nominativ. „Wer oder was erzählt …?“ führt zu „Das Baby“. - „Tante“: Dativ. „Wem erzählt …?“ führt zu „der Tante“. - „Geheimnisse“: Akkusativ. „Wen oder was erzählt …?“ führt zu „die Geheimnisse“.
+  - Nr. 40: In welchem Fall steht jedes markierte Nomen? Die **Lampe** füttert **Katzen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Lampe“: Nominativ. „Wer oder was füttert …?“ führt zu „Die Lampe“. - „Katzen“: Akkusativ. „Wen oder was füttert …?“ führt zu „Katzen“.
+  - Nr. 41: In welchem Fall steht jedes markierte Nomen? Ein **Buch** findet einen **Löwen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Buch“: Nominativ. „Wer oder was findet …?“ führt zu „Ein Buch“. - „Löwen“: Akkusativ. „Wen oder was findet …?“ führt zu „einen Löwen“.
+  - Nr. 42: In welchem Fall steht jedes markierte Nomen? Ein **Nachbar** leiht einer **Nachbarin** den **Toaster**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Nachbar“: Nominativ. „Wer oder was leiht …?“ führt zu „Ein Nachbar“. - „Nachbarin“: Dativ. „Wem leiht …?“ führt zu „einer Nachbarin“. - „Toaster“: Akkusativ. „Wen oder was leiht …?“ führt zu „den Toaster“.
+  - Nr. 43: In welchem Fall steht jedes markierte Nomen? Die Tasse vergisst eine Zeitung des **Affen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Affen“: Genitiv. „des Affen“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „des Affen“?
+  - Nr. 44: In welchem Fall steht jedes markierte Nomen? **Brüder** erzählen den **Omas** einen **Wunsch**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Brüder“: Nominativ. „Wer oder was erzählen …?“ führt zu „Brüder“. - „Omas“: Dativ. „Wem erzählen …?“ führt zu „den Omas“. - „Wunsch“: Akkusativ. „Wen oder was erzählen …?“ führt zu „einen Wunsch“.
+  - Nr. 45: In welchem Fall steht jedes markierte Nomen? Der **Opa** malt **Bälle**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Opa“: Nominativ. „Wer oder was malt …?“ führt zu „Der Opa“. - „Bälle“: Akkusativ. „Wen oder was malt …?“ führt zu „Bälle“.
+  - Nr. 46: In welchem Fall steht jedes markierte Nomen? Die **Brüder** malen den **Ball**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Brüder“: Nominativ. „Wer oder was malen …?“ führt zu „Die Brüder“. - „Ball“: Akkusativ. „Wen oder was malen …?“ führt zu „den Ball“.
+  - Nr. 47: In welchem Fall steht jedes markierte Nomen? Die **Freunde** zeigen der **Schwester** das **Kaninchen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freunde“: Nominativ. „Wer oder was zeigen …?“ führt zu „Die Freunde“. - „Schwester“: Dativ. „Wem zeigen …?“ führt zu „der Schwester“. - „Kaninchen“: Akkusativ. „Wen oder was zeigen …?“ führt zu „das Kaninchen“.
+- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe dativ-formen
 
 - Aufgabe: Welche Nominalgruppen stehen im Dativ?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ des Pferdes – „des“ und -es zeigen den Genitiv: Wessen? Des Pferdes.
+  - ✗ die Katze – „die Katze“ ist Nominativ oder Akkusativ. Im Dativ heißt es „der Katze“.
   - ✓ dem Igel – „dem“ zeigt den Dativ: Wem? Dem Igel.
   - ✓ den Kindern – Dativ Plural: „den“ und das -n am Nomen. Wem? Den Kindern.
   - ✗ den Igel – „den Igel“ ist Akkusativ Singular: Wen? Den Igel.
-  - ✗ des Pferdes – „des“ und -es zeigen den Genitiv: Wessen? Des Pferdes.
-  - ✗ die Katze – „die Katze“ ist Nominativ oder Akkusativ. Im Dativ heißt es „der Katze“.
 - Lösung: dem Igel; den Kindern
 - Erklärung: Im Dativ heißen die Artikel „dem“, „der“ und im Plural „den“ mit -n am Nomen.
 - Link: [../?via=tutor#dativ-formen](../?via=tutor#dativ-formen)
