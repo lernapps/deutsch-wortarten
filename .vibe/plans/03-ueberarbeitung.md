@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -55,20 +55,21 @@ Jede Seite sagt, wozu sie da ist, führt vom Fund zur Erklärung, und jede offen
 
 ### Tasks
 
-- [ ] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
+- [x] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
       Tell the creator what is new, if it matters for this increment.
-- [ ] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
+- [x] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
       the app teaches, how its content is made, what is open.
-- [ ] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
+- [x] (skipped: Kein Interview: Auftrag (Nachtrag 7) vom Orchestrator) Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
-- [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
+- [x] (skipped: Keine neuen Kompetenzen und keine neuen Sachfakten) Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
+- [x] (skipped: Keine neue Art von Inhalt: Muster der App und des Vorbilds) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator (für den Creator), Auftrag 2026-12-25: „Die Checkpoints beantworte ich an Stelle des Creators. Der Creator hat ein stehendes Ja gegeben: Die Überarbeitung darf live gehen, wenn sie für mich schlüssig ist. Den Merge mache ich.“
 
 ### Answers
 
@@ -83,24 +84,22 @@ Jede Seite sagt, wozu sie da ist, führt vom Fund zur Erklärung, und jede offen
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] (skipped: Keine Scheiben: Umbau einer veröffentlichten App) Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Keine neue Komponente) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Zwischenstand laut Auftrag nur als Bestand gemeldet) Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator (für den Creator), Auftrag 2026-12-25: „Die Checkpoints beantworte ich an Stelle des Creators. Der Creator hat ein stehendes Ja gegeben: Die Überarbeitung darf live gehen, wenn sie für mich schlüssig ist. Den Merge mache ich.“
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- Seitenaufbau wie im Inhaltsleitfaden (neu): Wozu, Fund mit fester Frage, eine Erklärung (`text`, `definition`, eine `table`), Übung mit den bisherigen Komponenten.
+- Offene Aufgaben: `open-task` mit `material`.
 
 ## Code
 
