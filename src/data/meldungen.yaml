@@ -22,7 +22,7 @@
 # Regal
 - { id: regal.name, text: Wortarten-Regal }
 - { id: regal.links, text: ändern ihre Form }
-- { id: regal.rechts, text: bleiben immer gleich }
+- { id: regal.rechts, text: werden nie gebeugt }
 - { id: regal.karten, text: Wortkarten des Satzes }
 - { id: regal.zu-sortieren, text: "zu sortieren, liegt in: {fach}" }
 - { id: regal.liegt, text: "→ {fach}" }
@@ -89,7 +89,7 @@
 - { id: bilden.luecke, text: Lücke }
 - { id: bedeutung.grund, text: ein Grund }
 - { id: bedeutung.gegensatz, text: ein Gegensatz }
-- { id: bedeutung.einraeumung, text: "eine Einräumung: etwas geschieht trotzdem" }
+- { id: bedeutung.einraeumung, text: "ein Gegensatz: etwas geschieht trotzdem" }
 - { id: bedeutung.bedingung, text: eine Bedingung }
 - { id: bedeutung.zeit, text: eine Zeit }
 - { id: bedeutung.reihe, text: eine Aufzählung }

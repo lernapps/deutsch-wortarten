@@ -1,124 +1,162 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Genus: das grammatische Geschlecht"
 description: "Das Genus eines Nomens bestimmen: Maskulinum, Femininum oder Neutrum."
-competencies: ["genus-und-numerus"]
+competencies:
+  - genus-und-numerus
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Ist ein Mädchen weiblich?"
+  - type: text
+    text: >-
+      Du kennst den Artikel. Jetzt fragt dich eine neue Mitschülerin, die Deutsch lernt: „Warum heißt es **das**
+      Mädchen? Ein Mädchen ist doch kein Ding!“ Was antwortest du?
+  - type: section
+    id: einstieg
+    title: Drei am Tisch
     blocks:
-      - type: "text"
-        text: "Ein Mädchen ist ein Mensch, der weiblich ist. Trotzdem sagt man „**das** Mädchen“ mit dem Artikel „das“. Die Sprache\nhat ein eigenes Geschlecht für Wörter. Es heißt **Genus**."
-      - type: "single-choice"
-        id: "maedchen"
-        text: "Welches Genus hat „Mädchen“?"
+      - type: text
+        text: >-
+          Am Tisch sitzen ein Junge, ein Mädchen und ein Kind. Du sagst: **der** Junge, **das** Mädchen, **das**
+          Kind. Und beim Stuhl, der gar kein Mensch ist: **der** Stuhl.
+      - type: single-choice
+        id: maedchen
+        text: Was erklärt „das Mädchen“ am besten?
         options:
-          - text: "Maskulinum, denn es endet auf -en."
+          - text: Kleine Menschen bekommen immer „das“.
             correct: false
-            info: "Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen."
-          - text: "Neutrum, denn es heißt „das Mädchen“."
+            info: Der Junge ist auch klein und heißt „der Junge“.
+          - text: Der Artikel gehört zum Wort, nicht zum Menschen.
             correct: true
-            info: "Richtig. Der Artikel vor der Grundform zeigt das Genus."
-          - text: "Femininum, denn ein Mädchen ist weiblich."
+            info: "Richtig: Auch der Stuhl ist „der“, obwohl er kein Mann ist."
+          - text: Wörter auf -en heißen immer „das“.
             correct: false
-            info: "Das ist das natürliche Geschlecht. Das Genus zeigt der Artikel: das Mädchen."
-        explanation: "Das grammatische Geschlecht muss nicht zum natürlichen passen. Es steht am Artikel."
-  - type: "section"
-    id: "probe"
-    title: "Der Artikel zeigt das Genus"
+            info: Es heißt auch „der Garten“ und „der Wagen“.
+        explanation: Der Artikel richtet sich nach dem Wort.
+  - type: section
+    id: probe
+    title: Das Wort hat ein Geschlecht
     blocks:
-      - type: "definition"
-        term: "Genus"
-        explanation: "Das grammatische Geschlecht eines Nomens: Maskulinum (männlich, **der**), Femininum (weiblich, **die**) oder Neutrum (sächlich, **das**)."
-      - type: "text"
-        text: "So findest du das Genus: Setz das Nomen in die Grundform, wie es im Wörterbuch steht. Sag „der“, „die“ oder „das“\ndavor. Aus „dem Pferd“ wird „das Pferd“: Neutrum."
-      - type: "note"
-        title: "Merke"
-        blocks:
-          - type: "text"
-            text: "Im Plural heißt der Artikel in der Grundform immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
+      - type: text
+        text: >-
+          Jedes Nomen bringt seinen Artikel mit, egal, wen oder was es bezeichnet. Du findest ihn, wenn du das Nomen
+          in die Grundform setzt, wie es im Wörterbuch steht: Aus „dem Pferd“ wird „das Pferd“.
+      - type: definition
+        term: Genus
+        explanation: >-
+          Das grammatische Geschlecht eines Nomens: Maskulinum (**der**), Femininum (**die**) oder Neutrum (**das**).
+      - type: text
+        text: |
+          Im Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus also nicht ablesen.
+
+          **Merke: Für das Genus frag das Wort im Singular (eins).**
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
-      - type: "vue-component"
-        id: "genus"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: genus
+        component: WortartenRegal
         props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal", "faelle-ohne"]
-          frage: "genus"
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+            - faelle-ohne
+          frage: genus
           anzahl: 3
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["n", "m", "f"]
+            - answer:
+                - n
+                - m
+                - f
               seed: 1
           rejected:
-            - answer: ["m", "m", "f"]
+            - answer:
+                - m
+                - m
+                - f
               seed: 1
-      - type: "vue-component"
-        id: "genus-artikel"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: genus-artikel
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal", "adjektiv-attribut"]
-          frage: "artikel"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+            - adjektiv-attribut
+          frage: artikel
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "der"
+            - answer: der
               seed: 1
           rejected:
-            - answer: "die"
+            - answer: die
               seed: 1
-      - type: "matching"
-        id: "genus-paare"
+      - type: matching
+        id: genus-paare
         text: "Welches Genus hat das Nomen? Achte darauf: Alle stehen im Plural."
         pairs:
-          - left: "die Kakteen"
-            right: "Maskulinum"
-          - left: "die Betten"
-            right: "Neutrum"
-          - left: "die Gabeln"
-            right: "Femininum"
-        explanation: "Setz jedes Nomen in die Grundform: der Kaktus, das Bett, die Gabel. Der Artikel der Grundform zeigt das Genus."
-      - type: "true-false"
-        id: "plural-genus"
+          - left: die Kakteen
+            right: Maskulinum
+          - left: die Betten
+            right: Neutrum
+          - left: die Gabeln
+            right: Femininum
+        explanation: >-
+          Setz jedes Nomen in die Grundform: der Kaktus, das Bett, die Gabel. Der Artikel der Grundform zeigt das
+          Genus.
+      - type: true-false
+        id: plural-genus
         text: "Am Artikel „die“ in „die Hunde“ siehst du: „Hund“ ist ein Femininum."
         answer: false
         explanation: "Im Plural heißt der Artikel immer „die“. Im Singular heißt es „der Hund“: Maskulinum."
-      - type: "text"
-        text: "Als Nächstes zählst du: ein Nomen oder viele?"
+      - type: text
+        text: Für das Genus brauchst du die Form für eins. Als Nächstes geht es um eins oder viele.

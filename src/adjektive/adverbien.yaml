@@ -1,187 +1,296 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Adverbien"
-description: "Adverbien erkennen und mit der Beugeprobe von Adjektiven unterscheiden."
-competencies: ["adverb"]
+title: Adverbien
+description: Adverbien erkennen und mit der Beugeprobe von Adjektiven unterscheiden.
+competencies:
+  - adverb
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Heute, dort, gern"
+  - type: text
+    text: >-
+      Adjektive sagen, wie ein Ding ist. Wenn du ausmachst, wann und wo ihr euch trefft, brauchst du andere Wörter:
+      heute, dort, oft. Sie sehen ähnlich aus, verhalten sich aber anders.
+  - type: section
+    id: einstieg
+    title: Ein Umbau, der nicht klappt
     blocks:
-      - type: "text"
-        text: "„**Heute** schläft die Katze **dort**.“ Die fett gedruckten Wörter sagen, wann und wo. Sie bleiben immer gleich. Sie\nheißen **Adverbien**. Ihr Fach steht rechts im Regal."
-      - type: "vue-component"
-        id: "adv-einstieg"
-        component: "WortartenRegal"
+      - type: text
+        text: "Du kannst viele Sätze umbauen: „Die Katze ist müde.“ → „die müde Katze“."
+      - type: single-choice
+        id: umbau
+        text: Bei welchem Satz klappt der Umbau nicht?
+        options:
+          - text: „Die Katze ist klein.“
+            correct: false
+            info: „die kleine Katze“ geht.
+          - text: „Die Katze ist dort.“
+            correct: true
+            info: "Richtig: „die dorte Katze“ gibt es nicht."
+          - text: „Die Katze ist grau.“
+            correct: false
+            info: „die graue Katze“ geht.
+        explanation: Ein Wort weigert sich, eine Endung anzunehmen.
+  - type: section
+    id: probe
+    title: Die Beugeprobe entscheidet
+    blocks:
+      - type: text
+        text: >-
+          „müde“ und „klein“ passen sich dem Nomen an und bekommen eine Endung. „dort“ kann das nicht. Solche Wörter
+          sagen, wann, wo, wie oder warum etwas geschieht. Sie stehen rechts im Regal, weil sie sich nie beugen.
+      - type: definition
+        term: Adverb
+        explanation: >-
+          Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern,
+          deshalb, leider. Es wird nicht gebeugt.
+      - type: definition
+        term: Beugeprobe
+        explanation: >-
+          Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung (die gelbe Katze). Geht das,
+          ist es ein Adjektiv. Geht es nicht, ist es ein Adverb.
+      - type: table
+        caption: Welches Wort besteht die Probe?
+        header:
+          - Wort
+          - Beugeprobe
+          - Wortart
+        rows:
+          - - gelb
+            - die gelbe Katze ✓
+            - Adjektiv
+          - - oft
+            - die ofte Katze ✗
+            - Adverb
+          - - dort
+            - die dorte Katze ✗
+            - Adverb
+      - type: text
+        text: |
+          Vorsicht: Auch „oft“ und „gern“ lassen sich steigern (öfter, lieber). Die Steigerungsprobe allein entscheidet darum nicht. Und „laut“ in „Sie singt laut“ bleibt ein Adjektiv, denn es heißt „das laute Lied“.
+
+          **Merke: Was sich nicht vor ein Nomen beugen lässt, ist kein Adjektiv.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: adv-einstieg
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv", "adverb"]
-          plaene: ["adverb", "adverb-mitte"]
-          markieren: ["adverb", "adjektiv", "verb", "nomen"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - praeposition
+            - verb
+            - adjektiv
+            - adverb
+          plaene:
+            - adverb
+            - adverb-mitte
+          markieren:
+            - adverb
+            - adjektiv
+            - verb
+            - nomen
           anzahl: 6
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["adverb", "verb", "adjektiv", "nomen", "nomen"]
+            - answer:
+                - adverb
+                - verb
+                - adjektiv
+                - nomen
+                - nomen
               seed: 1
           rejected:
-            - answer: ["nomen", "verb", "adjektiv", "nomen", "nomen"]
+            - answer:
+                - nomen
+                - verb
+                - adjektiv
+                - nomen
+                - nomen
               seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Die Beugeprobe"
-    blocks:
-      - type: "definition"
-        term: "Adverb"
-        explanation: "Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt: Seine Form passt sich keinem Nomen an."
-      - type: "definition"
-        term: "Beugeprobe"
-        explanation: "Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die ofte Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung."
-      - type: "table"
-        caption: "Adjektiv oder Adverb?"
-        header: ["Wort", "Beugeprobe", "Wortart"]
-        rows:
-          - ["gelb", "die gelbe Katze ✓", "Adjektiv"]
-          - ["oft", "die ofte Katze ✗", "Adverb"]
-          - ["dort", "die dorte Katze ✗", "Adverb"]
-      - type: "note"
-        title: "Merke"
-        blocks:
-          - type: "text"
-            text: "Auch manche Adverbien lassen sich steigern: oft, öfter; gern, lieber. Die Steigerungsprobe allein entscheidet deshalb nicht. Die Beugeprobe entscheidet. Darum steht das Adverb im Regal rechts: Es lässt sich nie beugen, also nie mit Endung vor ein Nomen stellen. Und „laut“ in „Sie singt laut.“? Das ist ein Adjektiv, denn es lässt sich beugen: das laute Lied."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
-    blocks:
-      - type: "vue-component"
-        id: "beugen"
-        component: "WortProbe"
+      - type: vue-component
+        id: beugen
+        component: WortProbe
         props:
-          probe: "beugen"
-          plaene: ["adverb-sein", "adjektiv-sein", "adverb", "adjektiv-sein", "adjektiv-sein"]
+          probe: beugen
+          plaene:
+            - adverb-sein
+            - adjektiv-sein
+            - adverb
+            - adjektiv-sein
+            - adjektiv-sein
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "adverb"
+                ergebnis: nein
+                schluss: adverb
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "adjektiv"
+                ergebnis: nein
+                schluss: adjektiv
               seed: 1
-      - type: "true-false"
-        id: "oft-adjektiv"
-        text: "„oft“ lässt sich steigern (oft, öfter). Also ist „oft“ ein Adjektiv."
+      - type: true-false
+        id: oft-adjektiv
+        text: „oft“ lässt sich steigern (oft, öfter). Also ist „oft“ ein Adjektiv.
         answer: false
         explanation: "Die Steigerung allein entscheidet nicht. „die ofte Katze“ geht nicht: „oft“ ist ein Adverb."
-      - type: "vue-component"
-        id: "beugen-2"
-        component: "WortProbe"
+      - type: vue-component
+        id: beugen-2
+        component: WortProbe
         props:
-          probe: "beugen"
-          plaene: ["adjektiv-sein", "adverb-sein", "adverb-mitte", "adjektiv-sein", "adjektiv-sein"]
+          probe: beugen
+          plaene:
+            - adjektiv-sein
+            - adverb-sein
+            - adverb-mitte
+            - adjektiv-sein
+            - adjektiv-sein
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "adverb"
+                ergebnis: nein
+                schluss: adverb
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "adjektiv"
+                ergebnis: nein
+                schluss: adjektiv
               seed: 1
-      - type: "vue-component"
-        id: "adv-regal"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: adv-regal
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv", "adverb"]
-          plaene: ["adverb-mitte", "adverb"]
-          markieren: ["adverb", "adjektiv", "verb", "nomen", "artikel"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - praeposition
+            - verb
+            - adjektiv
+            - adverb
+          plaene:
+            - adverb-mitte
+            - adverb
+          markieren:
+            - adverb
+            - adjektiv
+            - verb
+            - nomen
+            - artikel
           anzahl: 7
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "adjektiv", "nomen", "verb", "adverb", "adjektiv", "nomen"]
+            - answer:
+                - artikel
+                - adjektiv
+                - nomen
+                - verb
+                - adverb
+                - adjektiv
+                - nomen
               seed: 1
           rejected:
-            - answer: ["nomen", "adjektiv", "nomen", "verb", "adverb", "adjektiv", "nomen"]
+            - answer:
+                - nomen
+                - adjektiv
+                - nomen
+                - verb
+                - adverb
+                - adjektiv
+                - nomen
               seed: 1
-      - type: "open-task"
-        id: "adjektiv-adverb-text"
-        task: "Beschreib ein Tier in drei Sätzen. Nimm mindestens zwei Adjektive (eines zwischen Artikel und Nomen, eines nach\n„ist“), einen Vergleich mit „als“ und ein Adverb (heute, dort, oft, gern …)."
+      - type: open-task
+        id: adjektiv-adverb-text
+        task: >-
+          Die Nachbarin sucht ihre Katze und bittet dich um einen Aushang. Schreib drei Sätze für den Aushang. Vergleiche
+          Momo mit einer anderen Katze, damit man sie erkennt. Erkläre der Nachbarin dann, warum „klein“ und „gern“
+          verschiedene Wortarten sind.
+        material:
+          - type: text
+            text: >-
+              Die Nachbarin schreibt (ausgedacht): „Momo ist weg! Sie ist klein und grau, kleiner als die Katze
+              vom Bäcker. Sie sitzt gern auf dem Fensterbrett.“
         points:
-          - text: "Das Adjektiv zwischen Artikel und Nomen hat eine Endung (der kleine Hund)."
-            source: "/adjektive/steigern/#probe"
-          - text: "Nach einem Komparativ steht „als“."
-            source: "/adjektive/vergleichen/#probe"
-          - text: "Das Adverb besteht die Beugeprobe nicht."
-            source: "/adjektive/adverbien/#probe"
-          - text: "Jeder Satz hat ein Verb und endet mit einem Punkt."
-            kind: "form"
-        solution: "Zum Beispiel: „Die **kleine** Katze schläft **heute** auf dem Sofa. Sie ist **müde**. Sie ist **schneller als** der\nHund.“ kleine: Adjektiv mit Endung. müde: Adjektiv nach „ist“ (die müde Katze geht). schneller als: Komparativ.\nheute: Adverb (die heute Katze geht nicht)."
-      - type: "text"
-        text: "Kapitel 4 ist geschafft. Im nächsten Kapitel verbindest du Sätze."
+          - text: „klein“ ist ein Adjektiv, weil „die kleine Katze“ geht.
+            source: /adjektive/adverbien/#probe
+          - text: >-
+              „gern“ ist ein Adverb, weil „die gerne Katze“ nicht geht. Dass man „lieber“ sagen kann, ändert daran
+              nichts.
+            source: /adjektive/adverbien/#probe
+          - text: Momo ist „kleiner als“ die andere Katze, nicht „kleiner wie“.
+            source: /adjektive/vergleichen/#probe
+          - text: "Im Aushang bekommen Adjektive vor dem Nomen eine Endung: „eine kleine graue Katze“."
+            source: /adjektive/steigern/#probe
+        solution: >-
+          „Gesucht: Momo, eine kleine graue Katze. Sie ist kleiner als die Katze vom Bäcker. Sie sitzt gern auf
+          dem Fensterbrett.“ Für die Nachbarin: „klein“ kann ich vor „Katze“ stellen und beugen (die kleine Katze),
+          also Adjektiv. „die gerne Katze“ geht nicht, also ist „gern“ ein Adverb, auch wenn man „lieber“ sagen
+          kann.
+      - type: text
+        text: Kapitel 4 ist geschafft. Bisher bestanden deine Sätze meist aus einem Teil. Jetzt verbindest du sie.

@@ -27,15 +27,24 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners can do after this increment. -->
+
+Jede Seite sagt, wozu sie da ist, führt vom Fund zur Erklärung, und jede offene Aufgabe lässt sich an ihrem Inhalt selbst prüfen (Nachtrag 7).
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+
+- Branch `ueberarbeitung` statt `increment/…`: Auftrag des Orchestrators.
+- Alle 20 Seiten werden umgebaut: keine hatte Anschluss und Wozu. Übungskomponenten, Daten und ids bleiben.
+- `regal-einstieg` (Nomen finden) entfällt: Der neue Fund ersetzt die Sortieraufgabe ohne Regel.
+- Ein neuer Fund je Seite als feste Frage, Komponenten wandern in die Übung.
+- Offene Aufgaben nur am Kapitelende (wie bisher), jetzt mit Lage, Adressat, `material`. (guess)
+- Konjunktionen: „obwohl“ und „aber“ stehen als ein Gegensatz, getrennt nach Stellung des Verbs (vorher „Einräumung“ neben „Gegensatz“).
 
 ## Notes
 
-<!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
+
+- Keine neuen Kompetenzen. Bestand: Wozu fehlte auf allen Seiten; Definitionskarte, Tabelle und „Merke“ wiederholten sich; die 6 offenen Aufgaben hatten weder Adressat noch Material.
+- Keine neuen Sachfakten mit Quellenbedarf: Die Grammatik steht schon in der App; neue Texte sind ausgedacht.
 
 ## Explore
 

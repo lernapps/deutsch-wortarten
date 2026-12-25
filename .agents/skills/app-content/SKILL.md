@@ -30,20 +30,26 @@ Leitidee: Ich finde heraus, zu welcher Wortart ein Wort gehört, indem ich es mi
 | 6 `pronomen` Pronomen | `personalpronomen`, `begleiter`, `relativpronomen`, `volles-regal` | `pronomen` |
 
 Die „Ich kann“-Sätze stehen wörtlich in der Karte; nie umformulieren. Keine Recap-Seiten: Die App übt alle
-Voraussetzungen selbst. Am Anfang von Kapitel 2 und 6 steht ein Absatz „Erinnerung“ an Kapitel 1, am Anfang von
-Kapitel 5 an Kapitel 3.
+Voraussetzungen selbst. Der erste Absatz jedes Kapitels knüpft an Früheres an; `verb-wandert` und
+`personalpronomen` beginnen mit „Erinnerung“.
 
 ## Content structure
 
 - Das Modell ist das **Wortarten-Regal**: links die Wortarten, die ihre Form ändern (Nomen, Artikel, Verb,
   Adjektiv, Pronomen), rechts die, die gleich bleiben (Adverb, Präposition, Konjunktion). Jedes Kapitel öffnet ein
   oder zwei Fächer. Bis alle acht offen sind, gibt es das Fach „Noch kein Fach“.
-- Sektionen je Seite (ids gleich, Titel passend zur Seite): `einstieg` (Text und eine erste Aufgabe vor der
-  Erklärung; jeder Fachbegriff, den die Aufgabe abfragt, steht schon im Einstiegstext), `probe` (die Probe, mit
-  Beispiel), `merke` oder eine Box „Typischer Fehler“ (wo nötig), `uebung` (Komponenten und feste Fragen).
-- Die letzte Seite jedes Kapitels endet mit einer **offenen Aufgabe** (`open-task`): ein eigener Text oder Satz, 4–5
-  Punkte zum Selbstprüfen (Inhaltspunkte mit `source` auf die Sektion `probe` der Seite, ein Punkt `kind: form`) und
-  eine Musterlösung, die die Proben ausführt (Fable-Prüfung 2026-12-23).
+- **Aufbau jeder Seite** (Überarbeitung nach Nachtrag 7 der Epic-Regeln, 2026-12-25):
+  1. Text vor der ersten Sektion: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu (nie
+     „Hier lernst du“).
+  2. `einstieg`: ein kurzes, ausgedachtes Material (Nachricht, Zettel, zwei Sätze) und eine Frage, an der das Kind
+     selbst etwas bemerkt. Titel und Text nennen weder Regel noch Lösung. Beispiele alltäglich, nie absurd.
+  3. `probe`: eine zusammenhängende Erklärung genau dieses Funds. Definitionskarten nur für neue Fachwörter
+     (Glossar), höchstens eine Tabelle, am Ende ein fetter Satz „Merke: …“. Keine `note`-Box, nichts doppelt.
+  4. `uebung`: Komponenten und feste Fragen (die id `probe` bleibt, die offenen Aufgaben verlinken darauf), danach
+     ein Satz, der zur nächsten Seite führt.
+- Die letzte Seite jedes Kapitels endet mit einer **offenen Aufgabe** (`open-task`): Lage mit Adressat, abgedrucktes
+  `material`, sie verlangt Übertragen und Begründen. 4 Punkte zum Selbstprüfen nennen den **Inhalt an diesem
+  Material** (nicht die Form), je mit `source` auf `#probe`; die Musterlösung erfüllt genau diese Punkte.
 - Höchstens 350 Wörter Text je Seite, mindestens vier Übungen, nicht alle von einer Art.
 - Anker: keiner. Die Sprache ist der Gegenstand. Keine Figuren, keine Geschichte.
 
@@ -56,7 +62,7 @@ Kapitel 5 an Kapitel 3.
 - Proben: Artikelprobe, Konjugationsprobe, Steigerungsprobe, Beugeprobe, Frageprobe (nach dem Fall), Ersatzprobe.
 - App-Wörter: „Wortarten-Regal“, „Fach“, „Wortkarte“, „Probe“, „Schluss“.
 - „mein“, „dieser“ vor einem Nomen sind **Pronomen als Begleiter** (Orchestrator 2026-12-13). Die Seite `begleiter`
-  sagt in einem Satz (Box „Gut zu wissen“), dass manche Bücher sie Possessiv- und Demonstrativartikel nennen; im
+  sagt in einem Satz (in der Erklärung), dass manche Bücher sie Possessiv- und Demonstrativartikel nennen; im
   Glossar stehen nur Possessivpronomen und Demonstrativpronomen.
   „kein“ und „jeder“ kommen nicht vor.
 - Anrede „du“, einfache Sprache, kurze Sätze.

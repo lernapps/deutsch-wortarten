@@ -1,137 +1,177 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Vergleichen mit Adjektiven"
-description: "Komparativ und Superlativ richtig bilden, auch die unregelmäßigen, und mit „als“ vergleichen."
-competencies: ["adjektiv-und-steigerung"]
+title: Vergleichen mit Adjektiven
+description: Komparativ und Superlativ richtig bilden, auch die unregelmäßigen, und mit „als“ vergleichen.
+competencies:
+  - adjektiv-und-steigerung
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Größer als oder größer wie?"
+  - type: text
+    text: >-
+      Steigern kannst du. Beim Vergleichen aber hörst du oft „größer wie“. In einer Nachricht oder im Aufsatz fällt
+      das auf.
+  - type: section
+    id: einstieg
+    title: Wer ist größer?
     blocks:
-      - type: "text"
-        text: "„Die Giraffe ist größer ___ der Hund.“ Welches Wort passt?"
-      - type: "single-choice"
-        id: "als-wie"
-        text: "Welches Wort passt in „Die Giraffe ist größer ___ der Hund.“?"
+      - type: text
+        text: >-
+          Lina sagt: „Ich bin größer ___ du.“ Ben misst nach und sagt: „Nein, wir sind gleich. Du bist so groß ___
+          ich.“
+      - type: single-choice
+        id: als-wie
+        text: Welche Wörter passen in die beiden Lücken (im Geschriebenen)?
         options:
-          - text: "als"
+          - text: wie … als
+            correct: false
+            info: Nach „größer“ steht „als“, nach „so groß“ steht „wie“.
+          - text: als … wie
             correct: true
-            info: "Richtig. Nach dem Komparativ steht „als“."
-          - text: "wie"
+            info: "Richtig: ungleich „als“, gleich „wie“."
+          - text: wie … wie
             correct: false
-            info: "„wie“ steht nach dem Positiv: so groß wie. Nach „größer“ steht „als“."
-          - text: "so"
-            correct: false
-            info: "„so“ steht vor dem Positiv: so groß wie. Nach „größer“ steht „als“."
-        explanation: "Gleich: so groß wie. Ungleich: größer als."
-  - type: "section"
-    id: "probe"
-    title: "Umlaut und unregelmäßige Formen"
+            info: „größer wie“ hört man oft, geschrieben heißt es „größer als“.
+        explanation: Bei einem Unterschied steht ein anderes Wort als bei Gleichheit.
+  - type: section
+    id: probe
+    title: Ungleich oder gleich
     blocks:
-      - type: "table"
-        caption: "Steigerung mit Besonderheiten"
-        header: ["Positiv", "Komparativ", "Superlativ"]
+      - type: text
+        text: >-
+          Ist einer größer, nimmst du den Komparativ mit „als“: größer als du. Sind beide gleich, nimmst du den
+          Positiv mit „so … wie“: so groß wie ich. Beim Steigern ändern viele kurze Adjektive den Vokal, und manche
+          bekommen eine ganz neue Form.
+      - type: table
+        caption: Welche Formen muss man sich merken?
+        header:
+          - Positiv
+          - Komparativ
+          - Superlativ
         rows:
-          - ["alt", "älter", "am ältesten"]
-          - ["kurz", "kürzer", "am kürzesten"]
-          - ["hoch", "höher", "am höchsten"]
-          - ["gut", "besser", "am besten"]
-          - ["viel", "mehr", "am meisten"]
-      - type: "note"
-        title: "Merke"
-        blocks:
-          - type: "text"
-            text: "Nach einem Komparativ steht „als“: kälter als. Gleiches vergleichst du mit „so … wie“: so kalt wie. Viele kurze Adjektive bekommen einen Umlaut: alt, älter."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
+          - - alt
+            - älter
+            - am ältesten
+          - - kurz
+            - kürzer
+            - am kürzesten
+          - - hoch
+            - höher
+            - am höchsten
+          - - gut
+            - besser
+            - am besten
+          - - viel
+            - mehr
+            - am meisten
+      - type: text
+        text: "**Merke: Ungleich „als“, gleich „so … wie“.**"
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
-      - type: "vue-component"
-        id: "steigerung-bilden"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: steigerung-bilden
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["adjektiv-sein"]
-          frage: "steigerung"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - adjektiv-sein
+          frage: steigerung
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "lauter"
+            - answer: lauter
               seed: 1
           rejected:
-            - answer: "mehr laut"
+            - answer: mehr laut
               seed: 1
-      - type: "multiple-choice"
-        id: "superlative"
-        text: "Welche Superlative sind richtig?"
+      - type: multiple-choice
+        id: superlative
+        text: Welche Superlative sind richtig?
         options:
-          - text: "am meisten"
+          - text: am meisten
             correct: true
             info: "Richtig: viel, mehr, am meisten."
-          - text: "am besten"
+          - text: am besten
             correct: true
             info: "Richtig: gut, besser, am besten."
-          - text: "am gutesten"
+          - text: am gutesten
             correct: false
             info: "„gut“ wird unregelmäßig gesteigert: am besten."
-          - text: "am höchsten"
+          - text: am höchsten
             correct: true
             info: "Richtig: hoch, höher, am höchsten."
-          - text: "am hochsten"
+          - text: am hochsten
             correct: false
             info: "Bei „hoch“ kommt ein Umlaut dazu: am höchsten."
-        explanation: "gut, viel und hoch werden unregelmäßig gesteigert."
-      - type: "vue-component"
-        id: "steigerung-tippen"
-        component: "WortartenRegal"
+        explanation: gut, viel und hoch werden unregelmäßig gesteigert.
+      - type: vue-component
+        id: steigerung-tippen
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["adjektiv-sein"]
-          frage: "steigerung"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - adjektiv-sein
+          frage: steigerung
           tippen: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "lauter"
+            - answer: lauter
               seed: 1
           rejected:
-            - answer: "mehr laut"
+            - answer: mehr laut
               seed: 1
-      - type: "true-false"
-        id: "so-wie"
-        text: "„Die Giraffe ist so groß wie der Elefant.“ In diesem Satz steht ein Komparativ."
+      - type: true-false
+        id: so-wie
+        text: „Die Giraffe ist so groß wie der Elefant.“ In diesem Satz steht ein Komparativ.
         answer: false
-        explanation: "„so groß wie“ vergleicht Gleiches mit dem Positiv „groß“. Der Komparativ wäre „größer als“."
-      - type: "text"
-        text: "Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: das Adverb."
+        explanation: „so groß wie“ vergleicht Gleiches mit dem Positiv „groß“. Der Komparativ wäre „größer als“.
+      - type: text
+        text: Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals.

@@ -1,141 +1,147 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Nomen finden
 description: "Mit der Artikelprobe Nomen im Satz finden: das erste Fach im Wortarten-Regal."
-competencies: [nomen-und-artikel]
+competencies:
+  - nomen-und-artikel
 blocks:
+  - type: text
+    text: >-
+      Du schreibst eine Nachricht, und kein Programm hilft dir. Schreibst du „angst“ groß oder klein? Raten geht
+      oft schief. Wenn du weißt, welche Wörter **Nomen** sind, musst du nicht raten. Nomen sind deshalb das erste
+      Fach in deinem Wortarten-Regal.
   - type: section
     id: einstieg
-    title: Das erste Fach
+    title: Jana schreibt an ihre Oma
     blocks:
       - type: text
-        text: |
-          Unten steht das **Wortarten-Regal**. Darunter liegt ein Satz als Reihe von Wortkarten. Links stehen
-          Wortarten, die ihre Form ändern können, rechts die, die immer gleich bleiben. Gestrichelte Fächer sind noch
-          zu. Heute ist nur ein Fach offen: **Nomen**.
-
-          Probier es aus, ganz ohne Regel: Wähl eine markierte Karte und leg sie ins Fach Nomen oder in „Noch kein
-          Fach“. Danach lernst du eine Probe, mit der du jedes Nomen sicher findest.
-      - type: vue-component
-        id: regal-einstieg
-        component: WortartenRegal
-        props:
-          modus: wortart
-          faecher: [nomen]
-          markieren: [nomen, verb, adjektiv]
-          anzahl: 4
-          plaene: [nominal]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: ["nomen", "rest", "nomen", "nomen"], seed: 1 }
-          rejected:
-            - { answer: ["rest", "rest", "nomen", "nomen"], seed: 1 }
-            - { answer: ["nomen", "nomen", "nomen", "nomen"], seed: 1 }
+        text: >-
+          Jana tippt schnell und alles klein (ausgedacht): „gestern hatte ich **angst** vor dem **gewitter**. der
+          **hund** hat sich unter dem **bett** **versteckt**, und wir haben **lange** gewartet.“
+      - type: multiple-choice
+        id: jana-fund
+        text: Welche der fett gedruckten Wörter schreibt man auch mitten im Satz groß?
+        options:
+          - text: angst
+            correct: true
+            info: Ja, man schreibt „Angst“ groß, obwohl man sie nicht anfassen kann.
+          - text: gewitter
+            correct: true
+            info: "Ja: das Gewitter."
+          - text: hund
+            correct: true
+            info: "Ja: der Hund."
+          - text: bett
+            correct: true
+            info: "Ja: das Bett."
+          - text: versteckt
+            correct: false
+            info: „versteckt“ sagt, was der Hund gemacht hat. Man schreibt es klein.
+          - text: lange
+            correct: false
+            info: „lange“ sagt, wie lange gewartet wurde. Man schreibt es klein.
+        explanation: >-
+          Hund, Bett und Gewitter kann man sehen, Angst nicht. Trotzdem gehört „Angst“ zu derselben Gruppe. Was
+          haben die vier gemeinsam?
   - type: section
     id: probe
-    title: Die Artikelprobe
+    title: Was Angst und Hund gemeinsam haben
     blocks:
       - type: text
-        text: |
-          Hast du nach dem Sinn sortiert, nach „Dingen, die man anfassen kann“? Das klappt nicht immer. Sicherer ist
-          eine **Probe**: Du fragst das Wort, wie es gebaut ist.
-
-          Nimm das Wort so, wie es im Satz steht. Setz „der“, „die“ oder „das“ davor. Wird daraus eine Wortgruppe wie
-          „die Giraffe“? Dann ist das Wort ein Nomen. Im Plural passt immer „die“: die Kakteen.
+        text: >-
+          Vor alle vier Wörter passt „der“, „die“ oder „das“: die Angst, das Gewitter, der Hund, das Bett. Vor „versteckt“
+          passt keiner: „das versteckt“ ist in Janas Satz keine Wortgruppe. Ob man etwas anfassen kann, spielt also
+          keine Rolle.
       - type: definition
         term: Artikelprobe
-        explanation: |
-          Mit der Artikelprobe findest du Nomen: Passt „der“, „die“ oder „das“ direkt vor das Wort, so dass eine
-          Wortgruppe entsteht? Dann ist es ein Nomen.
-      - type: example
-        title: Die Artikelprobe am Satz „Eine Giraffe putzt das Klavier.“
-        blocks:
-          - type: table
-            caption: Wird aus Artikel und Wort eine Wortgruppe?
-            header: [Wort, Probe, Schluss]
-            rows:
-              - [Giraffe, die Giraffe ✓, Nomen]
-              - [putzt, das putzt ✗, kein Nomen]
-              - [Klavier, das Klavier ✓, Nomen]
-  - type: section
-    id: merke
-    title: Worauf du achten musst
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Der Artikel gehört zum Nomen, nicht zum Wort dazwischen. In „die kalten Suppen“ gehört „die“ zu
-              „Suppen“. „die kalten“ allein ist keine Wortgruppe. Also ist „kalten“ kein Nomen.
-
-              Nomen sind auch nicht nur Dinge zum Anfassen. Gefühle, Ideen und Zeiten sind auch Nomen.
+        explanation: >-
+          Du setzt „der“, „die“ oder „das“ direkt vor das Wort. Entsteht eine Wortgruppe wie „die Angst“, ist das
+          Wort ein Nomen. Im Plural passt „die“.
       - type: definition
         term: Nomen
-        explanation: |
-          Ein Nomen ist ein Wort, vor das im Satz ein Artikel passt: der Hund, die Freude, das Klavier. Nomen
-          schreibst du groß.
+        explanation: "Ein Wort, das die Artikelprobe besteht: der Hund, die Freude, das Klavier. Nomen schreibst
+          du groß."
+      - type: text
+        text: |
+          Einmal kann dich die Probe täuschen. In „vor dem großen Gewitter“ steht „dem“ vor „großen“. Der Artikel gehört aber zu „Gewitter“: „dem großen“ allein ist keine Wortgruppe.
+
+          **Merke: Entscheidend ist, ob der Artikel zum Wort selbst gehört.**
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: text
-        text: |
-          In den Übungen stehen alle Wörter klein. So verrät dir der große Anfangsbuchstabe nichts, und du brauchst
-          die Probe.
       - type: vue-component
         id: probe-artikel
         component: WortProbe
         props:
           probe: artikel
-          plaene: [nominal, adjektiv-attribut]
-          woerter: [nomen, verb, adjektiv]
-          schluesse: [nomen, rest]
+          plaene:
+            - nominal
+            - adjektiv-attribut
+          woerter:
+            - nomen
+            - verb
+            - adjektiv
+          schluesse:
+            - nomen
+            - rest
           klein: true
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: { ergebnis: "nein", schluss: "rest" }, seed: 1 }
+            - answer:
+                ergebnis: nein
+                schluss: rest
+              seed: 1
           rejected:
-            - { answer: { ergebnis: "nein", schluss: "nomen" }, seed: 1 }
+            - answer:
+                ergebnis: nein
+                schluss: nomen
+              seed: 1
+      - type: text
+        text: >-
+          In den Übungen stehen alle Wörter klein. So verrät dir der große Anfangsbuchstabe nichts. Die Karten im
+          Fach **Nomen** sind die ersten in deinem Wortarten-Regal. Links stehen Wortarten, deren Form sich ändern
+          kann, rechts die anderen.
       - type: single-choice
         id: angst
-        text: "Im Satz „hast du angst vor dem gewitter?“ ist alles klein geschrieben. Ist „angst“ ein Nomen?"
+        text: "Paul schreibt: „ich hatte große lust auf eis.“ Warum schreibt man „lust“ groß?"
         options:
-          - text: Nein, denn Angst kann man nicht anfassen.
+          - text: Weil Lust ein starkes Gefühl ist.
             correct: false
-            info: "Das ist ein Urteil nach dem Sinn. Die Probe entscheidet: „die Angst“ passt."
-          - text: Ja, denn „die Angst“ passt als Wortgruppe.
+            info: Wie stark ein Gefühl ist, ändert nichts an der Wortart. Mach die Artikelprobe.
+          - text: Weil „die Lust“ eine Wortgruppe ist.
             correct: true
-            info: Richtig. Vor „angst“ passt „die“. Also ist es ein Nomen und wird großgeschrieben.
-          - text: Nein, denn es ist ein Gefühl.
+            info: "Richtig: Der Artikel passt direkt davor."
+          - text: Weil „große“ davorsteht.
             correct: false
-            info: "Auch Gefühle können Nomen sein. Mach die Artikelprobe: „die Angst“ passt."
-        explanation: Vor „angst“ passt der Artikel „die“. Also ist „Angst“ ein Nomen.
+            info: „große“ kann vor einem Nomen stehen, beweist es aber nicht. Die Probe mit dem Artikel entscheidet.
+        explanation: „die Lust“ passt, also ist „Lust“ ein Nomen und wird großgeschrieben.
       - type: multiple-choice
         id: welche-nomen
-        text: "Im Satz „die kleine maus liest heute eine zeitung.“ fehlen die großen Buchstaben. Welche Wörter sind Nomen?"
+        text: >-
+          Im Satz „die kleine maus liest heute eine zeitung.“ fehlen die großen Buchstaben. Welche Wörter sind Nomen?
         options:
           - text: maus
             correct: true
             info: „die Maus“ passt. Maus ist ein Nomen.
           - text: kleine
             correct: false
-            info: "„die“ gehört zu „maus“. „die kleine“ allein ist keine Wortgruppe. Es ist kein Nomen."
+            info: „die“ gehört zu „maus“. „die kleine“ allein ist keine Wortgruppe. Es ist kein Nomen.
           - text: liest
             correct: false
             info: „das liest“ ist keine Wortgruppe. Es ist kein Nomen.
@@ -152,38 +158,66 @@ blocks:
         options:
           - text: Tim hat recht, denn ein Artikel steht davor.
             correct: false
-            info: "Der Artikel steht zwar davor, gehört aber zum Nomen „Suppen“. Prüf, ob „die kalten“ allein eine Wortgruppe ist."
+            info: >-
+              Der Artikel steht zwar davor, gehört aber zum Nomen „Suppen“. Prüf, ob „die kalten“ allein eine Wortgruppe
+              ist.
           - text: Beide, „kalten“ und „Suppen“, sind Nomen.
             correct: false
-            info: "Ein Artikel begleitet nur ein Nomen. Hier ist es „Suppen“: die Suppen. „die kalten“ allein ist keine Wortgruppe."
+            info: >-
+              Ein Artikel begleitet nur ein Nomen. Hier ist es „Suppen“: die Suppen. „die kalten“ allein ist keine
+              Wortgruppe.
           - text: Tim irrt sich. „die“ gehört zu „Suppen“.
             correct: true
-            info: "Richtig. Die Wortgruppe heißt „die Suppen“. „die kalten“ allein ist keine."
+            info: Richtig. Die Wortgruppe heißt „die Suppen“. „die kalten“ allein ist keine.
         explanation: Ein Artikel gehört immer zu seinem Nomen. Wörter dazwischen sind keine Nomen.
       - type: vue-component
         id: regal-satz
         component: WortartenRegal
         props:
           modus: wortart
-          faecher: [nomen]
-          markieren: [nomen, verb, adjektiv]
+          faecher:
+            - nomen
+          markieren:
+            - nomen
+            - verb
+            - adjektiv
           anzahl: 6
           klein: true
-          plaene: [nominal, adjektiv-attribut]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - nominal
+            - adjektiv-attribut
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: ["nomen", "rest", "nomen", "nomen"], seed: 1 }
+            - answer:
+                - nomen
+                - rest
+                - nomen
+                - nomen
+              seed: 1
           rejected:
-            - { answer: ["rest", "rest", "rest", "rest"], seed: 1 }
+            - answer:
+                - rest
+                - rest
+                - rest
+                - rest
+              seed: 1
       - type: text
-        text: |
-          Geschafft: Das Fach Nomen steht. Auf der nächsten Seite öffnet sich das Fach daneben: die Artikel, die vor
-          dem Nomen stehen.
+        text: >-
+          Geschafft: Das Fach Nomen steht. Die Wörter „der“, „die“, „das“ haben dabei geholfen. Sie bekommen als
+          Nächstes ihr eigenes Fach.

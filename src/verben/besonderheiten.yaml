@@ -1,146 +1,209 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Verben mit Besonderheiten"
-description: "Präsensformen mit Vokalwechsel (du liest, er fährt) und von Verben auf -eln und -ern bilden."
-competencies: ["verb-konjugieren"]
+title: Verben mit Besonderheiten
+description: Präsensformen mit Vokalwechsel (du liest, er fährt) und von Verben auf -eln und -ern bilden.
+competencies:
+  - verb-konjugieren
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Du lest oder du liest?"
+  - type: text
+    text: >-
+      Meist hängst du an den Stamm nur die Endung an. Gerade Verben, die du ständig brauchst, machen aber nicht
+      mit: lesen, essen, tragen.
+  - type: section
+    id: einstieg
+    title: Timo erzählt
     blocks:
-      - type: "text"
-        text: "Bei manchen Verben reicht es nicht, nur die Endung anzuhängen. Welche Form ist richtig?"
-      - type: "single-choice"
-        id: "liest"
+      - type: text
+        text: >-
+          Dein kleiner Cousin Timo sagt: „Mama **lest** vor.“ Irgendetwas klingt falsch. Bei „ihr **lest** vor“
+          ist „lest“ aber richtig.
+      - type: single-choice
+        id: liest
         text: "„du ___ (lesen)“: Welche Form passt?"
         options:
-          - text: "lesst"
+          - text: lesst
             correct: false
-            info: "So gibt es das Wort nicht. Bei „du“ heißt es „liest“."
-          - text: "liest"
+            info: So gibt es das Wort nicht. Bei „du“ heißt es „liest“.
+          - text: liest
             correct: true
             info: "Richtig. Bei „lesen“ wird das e zu ie: du liest, er liest."
-          - text: "lest"
+          - text: lest
             correct: false
-            info: "„lest“ passt zu „ihr“. Bei „du“ ändert sich bei „lesen“ der Vokal."
+            info: „lest“ passt zu „ihr“. Bei „du“ ändert sich bei „lesen“ der Vokal.
         explanation: "Bei „lesen“ ändert sich bei „du“ und „er, sie, es“ der Vokal: du liest, er liest."
-  - type: "section"
-    id: "probe"
-    title: "Vokalwechsel und -eln, -ern"
+  - type: section
+    id: probe
+    title: Wo der Vokal wechselt
     blocks:
-      - type: "table"
-        caption: "Vokalwechsel bei du und er, sie, es"
-        header: ["Infinitiv", "du", "er, sie, es", "ihr"]
+      - type: text
+        text: >-
+          Bei manchen Verben ändert sich nicht nur die Endung, sondern auch der Vokal (a, e, i, o, u, ä, ö, ü):
+          du liest, er trägt. Das passiert nur bei „du“ und bei „er, sie, es“. Bei „ihr“ bleibt er: ihr lest. Deshalb
+          ist „lest“ bei „ihr“ richtig und bei „Mama“ falsch. Verben auf -eln und -ern haben bei „ich“ zwei richtige
+          Formen: ich lächle oder ich lächele, ich wandere oder ich wandre.
+      - type: table
+        caption: Welche Formen wechseln?
+        header:
+          - Infinitiv
+          - du
+          - er, sie, es
+          - ihr
         rows:
-          - ["lesen", "liest", "liest", "lest"]
-          - ["essen", "isst", "isst", "esst"]
-          - ["tragen", "trägst", "trägt", "tragt"]
-          - ["helfen", "hilfst", "hilft", "helft"]
-      - type: "text"
-        text: "Der Vokal wechselt nur bei „du“ und bei „er, sie, es“. Bei „ihr“ bleibt er: ihr lest. Verben auf -eln und -ern haben\nbei „ich“ zwei richtige Formen: ich lächle oder ich lächele, ich wandere oder ich wandre."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
+          - - lesen
+            - liest
+            - liest
+            - lest
+          - - essen
+            - isst
+            - isst
+            - esst
+          - - tragen
+            - trägst
+            - trägt
+            - tragt
+          - - helfen
+            - hilfst
+            - hilft
+            - helft
+      - type: text
+        text: "**Merke: Bei „du“ und „er, sie, es“ prüfst du den Vokal.**"
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
-      - type: "vue-component"
-        id: "besonders"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: besonders
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-besonders"]
-          frage: "personalform"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - konjugation-besonders
+          frage: personalform
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "hilfst"
+            - answer: hilfst
               seed: 1
           rejected:
-            - answer: "helfe"
+            - answer: helfe
               seed: 1
-      - type: "vue-component"
-        id: "besonders-person"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: besonders-person
+        component: WortartenRegal
         props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-besonders"]
-          frage: "person"
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - konjugation-besonders
+          frage: person
           anzahl: 1
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["2.sg"]
+            - answer:
+                - 2.sg
               seed: 1
           rejected:
-            - answer: ["1.sg"]
+            - answer:
+                - 1.sg
               seed: 1
-      - type: "true-false"
-        id: "wandern"
-        text: "Bei „wandern“ ist „ich wandere“ richtig und „ich wandre“ auch."
+      - type: true-false
+        id: wandern
+        text: Bei „wandern“ ist „ich wandere“ richtig und „ich wandre“ auch.
         answer: true
         explanation: "Bei Verben auf -ern sind beide Formen richtig: ich wandere, ich wandre."
-      - type: "multiple-choice"
-        id: "vokal"
-        text: "Welche Formen sind richtig?"
+      - type: multiple-choice
+        id: vokal
+        text: Welche Formen sind richtig?
         options:
-          - text: "du trägst"
+          - text: du trägst
             correct: true
             info: "Richtig: tragen – du trägst."
-          - text: "er helft"
+          - text: er helft
             correct: false
             info: "Bei „er“ wechselt der Vokal: er hilft. „helft“ passt zu „ihr“."
-          - text: "ihr lest"
+          - text: ihr lest
             correct: true
             info: "Richtig: Bei „ihr“ bleibt der Vokal: ihr lest."
-          - text: "er tragt"
+          - text: er tragt
             correct: false
             info: "Bei „tragen“ wechselt der Vokal: er trägt."
-          - text: "er isst"
+          - text: er isst
             correct: true
             info: "Richtig: essen – er isst."
-        explanation: "Der Vokal wechselt bei „du“ und „er, sie, es“, nicht bei „ihr“."
-      - type: "open-task"
-        id: "verben-text"
-        task: "Schreib vier Sätze darüber, was du und andere am Wochenende tun. Nimm vier verschiedene Personen (ich, du, sie\n(Plural), ihr …) und mindestens ein Verb mit Vokalwechsel (lesen, essen, tragen, helfen, schlafen, fahren)."
+        explanation: Der Vokal wechselt bei „du“ und „er, sie, es“, nicht bei „ihr“.
+      - type: open-task
+        id: verben-text
+        task: >-
+          Dein neuer Brieffreund Amir lernt Deutsch. Er bittet dich, seine Verben zu verbessern. Schreib ihm die
+          drei Sätze richtig und erkläre zu jedem falschen Verb, warum es anders heißt. Beantworte dann seine Frage
+          mit zwei Sätzen: einen über dich und deine Freunde, einen über eine einzelne Freundin oder einen Freund
+          mit „lesen“, „essen“, „tragen“, „helfen“ oder „fahren“.
+        material:
+          - type: text
+            text: >-
+              Amir schreibt (ausgedacht): „Hallo! Ich **lesen** am Samstag ein Buch. Meine Schwester **esst** einen
+              Apfel. Sie **fahrt** dann Rad. Und was macht ihr?“
         points:
-          - text: "Jede Personalform passt zu ihrem Subjekt (ich spiele, du spielst …)."
-            source: "/verben/person-und-numerus/#probe"
-          - text: "Beim Vokalwechsel ändert sich der Vokal nur bei „du“ und „er, sie, es“."
-            source: "/verben/besonderheiten/#probe"
-          - text: "Du hast mit der Konjugationsprobe geprüft, welche Wörter Verben sind."
-            source: "/verben/konjugationsprobe/#probe"
-          - text: "Jeder Satz endet mit einem Punkt."
-            kind: "form"
-        solution: "Zum Beispiel: „Am Samstag **schlafe** ich lange. Du **liest** ein Buch. Meine Eltern **fahren** zum Markt. Ihr **helft**\nim Garten.“ schlafe: 1. Person Singular. liest: 2. Person Singular, mit Vokalwechsel (lesen → liest). fahren:\n3. Person Plural. helft: 2. Person Plural, ohne Vokalwechsel."
-      - type: "text"
-        text: "Kapitel 3 ist geschafft. Im nächsten Kapitel öffnen sich gleich zwei Fächer."
+          - text: "„Ich lese“: „lesen“ ist die Grundform. Zu „ich“ gehört „lese“."
+            source: /verben/konjugationsprobe/#probe
+          - text: "„Meine Schwester isst“: Zu „sie“ (eine) wechselt der Vokal von e zu i. „esst“ passt zu „ihr“."
+            source: /verben/besonderheiten/#probe
+          - text: "„Sie fährt“: Aus a wird ä. „fahrt“ passt zu „ihr“."
+            source: /verben/besonderheiten/#probe
+          - text: >-
+              In meiner Antwort wechselt der Vokal nur bei der einzelnen Person, nicht bei „wir“ (zum Beispiel „wir
+              lesen“, aber „sie liest“).
+            source: /verben/besonderheiten/#probe
+        solution: >-
+          „Ich lese am Samstag ein Buch. Meine Schwester isst einen Apfel. Sie fährt dann Rad.“ „lese“, weil „lesen“
+          die Grundform ist. „isst“ und „fährt“, weil bei „sie“ (eine Person) der Vokal wechselt. Antwort: „Wir
+          lesen oft zusammen. Meine Freundin Ela fährt am Sonntag Rad.“
+      - type: text
+        text: Kapitel 3 ist geschafft. Als Nächstes brauchst du Wörter, die sagen, wie etwas ist.

@@ -1,186 +1,266 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Person und Numerus"
-description: "Person und Numerus einer Personalform bestimmen und die passende Form bilden."
-competencies: ["verb-konjugieren"]
+title: Person und Numerus
+description: Person und Numerus einer Personalform bestimmen und die passende Form bilden.
+competencies:
+  - verb-konjugieren
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Wer tut etwas?"
+  - type: text
+    text: >-
+      Verben ändern sich mit der Person. Die Endung verrät also, wer gemeint ist. Wenn ihr im Chat ein Fest plant,
+      hängt daran, wer den Kuchen mitbringt.
+  - type: section
+    id: einstieg
+    title: Wer soll backen?
     blocks:
-      - type: "text"
-        text: "Die Personalform passt immer zum **Subjekt**: dem Wort oder der Wortgruppe, die sagt, wer oder was etwas tut. Wer spielt? Ich spiele, du spielst, wir spielen."
-      - type: "definition"
-        term: "Subjekt"
-        explanation: "Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm."
-      - type: "vue-component"
-        id: "person-einstieg"
-        component: "WortartenRegal"
-        props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-regel"]
-          frage: "personalform"
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: "kaufe"
-              seed: 1
-          rejected:
-            - answer: "kauft"
-              seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Die Konjugationstabelle"
+      - type: text
+        text: >-
+          In der Nachricht fehlen die ersten Wörter (ausgedacht): „___ back**st** den Kuchen, ___ bring**t** die
+          Teller.“
+      - type: single-choice
+        id: wer-bringt
+        text: Welche Wörter passen in die Lücken?
+        options:
+          - text: Ole … du
+            correct: false
+            info: Die erste Endung ist -st. Die gehört nicht zu „Ole“.
+          - text: Du … Ole
+            correct: true
+            info: "Richtig: -st passt zu „du“, -t passt zu „Ole“ (wie „er“)."
+          - text: Wir … ich
+            correct: false
+            info: Zu „wir“ passt „backen“, zu „ich“ passt „bringe“.
+        explanation: Du hast die Namen nicht gesehen und weißt trotzdem, wer gemeint ist.
+  - type: section
+    id: probe
+    title: Die Endung passt zum Subjekt
     blocks:
-      - type: "table"
-        caption: "spielen im Präsens"
-        header: ["Person", "Singular", "Plural"]
+      - type: text
+        text: >-
+          Die Endung -st gehört zu „du“. Die Personalform richtet sich nach dem, der etwas tut: nach seiner Person
+          und danach, ob es einer ist oder viele. Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie
+          „er spielt“, „Die Hunde spielen“ wie „sie spielen“.
+      - type: definition
+        term: Subjekt
+        explanation: >-
+          Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die
+          Personalform passt zu ihm.
+      - type: definition
+        term: Person
+        explanation: >-
+          Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie).
+      - type: table
+        caption: Wie sieht „spielen“ für jede Person aus?
+        header:
+          - Person
+          - Singular
+          - Plural
         rows:
-          - ["1. Person", "ich spiele", "wir spielen"]
-          - ["2. Person", "du spielst", "ihr spielt"]
-          - ["3. Person", "er, sie, es spielt", "sie spielen"]
-      - type: "definition"
-        term: "Person"
-        explanation: "Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie)."
-      - type: "text"
-        text: "Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie „er spielt“, „Die Hunde spielen“ wie „sie spielen“."
-      - type: "text"
-        text: "Das Verb „sein“ ist unregelmäßig. Seine Formen musst du dir merken: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
+          - - 1. Person
+            - ich spiele
+            - wir spielen
+          - - 2. Person
+            - du spielst
+            - ihr spielt
+          - - 3. Person
+            - er, sie, es spielt
+            - sie spielen
+      - type: text
+        text: |
+          „sein“ ist unregelmäßig, seine Formen musst du dir merken: ich bin, du bist, er ist, wir sind, ihr seid, sie sind.
+
+          **Merke: Such zuerst das Subjekt, dann wähl die Form.**
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
-      - type: "vue-component"
-        id: "personalform"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: person-einstieg
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-regel", "konjugation"]
-          frage: "personalform"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - konjugation-regel
+          frage: personalform
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "kaufe"
+            - answer: kaufe
               seed: 1
           rejected:
-            - answer: "kauft"
+            - answer: kauft
               seed: 1
-      - type: "vue-component"
-        id: "personalform-tippen"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: personalform
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-regel", "konjugation"]
-          frage: "personalform"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - konjugation-regel
+            - konjugation
+          frage: personalform
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: kaufe
+              seed: 1
+          rejected:
+            - answer: kauft
+              seed: 1
+      - type: vue-component
+        id: personalform-tippen
+        component: WortartenRegal
+        props:
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - konjugation-regel
+            - konjugation
+          frage: personalform
           tippen: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "kaufe"
+            - answer: kaufe
               seed: 1
           rejected:
-            - answer: "kauft"
+            - answer: kauft
               seed: 1
-      - type: "vue-component"
-        id: "person"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: person
+        component: WortartenRegal
         props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["konjugation-regel", "nominal"]
-          frage: "person"
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - konjugation-regel
+            - nominal
+          frage: person
           anzahl: 1
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["1.sg"]
+            - answer:
+                - 1.sg
               seed: 1
           rejected:
-            - answer: ["2.sg"]
+            - answer:
+                - 2.sg
               seed: 1
-      - type: "single-choice"
-        id: "sein"
-        text: "„Die Oma und der Opa ___ müde.“ Welche Form von „sein“ passt?"
+      - type: single-choice
+        id: sein
+        text: „Die Oma und der Opa ___ müde.“ Welche Form von „sein“ passt?
         options:
-          - text: "bin"
+          - text: bin
             correct: false
-            info: "„bin“ passt zu „ich“."
-          - text: "ist"
+            info: „bin“ passt zu „ich“.
+          - text: ist
             correct: false
             info: "„ist“ passt zu einer Person (er, sie, es). Hier sind es zwei: die Oma und der Opa."
-          - text: "seid"
+          - text: seid
             correct: false
             info: "„seid“ passt zu „ihr“. Über die Oma und den Opa sprichst du: sie."
-          - text: "sind"
+          - text: sind
             correct: true
             info: "Richtig: Die Oma und der Opa, das sind zwei, also „sie“: sie sind."
         explanation: "Zwei Personen mit „und“ ersetzt du durch „sie“ (Plural): sie sind."
-      - type: "true-false"
-        id: "hunde-person"
-        text: "In „Die Hunde bellen.“ steht „bellen“ in der 3. Person Plural."
+      - type: true-false
+        id: hunde-person
+        text: In „Die Hunde bellen.“ steht „bellen“ in der 3. Person Plural.
         answer: true
         explanation: "„Die Hunde“ kannst du durch „sie“ ersetzen: sie bellen. Das ist die 3. Person Plural."
-      - type: "text"
-        text: "Manche Verben ändern im Präsens auch ihren Vokal. Das kommt auf der nächsten Seite."
+      - type: text
+        text: Manche Verben ändern im Präsens auch ihren Vokal. Daran stolpern viele.

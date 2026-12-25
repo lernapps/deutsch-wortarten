@@ -1,202 +1,302 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Numerus: Singular und Plural"
-description: "Den Numerus eines Nomens bestimmen und den Plural bilden."
-competencies: ["genus-und-numerus"]
+description: Den Numerus eines Nomens bestimmen und den Plural bilden.
+competencies:
+  - genus-und-numerus
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Eins oder viele?"
+  - type: text
+    text: >-
+      Beim Genus hast du das Wort auf eins zurückgesetzt. Im Alltag geht es oft um mehrere: Auf dem Einkaufszettel
+      stehen zwei Äpfel, drei Birnen und vier Brötchen. Wer die Form für viele falsch bildet, wird sofort verbessert.
+  - type: section
+    id: einstieg
+    title: Der Einkaufszettel
     blocks:
-      - type: "text"
-        text: "„Eine Giraffe putzt das Klavier.“ – „Giraffen putzen Klaviere.“ Im zweiten Satz sind es viele. Das Nomen hat eine\nandere Form, und die Artikel „eine“ und „das“ fehlen. Eins heißt **Singular**, viele heißt **Plural**. Bestimme bei den\nmarkierten Nomen: Singular oder Plural?"
-      - type: "vue-component"
-        id: "numerus-einstieg"
-        component: "WortartenRegal"
-        props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal"]
-          frage: "numerus"
-          anzahl: 3
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: ["sg", "pl"]
-              seed: 1
-          rejected:
-            - answer: ["pl", "pl"]
-              seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Singular und Plural"
-    blocks:
-      - type: "definition"
-        term: "Numerus"
-        explanation: "Die Zahl eines Nomens: **Singular** (Einzahl: ein Hund) oder **Plural** (Mehrzahl: zwei Hunde)."
-      - type: "text"
-        text: "So findest du den Plural: Sag „ein …“ und „zwei …“. Der Plural hat viele Endungen. Manchmal ändert sich auch der\nVokal, und manchmal bleibt das Wort gleich."
-      - type: "table"
-        caption: "Plural-Formen"
-        header: ["Singular", "Plural", "So entsteht er"]
-        rows:
-          - ["der Hund", "die Hunde", "-e"]
-          - ["das Buch", "die Bücher", "Umlaut und -er"]
-          - ["die Katze", "die Katzen", "-n"]
-          - ["das Sofa", "die Sofas", "-s"]
-          - ["der Igel", "die Igel", "gleich"]
-      - type: "note"
-        title: "Merke"
-        blocks:
-          - type: "text"
-            text: "Im Plural gibt es keinen unbestimmten Artikel: ein Igel, aber Igel. Der bestimmte Artikel heißt im Plural in der Grundform immer „die“."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
-    blocks:
-      - type: "vue-component"
-        id: "plural-bilden"
-        component: "WortartenRegal"
-        props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal", "faelle-ohne", "adjektiv-attribut"]
-          frage: "plural"
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: "Bananen"
-              seed: 1
-          rejected:
-            - answer: "Banane"
-              seed: 1
-      - type: "vue-component"
-        id: "numerus"
-        component: "WortartenRegal"
-        props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne", "adjektiv-attribut"]
-          frage: "numerus"
-          anzahl: 3
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: ["sg", "pl"]
-              seed: 1
-          rejected:
-            - answer: ["pl", "pl"]
-              seed: 1
-      - type: "single-choice"
-        id: "plural-artikel"
-        text: "Wie heißt „ein Klavier“ im Plural?"
+      - type: text
+        text: >-
+          Oma hat aufgeschrieben (ausgedacht): „1 Apfel, 2 Äpfel für Tom, 3 Birnen, 4 Brötchen, 2 Bananen.“ Beim
+          Bäcker sagst du „ein Brötchen“ oder „vier …“.
+      - type: single-choice
+        id: zettel-fund
+        text: Welches Wort sieht für viele genauso aus wie für eins?
         options:
-          - text: "eine Klaviere"
+          - text: Äpfel
             correct: false
-            info: "„eine“ gibt es nur im Singular. Im Plural fällt der unbestimmte Artikel weg."
-          - text: "ein Klaviere"
+            info: "„ein Apfel“, aber „Äpfel“: Der Vokal ändert sich."
+          - text: Birnen
             correct: false
-            info: "„ein“ steht nur im Singular. Im Plural steht kein unbestimmter Artikel."
-          - text: "Klaviers"
+            info: "„eine Birne“, aber „Birnen“: Es kommt ein -n dazu."
+          - text: Brötchen
+            correct: true
+            info: "Richtig: „ein Brötchen“, „vier Brötchen“."
+          - text: Bananen
+            correct: false
+            info: "„eine Banane“, aber „Bananen“: Es kommt ein -n dazu."
+        explanation: Am Wort allein siehst du nicht immer, ob es eins oder viele sind.
+  - type: section
+    id: probe
+    title: Eins oder viele
+    blocks:
+      - type: text
+        text: >-
+          Für viele gibt es im Deutschen keine feste Endung. Manche Wörter bekommen -e, -n oder -s, manche wechseln
+          den Vokal, und „Brötchen“ ändert sich gar nicht. Darum hilft das Sprechen mehr als das Ansehen: Sag „ein
+          …, zwei …“. Vor vielen fällt „ein“ weg: ein Apfel, aber Äpfel.
+      - type: definition
+        term: Numerus
+        explanation: "Die Zahl eines Nomens: **Singular** (Einzahl: ein Hund) oder **Plural** (Mehrzahl: zwei Hunde)."
+      - type: table
+        caption: Wie entsteht der Plural?
+        header:
+          - Singular
+          - Plural
+          - So entsteht er
+        rows:
+          - - der Hund
+            - die Hunde
+            - -e
+          - - das Buch
+            - die Bücher
+            - Umlaut und -er
+          - - die Katze
+            - die Katzen
+            - -n
+          - - das Sofa
+            - die Sofas
+            - -s
+          - - der Igel
+            - die Igel
+            - gleich
+      - type: text
+        text: "**Merke: Willst du wissen, wie viele es sind, sag „ein …, zwei …“.**"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: numerus-einstieg
+        component: WortartenRegal
+        props:
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+          frage: numerus
+          anzahl: 3
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - sg
+                - pl
+              seed: 1
+          rejected:
+            - answer:
+                - pl
+                - pl
+              seed: 1
+      - type: vue-component
+        id: plural-bilden
+        component: WortartenRegal
+        props:
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+            - faelle-ohne
+            - adjektiv-attribut
+          frage: plural
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: Bananen
+              seed: 1
+          rejected:
+            - answer: Banane
+              seed: 1
+      - type: vue-component
+        id: numerus
+        component: WortartenRegal
+        props:
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - faelle-ohne
+            - adjektiv-attribut
+          frage: numerus
+          anzahl: 3
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - sg
+                - pl
+              seed: 1
+          rejected:
+            - answer:
+                - pl
+                - pl
+              seed: 1
+      - type: single-choice
+        id: plural-artikel
+        text: Wie heißt „ein Klavier“ im Plural?
+        options:
+          - text: eine Klaviere
+            correct: false
+            info: „eine“ gibt es nur im Singular. Im Plural fällt der unbestimmte Artikel weg.
+          - text: ein Klaviere
+            correct: false
+            info: „ein“ steht nur im Singular. Im Plural steht kein unbestimmter Artikel.
+          - text: Klaviers
             correct: false
             info: "Den Plural von „Klavier“ bildest du mit -e: Klaviere."
-          - text: "Klaviere"
+          - text: Klaviere
             correct: true
-            info: "Richtig. Im Plural fällt der unbestimmte Artikel weg."
-        explanation: "Ein unbestimmter Artikel steht nur vor einem Nomen im Singular."
-      - type: "true-false"
-        id: "die-plural"
-        text: "Wenn vor einem Nomen „die“ steht, ist es immer Plural."
+            info: Richtig. Im Plural fällt der unbestimmte Artikel weg.
+        explanation: Ein unbestimmter Artikel steht nur vor einem Nomen im Singular.
+      - type: true-false
+        id: die-plural
+        text: Wenn vor einem Nomen „die“ steht, ist es immer Plural.
         answer: false
-        explanation: "„die“ steht auch vor Feminina im Singular: die Kuh, die Katze. Sag „ein …“ und „zwei …“, um es zu prüfen."
-      - type: "vue-component"
-        id: "plural-tippen"
-        component: "WortartenRegal"
+        explanation: >-
+          „die“ steht auch vor Feminina im Singular: die Kuh, die Katze. Sag „ein …“ und „zwei …“, um es zu prüfen.
+      - type: vue-component
+        id: plural-tippen
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal", "faelle-ohne", "adjektiv-attribut"]
-          frage: "plural"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+            - faelle-ohne
+            - adjektiv-attribut
+          frage: plural
           tippen: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "Bananen"
+            - answer: Bananen
               seed: 1
           rejected:
-            - answer: "Banane"
+            - answer: Banane
               seed: 1
-      - type: "open-task"
-        id: "nomen-text"
-        task: "Schreib drei Sätze über dein Zimmer oder deine Klasse. Unterstreiche danach jedes Nomen (im Heft oder in Gedanken)\nund schreib dahinter: Genus und Numerus, zum Beispiel „Tisch: Maskulinum, Singular“."
+      - type: open-task
+        id: nomen-text
+        task: >-
+          Im Flur hängt dieser Zettel. Die Hausmeisterin will ihn richtig abschreiben und fragt dich, was groß muss.
+          Antworte ihr: Schreib alle Nomen groß auf. Erkläre an „glücksstein“, „trikots“ und „angst“, warum sie
+          Nomen sind, und nenne bei „glücksstein“ und „trikots“ Genus und Numerus.
+        material:
+          - type: text
+            text: >-
+              Zettel (ausgedacht): „wer hat meinen turnbeutel gesehen? darin sind zwei trikots, eine flasche und
+              ein glücksstein. ich habe große angst, dass er weg ist.“
         points:
-          - text: "Jedes Nomen besteht die Artikelprobe (der, die, das davor)."
-            source: "/nomen/nomen-finden/#probe"
-          - text: "Das Genus steht am Artikel der Grundform, nicht am Plural."
-            source: "/nomen/genus/#probe"
-          - text: "Den Numerus prüfst du mit „ein …, zwei …“."
-            source: "/nomen/numerus/#probe"
-          - text: "Nomen schreibst du groß."
-            kind: "form"
-        solution: "Zum Beispiel: „In meinem **Zimmer** steht ein **Bett**. Auf dem **Regal** liegen viele **Bücher**. Meine **Katze**\nschläft gern auf dem **Teppich**.“ Zimmer: Neutrum, Singular. Bett: Neutrum, Singular. Regal: Neutrum, Singular.\nBücher: Neutrum (das Buch), Plural. Katze: Femininum, Singular. Teppich: Maskulinum, Singular."
-      - type: "text"
-        text: "Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel bekommt das Fach Nomen vier Schubladen: die Fälle."
+          - text: "„Glücksstein“: „der Glücksstein“ passt. Es ist Maskulinum und Singular (ein Stein)."
+            source: /nomen/genus/#probe
+          - text: "„Trikots“: Es sind zwei, also Plural. In der Einzahl heißt es „das Trikot“: Neutrum."
+            source: /nomen/numerus/#probe
+          - text: "„Angst“: Man kann sie nicht anfassen, aber „die Angst“ passt. Darum ist es ein Nomen."
+            source: /nomen/nomen-finden/#probe
+          - text: "„große“ bleibt klein, obwohl es vor „Angst“ steht: Zu „Angst“ gehört der Artikel, nicht zu „große“."
+            source: /nomen/nomen-finden/#probe
+        solution: >-
+          Groß: Turnbeutel, Trikots, Flasche, Glücksstein, Angst. „Der Glücksstein“: Nomen, Maskulinum, Singular.
+          „Trikots“: die Artikelprobe klappt („die Trikots“), es sind zwei, also Plural; einzeln „das Trikot“, also
+          Neutrum. „Die Angst“ passt, obwohl man Angst nicht anfassen kann. „große“ bleibt klein.
+      - type: text
+        text: >-
+          Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel siehst du, warum aus „der“ manchmal „dem“ oder „den“
+          wird.
