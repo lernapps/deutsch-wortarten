@@ -64,6 +64,8 @@ Jedes Nomen bringt seinen Artikel mit, egal, wen oder was es bezeichnet. Du find
 
 Im Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus also nicht ablesen.
 
+Eine Sache kannst du dir merken: Verkleinerungen auf -chen und -lein sind immer Neutrum: das Mädchen, das Brötchen, das Fräulein. Darum heißt es „das Mädchen“.
+
 **Merke: Für das Genus frag das Wort im Singular (eins).**
 
 ### Übung

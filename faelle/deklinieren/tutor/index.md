@@ -111,7 +111,7 @@ Die Fälle hängen nicht nur am Verb. Manche kleine Wörter bestimmen sie selbst
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?fall-einstieg=n&via=tutor#fall-einstieg`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: dem Nachbar · dem Nachbarn · der Nachbar · des Nachbarn → Lösung: In die Lücke passt „dem Nachbarn“.
+  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: des Nachbarn · dem Nachbarn · den Nachbarn · der Nachbar → Lösung: In die Lücke passt „dem Nachbarn“.
   - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: den Krokodile · den Krokodilen · der Krokodile · die Krokodile → Lösung: In die Lücke passt „den Krokodilen“.
   - Nr. 3: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Ein Hund baut ___. Angebote: Kühlschränke · Kühlschränken → Lösung: In die Lücke passt „Kühlschränke“.
   - Nr. 4: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin findet ___. Angebote: ein Esel · einen Esel · einem Esel · eines Esels → Lösung: In die Lücke passt „einen Esel“.
@@ -168,7 +168,7 @@ Die Fälle hängen nicht nur am Verb. Manche kleine Wörter bestimmen sie selbst
   - F2: Ein Merkmal verwechselt, zum Beispiel das grammatische mit dem natürlichen Geschlecht oder Dativ mit Akkusativ.
 - Link zu Nummer n: `../?fall-bilden=n&via=tutor#fall-bilden`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: dem Nachbar · dem Nachbarn · der Nachbar · des Nachbarn → Lösung: In die Lücke passt „dem Nachbarn“.
+  - Nr. 1: Setz „der Nachbar“ in den passenden Fall. Welche Form passt in die Lücke? Das Pferd kauft ___ Bananen. Angebote: des Nachbarn · dem Nachbarn · den Nachbarn · der Nachbar → Lösung: In die Lücke passt „dem Nachbarn“.
   - Nr. 2: Setz „die Krokodile“ in den passenden Fall. Welche Form passt in die Lücke? Ein Lehrer gibt ___ den Kuchen. Angebote: den Krokodile · den Krokodilen · der Krokodile · die Krokodile → Lösung: In die Lücke passt „den Krokodilen“.
   - Nr. 3: Setz „Kühlschränke“ in den passenden Fall. Welche Form passt in die Lücke? Ein Hund baut ___. Angebote: Kühlschränke · Kühlschränken → Lösung: In die Lücke passt „Kühlschränke“.
   - Nr. 4: Setz „ein Esel“ in den passenden Fall. Welche Form passt in die Lücke? Die Freundin findet ___. Angebote: ein Esel · einen Esel · einem Esel · eines Esels → Lösung: In die Lücke passt „einen Esel“.
