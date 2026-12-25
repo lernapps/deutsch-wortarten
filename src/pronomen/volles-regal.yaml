@@ -1,177 +1,310 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Das volle Regal"
-description: "Ganze Sätze vollständig in alle acht Fächer des Wortarten-Regals sortieren."
-competencies: ["pronomen"]
+title: Das volle Regal
+description: Ganze Sätze vollständig in alle acht Fächer des Wortarten-Regals sortieren.
+competencies:
+  - pronomen
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Alle Fächer sind offen"
+  - type: text
+    text: >-
+      Acht Fächer sind offen. Wozu das ganze Sortieren? Wenn du deine Nachricht noch einmal liest und etwas klingt
+      falsch, findest du mit der passenden Probe heraus, was. Ist „angst“ groß? Stimmt der Fall nach „mit“? Steht
+      das Verb nach „weil“ richtig?
+  - type: section
+    id: einstieg
+    title: Ein Wort, zwei Fächer
     blocks:
-      - type: "text"
-        text: "Das Regal ist voll: links Nomen, Artikel, Verb, Adjektiv, Pronomen; rechts Adverb, Präposition, Konjunktion. Jetzt sortierst du ganze Sätze."
-      - type: "vue-component"
-        id: "voll-1"
-        component: "WortartenRegal"
+      - type: text
+        text: „Das **Essen** ist gut.“ und „Wir **essen** jetzt.“
+      - type: single-choice
+        id: essen-fund
+        text: Warum gehört „essen“ in zwei verschiedene Fächer?
+        options:
+          - text: Weil man es einmal groß und einmal klein schreibt.
+            correct: false
+            info: >-
+              Die Schreibung folgt aus der Wortart, nicht umgekehrt. Schau, was im Satz davor steht und wie sich
+              das Wort verändert.
+          - text: Weil der Satz zeigt, was das Wort dort tut.
+            correct: true
+            info: "Richtig: „das Essen“ besteht die Artikelprobe, „wir essen“ die Konjugationsprobe."
+          - text: Weil „essen“ kein richtiges Wort ist.
+            correct: false
+            info: Doch, nur seine Wortart hängt am Satz.
+        explanation: Die Wortart steht nicht im Wort allein, sondern im Satz.
+  - type: section
+    id: probe
+    title: Jedes Fach hat seine Frage
+    blocks:
+      - type: text
+        text: >-
+          Darum prüfst du jedes Wort dort, wo es steht. Für jedes Fach gibt es eine Frage, mit der du es erkennst.
+      - type: table
+        caption: Woran erkennst du das Fach?
+        header:
+          - Fach
+          - Die Frage an das Wort
+        rows:
+          - - Nomen
+            - Passt der, die, das davor? (Artikelprobe)
+          - - Artikel
+            - der, die, das, ein, eine vor einem Nomen?
+          - - Verb
+            - Geht ich, du, er davor? (Konjugationsprobe)
+          - - Adjektiv
+            - Lässt es sich gebeugt vor ein Nomen stellen? (Beugeprobe)
+          - - Adverb
+            - Sagt es wann, wo, wie, ohne Beugung?
+          - - Pronomen
+            - Steht es für ein Nomen oder begleitet es eins? (Ersatzprobe)
+          - - Präposition
+            - Steht es vor einer Nominalgruppe und bestimmt ihren Fall?
+          - - Konjunktion
+            - Verbindet es Sätze? Wo landet das Verb?
+      - type: text
+        text: "**Merke: Frag das Wort immer in seinem Satz.**"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: voll-1
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["relativ", "begleiter", "praep", "adverb"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - relativ
+            - begleiter
+            - praep
+            - adverb
           anzahl: 16
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
             - answer:
-                ["pronomen", "nomen", "verb", "artikel", "nomen", "pronomen", "adverb", "artikel", "nomen", "verb"]
+                - pronomen
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - pronomen
+                - adverb
+                - artikel
+                - nomen
+                - verb
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "pronomen", "adverb", "artikel", "nomen", "verb"]
+            - answer:
+                - nomen
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - pronomen
+                - adverb
+                - artikel
+                - nomen
+                - verb
               seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Deine Proben im Rückblick"
-    blocks:
-      - type: "table"
-        caption: "Welche Probe entscheidet?"
-        header: ["Frage an das Wort", "Probe", "Fach"]
-        rows:
-          - ["Passt der, die, das davor?", "Artikelprobe", "Nomen"]
-          - ["Ist es der, die, das, ein, eine und begleitet ein Nomen danach?", "Artikelprobe am Nomen", "Artikel"]
-          - ["Kann ich ich, du, er davorsetzen?", "Konjugationsprobe", "Verb"]
-          - ["Lässt es sich steigern?", "Steigerungsprobe", "oft Adjektiv"]
-          - ["Passt es gebeugt zwischen Artikel und Nomen?", "Beugeprobe", "Adjektiv"]
-          - [
-              "Kannst du statt des Wortes ein Nomen einsetzen, oder begleitet es ein Nomen wie ein Artikel?",
-              "Ersatzprobe",
-              "Pronomen",
-            ]
-          - ["Sagt es wann, wo, wie, und die Beugeprobe geht nicht?", "Beugeprobe", "Adverb"]
-          - [
-              "Steht es vor einer Nominalgruppe, bestimmt ihren Fall und ändert sich nie?",
-              "keine Probe: Stellung und Fall",
-              "Präposition",
-            ]
-          - ["Verbindet es Sätze oder Satzteile?", "Stellung des Verbs", "Konjunktion"]
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
-    blocks:
-      - type: "vue-component"
-        id: "voll-2"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: voll-2
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-unter", "relativ-ding", "wechsel-wo", "adjektiv-sein"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - verbunden-unter
+            - relativ-ding
+            - wechsel-wo
+            - adjektiv-sein
           anzahl: 16
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
+            - answer:
+                - artikel
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - konjunktion
+                - artikel
+                - nomen
+                - verb
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
+            - answer:
+                - nomen
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - konjunktion
+                - artikel
+                - nomen
+                - verb
               seed: 1
-      - type: "matching"
-        id: "probe-fach"
-        text: "Welche Probe gehört zu welchem Fach?"
+      - type: matching
+        id: probe-fach
+        text: Welche Probe gehört zu welchem Fach?
         pairs:
-          - left: "Artikelprobe"
-            right: "Nomen"
-          - left: "Konjugationsprobe"
-            right: "Verb"
-          - left: "Beugeprobe"
-            right: "Adjektiv oder Adverb"
-        explanation: "Jede Probe beantwortet eine Frage an das Wort und entscheidet über ein Fach."
-      - type: "single-choice"
-        id: "gern-probe"
-        text: "Welche Probe entscheidet, ob „gern“ ein Adjektiv oder ein Adverb ist?"
+          - left: Artikelprobe
+            right: Nomen
+          - left: Konjugationsprobe
+            right: Verb
+          - left: Beugeprobe
+            right: Adjektiv oder Adverb
+        explanation: Jede Probe beantwortet eine Frage an das Wort und entscheidet über ein Fach.
+      - type: single-choice
+        id: gern-probe
+        text: Welche Probe entscheidet, ob „gern“ ein Adjektiv oder ein Adverb ist?
         options:
-          - text: "die Steigerungsprobe"
+          - text: die Steigerungsprobe
             correct: false
-            info: "„gern, lieber“ lässt sich steigern, ist aber kein Adjektiv. Die Steigerung allein entscheidet nicht."
-          - text: "die Artikelprobe"
+            info: „gern, lieber“ lässt sich steigern, ist aber kein Adjektiv. Die Steigerung allein entscheidet
+              nicht.
+          - text: die Artikelprobe
             correct: false
-            info: "Die Artikelprobe trennt Nomen von anderen Wörtern, nicht Adjektiv von Adverb."
-          - text: "die Beugeprobe"
+            info: Die Artikelprobe trennt Nomen von anderen Wörtern, nicht Adjektiv von Adverb.
+          - text: die Beugeprobe
             correct: true
             info: "Richtig: „die gerne Katze“ geht nicht, auch nicht mit anderer Endung. Also ist „gern“ ein Adverb."
-        explanation: "Zwischen Adjektiv und Adverb entscheidet die Beugeprobe."
-      - type: "vue-component"
-        id: "voll-3"
-        component: "WortartenRegal"
+        explanation: Zwischen Adjektiv und Adverb entscheidet die Beugeprobe.
+      - type: vue-component
+        id: voll-3
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-neben", "personalpronomen", "faelle", "adverb-mitte"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - verbunden-neben
+            - personalpronomen
+            - faelle
+            - adverb-mitte
           anzahl: 16
           klein: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
+            - answer:
+                - artikel
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - konjunktion
+                - artikel
+                - nomen
+                - verb
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "konjunktion", "artikel", "nomen", "verb"]
+            - answer:
+                - nomen
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - konjunktion
+                - artikel
+                - nomen
+                - verb
               seed: 1
-      - type: "open-task"
-        id: "eigener-satz"
-        task: "Schreib einen langen Satz, in dem alle acht Wortarten vorkommen. Schreib danach unter jedes Wort seine Wortart und\ndie Probe, mit der du sie gefunden hast."
+      - type: open-task
+        id: eigener-satz
+        task: >-
+          Sam bittet dich, die Nachricht vor dem Abschicken zu prüfen. Vier Stellen stimmen nicht. Schreib sie richtig
+          auf und erkläre Sam zu jeder, welche Wortart dort mitspielt und wie du es geprüft hast.
+        material:
+          - type: text
+            text: >-
+              Sams Entwurf (ausgedacht): „Ich komme mit mein Hund, weil er will auch spielen. Bringst du der grüne
+              Ball mit? Vor dem Gewitter habe ich große angst.“
         points:
-          - text: "Nomen: Die Artikelprobe klappt. Verb: Die Konjugationsprobe klappt."
-            source: "/pronomen/volles-regal/#probe"
-          - text: "Adjektiv und Adverb hast du mit der Beugeprobe getrennt."
-            source: "/adjektive/adverbien/#probe"
-          - text: "Die Konjunktion verbindet zwei Teilsätze, und das Verb steht richtig."
-            source: "/konjunktionen/verb-wandert/#probe"
-          - text: "Das Pronomen steht für ein Nomen oder begleitet es."
-            source: "/pronomen/personalpronomen/#probe"
-          - text: "Alle acht Wortarten kommen vor."
-            kind: "form"
-        solution: "Zum Beispiel: „**Heute** (Adverb) **spielt** (Verb) **mein** (Pronomen) **kleiner** (Adjektiv) **Bruder** (Nomen)\n**auf** (Präposition) **der** (Artikel) **Wiese** (Nomen), **weil** (Konjunktion) **die** (Artikel) **Sonne** (Nomen)\n**scheint** (Verb).“ Proben: der Bruder, die Wiese, die Sonne (Artikelprobe); er spielt, sie scheint\n(Konjugationsprobe); der kleine Bruder (Beugeprobe: Adjektiv); die heute Sonne geht nicht (Adverb); nach „weil“\nsteht „scheint“ am Ende (unterordnende Konjunktion)."
-      - type: "text"
-        text: "Geschafft: Das Regal ist voll. Du kannst jedes Wort befragen und in sein Fach legen."
+          - text: >-
+              „mit meinem Hund“: „mit“ ist eine Präposition und verlangt den Dativ, „mein“ ist ein Pronomen, das
+              „Hund“ begleitet.
+            source: /faelle/praepositionen/#probe
+          - text: >-
+              „weil er auch spielen will“: „weil“ ist eine unterordnende Konjunktion, darum rückt das gebeugte Verb
+              „will“ ans Ende.
+            source: /konjunktionen/verb-wandert/#probe
+          - text: "„den grünen Ball“: Wen oder was bringst du mit? Akkusativ, mit Artikel, Adjektiv und Nomen."
+            source: /faelle/frageprobe/#probe
+          - text: "„Angst“: „die Angst“ passt, also ein Nomen und groß."
+            source: /nomen/nomen-finden/#probe
+        solution: >-
+          „Ich komme mit meinem Hund, weil er auch spielen will. Bringst du den grünen Ball mit? Vor dem Gewitter
+          habe ich große Angst.“ Die Präposition „mit“ verlangt den Dativ: meinem (Pronomen). „weil“ ist eine unterordnende
+          Konjunktion, das Verb „will“ steht am Ende. „Wen oder was bringst du mit?“ Den grünen Ball: Artikel, Adjektiv,
+          Nomen im Akkusativ. „die Angst“ passt, also ein Nomen.
+      - type: text
+        text: "Geschafft: Das Regal ist voll, und du kannst jedes Wort befragen."

@@ -162,8 +162,11 @@ function nachRegel(wort: string, esten?: boolean): string {
   return `${wort}${e}r, am ${wort}${mitE ? e : ""}sten`;
 }
 
-/** Drei Versuche, ein Wort zu steigern: nach der Regel, mit Umlaut (sonst mit anderem -sten), mit „mehr“. */
-export function unsinnSteigerung(wort: string): string[] {
+/**
+ * Drei Versuche, ein Wort zu steigern: nach der Regel, mit Umlaut (sonst mit anderem -sten), mit „mehr“. Bei Nomen und
+ * Verben ohne „mehr“ (`mitMehr`): „mehr Rosen, am meisten Rosen“ ist richtiges Deutsch.
+ */
+export function unsinnSteigerung(wort: string, mitMehr = true): string[] {
   const zisch = /(d|t|s|ß|x|z|sch)$/.test(wort);
   const m = /^(.*?)([aou])([^aeiouäöü]*e?)$/.exec(wort);
   const vorher = m?.[1] ?? "";
@@ -172,5 +175,6 @@ export function unsinnSteigerung(wort: string): string[] {
       ? nachRegel(`${vorher}${UMLAUT[m[2] ?? ""] ?? ""}${m[3] ?? ""}`)
       : nachRegel(wort, !zisch);
   const ohneE = wort.endsWith("e") ? `${wort}r, am ${wort.slice(0, -1)}sten` : nachRegel(wort, !zisch);
-  return [nachRegel(wort), umlaut, ohneE, `mehr ${wort}, am meisten ${wort}`];
+  const viertes = mitMehr ? `mehr ${wort}, am meisten ${wort}` : `${wort}erer, am ${wort}ersten`;
+  return [nachRegel(wort), umlaut, ohneE, viertes];
 }

@@ -1,184 +1,269 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Adjektive erkennen und steigern"
+title: Adjektive erkennen und steigern
 description: "Adjektive mit der Steigerungsprobe finden: Positiv, Komparativ, Superlativ."
-competencies: ["adjektiv-und-steigerung"]
+competencies:
+  - adjektiv-und-steigerung
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "groß, größer, am größten"
+  - type: text
+    text: >-
+      Verben sagen, was passiert. Willst du dein altes Rad verkaufen oder ein Tier beschreiben, brauchst du außerdem
+      Wörter, die sagen, **wie** etwas ist.
+  - type: section
+    id: einstieg
+    title: Die Anzeige
     blocks:
-      - type: "text"
-        text: "Ein neues Fach: **Adjektiv**. Adjektive sagen, wie etwas ist: die **gelbe** Banane. Viele kannst du steigern: gelb, gelber, am gelbsten."
-      - type: "vue-component"
-        id: "steig-einstieg"
-        component: "WortProbe"
+      - type: text
+        text: >-
+          Am Schwarzen Brett hängt (ausgedacht): „Verkaufe **Rad**: **leicht**, **schnell**, **verkaufe** nur an
+          nette Leute.“ Jemand kritzelt darunter: „Meins ist noch …er!“
+      - type: multiple-choice
+        id: anzeige-fund
+        text: Mit welchen fett gedruckten Wörtern kann man so angeben („noch …er“)?
+        options:
+          - text: leicht
+            correct: true
+            info: "Ja: „noch leichter“."
+          - text: schnell
+            correct: true
+            info: "Ja: „noch schneller“."
+          - text: Rad
+            correct: false
+            info: „noch rader“ gibt es nicht.
+          - text: verkaufe
+            correct: false
+            info: „noch verkaufer“ gibt es nicht.
+        explanation: Nur manche Wörter lassen sich steigern.
+  - type: section
+    id: probe
+    title: Wörter, die sagen, wie etwas ist
+    blocks:
+      - type: text
+        text: >-
+          „leicht“ und „schnell“ sagen, wie das Rad ist, und so ein Wort kann man meistens steigern: leicht, leichter,
+          am leichtesten. Zwischen Artikel und Nomen bekommt es eine Endung: das leicht**e** Rad.
+      - type: definition
+        term: Adjektiv
+        explanation: >-
+          Ein Wort, das sagt, wie etwas ist: groß, gelb, leise. Es steht zwischen Artikel und Nomen (die gelbe Banane)
+          oder nach „sein“ (die Banane ist gelb).
+      - type: definition
+        term: Steigerungsprobe
+        explanation: "Du versuchst, ein Wort zu steigern: gelb, gelber, am gelbsten. Geht das, ist es oft ein Adjektiv."
+      - type: table
+        caption: Wie heißen die drei Stufen?
+        header:
+          - Positiv
+          - Komparativ
+          - Superlativ
+        rows:
+          - - gelb
+            - gelber
+            - am gelbsten
+          - - klein
+            - kleiner
+            - am kleinsten
+          - - schnell
+            - schneller
+            - am schnellsten
+      - type: text
+        text: "**Merke: Willst du sagen, wie etwas ist, nimmst du ein Adjektiv.**"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: steig-einstieg
+        component: WortProbe
         props:
-          probe: "steigerung"
-          plaene: ["adjektiv-attribut"]
-          woerter: ["adjektiv", "nomen", "verb"]
-          schluesse: ["adjektiv", "rest"]
+          probe: steigerung
+          plaene:
+            - adjektiv-attribut
+          woerter:
+            - adjektiv
+            - nomen
+            - verb
+          schluesse:
+            - adjektiv
+            - rest
           klein: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "rest"
+                ergebnis: nein
+                schluss: rest
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "adjektiv"
+                ergebnis: nein
+                schluss: adjektiv
               seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Die Steigerungsprobe"
-    blocks:
-      - type: "definition"
-        term: "Adjektiv"
-        explanation: "Ein Wort, das sagt, wie etwas ist: groß, gelb, leise. Es steht zwischen Artikel und Nomen (die gelbe Banane) oder nach „sein“ (die Banane ist gelb)."
-      - type: "definition"
-        term: "Steigerungsprobe"
-        explanation: "Du versuchst, ein Wort zu steigern: gelb, gelber, am gelbsten. Geht das, ist es oft ein Adjektiv."
-      - type: "table"
-        caption: "Die drei Stufen"
-        header: ["Positiv", "Komparativ", "Superlativ"]
-        rows:
-          - ["gelb", "gelber", "am gelbsten"]
-          - ["klein", "kleiner", "am kleinsten"]
-          - ["schnell", "schneller", "am schnellsten"]
-      - type: "text"
-        text: "Zwischen Artikel und Nomen bekommt das Adjektiv eine Endung: die gelb**e** Banane, mit der gelb**en** Banane."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
-    blocks:
-      - type: "vue-component"
-        id: "adj-regal"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: adj-regal
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv"]
-          plaene: ["adjektiv-attribut"]
-          markieren: ["nomen", "verb", "adjektiv", "artikel"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - praeposition
+            - verb
+            - adjektiv
+          plaene:
+            - adjektiv-attribut
+          markieren:
+            - nomen
+            - verb
+            - adjektiv
+            - artikel
           anzahl: 7
           klein: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "adjektiv", "nomen", "verb", "artikel", "nomen"]
+            - answer:
+                - artikel
+                - adjektiv
+                - nomen
+                - verb
+                - artikel
+                - nomen
               seed: 1
           rejected:
-            - answer: ["nomen", "adjektiv", "nomen", "verb", "artikel", "nomen"]
+            - answer:
+                - nomen
+                - adjektiv
+                - nomen
+                - verb
+                - artikel
+                - nomen
               seed: 1
-      - type: "vue-component"
-        id: "stufe"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: stufe
+        component: WortartenRegal
         props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["adjektiv-sein"]
-          frage: "stufe"
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - adjektiv-sein
+          frage: stufe
           anzahl: 1
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["komparativ"]
+            - answer:
+                - komparativ
               seed: 1
           rejected:
-            - answer: ["positiv"]
+            - answer:
+                - positiv
               seed: 1
-      - type: "matching"
-        id: "stufen"
-        text: "In welcher Stufe steht das Adjektiv? Ordne jeden Satz zu."
+      - type: matching
+        id: stufen
+        text: In welcher Stufe steht das Adjektiv? Ordne jeden Satz zu.
         pairs:
-          - left: "Der Igel ist stachelig."
-            right: "Positiv"
-          - left: "Der Kaktus ist noch stacheliger."
-            right: "Komparativ"
-          - left: "Am lautesten singt die Kuh."
-            right: "Superlativ"
+          - left: Der Igel ist stachelig.
+            right: Positiv
+          - left: Der Kaktus ist noch stacheliger.
+            right: Komparativ
+          - left: Am lautesten singt die Kuh.
+            right: Superlativ
         explanation: "„stachelig“: Positiv, die Grundform. „stacheliger“: Komparativ. „am lautesten“: Superlativ."
-      - type: "vue-component"
-        id: "steigerung"
-        component: "WortProbe"
+      - type: vue-component
+        id: steigerung
+        component: WortProbe
         props:
-          probe: "steigerung"
-          plaene: ["adjektiv-attribut", "adjektiv-attribut", "nominal"]
-          woerter: ["adjektiv", "verb"]
-          schluesse: ["adjektiv", "rest"]
+          probe: steigerung
+          plaene:
+            - adjektiv-attribut
+            - adjektiv-attribut
+            - nominal
+          woerter:
+            - adjektiv
+            - verb
+          schluesse:
+            - adjektiv
+            - rest
           klein: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
             - answer:
-                ergebnis: "nein"
-                schluss: "rest"
+                ergebnis: nein
+                schluss: rest
               seed: 1
           rejected:
             - answer:
-                ergebnis: "nein"
-                schluss: "adjektiv"
+                ergebnis: nein
+                schluss: adjektiv
               seed: 1
-      - type: "text"
-        text: "Auf der nächsten Seite vergleichst du mit „als“ und „wie“."
+      - type: text
+        text: Beim Angeben wird verglichen. Das geht oft schief, und darum probierst du es als Nächstes.

@@ -1,200 +1,286 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Nomen deklinieren"
+title: Nomen deklinieren
 description: "Eine Nominalgruppe in den verlangten Fall setzen: der Kaktus, des Kaktus, dem Kaktus, den Kaktus."
-competencies: ["kasus"]
+competencies:
+  - kasus
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Welche Form passt?"
+  - type: text
+    text: >-
+      Fälle erkennen kannst du. Beim Schreiben musst du sie selbst setzen: In einer Nachricht an deinen Trainer
+      fällt eine falsche Form sofort auf.
+  - type: section
+    id: einstieg
+    title: Eine Nachricht vom Sportplatz
     blocks:
-      - type: "text"
-        text: "Im Satz fehlt eine Nominalgruppe. Welche Form passt in die Lücke? Frag mit dem Verb."
-      - type: "vue-component"
-        id: "fall-einstieg"
-        component: "WortartenRegal"
-        props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal"]
-          frage: "fall"
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: "dem Nachbarn"
-              seed: 1
-          rejected:
-            - answer: "dem Nachbar"
-              seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Artikel und Nomen ändern sich mit dem Fall"
+      - type: text
+        text: "Emre schreibt an Jonas (ausgedacht): „Ich habe **dem Trainer der** Ball zurückgegeben.“"
+      - type: single-choice
+        id: nachricht-fehler
+        text: Ein Wort passt nicht. Wie muss „der Ball“ heißen?
+        options:
+          - text: dem Ball
+            correct: false
+            info: "Dann hätte der Ball etwas bekommen. Frag: Wen oder was hat Emre zurückgegeben?"
+          - text: den Ball
+            correct: true
+            info: "Richtig: Wen oder was hat Emre zurückgegeben? Den Ball."
+          - text: des Balls
+            correct: false
+            info: „des“ fragt man mit „Wessen?“. Das passt hier nicht.
+        explanation: „der Ball“ ist die Form für „Wer oder was?“, hier aber wird der Ball zurückgegeben.
+  - type: section
+    id: probe
+    title: Der Artikel folgt der Frage
     blocks:
-      - type: "definition"
-        term: "deklinieren"
-        explanation: "Ein Nomen mit seinem Begleiter in einen Fall setzen. Dabei ändert sich vor allem der Artikel: der Hund, des Hundes, dem Hund, den Hund."
-      - type: "table"
-        caption: "Drei Nomen in vier Fällen (Singular und Plural)"
-        header: ["Fall", "der Hund", "die Hunde", "der Löwe"]
+      - type: text
+        text: >-
+          „Wen oder was habe ich zurückgegeben?“ Das ist die Frage nach dem Akkusativ. Deshalb heißt es „den Ball“.
+          Meistens ändert sich nur der Artikel. Manchmal ändert sich auch das Nomen: im Genitiv (des Hundes), im
+          Dativ Plural (den Hunden) und bei Wörtern wie „der Löwe“ (den Löwen).
+      - type: definition
+        term: deklinieren
+        explanation: Ein Nomen mit seinem Begleiter in einen Fall setzen.
+      - type: table
+        caption: Wie sehen die vier Fälle aus?
+        header:
+          - Fall
+          - der Hund
+          - die Hunde
+          - der Löwe
         rows:
-          - ["Nominativ", "der Hund", "die Hunde", "der Löwe"]
-          - ["Genitiv", "des Hundes", "der Hunde", "des Löwen"]
-          - ["Dativ", "dem Hund", "den Hunden", "dem Löwen"]
-          - ["Akkusativ", "den Hund", "die Hunde", "den Löwen"]
-      - type: "note"
-        title: "Merke"
-        blocks:
-          - type: "text"
-            text: "Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s endet: den Hunden, den Kindern, aber den Omas. Manche Nomen wie „der Löwe“ enden außer im Nominativ Singular auf -n: den Löwen, dem Löwen."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
+          - - Nominativ
+            - der Hund
+            - die Hunde
+            - der Löwe
+          - - Genitiv
+            - des Hundes
+            - der Hunde
+            - des Löwen
+          - - Dativ
+            - dem Hund
+            - den Hunden
+            - dem Löwen
+          - - Akkusativ
+            - den Hund
+            - die Hunde
+            - den Löwen
+      - type: text
+        text: |
+          Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s endet: den Kindern, aber den Omas.
+
+          **Merke: Erst fragen, dann den Artikel setzen.**
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
-      - type: "vue-component"
-        id: "fall-bilden"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: fall-einstieg
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne"]
-          frage: "fall"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+          frage: fall
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "dem Nachbarn"
+            - answer: dem Nachbarn
               seed: 1
           rejected:
-            - answer: "dem Nachbar"
+            - answer: dem Nachbar
               seed: 1
-      - type: "vue-component"
-        id: "fall-tippen"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: fall-bilden
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne", "nominal"]
-          frage: "fall"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - faelle-ohne
+          frage: fall
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: dem Nachbarn
+              seed: 1
+          rejected:
+            - answer: dem Nachbar
+              seed: 1
+      - type: vue-component
+        id: fall-tippen
+        component: WortartenRegal
+        props:
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - faelle-ohne
+            - nominal
+          frage: fall
           tippen: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "dem Nachbarn"
+            - answer: dem Nachbarn
               seed: 1
           rejected:
-            - answer: "dem Nachbar"
+            - answer: dem Nachbar
               seed: 1
-      - type: "single-choice"
-        id: "genitiv-affe"
-        text: "„Das ist die Banane ___.“ (der Affe) Welche Form passt?"
+      - type: single-choice
+        id: genitiv-affe
+        text: „Das ist die Banane ___.“ (der Affe) Welche Form passt?
         options:
-          - text: "des Affes"
+          - text: des Affes
             correct: false
-            info: "„Affe“ endet im Genitiv auf -n, wie „Löwe“: des Löwen, des Affen."
-          - text: "des Affen"
+            info: „Affe“ gehört zu den Nomen wie „Löwe“. Schau in der Tabelle nach dem Genitiv.
+          - text: des Affen
             correct: true
             info: "Richtig: Wessen Banane? Die Banane des Affen. „Affe“ geht wie „Löwe“."
-          - text: "der Affe"
+          - text: der Affe
             correct: false
             info: "„der Affe“ ist Nominativ. Frag: Wessen Banane? Dann steht der Genitiv."
-          - text: "dem Affen"
+          - text: dem Affen
             correct: false
             info: "„dem Affen“ ist Dativ. Frag: Wessen Banane? Dann steht der Genitiv."
-        explanation: "Wessen Banane? Des Affen. Nomen wie „Affe“ und „Löwe“ enden außer im Nominativ Singular auf -n."
-      - type: "vue-component"
-        id: "kasus-2"
-        component: "WortartenRegal"
+        explanation: Wessen Banane? Des Affen. Nomen wie „Affe“ und „Löwe“ enden außer im Nominativ Singular auf
+          -n.
+      - type: vue-component
+        id: kasus-2
+        component: WortartenRegal
         props:
-          modus: "merkmal"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["faelle-ohne", "nominal"]
-          frage: "kasus"
+          modus: merkmal
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - faelle-ohne
+            - nominal
+          frage: kasus
           anzahl: 4
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["nom", "dat", "akk"]
+            - answer:
+                - nom
+                - dat
+                - akk
               seed: 1
           rejected:
-            - answer: ["gen", "dat", "akk"]
+            - answer:
+                - gen
+                - dat
+                - akk
               seed: 1
-      - type: "multiple-choice"
-        id: "dativ-formen"
-        text: "Welche Nominalgruppen stehen im Dativ?"
+      - type: multiple-choice
+        id: dativ-formen
+        text: Welche Nominalgruppen stehen im Dativ?
         options:
-          - text: "des Pferdes"
+          - text: des Pferdes
             correct: false
             info: "„des“ und -es zeigen den Genitiv: Wessen? Des Pferdes."
-          - text: "die Katze"
+          - text: die Katze
             correct: false
-            info: "„die Katze“ ist Nominativ oder Akkusativ. Im Dativ heißt es „der Katze“."
-          - text: "dem Igel"
+            info: „die Katze“ ist Nominativ oder Akkusativ. Im Dativ heißt es „der Katze“.
+          - text: dem Igel
             correct: true
             info: "„dem“ zeigt den Dativ: Wem? Dem Igel."
-          - text: "den Kindern"
+          - text: den Kindern
             correct: true
             info: "Dativ Plural: „den“ und das -n am Nomen. Wem? Den Kindern."
-          - text: "den Igel"
+          - text: den Igel
             correct: false
             info: "„den Igel“ ist Akkusativ Singular: Wen? Den Igel."
-        explanation: "Im Dativ heißen die Artikel „dem“, „der“ und im Plural „den“ mit -n am Nomen."
-      - type: "text"
-        text: "Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein neues Fach: die Präposition."
+        explanation: Im Dativ heißen die Artikel „dem“, „der“ und im Plural „den“ mit -n am Nomen.
+      - type: text
+        text: >-
+          Die Fälle hängen nicht nur am Verb. Manche kleine Wörter bestimmen sie selbst. Die kommen als Nächstes.

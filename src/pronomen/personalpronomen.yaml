@@ -1,188 +1,295 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Personalpronomen"
+title: Personalpronomen
 description: "Ein Nomen durch ein Personalpronomen ersetzen: der Pinguin → er, dem Pinguin → ihm."
-competencies: ["pronomen"]
+competencies:
+  - pronomen
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Er, sie, es"
+  - type: text
+    text: >-
+      **Erinnerung (Kapitel 1):** Jedes Nomen hat ein Genus und einen Numerus. Sätze verbinden kannst du. Trotzdem
+      klingt es zäh, wenn in jedem Satz wieder „der Hund“ steht. So erzählt niemand.
+  - type: section
+    id: einstieg
+    title: Immer wieder „der Hund“
     blocks:
-      - type: "text"
-        text: "**Erinnerung (Kapitel 1):** Jedes Nomen hat ein Genus (der, die, das) und einen Numerus (Singular, Plural).\n\n„Der Pinguin sucht einen Hut. **Er** findet **ihn** im Schrank.“ Statt „der Pinguin“ steht im zweiten Satz „er“,\nstatt „einen Hut“ steht „ihn“. Diese Wörter stehen für ein Nomen. Sie heißen **Pronomen**. Das letzte Fach öffnet sich."
-      - type: "vue-component"
-        id: "pron-einstieg"
-        component: "WortartenRegal"
+      - type: text
+        text: „Der Hund sucht den Ball. Der Hund findet den Ball unter dem Sofa. Der Hund bringt den Ball zu Oma.“
+      - type: single-choice
+        id: besser-erzaehlen
+        text: Wie klingt der zweite Satz am besten?
+        options:
+          - text: „Es findet es unter dem Sofa.“
+            correct: false
+            info: „es“ passt zu einem Neutrum. „Hund“ und „Ball“ sind Maskulinum.
+          - text: „Er findet ihn unter dem Sofa.“
+            correct: true
+            info: "Richtig: „er“ für den Hund, „ihn“ für den Ball."
+          - text: „Er findet er unter dem Sofa.“
+            correct: false
+            info: Wen oder was findet er? Dafür braucht es eine andere Form als für „Wer oder was?“.
+        explanation: Zwei kleine Wörter vertreten die Nomen.
+  - type: section
+    id: probe
+    title: Wörter, die ein Nomen vertreten
+    blocks:
+      - type: text
+        text: >-
+          „er“ steht für „der Hund“, „ihn“ für „den Ball“. So ein Wort übernimmt Genus und Numerus seines Nomens
+          und steht in dem Fall, den der Satz verlangt. Darum heißt es „ihn“ und nicht „er“.
+      - type: definition
+        term: Pronomen
+        explanation: "Ein Wort, das für ein Nomen steht oder es begleitet: er, ihn, mein, dieser."
+      - type: definition
+        term: Personalpronomen
+        explanation: "Ein Pronomen, das für eine Person oder Sache steht: ich, du, er, sie, es, wir, ihr, sie."
+      - type: definition
+        term: Ersatzprobe
+        explanation: >-
+          Du ersetzt eine Wortgruppe durch ein Pronomen (oder umgekehrt). Kannst du „er“ durch „der Hund“ ersetzen,
+          ist „er“ ein Pronomen.
+      - type: table
+        caption: Welche Form passt in welchem Fall?
+        header:
+          - Fall
+          - Singular (der / die / das)
+          - Plural
+        rows:
+          - - Nominativ
+            - er / sie / es
+            - sie
+          - - Dativ
+            - ihm / ihr / ihm
+            - ihnen
+          - - Akkusativ
+            - ihn / sie / es
+            - sie
+      - type: text
+        text: "**Merke: Das Pronomen richtet sich nach dem Nomen, das es vertritt.**"
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: pron-einstieg
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["personalpronomen"]
-          markieren: ["pronomen", "nomen", "verb", "artikel"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - personalpronomen
+          markieren:
+            - pronomen
+            - nomen
+            - verb
+            - artikel
           anzahl: 6
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "nomen", "pronomen", "pronomen"]
+            - answer:
+                - artikel
+                - nomen
+                - verb
+                - nomen
+                - pronomen
+                - pronomen
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "nomen", "pronomen", "pronomen"]
+            - answer:
+                - nomen
+                - nomen
+                - verb
+                - nomen
+                - pronomen
+                - pronomen
               seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Die Ersatzprobe"
-    blocks:
-      - type: "definition"
-        term: "Pronomen"
-        explanation: "Ein Wort, das für ein Nomen steht oder es begleitet: er, ihn, mein, dieser."
-      - type: "definition"
-        term: "Personalpronomen"
-        explanation: "Ein Pronomen, das für eine Person oder Sache steht: ich, du, er, sie, es, wir, ihr, sie."
-      - type: "definition"
-        term: "Ersatzprobe"
-        explanation: "Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe. Umgekehrt: Kannst du „er“ durch „der Hund“ ersetzen, ist „er“ ein Pronomen."
-      - type: "table"
-        caption: "Personalpronomen in der 3. Person"
-        header: ["Fall", "Singular (m / f / n)", "Plural"]
-        rows:
-          - ["Nominativ", "er / sie / es", "sie"]
-          - ["Dativ", "ihm / ihr / ihm", "ihnen"]
-          - ["Akkusativ", "ihn / sie / es", "sie"]
-      - type: "text"
-        text: "Das Pronomen übernimmt Genus und Numerus seines Nomens und steht im selben Fall: dem Pinguin → ihm."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
-    blocks:
-      - type: "vue-component"
-        id: "ersatz"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: ersatz
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal", "faelle-ohne"]
-          frage: "ersatz"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+            - faelle-ohne
+          frage: ersatz
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "ihm"
+            - answer: ihm
               seed: 1
           rejected:
-            - answer: "sie"
+            - answer: sie
               seed: 1
-      - type: "single-choice"
-        id: "ihn"
-        text: "„Die Oma ruft den Hund. Sie ruft ___ zum Essen.“ Welches Pronomen passt?"
+      - type: single-choice
+        id: ihn
+        text: „Die Oma ruft den Hund. Sie ruft ___ zum Essen.“ Welches Pronomen passt?
         options:
-          - text: "es"
+          - text: es
             correct: false
-            info: "„es“ passt zu einem Neutrum. „Hund“ ist ein Maskulinum → ihn."
-          - text: "ihn"
+            info: „es“ passt zu einem Neutrum. Welches Genus hat „Hund“?
+          - text: ihn
             correct: true
             info: "Richtig: den Hund (Akkusativ, Maskulinum) → ihn."
-          - text: "ihm"
+          - text: ihm
             correct: false
-            info: "„ihm“ ist Dativ. Frag: Wen ruft die Oma? Den Hund → ihn."
-          - text: "er"
+            info: "Das ist die Dativ-Form. Frag: Wen oder was ruft die Oma?"
+          - text: er
             correct: false
-            info: "„er“ ist Nominativ. „den Hund“ steht im Akkusativ → ihn."
+            info: Das ist die Form für „Wer oder was?“. Hier wird aber der Hund gerufen.
         explanation: "Das Pronomen übernimmt Genus, Numerus und Fall: den Hund → ihn."
-      - type: "vue-component"
-        id: "pron-regal"
-        component: "WortartenRegal"
+      - type: vue-component
+        id: pron-regal
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["personalpronomen", "nominal"]
-          markieren: ["pronomen", "nomen", "verb", "artikel"]
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - personalpronomen
+            - nominal
+          markieren:
+            - pronomen
+            - nomen
+            - verb
+            - artikel
           anzahl: 7
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "artikel", "nomen", "pronomen", "pronomen"]
+            - answer:
+                - artikel
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - pronomen
+                - pronomen
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "artikel", "nomen", "pronomen", "pronomen"]
+            - answer:
+                - nomen
+                - nomen
+                - verb
+                - artikel
+                - nomen
+                - pronomen
+                - pronomen
               seed: 1
-      - type: "true-false"
-        id: "ihnen"
-        text: "„Ich helfe den Kindern.“ wird zu „Ich helfe ihnen.“"
+      - type: true-false
+        id: ihnen
+        text: „Ich helfe den Kindern.“ wird zu „Ich helfe ihnen.“
         answer: true
-        explanation: "„den Kindern“ ist Dativ Plural. Das passende Pronomen ist „ihnen“."
-      - type: "vue-component"
-        id: "ersatz-tippen"
-        component: "WortartenRegal"
+        explanation: „den Kindern“ ist Dativ Plural. Das passende Pronomen ist „ihnen“.
+      - type: vue-component
+        id: ersatz-tippen
+        component: WortartenRegal
         props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["nominal", "faelle-ohne"]
-          frage: "ersatz"
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - nominal
+            - faelle-ohne
+          frage: ersatz
           tippen: true
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: "ihm"
+            - answer: ihm
               seed: 1
           rejected:
-            - answer: "sie"
+            - answer: sie
               seed: 1
-      - type: "text"
-        text: "Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite."
+      - type: text
+        text: Pronomen können ein Nomen auch begleiten. Das brauchst du, wenn zwei Dinge gleich aussehen.

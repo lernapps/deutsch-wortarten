@@ -1,172 +1,301 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Sätze verbinden"
+title: Sätze verbinden
 description: "Zwei Sätze mit einer passenden Konjunktion verbinden: Grund, Gegensatz, Bedingung, Zeit."
-competencies: ["konjunktionen"]
+competencies:
+  - konjunktionen
 blocks:
-  - type: "section"
-    id: "einstieg"
-    title: "Was soll die Verbindung sagen?"
+  - type: text
+    text: >-
+      Die Stellung des Verbs kennst du. Das Verbindungswort sagt aber auch, wie zwei Sätze zusammenhängen. Nimmst
+      du das falsche, schreibst du das Gegenteil von dem, was du meinst.
+  - type: section
+    id: einstieg
+    title: Wer mag Regen?
     blocks:
-      - type: "text"
-        text: "Eine Konjunktion verbindet nicht nur. Sie sagt auch, wie die Sätze zusammenhängen: Ist es ein Grund? Ein Gegensatz? Eine Bedingung? Eine Zeit?"
-      - type: "vue-component"
-        id: "konj-einstieg"
-        component: "WortartenRegal"
-        props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-gg-unter"]
-          frage: "konjunktion"
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: "weil"
-              seed: 1
-          rejected:
-            - answer: "wenn"
-              seed: 1
-  - type: "section"
-    id: "probe"
-    title: "Konjunktionen und ihre Bedeutung"
-    blocks:
-      - type: "table"
-        caption: "Was eine Konjunktion ausdrückt"
-        header: ["Bedeutung", "Konjunktionen", "Beispiel"]
-        rows:
-          - ["Grund", "weil, denn", "Ich lache, weil der Hund tanzt."]
-          - ["Gegensatz", "aber", "Ich bin müde, aber ich lache."]
-          - ["Einräumung: etwas geschieht trotzdem", "obwohl", "Ich lache, obwohl ich müde bin."]
-          - ["Bedingung", "wenn", "Ich lache, wenn der Hund tanzt."]
-          - ["Zeit", "bevor, nachdem, als", "Ich lache, bevor der Hund tanzt."]
-          - ["Inhalt: was jemand sagt oder fragt", "dass, ob", "Ich weiß, dass er tanzt. Ich frage, ob er tanzt."]
-      - type: "text"
-        text: "„weil“ und „denn“ sagen beide einen Grund. Nach „weil“ steht das Verb aber am Ende, nach „denn“ an zweiter Stelle. „dass“ steht nach Verben wie „sagen“, „glauben“, „wissen“. „ob“ steht, wenn eine Frage offen ist: „Ich frage, ob …“."
-  - type: "section"
-    id: "uebung"
-    title: "Übung"
-    blocks:
-      - type: "vue-component"
-        id: "konj-bilden"
-        component: "WortartenRegal"
-        props:
-          modus: "bilden"
-          faecher: ["nomen", "artikel", "verb", "adjektiv", "pronomen", "adverb", "praeposition", "konjunktion"]
-          plaene: ["verbunden-gg-unter", "verbunden-gg-neben"]
-          frage: "konjunktion"
-          nomen:
-            data: "nomen"
-          verben:
-            data: "verben"
-          adjektive:
-            data: "adjektive"
-          adverbien:
-            data: "adverbien"
-          praepositionen:
-            data: "praepositionen"
-          konjunktionen:
-            data: "konjunktionen"
-          bauplaene:
-            data: "bauplaene"
-          texte:
-            data: "meldungen"
-        examples:
-          accepted:
-            - answer: "weil"
-              seed: 1
-          rejected:
-            - answer: "wenn"
-              seed: 1
-      - type: "matching"
-        id: "bedeutung"
-        text: "Was drückt die Konjunktion aus?"
-        pairs:
-          - left: "weil"
-            right: "Grund"
-          - left: "obwohl"
-            right: "Einräumung (trotzdem)"
-          - left: "wenn"
-            right: "Bedingung"
-          - left: "bevor"
-            right: "Zeit"
-        explanation: "weil: Grund; obwohl: Einräumung, also ein Gegensatz mit „trotzdem“; wenn: Bedingung; bevor: Zeit."
-      - type: "single-choice"
-        id: "dass-ob"
-        text: "„Die Kuh fragt, ___ das Sofa tanzt.“ Was passt?"
+      - type: text
+        text: |
+          Ida schreibt: „Ich bin zum Training gegangen, **weil** es geregnet hat.“
+          Pia schreibt: „Ich bin zum Training gegangen, **obwohl** es geregnet hat.“
+      - type: single-choice
+        id: regen
+        text: Wer von beiden geht bei Regen lieber zum Training?
         options:
-          - text: "ob"
+          - text: Pia, denn bei ihr regnet es auch.
+            correct: false
+            info: "„obwohl“ sagt: Der Regen spricht dagegen, sie geht trotzdem."
+          - text: Ida, denn für sie ist der Regen ein Grund.
             correct: true
-            info: "Richtig. Nach „fragen“ steht „ob“."
-          - text: "dass"
+            info: "Richtig: „weil“ macht den Regen zum Grund."
+          - text: Beide gleich, der Satz ist derselbe.
             correct: false
-            info: "„dass“ steht nach Verben wie „sagen“ oder „glauben“. Nach „fragen“ passt „ob“."
-          - text: "denn"
+            info: Nur ein Wort ist anders, und der Sinn dreht sich.
+        explanation: Ein Wort ändert die Bedeutung.
+  - type: section
+    id: probe
+    title: Erst überlegen, was du sagen willst
+    blocks:
+      - type: text
+        text: >-
+          „weil“ nennt einen Grund, „obwohl“ sagt, dass etwas trotzdem geschieht. Zu jeder Bedeutung gibt es passende
+          Wörter, und die Art des Wortes entscheidet, wo das Verb steht.
+      - type: table
+        caption: Was teilt die Konjunktion mit?
+        header:
+          - Bedeutung
+          - Verb am Ende
+          - Verb an 2. Stelle
+        rows:
+          - - Grund
+            - weil
+            - denn
+          - - Gegensatz („trotzdem“)
+            - obwohl
+            - aber
+          - - Bedingung
+            - wenn
+            - –
+          - - Zeit
+            - bevor, nachdem, als
+            - –
+      - type: text
+        text: |
+          „dass“ und „ob“ sagen nichts davon. Sie leiten ein, was jemand sagt oder fragt: „Ich weiß, dass er kommt.“ „dass“ steht nach „sagen“, „glauben“, „wissen“. „ob“ steht, wenn eine Frage offen ist: „Ich frage, ob er kommt.“
+
+          **Merke: Erst den Zusammenhang klären, dann das Wort wählen.**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: jacke-wahl
+        text: „Ich gehe ohne Jacke, ___ es kalt ist.“ Was passt?
+        options:
+          - text: weil
             correct: false
-            info: "Nach „denn“ stünde das Verb an zweiter Stelle. Hier steht es am Ende."
-        explanation: "Eine Frage leitest du mit „ob“ ein: Sie fragt, ob …"
-      - type: "ordering"
-        id: "weil-ordnen"
-        text: "Verbinde „Wir bleiben drinnen.“ und „Es regnet heute.“ mit „weil“. Bring den Nebensatz in die richtige Reihenfolge: „Wir bleiben drinnen, …“"
-        items: ["weil", "es", "heute", "regnet"]
-        explanation: "Nach „weil“ rückt das gebeugte Verb ans Ende: …, weil es heute regnet."
-      - type: "vue-component"
-        id: "konj-alle"
-        component: "WortartenRegal"
+            info: Ist Kälte ein Grund, die Jacke wegzulassen, oder spricht sie dagegen?
+          - text: obwohl
+            correct: true
+            info: "Richtig: Die Kälte spricht dagegen, trotzdem geht es ohne Jacke."
+          - text: wenn
+            correct: false
+            info: "Der Satz nennt keine Bedingung: Es ist jetzt kalt."
+        explanation: "Frag: Spricht das Zweite dafür oder dagegen?"
+      - type: single-choice
+        id: ruf-an
+        text: „Ruf mich an, ___ du angekommen bist.“ Was passt?
+        options:
+          - text: wenn
+            correct: true
+            info: "Richtig: Erst ankommen, dann anrufen. Das ist eine Bedingung."
+          - text: obwohl
+            correct: false
+            info: Ankommen spricht nicht gegen das Anrufen.
+          - text: bevor
+            correct: false
+            info: Dann käme der Anruf vor der Ankunft. Lies die Bitte noch einmal.
+        explanation: Überleg zuerst, wie die beiden Teile zusammenhängen.
+      - type: vue-component
+        id: konj-einstieg
+        component: WortartenRegal
         props:
-          modus: "wortart"
-          faecher: ["nomen", "artikel", "praeposition", "verb", "adjektiv", "adverb", "konjunktion"]
-          plaene: ["verbunden-unter", "verbunden-ob"]
-          markieren: ["konjunktion", "verb", "nomen", "artikel", "adverb"]
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - verbunden-gg-unter
+          frage: konjunktion
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: weil
+              seed: 1
+          rejected:
+            - answer: wenn
+              seed: 1
+      - type: vue-component
+        id: konj-bilden
+        component: WortartenRegal
+        props:
+          modus: bilden
+          faecher:
+            - nomen
+            - artikel
+            - verb
+            - adjektiv
+            - pronomen
+            - adverb
+            - praeposition
+            - konjunktion
+          plaene:
+            - verbunden-gg-unter
+            - verbunden-gg-neben
+          frage: konjunktion
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: weil
+              seed: 1
+          rejected:
+            - answer: wenn
+              seed: 1
+      - type: matching
+        id: bedeutung
+        text: Was drückt die Konjunktion aus?
+        pairs:
+          - left: weil
+            right: Grund
+          - left: obwohl
+            right: Gegensatz („trotzdem“)
+          - left: wenn
+            right: Bedingung
+          - left: bevor
+            right: Zeit
+        explanation: "weil: Grund; obwohl: Gegensatz, etwas geschieht trotzdem; wenn: Bedingung; bevor: Zeit."
+      - type: single-choice
+        id: dass-ob
+        text: „Oma fragt, ___ du am Samstag kommst.“ Was passt?
+        options:
+          - text: ob
+            correct: true
+            info: Richtig. Nach „fragen“ steht „ob“.
+          - text: dass
+            correct: false
+            info: „dass“ leitet ein, was jemand sagt oder weiß. Hier ist noch etwas offen.
+          - text: denn
+            correct: false
+            info: Nach „denn“ stünde das Verb an zweiter Stelle. Hier steht es am Ende.
+        explanation: "Eine Frage leitest du mit „ob“ ein: Sie fragt, ob …"
+      - type: ordering
+        id: weil-ordnen
+        text: >-
+          Verbinde „Wir bleiben drinnen.“ und „Es regnet heute.“ mit „weil“. Bring den Nebensatz in die richtige
+          Reihenfolge: „Wir bleiben drinnen, …“
+        items:
+          - weil
+          - es
+          - heute
+          - regnet
+        explanation: "Nach „weil“ rückt das gebeugte Verb ans Ende: …, weil es heute regnet."
+      - type: vue-component
+        id: konj-alle
+        component: WortartenRegal
+        props:
+          modus: wortart
+          faecher:
+            - nomen
+            - artikel
+            - praeposition
+            - verb
+            - adjektiv
+            - adverb
+            - konjunktion
+          plaene:
+            - verbunden-unter
+            - verbunden-ob
+          markieren:
+            - konjunktion
+            - verb
+            - nomen
+            - artikel
+            - adverb
           anzahl: 7
           nomen:
-            data: "nomen"
+            data: nomen
           verben:
-            data: "verben"
+            data: verben
           adjektive:
-            data: "adjektive"
+            data: adjektive
           adverbien:
-            data: "adverbien"
+            data: adverbien
           praepositionen:
-            data: "praepositionen"
+            data: praepositionen
           konjunktionen:
-            data: "konjunktionen"
+            data: konjunktionen
           bauplaene:
-            data: "bauplaene"
+            data: bauplaene
           texte:
-            data: "meldungen"
+            data: meldungen
         examples:
           accepted:
-            - answer: ["artikel", "nomen", "verb", "nomen", "konjunktion", "nomen", "verb"]
+            - answer:
+                - artikel
+                - nomen
+                - verb
+                - nomen
+                - konjunktion
+                - nomen
+                - verb
               seed: 1
           rejected:
-            - answer: ["nomen", "nomen", "verb", "nomen", "konjunktion", "nomen", "verb"]
+            - answer:
+                - nomen
+                - nomen
+                - verb
+                - nomen
+                - konjunktion
+                - nomen
+                - verb
               seed: 1
-      - type: "open-task"
-        id: "verbinden-text"
-        task: "Schreib einen kurzen Text (vier bis sechs Sätze) über einen Ausflug. Verbinde Sätze mit mindestens vier verschiedenen\nKonjunktionen, zwei nebenordnenden und zwei unterordnenden."
+      - type: open-task
+        id: verbinden-text
+        task: >-
+          Oma hat am Samstag Geburtstag und fragt, wann du kommst. Schreib ihr drei bis vier Sätze nach deinem Zettel:
+          warum du später kommst, dass du trotz Knie mitspielst und was passiert, falls das Turnier länger dauert.
+          Erkläre danach an einem deiner Sätze, wo das Verb steht und warum.
+        material:
+          - type: text
+            text: >-
+              Dein Zettel (ausgedacht): „Samstag: Fußballturnier 13 bis 16 Uhr. Omas Feier ab 15 Uhr. Knie tut noch
+              etwas weh. Turnier kann länger dauern.“
         points:
-          - text: "Nach „weil“, „dass“, „ob“, „wenn“, „obwohl“ steht das gebeugte Verb am Ende."
-            source: "/konjunktionen/verb-wandert/#probe"
-          - text: "Nach „und“, „oder“, „aber“, „denn“ bleibt das gebeugte Verb an zweiter Stelle."
-            source: "/konjunktionen/verb-wandert/#probe"
-          - text: "Jede Konjunktion sagt, was du meinst: Grund, Gegensatz, Bedingung, Zeit."
-            source: "/konjunktionen/saetze-verbinden/#probe"
-          - text: "Zwischen den verbundenen Sätzen steht ein Komma, wie in allen Beispielen dieser Seite (…, weil …)."
-            kind: "form"
-        solution: "Zum Beispiel: „Wir fahren an den See, **weil** die Sonne scheint. Ich nehme mein Buch mit, **aber** ich lese nicht.\nWir baden, **obwohl** das Wasser kalt ist. Mama fragt, **ob** wir Hunger haben, **denn** es ist schon Mittag.“\nweil, obwohl, ob: unterordnend, das Verb steht am Ende (scheint, ist, haben). aber, denn: nebenordnend, das Verb\nbleibt an zweiter Stelle (lese, ist)."
-      - type: "text"
-        text: "Jetzt fehlt nur noch ein Fach im Regal: das Pronomen."
+          - text: Oma erfährt, dass ich erst nach 16 Uhr komme und dass das Turnier der Grund ist.
+            source: /konjunktionen/saetze-verbinden/#probe
+          - text: "Das Knie steht als Gegensatz da („aber“ oder „obwohl“), nicht als Grund: Ich spiele trotzdem."
+            source: /konjunktionen/saetze-verbinden/#probe
+          - text: Das längere Turnier steht als Bedingung mit „wenn“.
+            source: /konjunktionen/saetze-verbinden/#probe
+          - text: Nach „weil“, „obwohl“, „wenn“ steht das Verb am Ende, nach „denn“, „aber“ an zweiter Stelle.
+            source: /konjunktionen/verb-wandert/#probe
+        solution: >-
+          „Liebe Oma, ich komme erst nach 16 Uhr, weil ich beim Turnier spiele. Ich spiele mit, obwohl mein Knie
+          noch wehtut. Ich rufe dich an, wenn das Turnier länger dauert.“ Im ersten Satz steht „spiele“ am Ende,
+          weil „weil“ einen Nebensatz einleitet.
+      - type: text
+        text: Jetzt fehlt nur noch ein Fach im Regal.

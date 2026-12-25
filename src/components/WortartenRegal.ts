@@ -213,7 +213,8 @@ function ausgefuehrt(w: Wort, satz: Satz, d: Props, wort: string): string {
   if (w.wortart === "nomen") {
     const pl = w.merkmale.numerus === "pl";
     werte["artikel"] = pl ? "die" : artikelVon(lex, w);
-    werte["grund"] = pl ? wort : w.grund;
+    const nomen = lex.nomen.find((x) => x.id === w.lex);
+    werte["grund"] = pl ? haupt(nomen?.plural ?? w.text) : w.grund;
   }
   if (w.wortart === "verb") Object.assign(werte, ichDu(lex, w));
   if (w.wortart === "adjektiv") {
@@ -331,7 +332,11 @@ function merkmalAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   const t = basis(satz, d, text(d, `auftrag.${frage}`));
   t.markiert = gewaehlt.map((w) => w.i);
   t.loesung = gewaehlt.map((w) => wert(frage, w, satz, d) ?? "");
-  t.optionen = (WERTE[frage] ?? []).map((v) => ({ id: v, text: text(d, `wert.${v}`) }));
+  const nie = (v: string) =>
+    frage === "pronomenart" &&
+    ((v === "relativ" && !d.plaene.some((p) => p.startsWith("relativ"))) ||
+      (v === "personal" && !d.plaene.includes("personalpronomen")));
+  t.optionen = (WERTE[frage] ?? []).filter((v) => !nie(v)).map((v) => ({ id: v, text: text(d, `wert.${v}`) }));
   t.proben = gewaehlt.map((w) => probe(frage, w, satz, d));
   t.loesungen = gewaehlt.map((w, i) => {
     const wert = text(d, `wert.${t.loesung[i] ?? ""}`);
@@ -369,6 +374,14 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
   const optionen: { text: string; grund: string }[] = [];
   let richtig: string[] = [];
   const falschGrund = (id: string, werte: Record<string, string>) => text(d, id, werte);
+
+  // Ist eine Genitivform zugleich die Dativform („der Küche“), meint das Kind den Dativ
+  const alsDativ = (f: { wort: number; text: string; wert: string }) => {
+    const w = satz.woerter[f.wort];
+    return f.wert === "gen" && w && f.text.toLowerCase() === gruppeInFall(satz, w.karte, "dat", lex).toLowerCase()
+      ? "dat"
+      : f.wert;
+  };
 
   if (frage === "plural") {
     const ws = satz.woerter.filter(
@@ -423,7 +436,7 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
       richtig = [gruppe];
       t.auftrag = text(d, "bilden.fall", { gruppe: nom });
       for (const f of falsch(satz, "kasus", seed, lex).filter((f) => f.wort === n.i))
-        optionen.push({ text: f.text, grund: falschGrund("grund.fall", { wert: text(d, `wert.${f.wert}`) }) });
+        optionen.push({ text: f.text, grund: falschGrund("grund.fall", { wert: text(d, `wert.${alsDativ(f)}`) }) });
       // typischer Fehler: nur der Artikel wechselt, das Nomen bleibt in der Grundform („den Affe“, „den Kinder“)
       const e = lex.nomen.find((x) => x.id === n.lex);
       const kopf = gruppe.split(" ");
@@ -473,7 +486,10 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
     for (const f of falsch(satz, "kasus", seed, lex).filter((f) => f.wort === n.i && f.wert !== "nom"))
       optionen.push({
         text: f.text,
-        grund: falschGrund("grund.praepfall", { wert: text(d, `wert.${f.wert}`), praep: praep.text.toLowerCase() }),
+        grund: falschGrund("grund.praepfall", {
+          wert: text(d, `wert.${alsDativ(f)}`),
+          praep: praep.text.toLowerCase(),
+        }),
       });
   } else if (frage === "personalform") {
     // nicht nach „sie“: Es kann Singular oder Plural sein, und ohne das Verb entscheidet nichts
