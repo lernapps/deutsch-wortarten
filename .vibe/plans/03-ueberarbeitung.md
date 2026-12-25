@@ -179,12 +179,15 @@ Offen:
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+
+commit; Vorschau-PR grün. Offen: Ja zum Veröffentlichen und Merge (Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+
+0 vom Creator; 1 Hinweis des Orchestrators (Satz zu den Adverbien), eingearbeitet.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+
+Offene Aufgaben nur am Kapitelende. „Verb“ in Kapitel 2 kurz eingeführt, statt die Kapitel umzustellen. Lernenden- und Fachprüfung der Vorlage ersetzt durch den Fable-Prüfer (Auftrag).
