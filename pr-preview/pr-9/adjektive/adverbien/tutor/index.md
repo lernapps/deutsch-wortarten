@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Adverbien erkennen und mit der Beugeprobe von Adjektiven unterscheiden.
 
-Adjektive sagen, wie ein Ding ist. Wenn du ausmachst, wann und wo ihr euch trefft, brauchst du andere Wörter: heute, dort, oft. Sie sehen ähnlich aus, verhalten sich aber anders.
+Adjektive sagen, wie ein Ding ist. Wenn du ausmachst, wann und wo ihr euch trefft, brauchst du andere Wörter, zum Beispiel heute oder oft. Sie sehen ähnlich aus, verhalten sich aber anders.
 
 ### Ein Umbau, der nicht klappt
 
@@ -58,19 +58,19 @@ Du kannst viele Sätze umbauen: „Die Katze ist müde.“ → „die müde Katz
 
 ### Die Beugeprobe entscheidet
 
-„müde“ und „klein“ passen sich dem Nomen an und bekommen eine Endung. „dort“ kann das nicht. Solche Wörter sagen, wann, wo, wie oder warum etwas geschieht. Sie stehen rechts im Regal, weil sie sich nie beugen.
+„müde“ und „klein“ passen sich dem Nomen an und bekommen eine Endung. „dort“ kann das nicht. Solche Wörter sagen, wann, wo, wie oder warum etwas geschieht. Sie stehen rechts im Regal: Adverbien werden nicht dekliniert, einige lassen sich aber steigern (oft, öfter, am öftesten; gern, lieber, am liebsten).
 
-- **Adverb**: Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt.
+- **Adverb**: Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht dekliniert.
 
-- **Beugeprobe**: Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung (die gelbe Katze). Geht das, ist es ein Adjektiv. Geht es nicht, ist es ein Adverb.
+- **Beugeprobe**: Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung (die graue Katze). Geht das, ist es ein Adjektiv. Geht es nicht, ist es kein Adjektiv; sagt es wann, wo oder wie, ist es ein Adverb.
 
 Welches Wort besteht die Probe?:
 - Wort | Beugeprobe | Wortart
-- gelb | die gelbe Katze ✓ | Adjektiv
+- grau | die graue Katze ✓ | Adjektiv
 - oft | die ofte Katze ✗ | Adverb
 - dort | die dorte Katze ✗ | Adverb
 
-Vorsicht: Auch „oft“ und „gern“ lassen sich steigern (öfter, lieber). Die Steigerungsprobe allein entscheidet darum nicht. Und „laut“ in „Sie singt laut“ bleibt ein Adjektiv, denn es heißt „das laute Lied“.
+Vorsicht: Weil sich auch „oft“ und „gern“ steigern lassen, entscheidet die Steigerungsprobe allein nicht. Und „laut“ in „Sie singt laut“ bleibt ein Adjektiv, denn es heißt „das laute Lied“.
 
 **Merke: Was sich nicht vor ein Nomen beugen lässt, ist kein Adjektiv.**
 
@@ -247,15 +247,15 @@ Kapitel 4 ist geschafft. Bisher bestanden deine Sätze meist aus einem Teil. Jet
 
 ### Aufgabe adjektiv-adverb-text
 
-- Aufgabe: Die Nachbarin sucht ihre Katze und bittet dich um einen Aushang. Schreib drei Sätze für den Aushang. Vergleiche Momo mit einer anderen Katze, damit man sie erkennt. Erkläre der Nachbarin dann, warum „klein“ und „gern“ verschiedene Wortarten sind.
+- Aufgabe: Die Nachbarin sucht ihre Katze. Schreib aus ihren Stichworten einen Aushang mit drei Sätzen und verbessere dabei, was nicht stimmt. Erkläre ihr dann, warum „eine gern Katze“ nicht geht, „eine kleine Katze“ aber schon.
 - Material:
-  - Die Nachbarin schreibt (ausgedacht): „Momo ist weg! Sie ist klein und grau, kleiner als die Katze vom Bäcker. Sie sitzt gern auf dem Fensterbrett.“
+  - Stichworte der Nachbarin (ausgedacht): „Momo weg. klein, grau. Bäckerkatze ist groß, Momo nicht so. sitzt gern am Fenster. Auf den Aushang: ‚Gesucht: eine gerne Katze‘?“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „klein“ ist ein Adjektiv, weil „die kleine Katze“ geht. Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
-  - P2 (Inhalt) „gern“ ist ein Adverb, weil „die gerne Katze“ nicht geht. Dass man „lieber“ sagen kann, ändert daran nichts. Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
-  - P3 (Inhalt) Momo ist „kleiner als“ die andere Katze, nicht „kleiner wie“. Quelle: [/adjektive/vergleichen/#probe](../../../adjektive/vergleichen/#probe)
-  - P4 (Inhalt) Im Aushang bekommen Adjektive vor dem Nomen eine Endung: „eine kleine graue Katze“. Quelle: [/adjektive/steigern/#probe](../../../adjektive/steigern/#probe)
-- Musterantwort: „Gesucht: Momo, eine kleine graue Katze. Sie ist kleiner als die Katze vom Bäcker. Sie sitzt gern auf dem Fensterbrett.“ Für die Nachbarin: „klein“ kann ich vor „Katze“ stellen und beugen (die kleine Katze), also Adjektiv. „die gerne Katze“ geht nicht, also ist „gern“ ein Adverb, auch wenn man „lieber“ sagen kann.
+  - P1 (Inhalt) Vor „Katze“ stehen Adjektive mit Endung: „eine kleine graue Katze“. Quelle: [/adjektive/steigern/#probe](../../../adjektive/steigern/#probe)
+  - P2 (Inhalt) Momo ist „kleiner als“ die Bäckerkatze. Quelle: [/adjektive/vergleichen/#probe](../../../adjektive/vergleichen/#probe)
+  - P3 (Inhalt) „gern“ steht beim Verb, nicht vor „Katze“: „Sie sitzt gern am Fenster.“ Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
+  - P4 (Inhalt) „klein“ lässt sich vor das Nomen stellen und beugen (Adjektiv), „gern“ nicht (Adverb). Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
+- Musterantwort: „Gesucht: Momo, eine kleine graue Katze. Sie ist kleiner als die Bäckerkatze. Sie sitzt gern am Fenster.“ Für die Nachbarin: „klein“ lässt sich beugen (die kleine Katze), also ein Adjektiv. „die gerne Katze“ geht nicht, also ist „gern“ ein Adverb. Es gehört zu „sitzt“.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#adjektiv-adverb-text](../?via=tutor#adjektiv-adverb-text)

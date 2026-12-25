@@ -48,11 +48,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Nominalgruppe in den verlangten Fall setzen: der Kaktus, des Kaktus, dem Kaktus, den Kaktus.
 
-Fälle erkennen kannst du. Beim Schreiben musst du sie selbst setzen: In einer Nachricht an deinen Trainer fällt „Ich habe dir der Ball gegeben“ sofort auf.
+Fälle erkennen kannst du. Beim Schreiben musst du sie selbst setzen: In einer Nachricht an deinen Trainer fällt eine falsche Form sofort auf.
 
 ### Eine Nachricht vom Sportplatz
 
-Emre schreibt an seinen Trainer (ausgedacht): „Ich habe **dem Trainer der** Ball zurückgegeben.“
+Emre schreibt an Jonas (ausgedacht): „Ich habe **dem Trainer der** Ball zurückgegeben.“
 
 - Aufgabe `nachricht-fehler` (unten)
 
@@ -278,7 +278,7 @@ Die Fälle hängen nicht nur am Verb. Manche kleine Wörter bestimmen sie selbst
 - Aufgabe: „Das ist die Banane ___.“ (der Affe) Welche Form passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ des Affes – „Affe“ endet im Genitiv auf -n, wie „Löwe“: des Löwen, des Affen.
+  - ✗ des Affes – „Affe“ gehört zu den Nomen wie „Löwe“. Schau in der Tabelle nach dem Genitiv.
   - ✓ des Affen – Richtig: Wessen Banane? Die Banane des Affen. „Affe“ geht wie „Löwe“.
   - ✗ der Affe – „der Affe“ ist Nominativ. Frag: Wessen Banane? Dann steht der Genitiv.
   - ✗ dem Affen – „dem Affen“ ist Dativ. Frag: Wessen Banane? Dann steht der Genitiv.

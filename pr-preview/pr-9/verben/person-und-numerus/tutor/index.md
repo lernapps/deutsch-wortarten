@@ -60,7 +60,7 @@ In der Nachricht fehlen die ersten Wörter (ausgedacht): „___ back**st** den K
 
 Die Endung -st gehört zu „du“. Die Personalform richtet sich nach dem, der etwas tut: nach seiner Person und danach, ob es einer ist oder viele. Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie „er spielt“, „Die Hunde spielen“ wie „sie spielen“.
 
-- **Subjekt**: Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm.
+- **Subjekt**: Die Nominalgruppe oder ein Wort wie „ich“, „du“, „er“, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm.
 
 - **Person**: Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie).
 
@@ -88,7 +88,7 @@ Wie sieht „spielen“ für jede Person aus?:
 
 - Aufgabe `hunde-person` (unten)
 
-Manche Verben ändern im Präsens auch ihren Vokal. Daran stolpern viele.
+Manche Verben ändern auch ihren Vokal. Daran stolpern viele.
 
 ### Aufgabe wer-bringt
 

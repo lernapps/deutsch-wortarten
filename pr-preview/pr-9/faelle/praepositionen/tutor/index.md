@@ -60,7 +60,7 @@ Leo schreibt (ausgedacht): „Wir sind durch **den** Wald gelaufen. Ich habe mit
 
 „durch“ verlangt den Akkusativ, „mit“ den Dativ, „wegen“ den Genitiv. Hier musst du nicht fragen. Lern das Wort gleich mit seinem Fall: durch den, mit dem, wegen des.
 
-- **Präposition**: Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, wird nicht gebeugt und bestimmt ihren Fall.
+- **Präposition**: Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, ändert seine Form nie und bestimmt ihren Fall.
 
 Welche Präposition verlangt welchen Fall?:
 - Fall | Präpositionen | Beispiel
@@ -77,6 +77,8 @@ Welche Präposition verlangt welchen Fall?:
 - Aufgabe `regiert` (unten)
 
 - Aufgabe `praep-fall` (unten)
+
+- Aufgabe `mit-bruder` (unten)
 
 - Aufgabe `wegen` (unten)
 
@@ -202,8 +204,7 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Wie du dann
   - Nr. 40: Welchen Fall verlangt die markierte Präposition hier? Der Affe sucht eine Giraffe **wegen** des Windes. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „wegen“: Genitiv. „wegen“ verlangt hier den Fall, in dem „des Windes“ steht.
   - Nr. 41: Welchen Fall verlangt die markierte Präposition hier? Ein Baby repariert ein Regal **von** den Nachbarn. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „von“: Dativ. „von“ verlangt hier den Fall, in dem „den Nachbarn“ steht.
   - Nr. 42: Welchen Fall verlangt die markierte Präposition hier? Eine Nachbarin liest eine Zeitung **wegen** des Gewitters. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „wegen“: Genitiv. „wegen“ verlangt hier den Fall, in dem „des Gewitters“ steht.
-  - Nr. 43: Welchen Fall verlangt die markierte Präposition hier? Eine Oma sucht einen Esel **gegen** die Mützen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „gegen“: Akkusativ. „gegen“ verlangt hier den Fall, in dem „die Mützen“ steht.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe praep-fall
 
@@ -213,15 +214,27 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Wie du dann
 - Erklärung: für den, mit dem, wegen des: Die Präposition bestimmt den Fall.
 - Link: [../?via=tutor#praep-fall](../?via=tutor#praep-fall)
 
+### Aufgabe mit-bruder
+
+- Aufgabe: „Ich spiele mit ___ Bruder.“ Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ mein – „mein“ ist die Form für „Wer oder was?“. Welchen Fall verlangt „mit“?
+  - ✓ meinem – Richtig: „mit“ verlangt den Dativ.
+  - ✗ meinen – Das ist hier der Akkusativ. Schau in der Tabelle nach „mit“.
+- Lösung: meinem
+- Erklärung: „mit“ bringt den Dativ mit, egal welches Nomen folgt.
+- Link: [../?via=tutor#mit-bruder](../?via=tutor#mit-bruder)
+
 ### Aufgabe wegen
 
 - Aufgabe: Welche Form ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ wegen den Regen – „den Regen“ ist Akkusativ. „wegen“ verlangt den Genitiv.
-  - ✗ wegen der Regen – „der Regen“ ist Nominativ. „wegen“ verlangt den Genitiv: wegen des Regens.
+  - ✗ wegen den Regen – Das ist der Akkusativ. Welchen Fall verlangt „wegen“?
+  - ✗ wegen der Regen – Das ist der Nominativ. Welchen Fall verlangt „wegen“?
   - ✓ wegen des Regens – Richtig. „wegen“ verlangt den Genitiv.
-  - ✗ wegen dem Regen – So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens.
+  - ✗ wegen dem Regen – So spricht man oft. Geschrieben verlangt „wegen“ einen anderen Fall.
 - Lösung: wegen des Regens
 - Erklärung: Nach „wegen“, „trotz“ und „während“ steht der Genitiv.
 - Link: [../?via=tutor#wegen](../?via=tutor#wegen)
@@ -278,5 +291,4 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Wie du dann
   - Nr. 40: Welche Form passt hinter „um“ in die Lücke? Ein Bruder repariert einen Schuh um ___. Angebote: einem Kühlschrank · eines Kühlschrankes · einen Kühlschrank → Lösung: In die Lücke passt „einen Kühlschrank“.
   - Nr. 41: Welche Form passt hinter „von“ in die Lücke? Ein Baby repariert ein Regal von ___. Angebote: die Nachbarn · den Nachbarn · der Nachbarn → Lösung: In die Lücke passt „den Nachbarn“.
   - Nr. 42: Welche Form passt hinter „aus“ in die Lücke? Das Mädchen repariert einen Ball aus ___. Angebote: einer Badewanne · eine Badewanne → Lösung: In die Lücke passt „einer Badewanne“.
-  - Nr. 43: Welche Form passt hinter „gegen“ in die Lücke? Eine Oma sucht einen Esel gegen ___. Angebote: den Mützen · die Mützen · der Mützen → Lösung: In die Lücke passt „die Mützen“.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

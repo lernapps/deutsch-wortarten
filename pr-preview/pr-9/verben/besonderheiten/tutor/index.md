@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Präsensformen mit Vokalwechsel (du liest, er fährt) und von Verben auf -eln und -ern bilden.
 
-Meist hängst du an den Stamm nur die Endung an. Gerade Verben, die du ständig brauchst, machen aber nicht mit: lesen, essen, tragen.
+Meist änderst du für jede Person nur die Endung. Erzählst du aber, wer was liest, isst oder trägt, reicht das nicht, und jemand verbessert dich.
 
 ### Timo erzählt
 
@@ -58,7 +58,7 @@ Dein kleiner Cousin Timo sagt: „Mama **lest** vor.“ Irgendetwas klingt falsc
 
 ### Wo der Vokal wechselt
 
-Bei manchen Verben ändert sich nicht nur die Endung, sondern auch der Vokal (a, e, i, o, u, ä, ö, ü): du liest, er trägt. Das passiert nur bei „du“ und bei „er, sie, es“. Bei „ihr“ bleibt er: ihr lest. Deshalb ist „lest“ bei „ihr“ richtig und bei „Mama“ falsch. Verben auf -eln und -ern haben bei „ich“ zwei richtige Formen: ich lächle oder ich lächele, ich wandere oder ich wandre.
+Bei manchen Verben ändert sich nicht nur die Endung, sondern auch der Vokal (a, e, i, o, u, ä, ö, ü): du liest, er trägt. Das passiert nur bei „du“ und bei „er, sie, es“. Bei „ihr“ bleibt er: ihr lest. Deshalb ist „lest“ bei „ihr“ richtig und bei „Mama“ falsch.
 
 Welche Formen wechseln?:
 - Infinitiv | du | er, sie, es | ihr
@@ -68,6 +68,8 @@ Welche Formen wechseln?:
 - helfen | hilfst | hilft | helft
 
 **Merke: Bei „du“ und „er, sie, es“ prüfst du den Vokal.**
+
+Noch eine Besonderheit: Verben auf -eln und -ern haben bei „ich“ zwei richtige Formen: ich lächle oder ich lächele, ich wandere oder ich wandre.
 
 ### Übung
 
@@ -85,13 +87,13 @@ Kapitel 3 ist geschafft. Als Nächstes brauchst du Wörter, die sagen, wie etwas
 
 ### Aufgabe liest
 
-- Aufgabe: „du ___ (lesen)“: Welche Form passt?
+- Aufgabe: Wie muss Timo sagen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ lesst – So gibt es das Wort nicht. Bei „du“ heißt es „liest“.
-  - ✓ liest – Richtig. Bei „lesen“ wird das e zu ie: du liest, er liest.
-  - ✗ lest – „lest“ passt zu „ihr“. Bei „du“ ändert sich bei „lesen“ der Vokal.
-- Lösung: liest
+  - ✗ „Mama lesst vor.“ – Diese Form gibt es nicht. Schau, was bei „er, sie, es“ mit dem Vokal passiert.
+  - ✓ „Mama liest vor.“ – Richtig: Bei „sie“ (eine Person) wird aus e ein ie.
+  - ✗ „Mama lesen vor.“ – Das ist die Grundform. „Mama“ ist eine Person.
+- Lösung: „Mama liest vor.“
 - Erklärung: Bei „lesen“ ändert sich bei „du“ und „er, sie, es“ der Vokal: du liest, er liest.
 - Link: [../?via=tutor#liest](../?via=tutor#liest)
 
@@ -284,6 +286,6 @@ Kapitel 3 ist geschafft. Als Nächstes brauchst du Wörter, die sagen, wie etwas
   - P2 (Inhalt) „Meine Schwester isst“: Zu „sie“ (eine) wechselt der Vokal von e zu i. „esst“ passt zu „ihr“. Quelle: [/verben/besonderheiten/#probe](../../../verben/besonderheiten/#probe)
   - P3 (Inhalt) „Sie fährt“: Aus a wird ä. „fahrt“ passt zu „ihr“. Quelle: [/verben/besonderheiten/#probe](../../../verben/besonderheiten/#probe)
   - P4 (Inhalt) In meiner Antwort wechselt der Vokal nur bei der einzelnen Person, nicht bei „wir“ (zum Beispiel „wir lesen“, aber „sie liest“). Quelle: [/verben/besonderheiten/#probe](../../../verben/besonderheiten/#probe)
-- Musterantwort: „Ich lese am Samstag ein Buch. Meine Schwester isst einen Apfel. Sie fährt dann Rad.“ „lese“, weil „lesen“ die Grundform ist. „isst“ und „fährt“, weil bei „sie“ (eine Person) der Vokal wechselt. Antwort: „Wir lesen oft zusammen. Meine Freundin Ela fährt am Sonntag Rad.“
+- Musterantwort: „Ich lese am Samstag ein Buch. Meine Schwester isst einen Apfel. Sie fährt dann Rad.“ „lese“, weil „lesen“ die Grundform ist. „isst“ und „fährt“, weil bei „sie“ (eine Person) der Vokal wechselt. „esst“ und „fahrt“ gibt es, aber nur bei „ihr“. Antwort: „Wir lesen oft zusammen. Meine Freundin Ela fährt am Sonntag Rad.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#verben-text](../?via=tutor#verben-text)

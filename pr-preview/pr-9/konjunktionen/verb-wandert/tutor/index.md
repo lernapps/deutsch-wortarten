@@ -59,18 +59,19 @@ Nebenordnende und unterordnende Konjunktionen an der Stellung des gebeugten Verb
 
 ### Wohin wandert das Verb?
 
-Nach „denn“ bleibt „habe“ an zweiter Stelle, so wie in einem Satz für sich. Nach „weil“ rückt es ans Ende. So kannst du jedes Verbindungswort prüfen: Wo landet das Verb?
+Nach „denn“ bleibt „habe“ an zweiter Stelle, so wie in einem Satz für sich. „denn“ zählt dabei nicht mit: ich (1) habe (2). Nach „weil“ rückt es ans Ende. So kannst du jedes Verbindungswort prüfen: Wo landet das Verb?
 
 - **Konjunktion**: Ein Wort, das Sätze oder Satzteile verbindet: und, aber, weil, dass. Es wird nicht gebeugt.
 
-- **Hauptsatz und Nebensatz**: Ein **Hauptsatz** kann allein stehen, das gebeugte Verb steht an zweiter Stelle. Ein **Nebensatz** kann nicht allein stehen, das gebeugte Verb steht am Ende.
+- **Hauptsatz und Nebensatz**: Ein **Hauptsatz** kann allein stehen; als Aussage hat er das gebeugte Verb an zweiter Stelle. Ein **Nebensatz** kann nicht allein stehen, das gebeugte Verb steht am Ende.
 
-- **nebenordnende und unterordnende Konjunktion**: **Nebenordnend** verbindet zwei Hauptsätze oder Satzteile, das Verb bleibt an zweiter Stelle: und, oder, aber, denn, sondern. **Unterordnend** leitet einen Nebensatz ein, das Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem.
+- **nebenordnende und unterordnende Konjunktion**: **Nebenordnend** verbindet zwei Hauptsätze oder Satzteile. **Unterordnend** leitet einen Nebensatz ein.
 
-Wo steht das gebeugte Verb?:
-- Konjunktion | Beispiel | Verb
-- denn | …, denn das Sofa **ist** neu. | an zweiter Stelle
-- weil | …, weil das Sofa neu **ist**. | am Ende
+Welche Wörter gehören wohin?:
+- Verb bleibt an zweiter Stelle | Verb rückt ans Ende
+- und, oder | weil, dass
+- aber, denn | wenn, ob
+- sondern | obwohl, als, nachdem
 
 **Merke: Verb am Ende, dann ist die Konjunktion unterordnend.**
 
@@ -184,7 +185,8 @@ Wo das Verb hin muss, weißt du jetzt. Als Nächstes geht es darum, was das Verb
   - Nr. 29: Leg jede markierte Wortkarte in ihr Fach. **Die** Freundin **putzt** den Rucksack **und** **die** **Schwestern** **kochen** einen **Apfel**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Die“: Artikel. Es begleitet das Nomen „Freundin“. - „putzt“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „und“: Konjunktion. Es verbindet zwei Sätze. - „die“: Artikel. Es begleitet das Nomen „Schwestern“. - „Schwestern“: Nomen. Artikelprobe: „die Schwestern“. - „kochen“: Verb. Konjugationsprobe: „ich koche, du kochst“. - „Apfel“: Nomen. Artikelprobe: „der Apfel“.
   - Nr. 30: Leg jede markierte Wortkarte in ihr Fach. **Eine** **Katze** **füttert** einen Igel, **wenn** **ein** **Pinguin** **schläft**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Eine“: Artikel. Es begleitet das Nomen „Katze“. - „Katze“: Nomen. Artikelprobe: „die Katze“. - „füttert“: Verb. Konjugationsprobe: „ich füttere, du fütterst“. - „wenn“: Konjunktion. Es verbindet zwei Sätze. - „ein“: Artikel. Es begleitet das Nomen „Pinguin“. - „Pinguin“: Nomen. Artikelprobe: „der Pinguin“. - „schläft“: Verb. Konjugationsprobe: „ich schlafe, du schläfst“.
   - Nr. 31: Leg jede markierte Wortkarte in ihr Fach. **Der** **Lehrer** **hofft**, **dass** **die** **Katze** **schläft**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Der“: Artikel. Es begleitet das Nomen „Lehrer“. - „Lehrer“: Nomen. Artikelprobe: „der Lehrer“. - „hofft“: Verb. Konjugationsprobe: „ich hoffe, du hoffst“. - „dass“: Konjunktion. Es verbindet zwei Sätze. - „die“: Artikel. Es begleitet das Nomen „Katze“. - „Katze“: Nomen. Artikelprobe: „die Katze“. - „schläft“: Verb. Konjugationsprobe: „ich schlafe, du schläfst“.
-- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 32: Leg jede markierte Wortkarte in ihr Fach. **Der** **Kakao** **tanzt** **oder** **Freunde** **tanzen**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Der“: Artikel. Es begleitet das Nomen „Kakao“. - „Kakao“: Nomen. Artikelprobe: „der Kakao“. - „tanzt“: Verb. Konjugationsprobe: „ich tanze, du tanzt“. - „oder“: Konjunktion. Es verbindet zwei Sätze. - „Freunde“: Nomen. Artikelprobe: „die Freunde“. - „tanzen“: Verb. Konjugationsprobe: „ich tanze, du tanzt“.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe konjart
 
@@ -248,5 +250,5 @@ Wo das Verb hin muss, weißt du jetzt. Als Nächstes geht es darum, was das Verb
 - Aufgabe: „aber“ ist eine unterordnende Konjunktion.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber das Sofa schläft jetzt. „aber“ ist nebenordnend.
+- Erklärung: Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber der Bus kommt jetzt. „aber“ ist nebenordnend.
 - Link: [../?via=tutor#aber-neben](../?via=tutor#aber-neben)

@@ -58,7 +58,7 @@ Zwei Sätze mit fast denselben Wörtern: „**Der** Hund beißt **den** Knochen.
 
 ### Die Form zeigt, wer etwas tut
 
-„der Floh“ und „den Hund“ stehen in verschiedenen Fällen. Deshalb weißt du, wer beißt, auch wenn der Hund vorne steht. Welcher Fall es ist, findest du heraus, indem du mit dem Verb (hier: „beißt“) fragst: **Wer oder was** beißt? Der Floh. **Wen oder was** beißt der Floh? Den Hund.
+„der Floh“ und „den Hund“ stehen in verschiedenen Fällen. Deshalb weißt du, wer beißt, auch wenn der Hund vorne steht. Das Wort, das sagt, was passiert (hier: „beißt“), heißt **Verb**. Sein Fach öffnet sich später. Welcher Fall es ist, findest du heraus, indem du mit dem Verb fragst: **Wer oder was** beißt? Der Floh. **Wen oder was** beißt der Floh? Den Hund.
 
 - **Nominalgruppe**: Ein Nomen mit seinen Begleitern: „der Pinguin“, „einen Schal“, „die gelbe Banane“.
 
@@ -207,11 +207,11 @@ Du erkennst jetzt, in welchem Fall eine Gruppe steht. Als Nächstes setzt du sie
 - Aufgabe: „Der Oma schmeckt der Kuchen.“ Tim sagt: „‚Der Oma‘ ist Nominativ, weil es vorne steht.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tim hat recht: Was vorne steht, ist immer Nominativ. – Die Stellung entscheidet nicht. Frag mit dem Verb: Wer oder was schmeckt? Der Kuchen.
-  - ✓ Tim irrt sich: Wem schmeckt der Kuchen? Der Oma. Also Dativ. – Richtig. Die Frageprobe entscheidet, nicht die Stellung im Satz.
-  - ✗ Tim irrt sich: „der Oma“ ist Genitiv, wegen „der“. – „der“ kann zu mehreren Fällen gehören. Frag mit dem Verb: Wem schmeckt der Kuchen?
-  - ✗ Tim irrt sich: „der Oma“ ist Akkusativ. – Frag: Wen oder was schmeckt …? Das passt nicht. Wem schmeckt der Kuchen? Der Oma: Dativ.
-- Lösung: Tim irrt sich: Wem schmeckt der Kuchen? Der Oma. Also Dativ.
+  - ✗ Tim hat recht: Was vorne steht, ist immer Nominativ. – Stell „der Kuchen“ nach vorne: Ändert sich dann der Fall? Frag mit dem Verb.
+  - ✓ Tim irrt sich: Die Frage „Wem?“ passt, also Dativ. – Richtig: Die Frageprobe entscheidet, nicht die Stellung im Satz.
+  - ✗ Tim irrt sich: Die Frage „Wessen?“ passt, also Genitiv. – „der“ kann zu mehreren Fällen gehören. Probier die Frage am Satz aus.
+  - ✗ Tim irrt sich: Die Frage „Wen oder was?“ passt, also Akkusativ. – Stell die Frage am Satz. Bekommst du „der Oma“ als Antwort?
+- Lösung: Tim irrt sich: Die Frage „Wem?“ passt, also Dativ.
 - Erklärung: Die Frageprobe entscheidet: Wem schmeckt der Kuchen? Der Oma, also Dativ. „Der Kuchen“ ist der Nominativ.
 - Link: [../?via=tutor#oma-vorne](../?via=tutor#oma-vorne)
 
@@ -220,9 +220,9 @@ Du erkennst jetzt, in welchem Fall eine Gruppe steht. Als Nächstes setzt du sie
 - Aufgabe: „Die Oma liest dem Kind ein Buch vor.“ In welchem Fall steht „dem Kind“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Akkusativ – Frag: Wen oder was liest die Oma vor? Ein Buch. „dem Kind“ antwortet auf eine andere Frage.
+  - ✗ Akkusativ – Frag: Wen oder was liest die Oma vor? Die Antwort ist nicht „dem Kind“.
   - ✗ Nominativ – Wer oder was liest vor? Die Oma. „dem Kind“ ist nicht das, was liest.
-  - ✗ Genitiv – Wessen? passt hier nicht. Frag mit dem Verb: Wem liest die Oma vor?
+  - ✗ Genitiv – „Wessen?“ passt hier nicht. Frag mit dem Verb.
   - ✓ Dativ – Richtig: Wem liest die Oma vor? Dem Kind.
 - Lösung: Dativ
 - Erklärung: Frag mit dem Verb: Wem liest die Oma vor? – Dem Kind. Also Dativ.

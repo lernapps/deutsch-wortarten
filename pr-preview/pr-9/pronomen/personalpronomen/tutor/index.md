@@ -67,7 +67,7 @@ Ein Nomen durch ein Personalpronomen ersetzen: der Pinguin → er, dem Pinguin �
 - **Ersatzprobe**: Du ersetzt eine Wortgruppe durch ein Pronomen (oder umgekehrt). Kannst du „er“ durch „der Hund“ ersetzen, ist „er“ ein Pronomen.
 
 Welche Form passt in welchem Fall?:
-- Fall | Singular (m / f / n) | Plural
+- Fall | Singular (der / die / das) | Plural
 - Nominativ | er / sie / es | sie
 - Dativ | ihm / ihr / ihm | ihnen
 - Akkusativ | ihn / sie / es | sie
@@ -186,10 +186,10 @@ Pronomen können ein Nomen auch begleiten. Das brauchst du, wenn zwei Dinge glei
 - Aufgabe: „Die Oma ruft den Hund. Sie ruft ___ zum Essen.“ Welches Pronomen passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ es – „es“ passt zu einem Neutrum. „Hund“ ist ein Maskulinum → ihn.
+  - ✗ es – „es“ passt zu einem Neutrum. Welches Genus hat „Hund“?
   - ✓ ihn – Richtig: den Hund (Akkusativ, Maskulinum) → ihn.
-  - ✗ ihm – „ihm“ ist Dativ. Frag: Wen ruft die Oma? Den Hund → ihn.
-  - ✗ er – „er“ ist Nominativ. „den Hund“ steht im Akkusativ → ihn.
+  - ✗ ihm – Das ist die Dativ-Form. Frag: Wen oder was ruft die Oma?
+  - ✗ er – Das ist die Form für „Wer oder was?“. Hier wird aber der Hund gerufen.
 - Lösung: ihn
 - Erklärung: Das Pronomen übernimmt Genus, Numerus und Fall: den Hund → ihn.
 - Link: [../?via=tutor#ihn](../?via=tutor#ihn)
