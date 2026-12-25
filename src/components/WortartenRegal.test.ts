@@ -128,6 +128,31 @@ test("Form tippen: Lösung richtig, falsche Formen mit Meldung, Großschreibung 
   }
 });
 
+test("Nachbar: Dativ und Akkusativ mit und ohne -n sind richtig", () => {
+  const props = { ...(faelle.find((p) => p.modus === "bilden" && p.frage === "fall") as Props), tippen: true };
+  let gefunden = 0;
+  for (let seed = 1; seed <= 2000 && gefunden < 3; seed++) {
+    const task = generate(seed, props);
+    const l = solution(task) as string;
+    if (!l.endsWith(" Nachbarn") || task.loesung.length < 2) continue;
+    gefunden++;
+    expect(check(task, l.replace(/n$/, ""))).toBe(true);
+  }
+  expect(gefunden).toBeGreaterThan(0);
+});
+
+test("Steigerung: Der Auftrag nennt die Stufe nicht, der Satz zeigt sie", () => {
+  const props = faelle.find((p) => p.modus === "bilden" && p.frage === "steigerung") as Props;
+  for (let seed = 1; seed <= 150; seed++) {
+    const task = generate(seed, props);
+    expect(task.auftrag).not.toMatch(/Komparativ|Superlativ/);
+    const i = task.luecke[0] ?? -1;
+    const zeigt = task.satz.woerter[i - 1]?.text === "am" || task.satz.woerter[i + 1]?.text === "als";
+    expect(zeigt, task.auftrag).toBe(true);
+    expect(task.loesung.join()).not.toMatch(/^am /);
+  }
+});
+
 test("Konjunktionsart: nur Teilsätze mit mindestens drei Gliedern (sonst entscheidet die Probe nichts)", () => {
   const props = faelle.find((p) => p.frage === "konjart") as Props;
   for (let seed = 1; seed <= 150; seed++) {

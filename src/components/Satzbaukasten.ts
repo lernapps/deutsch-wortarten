@@ -65,6 +65,8 @@ export type NomenEintrag = {
   plural?: string | undefined;
   genSg: string;
   obl?: string | undefined;
+  /** Zweite erlaubte Form für Dativ und Akkusativ Singular („dem Nachbar“). */
+  oblAuch?: string | undefined;
   gruppe: string;
   erstglied?: string | undefined;
   extra?: Record<string, unknown> | undefined;

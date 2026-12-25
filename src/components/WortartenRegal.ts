@@ -514,26 +514,32 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
       });
     t.auftrag = text(d, "bilden.personalform", { grund: e.inf });
   } else if (frage === "steigerung") {
-    const ws = satz.woerter.filter((w) => w.wortart === "adjektiv" && w.merkmale.stufe !== "positiv");
+    // Die Stufe nennt der Auftrag nicht: Der Satz zeigt sie, mit „am“ davor oder „als“ dahinter
+    const ws = satz.woerter.filter(
+      (w) =>
+        w.wortart === "adjektiv" &&
+        ((w.merkmale.stufe === "superlativ" && satz.woerter[w.i - 1]?.text.toLowerCase() === "am") ||
+          (w.merkmale.stufe === "komparativ" && satz.woerter[w.i + 1]?.text === "als")),
+    );
     const a = ws.length > 0 ? z.wahl(ws) : undefined;
     const e = lex.adjektive.find((x) => x.id === a?.lex);
     if (!a || !e) return undefined;
-    const am = satz.woerter[a.i - 1];
-    t.luecke = a.merkmale.stufe === "superlativ" && am?.extra?.["ohneFach"] ? [a.i - 1, a.i] : [a.i];
-    richtig = varianten(a.merkmale.stufe === "superlativ" ? e.sup : e.komp);
-    t.auftrag = text(d, "bilden.steigerung", { grund: e.grund, wert: text(d, `wert.${a.merkmale.stufe}`) });
+    t.luecke = [a.i];
+    const ohneAm = (x: string) => x.replace(/^am /, "");
+    richtig = varianten(a.merkmale.stufe === "superlativ" ? e.sup : e.komp).map(ohneAm);
+    t.auftrag = text(d, "bilden.steigerung", { grund: e.grund });
     // Ablenker: typische Fehler beim Steigern (ohne Umlaut, falsches -sten, „mehr …“)
     const teil = a.merkmale.stufe === "superlativ" ? 1 : 0;
     for (const v of unsinnSteigerung(e.grund))
-      optionen.push({ text: v.split(", ")[teil] ?? "", grund: falschGrund("grund.steigerung", { grund: e.grund }) });
+      optionen.push({
+        text: ohneAm(v.split(", ")[teil] ?? ""),
+        grund: falschGrund("grund.steigerung", { grund: e.grund }),
+      });
     const andereStufe = a.merkmale.stufe === "superlativ" ? "komparativ" : "superlativ";
-    const andere = a.merkmale.stufe === "superlativ" ? haupt(e.komp) : haupt(e.sup);
+    const andere = ohneAm(a.merkmale.stufe === "superlativ" ? haupt(e.komp) : haupt(e.sup));
     optionen.push({
       text: andere,
-      grund: falschGrund("grund.andere-stufe", {
-        wert: text(d, `wert.${andereStufe}`),
-        gesucht: text(d, `wert.${a.merkmale.stufe ?? "positiv"}`),
-      }),
+      grund: falschGrund("grund.andere-stufe", { wert: text(d, `wert.${andereStufe}`) }),
     });
   } else if (frage === "konjunktion") {
     const k = satz.woerter.find((w) => w.wortart === "konjunktion" && fragbar(w));
@@ -575,6 +581,15 @@ function bildenAufgabe(satz: Satz, seed: number, d: Props): Task | undefined {
       if (a !== richtig[0]) optionen.push({ text: a, grund: falschGrund("grund.artikel", {}) });
   } else return undefined;
 
+  // zweite erlaubte Form („dem Nachbar“ neben „dem Nachbarn“)
+  if ((frage === "fall" || frage === "praepfall") && richtig[0]) {
+    const n = satz.woerter.find((w) => w.i === t.luecke[t.luecke.length - 1]);
+    const e = lex.nomen.find((x) => x.id === n?.lex);
+    const kasus = n?.merkmale.kasus;
+    if (e?.oblAuch && n?.merkmale.numerus === "sg" && (kasus === "dat" || kasus === "akk"))
+      richtig.push(richtig[0].replace(new RegExp(`${e.obl ?? e.grund}$`), e.oblAuch));
+  }
+
   // Angebote: die Hauptform und bis zu drei Ablenker, gemischt; nie eine erlaubte Form als Ablenker
   const ablenker: { text: string; grund: string }[] = [];
   for (const o of mische(optionen, seed))
@@ -614,6 +629,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (typeof answer !== "string" || !answer.trim()) return text(props, task.tippen ? "fehlt.tippen" : "fehlt.bilden");
     const a = answer.trim().replace(/\s+/g, " ");
     if (task.loesung.includes(a)) return undefined;
+    if (a.startsWith("am ") && task.loesung.includes(a.slice(3))) return text(props, "falsch.am");
     const bekannt = task.gruende[a];
     if (bekannt) return bekannt;
     // getippt: Großschreibung, sonst die Probe zur Frage
