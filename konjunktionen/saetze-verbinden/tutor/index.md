@@ -48,26 +48,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei Sätze mit einer passenden Konjunktion verbinden: Grund, Gegensatz, Bedingung, Zeit.
 
-### Was soll die Verbindung sagen?
+Die Stellung des Verbs kennst du. Das Verbindungswort sagt aber auch, wie zwei Sätze zusammenhängen. Nimmst du das falsche, schreibst du das Gegenteil von dem, was du meinst.
 
-Eine Konjunktion verbindet nicht nur. Sie sagt auch, wie die Sätze zusammenhängen: Ist es ein Grund? Ein Gegensatz? Eine Bedingung? Eine Zeit?
+### Wer mag Regen?
 
-- Aufgabe `konj-einstieg` (unten)
+Ida schreibt: „Ich bin zum Training gegangen, **weil** es geregnet hat.“
+Pia schreibt: „Ich bin zum Training gegangen, **obwohl** es geregnet hat.“
 
-### Konjunktionen und ihre Bedeutung
+- Aufgabe `regen` (unten)
 
-Was eine Konjunktion ausdrückt:
-- Bedeutung | Konjunktionen | Beispiel
-- Grund | weil, denn | Ich lache, weil der Hund tanzt.
-- Gegensatz | aber | Ich bin müde, aber ich lache.
-- Einräumung: etwas geschieht trotzdem | obwohl | Ich lache, obwohl ich müde bin.
-- Bedingung | wenn | Ich lache, wenn der Hund tanzt.
-- Zeit | bevor, nachdem, als | Ich lache, bevor der Hund tanzt.
-- Inhalt: was jemand sagt oder fragt | dass, ob | Ich weiß, dass er tanzt. Ich frage, ob er tanzt.
+### Erst überlegen, was du sagen willst
 
-„weil“ und „denn“ sagen beide einen Grund. Nach „weil“ steht das Verb aber am Ende, nach „denn“ an zweiter Stelle. „dass“ steht nach Verben wie „sagen“, „glauben“, „wissen“. „ob“ steht, wenn eine Frage offen ist: „Ich frage, ob …“.
+„weil“ nennt einen Grund, „obwohl“ sagt, dass etwas trotzdem geschieht. Zu jeder Bedeutung gibt es passende Wörter, und die Art des Wortes entscheidet, wo das Verb steht.
+
+Was teilt die Konjunktion mit?:
+- Bedeutung | Verb am Ende | Verb an 2. Stelle
+- Grund | weil | denn
+- Gegensatz („trotzdem“) | obwohl | aber
+- Bedingung | wenn | –
+- Zeit | bevor, nachdem, als | –
+
+„dass“ und „ob“ sagen nichts davon. Sie leiten ein, was jemand sagt oder fragt: „Ich weiß, dass er kommt.“ „dass“ steht nach „sagen“, „glauben“, „wissen“. „ob“ steht, wenn eine Frage offen ist: „Ich frage, ob er kommt.“
+
+**Merke: Erst den Zusammenhang klären, dann das Wort wählen.**
 
 ### Übung
+
+- Aufgabe `jacke-wahl` (unten)
+
+- Aufgabe `ruf-an` (unten)
+
+- Aufgabe `konj-einstieg` (unten)
 
 - Aufgabe `konj-bilden` (unten)
 
@@ -81,7 +92,43 @@ Was eine Konjunktion ausdrückt:
 
 - Aufgabe `verbinden-text` (unten)
 
-Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
+Jetzt fehlt nur noch ein Fach im Regal.
+
+### Aufgabe regen
+
+- Aufgabe: Wer von beiden geht bei Regen lieber zum Training?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Pia, denn bei ihr regnet es auch. – „obwohl“ sagt: Der Regen spricht dagegen, sie geht trotzdem.
+  - ✓ Ida, denn für sie ist der Regen ein Grund. – Richtig: „weil“ macht den Regen zum Grund.
+  - ✗ Beide gleich, der Satz ist derselbe. – Nur ein Wort ist anders, und der Sinn dreht sich.
+- Lösung: Ida, denn für sie ist der Regen ein Grund.
+- Erklärung: Ein Wort ändert die Bedeutung.
+- Link: [../?via=tutor#regen](../?via=tutor#regen)
+
+### Aufgabe jacke-wahl
+
+- Aufgabe: „Ich gehe ohne Jacke, ___ es kalt ist.“ Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ weil – Ist Kälte ein Grund, die Jacke wegzulassen, oder spricht sie dagegen?
+  - ✓ obwohl – Richtig: Die Kälte spricht dagegen, trotzdem geht es ohne Jacke.
+  - ✗ wenn – Der Satz nennt keine Bedingung: Es ist jetzt kalt.
+- Lösung: obwohl
+- Erklärung: Frag: Spricht das Zweite dafür oder dagegen?
+- Link: [../?via=tutor#jacke-wahl](../?via=tutor#jacke-wahl)
+
+### Aufgabe ruf-an
+
+- Aufgabe: „Ruf mich an, ___ du angekommen bist.“ Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ wenn – Richtig: Erst ankommen, dann anrufen. Das ist eine Bedingung.
+  - ✗ obwohl – Ankommen spricht nicht gegen das Anrufen.
+  - ✗ bevor – Dann käme der Anruf vor der Ankunft. Lies die Bitte noch einmal.
+- Lösung: wenn
+- Erklärung: Überleg zuerst, wie die beiden Teile zusammenhängen.
+- Link: [../?via=tutor#ruf-an](../?via=tutor#ruf-an)
 
 ### Aufgabe konj-einstieg
 
@@ -101,25 +148,25 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - Nr. 6: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Schwestern füttern eine Eule, ___ die Kaninchen die Fahrräder putzen. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „weil“.
   - Nr. 7: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lampen lachen, ___ ein Frosch den Toaster putzt. Angebote: und · bevor · weil · oder → Lösung: In die Lücke passt „weil“.
   - Nr. 8: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante holt eine Suppe, ___ die Freundinnen den Rucksack reparieren. Angebote: weil · wenn · obwohl · aber → Lösung: In die Lücke passt „weil“.
-  - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Opas kochen den Kakao, ___ die Mütze eine Möhre kocht. Angebote: oder · und · aber · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Opas kochen den Kakao, ___ die Mütze eine Möhre kocht. Angebote: oder · und · aber · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 10: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer lacht, ___ Kinder einen Igel streicheln. Angebote: weil · bevor · denn · wenn → Lösung: In die Lücke passt „weil“.
   - Nr. 11: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante wandert, ___ die Kuh ein Krokodil sucht. Angebote: und · wenn · obwohl · weil → Lösung: In die Lücke passt „weil“.
-  - Nr. 12: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Maus springt, ___ eine Tante einen Schrank baut. Angebote: oder · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 13: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Maus wartet, ___ Opas den Lehrer malen. Angebote: wenn · weil · bevor · obwohl → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Katzen laufen, ___ ein Lehrer einen Igel sieht. Angebote: obwohl · denn · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 12: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Maus springt, ___ eine Tante einen Schrank baut. Angebote: oder · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 13: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Maus wartet, ___ Opas den Lehrer malen. Angebote: wenn · weil · bevor · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Katzen laufen, ___ ein Lehrer einen Igel sieht. Angebote: obwohl · denn · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 15: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Onkel trägt einen Rucksack, ___ Opas Tassen putzen. Angebote: bevor · oder · weil · und → Lösung: In die Lücke passt „weil“.
-  - Nr. 16: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Lehrer warten, ___ eine Schwester einen Toaster wirft. Angebote: aber · wenn · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 17: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Der Kakao springt, ___ das Krokodil einen Ball holt. Angebote: und · wenn · aber · obwohl → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 18: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Ein Kühlschrank sieht Omas, ___ ein Freund die Nudel kocht. Angebote: bevor · obwohl · oder · weil → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Igel putzen Rucksäcke, ___ Omas Opas finden. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 20: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Kinder tanzen, ___ der Freund die Esel wäscht. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Frösche singen, ___ Brüder ein Fahrrad reparieren. Angebote: bevor · obwohl · wenn · oder → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Ein Igel springt, ___ die Nachbarin die Zeitungen liest. Angebote: oder · bevor · weil · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 16: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Lehrer warten, ___ eine Schwester einen Toaster wirft. Angebote: aber · wenn · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 17: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Der Kakao springt, ___ das Krokodil einen Ball holt. Angebote: und · wenn · aber · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 18: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Ein Kühlschrank sieht Omas, ___ ein Freund die Nudel kocht. Angebote: bevor · obwohl · oder · weil → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Igel putzen Rucksäcke, ___ Omas Opas finden. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 20: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Kinder tanzen, ___ der Freund die Esel wäscht. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Frösche singen, ___ Brüder ein Fahrrad reparieren. Angebote: bevor · obwohl · wenn · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Ein Igel springt, ___ die Nachbarin die Zeitungen liest. Angebote: oder · bevor · weil · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 23: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lehrer reparieren die Schuhe, ___ das Kind Opas malt. Angebote: aber · weil · bevor · wenn → Lösung: In die Lücke passt „weil“.
   - Nr. 24: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen warten, ___ das Mädchen Bücher kauft. Angebote: oder · aber · weil · wenn → Lösung: In die Lücke passt „weil“.
-  - Nr. 25: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Omas malen die Eule, ___ das Baby die Giraffen streichelt. Angebote: und · obwohl · weil · denn → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Tante wäscht Affen, ___ eine Nachbarin Betten baut. Angebote: wenn · obwohl · denn · oder → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 27: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Ein Lehrer putzt das Bild, ___ ein Onkel Hunde wäscht. Angebote: obwohl · weil · oder · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 25: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Omas malen die Eule, ___ das Baby die Giraffen streichelt. Angebote: und · obwohl · weil · denn → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Tante wäscht Affen, ___ eine Nachbarin Betten baut. Angebote: wenn · obwohl · denn · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 27: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Ein Lehrer putzt das Bild, ___ ein Onkel Hunde wäscht. Angebote: obwohl · weil · oder · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 28: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Kinder malen einen Kühlschrank, ___ die Freundin die Kiste wirft. Angebote: und · bevor · denn · weil → Lösung: In die Lücke passt „weil“.
   - Nr. 29: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freundin putzt den Rucksack, ___ die Schwestern einen Apfel kochen. Angebote: bevor · weil · wenn · obwohl → Lösung: In die Lücke passt „weil“.
   - Nr. 30: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Igel trägt den Rucksack, ___ die Schwester die Giraffe streichelt. Angebote: bevor · obwohl · oder · weil → Lösung: In die Lücke passt „weil“.
@@ -127,11 +174,9 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - Nr. 32: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen tragen das Klavier, ___ die Katzen die Suppen kochen. Angebote: weil · wenn · denn · und → Lösung: In die Lücke passt „weil“.
   - Nr. 33: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Löwen schlafen, ___ eine Eule eine Suppe holt. Angebote: weil · aber · denn · und → Lösung: In die Lücke passt „weil“.
   - Nr. 34: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Schwester liest eine Zeitung, ___ Tanten die Kissen sehen. Angebote: und · obwohl · weil · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Oma putzt eine Tasse, ___ Hunde den Kakao holen. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 36: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Esel warten, ___ die Lehrer das Fahrrad vergessen. Angebote: und · obwohl · aber · wenn → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 37: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Opas wandern, ___ ein Krokodil die Rose sieht. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 38: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Ein Kind wirft die Gitarren, ___ eine Tante das Kissen trägt. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „obwohl“.
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Oma putzt eine Tasse, ___ Hunde den Kakao holen. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 36: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Esel warten, ___ die Lehrer das Fahrrad vergessen. Angebote: und · obwohl · aber · wenn → Lösung: In die Lücke passt „obwohl“.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe konj-bilden
 
@@ -154,22 +199,22 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - Nr. 9: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Opas kochen den Kakao, ___ die Mütze kocht eine Möhre. Angebote: oder · und · aber · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 10: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Lehrer lacht, ___ Kinder einen Igel streicheln. Angebote: weil · bevor · denn · wenn → Lösung: In die Lücke passt „weil“.
   - Nr. 11: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Tante wandert, ___ die Kuh ein Krokodil sucht. Angebote: und · wenn · obwohl · weil → Lösung: In die Lücke passt „weil“.
-  - Nr. 12: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Maus springt, ___ eine Tante einen Schrank baut. Angebote: oder · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 12: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Maus springt, ___ eine Tante einen Schrank baut. Angebote: oder · bevor · denn · obwohl → Lösung: In die Lücke passt „obwohl“.
   - Nr. 13: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Maus wartet, ___ Opas malen den Lehrer. Angebote: obwohl · wenn · bevor · denn → Lösung: In die Lücke passt „denn“.
-  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Katzen laufen, ___ ein Lehrer einen Igel sieht. Angebote: obwohl · denn · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 14: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Katzen laufen, ___ ein Lehrer einen Igel sieht. Angebote: obwohl · denn · wenn · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 15: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Onkel trägt einen Rucksack, ___ Opas Tassen putzen. Angebote: bevor · oder · weil · und → Lösung: In die Lücke passt „weil“.
-  - Nr. 16: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Lehrer warten, ___ eine Schwester einen Toaster wirft. Angebote: aber · wenn · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 16: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Lehrer warten, ___ eine Schwester einen Toaster wirft. Angebote: aber · wenn · obwohl · oder → Lösung: In die Lücke passt „obwohl“.
   - Nr. 17: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Der Kakao springt, ___ das Krokodil holt einen Ball. Angebote: und · obwohl · aber · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 18: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Kühlschrank sieht Omas, ___ ein Freund kocht die Nudel. Angebote: bevor · denn · oder · wenn → Lösung: In die Lücke passt „denn“.
-  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Igel putzen Rucksäcke, ___ Omas Opas finden. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
-  - Nr. 20: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Kinder tanzen, ___ der Freund die Esel wäscht. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 19: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Igel putzen Rucksäcke, ___ Omas Opas finden. Angebote: und · aber · obwohl · weil → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 20: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Kinder tanzen, ___ der Freund die Esel wäscht. Angebote: weil · obwohl · aber · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 21: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Frösche singen, ___ Brüder reparieren ein Fahrrad. Angebote: bevor · denn · obwohl · oder → Lösung: In die Lücke passt „denn“.
   - Nr. 22: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Igel springt, ___ die Nachbarin liest die Zeitungen. Angebote: oder · bevor · wenn · denn → Lösung: In die Lücke passt „denn“.
   - Nr. 23: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Lehrer reparieren die Schuhe, ___ das Kind Opas malt. Angebote: aber · weil · bevor · wenn → Lösung: In die Lücke passt „weil“.
   - Nr. 24: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Löwen warten, ___ das Mädchen kauft Bücher. Angebote: oder · denn · aber · wenn → Lösung: In die Lücke passt „aber“.
   - Nr. 25: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Omas malen die Eule, ___ das Baby streichelt die Giraffen. Angebote: und · denn · wenn · weil → Lösung: In die Lücke passt „denn“.
   - Nr. 26: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Tante wäscht Affen, ___ eine Nachbarin baut Betten. Angebote: obwohl · denn · weil · oder → Lösung: In die Lücke passt „denn“.
-  - Nr. 27: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Ein Lehrer putzt das Bild, ___ ein Onkel Hunde wäscht. Angebote: obwohl · weil · oder · bevor → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 27: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Ein Lehrer putzt das Bild, ___ ein Onkel Hunde wäscht. Angebote: obwohl · weil · oder · bevor → Lösung: In die Lücke passt „obwohl“.
   - Nr. 28: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Kinder malen einen Kühlschrank, ___ die Freundin wirft die Kiste. Angebote: und · bevor · weil · aber → Lösung: In die Lücke passt „aber“.
   - Nr. 29: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Freundin putzt den Rucksack, ___ die Schwestern einen Apfel kochen. Angebote: bevor · weil · wenn · obwohl → Lösung: In die Lücke passt „weil“.
   - Nr. 30: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Der Igel trägt den Rucksack, ___ die Schwester streichelt die Giraffe. Angebote: bevor · obwohl · oder · aber → Lösung: In die Lücke passt „aber“.
@@ -177,28 +222,26 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - Nr. 32: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Löwen tragen das Klavier, ___ die Katzen kochen die Suppen. Angebote: aber · wenn · weil · und → Lösung: In die Lücke passt „aber“.
   - Nr. 33: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz. Die Löwen schlafen, ___ eine Eule holt eine Suppe. Angebote: aber · denn · weil · und → Lösung: In die Lücke passt „aber“.
   - Nr. 34: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Schwester liest eine Zeitung, ___ Tanten die Kissen sehen. Angebote: und · obwohl · weil · bevor → Lösung: In die Lücke passt „weil“.
-  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: eine Einräumung: etwas geschieht trotzdem. Die Oma putzt eine Tasse, ___ Hunde den Kakao holen. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
+  - Nr. 35: Welche Konjunktion passt in die Lücke? Gesucht: ein Gegensatz: etwas geschieht trotzdem. Die Oma putzt eine Tasse, ___ Hunde den Kakao holen. Angebote: weil · obwohl · wenn · aber → Lösung: In die Lücke passt „obwohl“.
   - Nr. 36: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Esel warten, ___ die Lehrer vergessen das Fahrrad. Angebote: und · denn · aber · obwohl → Lösung: In die Lücke passt „denn“.
   - Nr. 37: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Die Opas wandern, ___ ein Krokodil sieht die Rose. Angebote: wenn · denn · obwohl · aber → Lösung: In die Lücke passt „denn“.
-  - Nr. 38: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Ein Kind wirft die Gitarren, ___ eine Tante trägt das Kissen. Angebote: denn · wenn · obwohl · und → Lösung: In die Lücke passt „denn“.
-  - Nr. 39: Welche Konjunktion passt in die Lücke? Gesucht: ein Grund. Eine Oma malt die Maus, ___ die Babys Löwen füttern. Angebote: obwohl · weil · wenn · und → Lösung: In die Lücke passt „weil“.
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bedeutung
 
 - Aufgabe: Was drückt die Konjunktion aus?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: weil – Grund; obwohl – Einräumung (trotzdem); wenn – Bedingung; bevor – Zeit
-- Erklärung: weil: Grund; obwohl: Einräumung, also ein Gegensatz mit „trotzdem“; wenn: Bedingung; bevor: Zeit.
+- Lösung: weil – Grund; obwohl – Gegensatz („trotzdem“); wenn – Bedingung; bevor – Zeit
+- Erklärung: weil: Grund; obwohl: Gegensatz, etwas geschieht trotzdem; wenn: Bedingung; bevor: Zeit.
 - Link: [../?via=tutor#bedeutung](../?via=tutor#bedeutung)
 
 ### Aufgabe dass-ob
 
-- Aufgabe: „Die Kuh fragt, ___ das Sofa tanzt.“ Was passt?
+- Aufgabe: „Oma fragt, ___ du am Samstag kommst.“ Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ ob – Richtig. Nach „fragen“ steht „ob“.
-  - ✗ dass – „dass“ steht nach Verben wie „sagen“ oder „glauben“. Nach „fragen“ passt „ob“.
+  - ✗ dass – „dass“ leitet ein, was jemand sagt oder weiß. Hier ist noch etwas offen.
   - ✗ denn – Nach „denn“ stünde das Verb an zweiter Stelle. Hier steht es am Ende.
 - Lösung: ob
 - Erklärung: Eine Frage leitest du mit „ob“ ein: Sie fragt, ob …
@@ -259,19 +302,19 @@ Jetzt fehlt nur noch ein Fach im Regal: das Pronomen.
   - Nr. 35: Leg jede markierte Wortkarte in ihr Fach. Eine **Zeitung** **isst** die **Kuchen**, **obwohl** **der** **Bruder** **schwimmt**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Zeitung“: Nomen. Artikelprobe: „die Zeitung“. - „isst“: Verb. Konjugationsprobe: „ich esse, du isst“. - „Kuchen“: Nomen. Artikelprobe: „die Kuchen“. - „obwohl“: Konjunktion. Es verbindet zwei Sätze. - „der“: Artikel. Es begleitet das Nomen „Bruder“. - „Bruder“: Nomen. Artikelprobe: „der Bruder“. - „schwimmt“: Verb. Konjugationsprobe: „ich schwimme, du schwimmst“.
   - Nr. 36: Leg jede markierte Wortkarte in ihr Fach. **Ein** **Kind** **fragt**, **ob** **ein** **Lehrer** **tanzt**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Ein“: Artikel. Es begleitet das Nomen „Kind“. - „Kind“: Nomen. Artikelprobe: „das Kind“. - „fragt“: Verb. Konjugationsprobe: „ich frage, du fragst“. - „ob“: Konjunktion. Es verbindet zwei Sätze. - „ein“: Artikel. Es begleitet das Nomen „Lehrer“. - „Lehrer“: Nomen. Artikelprobe: „der Lehrer“. - „tanzt“: Verb. Konjugationsprobe: „ich tanze, du tanzt“.
   - Nr. 37: Leg jede markierte Wortkarte in ihr Fach. **Eine** **Schwester** **fragt**, **ob** **die** **Lehrerin** **wandert**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Eine“: Artikel. Es begleitet das Nomen „Schwester“. - „Schwester“: Nomen. Artikelprobe: „die Schwester“. - „fragt“: Verb. Konjugationsprobe: „ich frage, du fragst“. - „ob“: Konjunktion. Es verbindet zwei Sätze. - „die“: Artikel. Es begleitet das Nomen „Lehrerin“. - „Lehrerin“: Nomen. Artikelprobe: „die Lehrerin“. - „wandert“: Verb. Konjugationsprobe: „ich wandere, du wanderst“.
-  - Nr. 38: Leg jede markierte Wortkarte in ihr Fach. **Die** **Babys** **fragen**, **ob** eine **Ziege** **die** **Fahrräder** putzt. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Die“: Artikel. Es begleitet das Nomen „Babys“. - „Babys“: Nomen. Artikelprobe: „die Babys“. - „fragen“: Verb. Konjugationsprobe: „ich frage, du fragst“. - „ob“: Konjunktion. Es verbindet zwei Sätze. - „Ziege“: Nomen. Artikelprobe: „die Ziege“. - „die“: Artikel. Es begleitet das Nomen „Fahrräder“. - „Fahrräder“: Nomen. Artikelprobe: „die Fahrräder“.
-  - Nr. 39: Leg jede markierte Wortkarte in ihr Fach. **Der** **Freund** **sieht** **das** **Mädchen**, **wenn** **Nachbarinnen** klettern. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Konjunktion · Noch kein Fach → Lösung: - „Der“: Artikel. Es begleitet das Nomen „Freund“. - „Freund“: Nomen. Artikelprobe: „der Freund“. - „sieht“: Verb. Konjugationsprobe: „ich sehe, du siehst“. - „das“: Artikel. Es begleitet das Nomen „Mädchen“. - „Mädchen“: Nomen. Artikelprobe: „das Mädchen“. - „wenn“: Konjunktion. Es verbindet zwei Sätze. - „Nachbarinnen“: Nomen. Artikelprobe: „die Nachbarinnen“.
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe verbinden-text
 
-- Aufgabe: Schreib einen kurzen Text (vier bis sechs Sätze) über einen Ausflug. Verbinde Sätze mit mindestens vier verschiedenen Konjunktionen, zwei nebenordnenden und zwei unterordnenden.
+- Aufgabe: Oma hat am Samstag Geburtstag und fragt, wann du kommst. Schreib ihr drei bis vier Sätze nach deinem Zettel: warum du später kommst, dass du trotz Knie mitspielst und was passiert, falls das Turnier länger dauert. Erkläre danach an einem deiner Sätze, wo das Verb steht und warum.
+- Material:
+  - Dein Zettel (ausgedacht): „Samstag: Fußballturnier 13 bis 16 Uhr. Omas Feier ab 15 Uhr. Knie tut noch etwas weh. Turnier kann länger dauern.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Nach „weil“, „dass“, „ob“, „wenn“, „obwohl“ steht das gebeugte Verb am Ende. Quelle: [/konjunktionen/verb-wandert/#probe](../../../konjunktionen/verb-wandert/#probe)
-  - P2 (Inhalt) Nach „und“, „oder“, „aber“, „denn“ bleibt das gebeugte Verb an zweiter Stelle. Quelle: [/konjunktionen/verb-wandert/#probe](../../../konjunktionen/verb-wandert/#probe)
-  - P3 (Inhalt) Jede Konjunktion sagt, was du meinst: Grund, Gegensatz, Bedingung, Zeit. Quelle: [/konjunktionen/saetze-verbinden/#probe](../../../konjunktionen/saetze-verbinden/#probe)
-  - P4 (Form) Zwischen den verbundenen Sätzen steht ein Komma, wie in allen Beispielen dieser Seite (…, weil …).
-- Musterantwort: Zum Beispiel: „Wir fahren an den See, **weil** die Sonne scheint. Ich nehme mein Buch mit, **aber** ich lese nicht. Wir baden, **obwohl** das Wasser kalt ist. Mama fragt, **ob** wir Hunger haben, **denn** es ist schon Mittag.“ weil, obwohl, ob: unterordnend, das Verb steht am Ende (scheint, ist, haben). aber, denn: nebenordnend, das Verb bleibt an zweiter Stelle (lese, ist).
+  - P1 (Inhalt) Oma erfährt, dass ich erst nach 16 Uhr komme und dass das Turnier der Grund ist. Quelle: [/konjunktionen/saetze-verbinden/#probe](../../../konjunktionen/saetze-verbinden/#probe)
+  - P2 (Inhalt) Das Knie steht als Gegensatz da („aber“ oder „obwohl“), nicht als Grund: Ich spiele trotzdem. Quelle: [/konjunktionen/saetze-verbinden/#probe](../../../konjunktionen/saetze-verbinden/#probe)
+  - P3 (Inhalt) Das längere Turnier steht als Bedingung mit „wenn“. Quelle: [/konjunktionen/saetze-verbinden/#probe](../../../konjunktionen/saetze-verbinden/#probe)
+  - P4 (Inhalt) Nach „weil“, „obwohl“, „wenn“ steht das Verb am Ende, nach „denn“, „aber“ an zweiter Stelle. Quelle: [/konjunktionen/verb-wandert/#probe](../../../konjunktionen/verb-wandert/#probe)
+- Musterantwort: „Liebe Oma, ich komme erst nach 16 Uhr, weil ich beim Turnier spiele. Ich spiele mit, obwohl mein Knie noch wehtut. Ich rufe dich an, wenn das Turnier länger dauert.“ Im ersten Satz steht „spiele“ am Ende, weil „weil“ einen Nebensatz einleitet.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#verbinden-text](../?via=tutor#verbinden-text)

@@ -48,27 +48,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei Wechselpräpositionen den Fall mit „Wo?“ oder „Wohin?“ bestimmen.
 
-### Auf dem Tisch oder auf den Tisch?
+Die meisten Präpositionen haben einen festen Fall. Ein paar nicht. Ob du jemandem sagst, wo der Schlüssel liegt, oder wohin er ihn legen soll: Die Präposition ist dieselbe, der Artikel nicht.
 
-„Das Buch liegt **auf dem** Tisch.“ – „Die Oma legt das Buch **auf den** Tisch.“ Dieselbe Präposition, zwei Fälle.
-Was ist anders? Im ersten Satz bleibt das Buch, wo es ist. Im zweiten kommt es an einen neuen Ort.
+### Der Schlüssel
 
-- Aufgabe `lage-einstieg` (unten)
+Mama ruft: „Leg den Schlüssel **auf den** Tisch!“ Später fragst du nach ihm: „Er liegt **auf dem** Tisch.“
+
+- Aufgabe `schluessel` (unten)
 
 ### Wo? oder Wohin?
 
+Im ersten Satz kommt der Schlüssel an einen neuen Ort. Dann fragst du „Wohin?“ und nimmst den Akkusativ. Im zweiten bleibt er, wo er ist. Dann fragst du „Wo?“ und nimmst den Dativ. Vorsicht bei Verben wie „springen“: „Die Katze springt auf dem Sofa herum“ bleibt auf dem Sofa, also Dativ.
+
 - **Wechselpräposition**: Eine Präposition, die mal den Dativ, mal den Akkusativ verlangt: an, auf, hinter, in, neben, über, unter, vor, zwischen.
 
-Wo und wohin:
+Welche Frage, welcher Fall?:
 - Frage | Fall | Beispiel
 - Wo? | Dativ | Das Kissen liegt **auf dem** Sofa.
 - Wohin? | Akkusativ | Die Oma legt das Kissen **auf das** Sofa.
 
-**Merke: Merke**
-
-Frag mit dem Verb: Wo liegt das Kissen? Dann steht der Dativ. Wohin legt die Oma das Kissen? Kommt etwas an einen neuen Ort, steht der Akkusativ. Vorsicht bei „springen“ oder „laufen“: „Die Katze springt auf dem Sofa herum“ bleibt auf dem Sofa, also Dativ.
+**Merke: Wo? Dativ. Wohin? Akkusativ.**
 
 ### Übung
+
+- Aufgabe `lage-einstieg` (unten)
 
 - Aufgabe `wechsel-bilden` (unten)
 
@@ -80,7 +83,19 @@ Frag mit dem Verb: Wo liegt das Kissen? Dann steht der Dativ. Wohin legt die Oma
 
 - Aufgabe `zimmer-wo-wohin` (unten)
 
-Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
+Kapitel 2 ist geschafft. Bei allen Fragen hat das Verb mitgespielt. Als Nächstes bekommt es sein Fach.
+
+### Aufgabe schluessel
+
+- Aufgabe: Warum heißt es einmal „den“ und einmal „dem“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Einmal kommt der Schlüssel an den Platz, einmal ist er schon dort. – Richtig: Daran hängt der Fall.
+  - ✗ Man darf beides sagen, es kommt auf den Geschmack an. – „Leg den Schlüssel auf dem Tisch“ klingt, als stündest du beim Legen schon auf dem Tisch.
+  - ✗ Nach einer Bitte steht immer „den“. – Auch „Setz dich auf dem Sofa gerade hin.“ ist eine Bitte, mit „dem“.
+- Lösung: Einmal kommt der Schlüssel an den Platz, einmal ist er schon dort.
+- Erklärung: Derselbe Tisch, dieselbe Präposition, zwei Fälle.
+- Link: [../?via=tutor#schluessel](../?via=tutor#schluessel)
 
 ### Aufgabe lage-einstieg
 
@@ -150,9 +165,7 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
   - Nr. 56: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Eine Tante stellt die Mütze **zwischen** die Kühlschränke. Zur Wahl: Wo? · Wohin? → Lösung: - „zwischen“: Wohin?. „zwischen“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?), oder kommt es an einen neuen Ort (Wohin?)?
   - Nr. 57: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Nachbarinnen springen **neben** eine Badewanne. Zur Wahl: Wo? · Wohin? → Lösung: - „neben“: Wohin?. „neben“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?), oder kommt es an einen neuen Ort (Wohin?)?
   - Nr. 58: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Freundinnen springen **über** den Schrank. Zur Wahl: Wo? · Wohin? → Lösung: - „über“: Wohin?. „über“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?), oder kommt es an einen neuen Ort (Wohin?)?
-  - Nr. 59: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Die Rose schläft **an** der Badewanne. Zur Wahl: Wo? · Wohin? → Lösung: - „an“: Wo?. „an“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?), oder kommt es an einen neuen Ort (Wohin?)?
-  - Nr. 60: Fragt der Satz bei der markierten Präposition „Wo?“ oder „Wohin?“? Der Hund schläft **über** dem Stuhl. Zur Wahl: Wo? · Wohin? → Lösung: - „über“: Wo?. „über“: Frag mit dem Verb. Bleibt etwas an seinem Ort (Wo?), oder kommt es an einen neuen Ort (Wohin?)?
-- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wechsel-bilden
 
@@ -222,9 +235,7 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
   - Nr. 56: Welche Form passt hinter „zwischen“ in die Lücke? Eine Tante stellt die Mütze zwischen ___. Angebote: der Kühlschränke · die Kühlschränke · den Kühlschränken → Lösung: In die Lücke passt „die Kühlschränke“.
   - Nr. 57: Welche Form passt hinter „neben“ in die Lücke? Nachbarinnen springen neben ___. Angebote: eine Badewanne · einer Badewanne → Lösung: In die Lücke passt „eine Badewanne“.
   - Nr. 58: Welche Form passt hinter „über“ in die Lücke? Freundinnen springen über ___. Angebote: dem Schrank · den Schrank · des Schrankes → Lösung: In die Lücke passt „den Schrank“.
-  - Nr. 59: Welche Form passt hinter „an“ in die Lücke? Die Rose schläft an ___. Angebote: der Badewanne · die Badewanne → Lösung: In die Lücke passt „der Badewanne“.
-  - Nr. 60: Welche Form passt hinter „über“ in die Lücke? Der Hund schläft über ___. Angebote: den Stuhl · des Stuhles · dem Stuhl → Lösung: In die Lücke passt „dem Stuhl“.
-- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wo-wohin
 
@@ -320,19 +331,19 @@ Kapitel 2 ist geschafft. Als Nächstes öffnet sich das Fach Verb.
   - Nr. 56: Welchen Fall verlangt die markierte Präposition hier? Eine Tante stellt die Mütze **zwischen** die Kühlschränke. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „zwischen“: Akkusativ. „zwischen“ verlangt hier den Fall, in dem „die Kühlschränke“ steht.
   - Nr. 57: Welchen Fall verlangt die markierte Präposition hier? Nachbarinnen springen **neben** eine Badewanne. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „neben“: Akkusativ. „neben“ verlangt hier den Fall, in dem „eine Badewanne“ steht.
   - Nr. 58: Welchen Fall verlangt die markierte Präposition hier? Freundinnen springen **über** den Schrank. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „über“: Akkusativ. „über“ verlangt hier den Fall, in dem „den Schrank“ steht.
-  - Nr. 59: Welchen Fall verlangt die markierte Präposition hier? Die Rose schläft **an** der Badewanne. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „an“: Dativ. „an“ verlangt hier den Fall, in dem „der Badewanne“ steht.
-  - Nr. 60: Welchen Fall verlangt die markierte Präposition hier? Der Hund schläft **über** dem Stuhl. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „über“: Dativ. „über“ verlangt hier den Fall, in dem „dem Stuhl“ steht.
-- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe zimmer-wo-wohin
 
-- Aufgabe: Beschreib in vier Sätzen, wie du dein Zimmer aufräumst. Zwei Sätze sagen, wo etwas liegt oder steht. Zwei Sätze sagen, wohin du etwas legst oder stellst. Nimm Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen.
+- Aufgabe: Dein Cousin Noah soll aufräumen. Schreib ihm zurück: Wohin soll der Ranzen? Wohin sollen die Schuhe, und wo sind sie danach? Erkläre ihm, warum Mama recht hat.
+- Material:
+  - Noahs Nachricht (ausgedacht): „Hilfe! Mein Ranzen liegt mitten im Flur, die Schuhe stehen auf dem Sofa. Mama sagt: ‚Stell die Schuhe unter die Bank!‘ Später sagt sie: ‚Gut, sie stehen unter der Bank.‘ Mal die, mal der, was denn nun?“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In den Wo-Sätzen steht nach der Präposition der Dativ (dem, der, einem). Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
-  - P2 (Inhalt) In den Wohin-Sätzen steht nach der Präposition der Akkusativ (den, die, das, einen). Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
-  - P3 (Inhalt) Du hast für jeden Satz mit dem Verb gefragt: Wo? oder Wohin? Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
-  - P4 (Form) Jeder Satz beginnt groß und endet mit einem Punkt.
-- Musterantwort: Zum Beispiel: „Die Socken liegen **unter dem** Bett. Ich lege sie **in den** Korb. Das Buch steht **neben der** Lampe. Ich stelle es **in das** Regal.“ Wo liegen die Socken? Unter dem Bett: Dativ. Wohin lege ich sie? In den Korb: Akkusativ.
+  - P1 (Inhalt) Der Ranzen bekommt einen Wohin-Satz mit Akkusativ, zum Beispiel „neben die Tür“. Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
+  - P2 (Inhalt) Die Schuhe bekommen einen Wohin-Satz und einen Wo-Satz mit derselben Präposition: „unter die Bank“, „unter der Bank“. Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
+  - P3 (Inhalt) Meine Erklärung: Erst kommen die Schuhe an einen neuen Ort, danach bleiben sie dort. Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
+  - P4 (Inhalt) Wenn ich sage, wo die Schuhe jetzt noch stehen, bleibt es beim Dativ: „auf dem Sofa“. Quelle: [/faelle/wo-oder-wohin/#probe](../../../faelle/wo-oder-wohin/#probe)
+- Musterantwort: „Stell den Ranzen neben die Tür. Deine Schuhe stehen noch auf dem Sofa. Stell sie unter die Bank, dann stehen sie unter der Bank.“ Mama hat recht: Beim Stellen kommen die Schuhe an einen neuen Ort (Wohin? Akkusativ). Danach bleiben sie dort (Wo? Dativ).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zimmer-wo-wohin](../?via=tutor#zimmer-wo-wohin)

@@ -48,26 +48,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verben mit der Konjugationsprobe finden und Infinitiv und Personalform unterscheiden.
 
-### ich, du, er …
+Nomen, Artikel und Präpositionen hast du sortiert. Das Wort, mit dem du bei den Fällen gefragt hast, fehlt noch im Regal. Ohne es weiß niemand, was du willst: Schreibst du „Ich morgen das Fahrrad“, rätselt deine Freundin.
 
-Ein neues Fach öffnet sich: **Verb**. Verben verraten sich, wenn du „ich“, „du“ oder „er“ davorsetzt: ich lache, du
-lachst, er lacht. Das Wort ändert dabei seine Form.
+### Ein Satz mit Lücke
 
-- Aufgabe `konj-einstieg` (unten)
+Mia bekommt die Nachricht (ausgedacht): „Ich ___ morgen das Fahrrad.“ Sie versteht nur Bahnhof.
 
-### Grundform und Personalform
+- Aufgabe `fehlt` (unten)
 
-- **Konjugationsprobe**: Du setzt „ich“, „du“, „er“ vor ein Wort. Lässt es sich so verändern (ich lache, du lachst), ist es ein Verb.
+### Was sich mit der Person ändert
 
-- **Infinitiv**: Die Grundform des Verbs, wie im Wörterbuch: lachen, lesen, wandern.
+„putze“ und „repariere“ sagen, was geschieht, und du kannst sie abwandeln: ich putze, du putzt, er putzt. Mit „rote“ und „gern“ geht das nicht. Wörter, die sich so abwandeln lassen, sind **Verben**.
 
-- **Personalform**: Die Form des Verbs, die zur Person passt: ich lache, du lachst. Sie heißt auch gebeugtes Verb.
+- **Konjugationsprobe**: Du setzt „ich“, „du“, „er“ vor ein Wort. Lässt es sich so verändern (ich lache, du lachst, er lacht), ist es ein Verb.
 
-**Merke: Typischer Fehler**
+- **Infinitiv und Personalform**: Der **Infinitiv** ist die Grundform, wie im Wörterbuch: lachen, lesen. Die **Personalform** passt zur Person (ich lache, du lachst). Sie heißt auch gebeugtes Verb.
 
-Im Satz „Wir gehen schwimmen.“ sehen beide Verben aus wie der Infinitiv. Aber nur „schwimmen“ ist der Infinitiv. „gehen“ ist die Personalform: Sie passt zu „wir“. Probe: Setz „ich“ statt „wir“ ein. „Ich **gehe** schwimmen.“ Nur die Personalform ändert sich.
+Tückisch ist „Wir gehen schwimmen“: Beide Verben sehen aus wie der Infinitiv. Setz „ich“ ein: „Ich **gehe** schwimmen.“ Nur „gehen“ ändert sich, „schwimmen“ nicht.
+
+**Merke: Was sich mit ich, du, er so verändern lässt, ist ein Verb.**
 
 ### Übung
+
+- Aufgabe `konj-einstieg` (unten)
 
 - Aufgabe `verb-regal` (unten)
 
@@ -77,7 +80,20 @@ Im Satz „Wir gehen schwimmen.“ sehen beide Verben aus wie der Infinitiv. Abe
 
 - Aufgabe `konjugation` (unten)
 
-Als Nächstes bestimmst du, zu welcher Person eine Personalform passt.
+Als Nächstes schaust du, zu wem eine Personalform gehört.
+
+### Aufgabe fehlt
+
+- Aufgabe: Welche Wörter kannst du in die Lücke setzen, damit ein Satz entsteht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ putze – Ja: Jetzt weiß Mia, was passiert.
+  - ✓ repariere – Ja: Auch das sagt, was passiert.
+  - ✗ rote – „Ich rote morgen das Fahrrad“ ist kein Satz.
+  - ✗ gern – „Ich gern morgen das Fahrrad“ sagt nicht, was passiert.
+- Lösung: putze; repariere
+- Erklärung: Ein bestimmtes Wort fehlt, sonst gibt es keinen Satz.
+- Link: [../?via=tutor#fehlt](../?via=tutor#fehlt)
 
 ### Aufgabe konj-einstieg
 
@@ -118,8 +134,7 @@ Als Nächstes bestimmst du, zu welcher Person eine Personalform passt.
   - Nr. 27: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? fahrräder **streicheln** einen esel. Setz „ich“ davor. Was passt? (geht nicht · ich streichle · ich streicheln · ich streichelst) Schluss: Verb · eine andere Wortart → Lösung: Probe: ich streichle. Schluss: Verb. „ich streichle, du streichelst“: „streicheln“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 28: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? die starke schnecke **trägt** die gute nudel. Setz „ich“ davor. Was passt? (ich trage · ich trägt · ich tragen · geht nicht) Schluss: Verb · eine andere Wortart → Lösung: Probe: ich trage. Schluss: Verb. „ich trage, du trägst“: „trägt“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 29: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? wir gehen **spielen**. Setz „ich“ davor. Was passt? (geht nicht · ich spielst · ich spielen · ich spiele) Schluss: Verb · eine andere Wortart → Lösung: Probe: ich spiele. Schluss: Verb. „ich spiele, du spielst“: „spielen“ lässt sich konjugieren. Es ist ein Verb.
-  - Nr. 30: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? ein starker **frosch** sucht den nachbarn. Setz „ich“ davor. Was passt? (ich froschst · ich frosch · geht nicht · ich froscht) Schluss: Verb · eine andere Wortart → Lösung: Probe: geht nicht. Schluss: eine andere Wortart. „ich frosch“ geht nicht. „frosch“ lässt sich nicht konjugieren. Es ist kein Verb.
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe verb-regal
 
@@ -132,36 +147,35 @@ Als Nächstes bestimmst du, zu welcher Person eine Personalform passt.
 - Link zu Nummer n: `../?verb-regal=n&via=tutor#verb-regal`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Leg jede markierte Wortkarte in ihr Fach. ich **esse** die **tomate**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „esse“: Verb. Konjugationsprobe: „ich esse, du isst“. - „Tomate“: Nomen. Artikelprobe: „die Tomate“.
-  - Nr. 2: Leg jede markierte Wortkarte in ihr Fach. ein **opa** **vergisst** **wünsche**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Opa“: Nomen. Artikelprobe: „der Opa“. - „vergisst“: Verb. Konjugationsprobe: „ich vergesse, du vergisst“. - „Wünsche“: Nomen. Artikelprobe: „die wünsche“.
-  - Nr. 3: Leg jede markierte Wortkarte in ihr Fach. ein **bruder** **sucht** **opas** **für** eine **schnecke**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Bruder“: Nomen. Artikelprobe: „der Bruder“. - „sucht“: Verb. Konjugationsprobe: „ich suche, du suchst“. - „Opas“: Nomen. Artikelprobe: „die opas“. - „für“: Präposition. Es steht vor „eine Schnecke“ und ändert sich nie. - „Schnecke“: Nomen. Artikelprobe: „die Schnecke“.
+  - Nr. 2: Leg jede markierte Wortkarte in ihr Fach. ein **opa** **vergisst** **wünsche**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Opa“: Nomen. Artikelprobe: „der Opa“. - „vergisst“: Verb. Konjugationsprobe: „ich vergesse, du vergisst“. - „Wünsche“: Nomen. Artikelprobe: „die Wünsche“.
+  - Nr. 3: Leg jede markierte Wortkarte in ihr Fach. ein **bruder** **sucht** **opas** **für** eine **schnecke**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Bruder“: Nomen. Artikelprobe: „der Bruder“. - „sucht“: Verb. Konjugationsprobe: „ich suche, du suchst“. - „Opas“: Nomen. Artikelprobe: „die Opas“. - „für“: Präposition. Es steht vor „eine Schnecke“ und ändert sich nie. - „Schnecke“: Nomen. Artikelprobe: „die Schnecke“.
   - Nr. 4: Leg jede markierte Wortkarte in ihr Fach. eine **katze** **läuft**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Katze“: Nomen. Artikelprobe: „die Katze“. - „läuft“: Verb. Konjugationsprobe: „ich laufe, du läufst“.
-  - Nr. 5: Leg jede markierte Wortkarte in ihr Fach. der **nachbar** **vergisst** die **träume**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Nachbar“: Nomen. Artikelprobe: „der Nachbar“. - „vergisst“: Verb. Konjugationsprobe: „ich vergesse, du vergisst“. - „Träume“: Nomen. Artikelprobe: „die träume“.
+  - Nr. 5: Leg jede markierte Wortkarte in ihr Fach. der **nachbar** **vergisst** die **träume**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Nachbar“: Nomen. Artikelprobe: „der Nachbar“. - „vergisst“: Verb. Konjugationsprobe: „ich vergesse, du vergisst“. - „Träume“: Nomen. Artikelprobe: „die Träume“.
   - Nr. 6: Leg jede markierte Wortkarte in ihr Fach. der **elefant** **wartet**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Elefant“: Nomen. Artikelprobe: „der Elefant“. - „wartet“: Verb. Konjugationsprobe: „ich warte, du wartest“.
-  - Nr. 7: Leg jede markierte Wortkarte in ihr Fach. **tanten** **reparieren** ein **sofa** **für** den **lehrer**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Tanten“: Nomen. Artikelprobe: „die tanten“. - „reparieren“: Verb. Konjugationsprobe: „ich repariere, du reparierst“. - „Sofa“: Nomen. Artikelprobe: „das Sofa“. - „für“: Präposition. Es steht vor „den Lehrer“ und ändert sich nie. - „Lehrer“: Nomen. Artikelprobe: „der Lehrer“.
-  - Nr. 8: Leg jede markierte Wortkarte in ihr Fach. der **opa** **sieht** die **kühe**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Opa“: Nomen. Artikelprobe: „der Opa“. - „sieht“: Verb. Konjugationsprobe: „ich sehe, du siehst“. - „Kühe“: Nomen. Artikelprobe: „die kühe“.
-  - Nr. 9: Leg jede markierte Wortkarte in ihr Fach. das **baby** **holt** die **schuhe** **während** des **sommers**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Baby“: Nomen. Artikelprobe: „das Baby“. - „holt“: Verb. Konjugationsprobe: „ich hole, du holst“. - „Schuhe“: Nomen. Artikelprobe: „die schuhe“. - „während“: Präposition. Es steht vor „des Sommers“ und ändert sich nie. - „Sommers“: Nomen. Artikelprobe: „der Sommer“.
+  - Nr. 7: Leg jede markierte Wortkarte in ihr Fach. **tanten** **reparieren** ein **sofa** **für** den **lehrer**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Tanten“: Nomen. Artikelprobe: „die Tanten“. - „reparieren“: Verb. Konjugationsprobe: „ich repariere, du reparierst“. - „Sofa“: Nomen. Artikelprobe: „das Sofa“. - „für“: Präposition. Es steht vor „den Lehrer“ und ändert sich nie. - „Lehrer“: Nomen. Artikelprobe: „der Lehrer“.
+  - Nr. 8: Leg jede markierte Wortkarte in ihr Fach. der **opa** **sieht** die **kühe**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Opa“: Nomen. Artikelprobe: „der Opa“. - „sieht“: Verb. Konjugationsprobe: „ich sehe, du siehst“. - „Kühe“: Nomen. Artikelprobe: „die Kühe“.
+  - Nr. 9: Leg jede markierte Wortkarte in ihr Fach. das **baby** **holt** die **schuhe** **während** des **sommers**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Baby“: Nomen. Artikelprobe: „das Baby“. - „holt“: Verb. Konjugationsprobe: „ich hole, du holst“. - „Schuhe“: Nomen. Artikelprobe: „die Schuhe“. - „während“: Präposition. Es steht vor „des Sommers“ und ändert sich nie. - „Sommers“: Nomen. Artikelprobe: „der Sommer“.
   - Nr. 10: Leg jede markierte Wortkarte in ihr Fach. wir **gehen** **tanzen**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „gehen“: Verb. Konjugationsprobe: „ich gehe, du gehst“. - „tanzen“: Verb. Konjugationsprobe: „ich tanze, du tanzt“.
-  - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. die **affen** **putzen** die **klaviere** **seit** einem **abend**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Affen“: Nomen. Artikelprobe: „die affen“. - „putzen“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „Klaviere“: Nomen. Artikelprobe: „die klaviere“. - „seit“: Präposition. Es steht vor „einem Abend“ und ändert sich nie. - „Abend“: Nomen. Artikelprobe: „der Abend“.
-  - Nr. 12: Leg jede markierte Wortkarte in ihr Fach. ein **esel** **trägt** **schuhe**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Esel“: Nomen. Artikelprobe: „der Esel“. - „trägt“: Verb. Konjugationsprobe: „ich trage, du trägst“. - „Schuhe“: Nomen. Artikelprobe: „die schuhe“.
+  - Nr. 11: Leg jede markierte Wortkarte in ihr Fach. die **affen** **putzen** die **klaviere** **seit** einem **abend**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Affen“: Nomen. Artikelprobe: „die Affen“. - „putzen“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „Klaviere“: Nomen. Artikelprobe: „die Klaviere“. - „seit“: Präposition. Es steht vor „einem Abend“ und ändert sich nie. - „Abend“: Nomen. Artikelprobe: „der Abend“.
+  - Nr. 12: Leg jede markierte Wortkarte in ihr Fach. ein **esel** **trägt** **schuhe**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Esel“: Nomen. Artikelprobe: „der Esel“. - „trägt“: Verb. Konjugationsprobe: „ich trage, du trägst“. - „Schuhe“: Nomen. Artikelprobe: „die Schuhe“.
   - Nr. 13: Leg jede markierte Wortkarte in ihr Fach. ein **kind** **wirft** eine **gitarre** **für** einen **opa**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Kind“: Nomen. Artikelprobe: „das Kind“. - „wirft“: Verb. Konjugationsprobe: „ich werfe, du wirfst“. - „Gitarre“: Nomen. Artikelprobe: „die Gitarre“. - „für“: Präposition. Es steht vor „einen Opa“ und ändert sich nie. - „Opa“: Nomen. Artikelprobe: „der Opa“.
   - Nr. 14: Leg jede markierte Wortkarte in ihr Fach. wir **springen**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „springen“: Verb. Konjugationsprobe: „ich springe, du springst“.
   - Nr. 15: Leg jede markierte Wortkarte in ihr Fach. der **onkel** **gießt** eine **blume** **während** einer **woche**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Onkel“: Nomen. Artikelprobe: „der Onkel“. - „gießt“: Verb. Konjugationsprobe: „ich gieße, du gießt“. - „Blume“: Nomen. Artikelprobe: „die Blume“. - „während“: Präposition. Es steht vor „einer Woche“ und ändert sich nie. - „Woche“: Nomen. Artikelprobe: „die Woche“.
   - Nr. 16: Leg jede markierte Wortkarte in ihr Fach. sie **lachen**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „lachen“: Verb. Konjugationsprobe: „ich lache, du lachst“.
-  - Nr. 17: Leg jede markierte Wortkarte in ihr Fach. die **lehrerinnen** **putzen** das **sofa** **mit** einem **esel**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Lehrerinnen“: Nomen. Artikelprobe: „die lehrerinnen“. - „putzen“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „Sofa“: Nomen. Artikelprobe: „das Sofa“. - „mit“: Präposition. Es steht vor „einem Esel“ und ändert sich nie. - „Esel“: Nomen. Artikelprobe: „der Esel“.
+  - Nr. 17: Leg jede markierte Wortkarte in ihr Fach. die **lehrerinnen** **putzen** das **sofa** **mit** einem **esel**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Lehrerinnen“: Nomen. Artikelprobe: „die Lehrerinnen“. - „putzen“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „Sofa“: Nomen. Artikelprobe: „das Sofa“. - „mit“: Präposition. Es steht vor „einem Esel“ und ändert sich nie. - „Esel“: Nomen. Artikelprobe: „der Esel“.
   - Nr. 18: Leg jede markierte Wortkarte in ihr Fach. eine **lehrerin** **malt** ein **klavier** **wegen** der **wolke**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Lehrerin“: Nomen. Artikelprobe: „die Lehrerin“. - „malt“: Verb. Konjugationsprobe: „ich male, du malst“. - „Klavier“: Nomen. Artikelprobe: „das Klavier“. - „wegen“: Präposition. Es steht vor „der Wolke“ und ändert sich nie. - „Wolke“: Nomen. Artikelprobe: „die Wolke“.
-  - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. eine **maus** **putzt** **rucksäcke** **aus** einer **schule**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Maus“: Nomen. Artikelprobe: „die Maus“. - „putzt“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „Rucksäcke“: Nomen. Artikelprobe: „die rucksäcke“. - „aus“: Präposition. Es steht vor „einer Schule“ und ändert sich nie. - „Schule“: Nomen. Artikelprobe: „die Schule“.
+  - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. eine **maus** **putzt** **rucksäcke** **aus** einer **schule**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Maus“: Nomen. Artikelprobe: „die Maus“. - „putzt“: Verb. Konjugationsprobe: „ich putze, du putzt“. - „Rucksäcke“: Nomen. Artikelprobe: „die Rucksäcke“. - „aus“: Präposition. Es steht vor „einer Schule“ und ändert sich nie. - „Schule“: Nomen. Artikelprobe: „die Schule“.
   - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. die **freundin** **wartet**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Freundin“: Nomen. Artikelprobe: „die Freundin“. - „wartet“: Verb. Konjugationsprobe: „ich warte, du wartest“.
-  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. ich **gieße** **blumen**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „gieße“: Verb. Konjugationsprobe: „ich gieße, du gießt“. - „Blumen“: Nomen. Artikelprobe: „die blumen“.
-  - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. die **schuhe** **kaufen** die **möhre** **um** den **wald**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Schuhe“: Nomen. Artikelprobe: „die schuhe“. - „kaufen“: Verb. Konjugationsprobe: „ich kaufe, du kaufst“. - „Möhre“: Nomen. Artikelprobe: „die Möhre“. - „um“: Präposition. Es steht vor „den Wald“ und ändert sich nie. - „Wald“: Nomen. Artikelprobe: „der Wald“.
+  - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. ich **gieße** **blumen**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „gieße“: Verb. Konjugationsprobe: „ich gieße, du gießt“. - „Blumen“: Nomen. Artikelprobe: „die Blumen“.
+  - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. die **schuhe** **kaufen** die **möhre** **um** den **wald**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Schuhe“: Nomen. Artikelprobe: „die Schuhe“. - „kaufen“: Verb. Konjugationsprobe: „ich kaufe, du kaufst“. - „Möhre“: Nomen. Artikelprobe: „die Möhre“. - „um“: Präposition. Es steht vor „den Wald“ und ändert sich nie. - „Wald“: Nomen. Artikelprobe: „der Wald“.
   - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. wir **holen** eine **banane**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „holen“: Verb. Konjugationsprobe: „ich hole, du holst“. - „Banane“: Nomen. Artikelprobe: „die Banane“.
-  - Nr. 24: Leg jede markierte Wortkarte in ihr Fach. die **lehrer** **reparieren** das **klavier** **während** eines **spieles**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Lehrer“: Nomen. Artikelprobe: „die lehrer“. - „reparieren“: Verb. Konjugationsprobe: „ich repariere, du reparierst“. - „Klavier“: Nomen. Artikelprobe: „das Klavier“. - „während“: Präposition. Es steht vor „eines Spieles“ und ändert sich nie. - „Spieles“: Nomen. Artikelprobe: „das Spiel“.
+  - Nr. 24: Leg jede markierte Wortkarte in ihr Fach. die **lehrer** **reparieren** das **klavier** **während** eines **spieles**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Lehrer“: Nomen. Artikelprobe: „die Lehrer“. - „reparieren“: Verb. Konjugationsprobe: „ich repariere, du reparierst“. - „Klavier“: Nomen. Artikelprobe: „das Klavier“. - „während“: Präposition. Es steht vor „eines Spieles“ und ändert sich nie. - „Spieles“: Nomen. Artikelprobe: „das Spiel“.
   - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. eine **mütze** **isst** eine **banane** **wegen** einer **wolke**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Mütze“: Nomen. Artikelprobe: „die Mütze“. - „isst“: Verb. Konjugationsprobe: „ich esse, du isst“. - „Banane“: Nomen. Artikelprobe: „die Banane“. - „wegen“: Präposition. Es steht vor „einer Wolke“ und ändert sich nie. - „Wolke“: Nomen. Artikelprobe: „die Wolke“.
   - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. ein **mädchen** **vergisst** ein **geheimnis** **während** eines **winters**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Mädchen“: Nomen. Artikelprobe: „das Mädchen“. - „vergisst“: Verb. Konjugationsprobe: „ich vergesse, du vergisst“. - „Geheimnis“: Nomen. Artikelprobe: „das Geheimnis“. - „während“: Präposition. Es steht vor „eines Winters“ und ändert sich nie. - „Winters“: Nomen. Artikelprobe: „der Winter“.
-  - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. **fahrräder** **streicheln** einen **esel**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Fahrräder“: Nomen. Artikelprobe: „die fahrräder“. - „streicheln“: Verb. Konjugationsprobe: „ich streichle, du streichelst“. - „Esel“: Nomen. Artikelprobe: „der Esel“.
-  - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. die **schnecke** **trägt** **bananen** **bei** der **nachbarin**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Schnecke“: Nomen. Artikelprobe: „die Schnecke“. - „trägt“: Verb. Konjugationsprobe: „ich trage, du trägst“. - „Bananen“: Nomen. Artikelprobe: „die bananen“. - „bei“: Präposition. Es steht vor „der Nachbarin“ und ändert sich nie. - „Nachbarin“: Nomen. Artikelprobe: „die Nachbarin“.
+  - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. **fahrräder** **streicheln** einen **esel**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Fahrräder“: Nomen. Artikelprobe: „die Fahrräder“. - „streicheln“: Verb. Konjugationsprobe: „ich streichle, du streichelst“. - „Esel“: Nomen. Artikelprobe: „der Esel“.
+  - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. die **schnecke** **trägt** **bananen** **bei** der **nachbarin**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Schnecke“: Nomen. Artikelprobe: „die Schnecke“. - „trägt“: Verb. Konjugationsprobe: „ich trage, du trägst“. - „Bananen“: Nomen. Artikelprobe: „die Bananen“. - „bei“: Präposition. Es steht vor „der Nachbarin“ und ändert sich nie. - „Nachbarin“: Nomen. Artikelprobe: „die Nachbarin“.
   - Nr. 29: Leg jede markierte Wortkarte in ihr Fach. wir **gehen** **spielen**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „gehen“: Verb. Konjugationsprobe: „ich gehe, du gehst“. - „spielen“: Verb. Konjugationsprobe: „ich spiele, du spielst“.
-  - Nr. 30: Leg jede markierte Wortkarte in ihr Fach. ein **frosch** **sucht** die **tomate** **ohne** einen **schuh**. Zur Wahl: Nomen · Artikel · Verb · Präposition · Noch kein Fach → Lösung: - „Frosch“: Nomen. Artikelprobe: „der Frosch“. - „sucht“: Verb. Konjugationsprobe: „ich suche, du suchst“. - „Tomate“: Nomen. Artikelprobe: „die Tomate“. - „ohne“: Präposition. Es steht vor „einen Schuh“ und ändert sich nie. - „Schuh“: Nomen. Artikelprobe: „der Schuh“.
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe finit
 
@@ -202,18 +216,17 @@ Als Nächstes bestimmst du, zu welcher Person eine Personalform passt.
   - Nr. 27: Ist das markierte Verb eine Personalform oder ein Infinitiv? Möhren **gehen** jetzt **schwimmen**. Zur Wahl: Personalform · Infinitiv → Lösung: - „gehen“: Personalform. „gehen“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch. - „schwimmen“: Infinitiv. „schwimmen“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.
   - Nr. 28: Ist das markierte Verb eine Personalform oder ein Infinitiv? Ihr **geht** **schwimmen**. Zur Wahl: Personalform · Infinitiv → Lösung: - „geht“: Personalform. „geht“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch. - „schwimmen“: Infinitiv. „schwimmen“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.
   - Nr. 29: Ist das markierte Verb eine Personalform oder ein Infinitiv? Wir **gehen** bald **spielen**. Zur Wahl: Personalform · Infinitiv → Lösung: - „gehen“: Personalform. „gehen“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch. - „spielen“: Infinitiv. „spielen“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.
-  - Nr. 30: Ist das markierte Verb eine Personalform oder ein Infinitiv? Du **gehst** jetzt **schwimmen**. Zur Wahl: Personalform · Infinitiv → Lösung: - „gehst“: Personalform. „gehst“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch. - „schwimmen“: Infinitiv. „schwimmen“: Eine Personalform passt zum Subjekt. Der Infinitiv ist die Grundform, wie im Wörterbuch.
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe infinitiv-liest
 
 - Aufgabe: Wie heißt der Infinitiv von „liest“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ lies – „lies!“ ist eine Aufforderung. Der Infinitiv ist die Grundform: lesen.
-  - ✗ lest – „lest“ passt zu „ihr“. Der Infinitiv ist die Grundform: lesen.
+  - ✗ lies – Das ist eine Aufforderung. Gesucht ist die Form wie im Wörterbuch.
+  - ✗ lest – Das passt zu „ihr“. Gesucht ist die Form wie im Wörterbuch.
   - ✓ lesen – Richtig. So steht das Verb im Wörterbuch.
-  - ✗ liest – „liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n.
+  - ✗ liest – Das ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n.
 - Lösung: lesen
 - Erklärung: Der Infinitiv ist die Grundform: lesen. „liest“ ist die Personalform zu „er, sie, es“.
 - Link: [../?via=tutor#infinitiv-liest](../?via=tutor#infinitiv-liest)

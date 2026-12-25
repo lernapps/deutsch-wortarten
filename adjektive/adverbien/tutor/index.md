@@ -48,30 +48,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Adverbien erkennen und mit der Beugeprobe von Adjektiven unterscheiden.
 
-### Heute, dort, gern
+Adjektive sagen, wie ein Ding ist. Wenn du ausmachst, wann und wo ihr euch trefft, brauchst du andere Wörter, zum Beispiel heute oder oft. Sie sehen ähnlich aus, verhalten sich aber anders.
 
-„**Heute** schläft die Katze **dort**.“ Die fett gedruckten Wörter sagen, wann und wo. Sie bleiben immer gleich. Sie
-heißen **Adverbien**. Ihr Fach steht rechts im Regal.
+### Ein Umbau, der nicht klappt
 
-- Aufgabe `adv-einstieg` (unten)
+Du kannst viele Sätze umbauen: „Die Katze ist müde.“ → „die müde Katze“.
 
-### Die Beugeprobe
+- Aufgabe `umbau` (unten)
 
-- **Adverb**: Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht gebeugt: Seine Form passt sich keinem Nomen an.
+### Die Beugeprobe entscheidet
 
-- **Beugeprobe**: Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung: die gelbe Katze. Geht das, ist es ein Adjektiv. Geht es nicht (die ofte Katze?), ist es ein Adverb. Beugen heißt: die Form ändern. Beim Verb heißt das Konjugieren, beim Adjektiv vor einem Nomen bekommt es eine Endung.
+„müde“ und „klein“ passen sich dem Nomen an und bekommen eine Endung. „dort“ kann das nicht. Solche Wörter sagen, wann, wo, wie oder warum etwas geschieht. Sie stehen rechts im Regal: Adverbien werden nicht dekliniert, einige lassen sich aber steigern (oft, öfter, am öftesten; gern, lieber, am liebsten).
 
-Adjektiv oder Adverb?:
+- **Adverb**: Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern, deshalb, leider. Es wird nicht dekliniert.
+
+- **Beugeprobe**: Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung (die graue Katze). Geht das, ist es ein Adjektiv. Geht es nicht, ist es kein Adjektiv; sagt es wann, wo oder wie, ist es ein Adverb.
+
+Welches Wort besteht die Probe?:
 - Wort | Beugeprobe | Wortart
-- gelb | die gelbe Katze ✓ | Adjektiv
+- grau | die graue Katze ✓ | Adjektiv
 - oft | die ofte Katze ✗ | Adverb
 - dort | die dorte Katze ✗ | Adverb
 
-**Merke: Merke**
+Vorsicht: Weil sich auch „oft“ und „gern“ steigern lassen, entscheidet die Steigerungsprobe allein nicht. Und „laut“ in „Sie singt laut“ bleibt ein Adjektiv, denn es heißt „das laute Lied“.
 
-Auch manche Adverbien lassen sich steigern: oft, öfter; gern, lieber. Die Steigerungsprobe allein entscheidet deshalb nicht. Die Beugeprobe entscheidet. Darum steht das Adverb im Regal rechts: Es lässt sich nie beugen, also nie mit Endung vor ein Nomen stellen. Und „laut“ in „Sie singt laut.“? Das ist ein Adjektiv, denn es lässt sich beugen: das laute Lied.
+**Merke: Was sich nicht vor ein Nomen beugen lässt, ist kein Adjektiv.**
 
 ### Übung
+
+- Aufgabe `adv-einstieg` (unten)
 
 - Aufgabe `beugen` (unten)
 
@@ -83,7 +88,19 @@ Auch manche Adverbien lassen sich steigern: oft, öfter; gern, lieber. Die Steig
 
 - Aufgabe `adjektiv-adverb-text` (unten)
 
-Kapitel 4 ist geschafft. Im nächsten Kapitel verbindest du Sätze.
+Kapitel 4 ist geschafft. Bisher bestanden deine Sätze meist aus einem Teil. Jetzt verbindest du sie.
+
+### Aufgabe umbau
+
+- Aufgabe: Bei welchem Satz klappt der Umbau nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die Katze ist klein.“ – „die kleine Katze“ geht.
+  - ✓ „Die Katze ist dort.“ – Richtig: „die dorte Katze“ gibt es nicht.
+  - ✗ „Die Katze ist grau.“ – „die graue Katze“ geht.
+- Lösung: „Die Katze ist dort.“
+- Erklärung: Ein Wort weigert sich, eine Endung anzunehmen.
+- Link: [../?via=tutor#umbau](../?via=tutor#umbau)
 
 ### Aufgabe adv-einstieg
 
@@ -116,8 +133,7 @@ Kapitel 4 ist geschafft. Im nächsten Kapitel verbindest du Sätze.
   - Nr. 19: Leg jede markierte Wortkarte in ihr Fach. **Tassen** **lächeln** **hier**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Tassen“: Nomen. Artikelprobe: „die Tassen“. - „lächeln“: Verb. Konjugationsprobe: „ich lächle, du lächelst“. - „hier“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet.
   - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. **Immer** **tanzen** die **großen** **Kinder**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Immer“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet. - „tanzen“: Verb. Konjugationsprobe: „ich tanze, du tanzt“. - „großen“: Adjektiv. Steigerungsprobe: „groß, größer, am größten“. - „Kinder“: Nomen. Artikelprobe: „die Kinder“.
   - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. **Immer** **kauft** ein **Esel** die **Kissen**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Immer“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet. - „kauft“: Verb. Konjugationsprobe: „ich kaufe, du kaufst“. - „Esel“: Nomen. Artikelprobe: „der Esel“. - „Kissen“: Nomen. Artikelprobe: „die Kissen“.
-  - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. Ein **Bruder** **sieht** **morgen** **junge** **Elefanten**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Bruder“: Nomen. Artikelprobe: „der Bruder“. - „sieht“: Verb. Konjugationsprobe: „ich sehe, du siehst“. - „morgen“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet. - „junge“: Adjektiv. Steigerungsprobe: „jung, jünger, am jüngsten“. - „Elefanten“: Nomen. Artikelprobe: „die Elefanten“.
-- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 21 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe beugen
 
@@ -227,18 +243,19 @@ Kapitel 4 ist geschafft. Im nächsten Kapitel verbindest du Sätze.
   - Nr. 20: Leg jede markierte Wortkarte in ihr Fach. **Die** **großen** **Kinder** **tanzen** **oft**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Die“: Artikel. Es begleitet das Nomen „Kinder“. - „großen“: Adjektiv. Steigerungsprobe: „groß, größer, am größten“. - „Kinder“: Nomen. Artikelprobe: „die Kinder“. - „tanzen“: Verb. Konjugationsprobe: „ich tanze, du tanzt“. - „oft“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet.
   - Nr. 21: Leg jede markierte Wortkarte in ihr Fach. **Ein** **Esel** **kauft** **immer** **die** **Kissen**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Ein“: Artikel. Es begleitet das Nomen „Esel“. - „Esel“: Nomen. Artikelprobe: „der Esel“. - „kauft“: Verb. Konjugationsprobe: „ich kaufe, du kaufst“. - „immer“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet. - „die“: Artikel. Es begleitet das Nomen „Kissen“. - „Kissen“: Nomen. Artikelprobe: „die Kissen“.
   - Nr. 22: Leg jede markierte Wortkarte in ihr Fach. **Oben** **sieht** **ein** **Bruder** **junge** **Elefanten**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Oben“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet. - „sieht“: Verb. Konjugationsprobe: „ich sehe, du siehst“. - „ein“: Artikel. Es begleitet das Nomen „Bruder“. - „Bruder“: Nomen. Artikelprobe: „der Bruder“. - „junge“: Adjektiv. Steigerungsprobe: „jung, jünger, am jüngsten“. - „Elefanten“: Nomen. Artikelprobe: „die Elefanten“.
-  - Nr. 23: Leg jede markierte Wortkarte in ihr Fach. **Schuhe** **kaufen** **draußen** **die** **teuren** **Kuchen**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Adverb · Präposition · Noch kein Fach → Lösung: - „Schuhe“: Nomen. Artikelprobe: „die Schuhe“. - „kaufen“: Verb. Konjugationsprobe: „ich kaufe, du kaufst“. - „draußen“: Adverb. Die Beugeprobe geht nicht: Es passt nicht zwischen Artikel und Nomen. Es sagt, wann, wo, wie oder warum etwas geschieht, oder wie man etwas findet. - „die“: Artikel. Es begleitet das Nomen „Kuchen“. - „teuren“: Adjektiv. Steigerungsprobe: „teuer, teurer, am teuersten“. - „Kuchen“: Nomen. Artikelprobe: „die Kuchen“.
-- Hier stehen die Nummern 1 bis 23 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe adjektiv-adverb-text
 
-- Aufgabe: Beschreib ein Tier in drei Sätzen. Nimm mindestens zwei Adjektive (eines zwischen Artikel und Nomen, eines nach „ist“), einen Vergleich mit „als“ und ein Adverb (heute, dort, oft, gern …).
+- Aufgabe: Die Nachbarin sucht ihre Katze. Schreib aus ihren Stichworten einen Aushang mit drei Sätzen und verbessere dabei, was nicht stimmt. Erkläre ihr dann, warum „eine gern Katze“ nicht geht, „eine kleine Katze“ aber schon.
+- Material:
+  - Stichworte der Nachbarin (ausgedacht): „Momo weg. klein, grau. Bäckerkatze ist groß, Momo nicht so. sitzt gern am Fenster. Auf den Aushang: ‚Gesucht: eine gerne Katze‘?“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Das Adjektiv zwischen Artikel und Nomen hat eine Endung (der kleine Hund). Quelle: [/adjektive/steigern/#probe](../../../adjektive/steigern/#probe)
-  - P2 (Inhalt) Nach einem Komparativ steht „als“. Quelle: [/adjektive/vergleichen/#probe](../../../adjektive/vergleichen/#probe)
-  - P3 (Inhalt) Das Adverb besteht die Beugeprobe nicht. Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
-  - P4 (Form) Jeder Satz hat ein Verb und endet mit einem Punkt.
-- Musterantwort: Zum Beispiel: „Die **kleine** Katze schläft **heute** auf dem Sofa. Sie ist **müde**. Sie ist **schneller als** der Hund.“ kleine: Adjektiv mit Endung. müde: Adjektiv nach „ist“ (die müde Katze geht). schneller als: Komparativ. heute: Adverb (die heute Katze geht nicht).
+  - P1 (Inhalt) Vor „Katze“ stehen Adjektive mit Endung: „eine kleine graue Katze“. Quelle: [/adjektive/steigern/#probe](../../../adjektive/steigern/#probe)
+  - P2 (Inhalt) Momo ist „kleiner als“ die Bäckerkatze. Quelle: [/adjektive/vergleichen/#probe](../../../adjektive/vergleichen/#probe)
+  - P3 (Inhalt) „gern“ steht beim Verb, nicht vor „Katze“: „Sie sitzt gern am Fenster.“ Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
+  - P4 (Inhalt) „klein“ lässt sich vor das Nomen stellen und beugen (Adjektiv), „gern“ nicht (Adverb). Quelle: [/adjektive/adverbien/#probe](../../../adjektive/adverbien/#probe)
+- Musterantwort: „Gesucht: Momo, eine kleine graue Katze. Sie ist kleiner als die Bäckerkatze. Sie sitzt gern am Fenster.“ Für die Nachbarin: „klein“ lässt sich beugen (die kleine Katze), also ein Adjektiv. „die gerne Katze“ geht nicht, also ist „gern“ ein Adverb. Es gehört zu „sitzt“.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#adjektiv-adverb-text](../?via=tutor#adjektiv-adverb-text)

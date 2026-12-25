@@ -48,32 +48,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Nomen durch ein Personalpronomen ersetzen: der Pinguin → er, dem Pinguin → ihm.
 
-### Er, sie, es
+**Erinnerung (Kapitel 1):** Jedes Nomen hat ein Genus und einen Numerus. Sätze verbinden kannst du. Trotzdem klingt es zäh, wenn in jedem Satz wieder „der Hund“ steht. So erzählt niemand.
 
-**Erinnerung (Kapitel 1):** Jedes Nomen hat ein Genus (der, die, das) und einen Numerus (Singular, Plural).
+### Immer wieder „der Hund“
 
-„Der Pinguin sucht einen Hut. **Er** findet **ihn** im Schrank.“ Statt „der Pinguin“ steht im zweiten Satz „er“,
-statt „einen Hut“ steht „ihn“. Diese Wörter stehen für ein Nomen. Sie heißen **Pronomen**. Das letzte Fach öffnet sich.
+„Der Hund sucht den Ball. Der Hund findet den Ball unter dem Sofa. Der Hund bringt den Ball zu Oma.“
 
-- Aufgabe `pron-einstieg` (unten)
+- Aufgabe `besser-erzaehlen` (unten)
 
-### Die Ersatzprobe
+### Wörter, die ein Nomen vertreten
+
+„er“ steht für „der Hund“, „ihn“ für „den Ball“. So ein Wort übernimmt Genus und Numerus seines Nomens und steht in dem Fall, den der Satz verlangt. Darum heißt es „ihn“ und nicht „er“.
 
 - **Pronomen**: Ein Wort, das für ein Nomen steht oder es begleitet: er, ihn, mein, dieser.
 
 - **Personalpronomen**: Ein Pronomen, das für eine Person oder Sache steht: ich, du, er, sie, es, wir, ihr, sie.
 
-- **Ersatzprobe**: Du ersetzt ein Wort oder eine Wortgruppe durch ein anderes. Passt ein Personalpronomen, stand dort eine Nominalgruppe. Umgekehrt: Kannst du „er“ durch „der Hund“ ersetzen, ist „er“ ein Pronomen.
+- **Ersatzprobe**: Du ersetzt eine Wortgruppe durch ein Pronomen (oder umgekehrt). Kannst du „er“ durch „der Hund“ ersetzen, ist „er“ ein Pronomen.
 
-Personalpronomen in der 3. Person:
-- Fall | Singular (m / f / n) | Plural
+Welche Form passt in welchem Fall?:
+- Fall | Singular (der / die / das) | Plural
 - Nominativ | er / sie / es | sie
 - Dativ | ihm / ihr / ihm | ihnen
 - Akkusativ | ihn / sie / es | sie
 
-Das Pronomen übernimmt Genus und Numerus seines Nomens und steht im selben Fall: dem Pinguin → ihm.
+**Merke: Das Pronomen richtet sich nach dem Nomen, das es vertritt.**
 
 ### Übung
+
+- Aufgabe `pron-einstieg` (unten)
 
 - Aufgabe `ersatz` (unten)
 
@@ -85,7 +88,19 @@ Das Pronomen übernimmt Genus und Numerus seines Nomens und steht im selben Fall
 
 - Aufgabe `ersatz-tippen` (unten)
 
-Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
+Pronomen können ein Nomen auch begleiten. Das brauchst du, wenn zwei Dinge gleich aussehen.
+
+### Aufgabe besser-erzaehlen
+
+- Aufgabe: Wie klingt der zweite Satz am besten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Es findet es unter dem Sofa.“ – „es“ passt zu einem Neutrum. „Hund“ und „Ball“ sind Maskulinum.
+  - ✓ „Er findet ihn unter dem Sofa.“ – Richtig: „er“ für den Hund, „ihn“ für den Ball.
+  - ✗ „Er findet er unter dem Sofa.“ – Wen oder was findet er? Dafür braucht es eine andere Form als für „Wer oder was?“.
+- Lösung: „Er findet ihn unter dem Sofa.“
+- Erklärung: Zwei kleine Wörter vertreten die Nomen.
+- Link: [../?via=tutor#besser-erzaehlen](../?via=tutor#besser-erzaehlen)
 
 ### Aufgabe pron-einstieg
 
@@ -124,8 +139,7 @@ Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
   - Nr. 25: Leg jede markierte Wortkarte in ihr Fach. **Der** **Lehrer** wirft **Tassen**. **Er** **wäscht** **sie**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: - „Der“: Artikel. Es begleitet das Nomen „Lehrer“. - „Lehrer“: Nomen. Artikelprobe: „der Lehrer“. - „Tassen“: Nomen. Artikelprobe: „die Tassen“. - „Er“: Pronomen. Es ist ein Personalpronomen. - „wäscht“: Verb. Konjugationsprobe: „ich wasche, du wäschst“. - „sie“: Pronomen. Es ist ein Personalpronomen.
   - Nr. 26: Leg jede markierte Wortkarte in ihr Fach. **Ein** **Baby** wäscht **die** **Maus**. Es **wäscht** **sie**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: - „Ein“: Artikel. Es begleitet das Nomen „Baby“. - „Baby“: Nomen. Artikelprobe: „das Baby“. - „die“: Artikel. Es begleitet das Nomen „Maus“. - „Maus“: Nomen. Artikelprobe: „die Maus“. - „wäscht“: Verb. Konjugationsprobe: „ich wasche, du wäschst“. - „sie“: Pronomen. Es ist ein Personalpronomen.
   - Nr. 27: Leg jede markierte Wortkarte in ihr Fach. **Der** **Freund** **gießt** **Bäume**. **Er** malt **sie**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: - „Der“: Artikel. Es begleitet das Nomen „Freund“. - „Freund“: Nomen. Artikelprobe: „der Freund“. - „gießt“: Verb. Konjugationsprobe: „ich gieße, du gießt“. - „Bäume“: Nomen. Artikelprobe: „die Bäume“. - „Er“: Pronomen. Es ist ein Personalpronomen. - „sie“: Pronomen. Es ist ein Personalpronomen.
-  - Nr. 28: Leg jede markierte Wortkarte in ihr Fach. **Ein** **Fahrrad** **findet** **den** Opa. **Es** trägt **ihn**. Zur Wahl: Nomen · Artikel · Verb · Adjektiv · Pronomen · Adverb · Präposition · Konjunktion → Lösung: - „Ein“: Artikel. Es begleitet das Nomen „Fahrrad“. - „Fahrrad“: Nomen. Artikelprobe: „das Fahrrad“. - „findet“: Verb. Konjugationsprobe: „ich finde, du findest“. - „den“: Artikel. Es begleitet das Nomen „Opa“. - „Es“: Pronomen. Es ist ein Personalpronomen. - „ihn“: Pronomen. Es ist ein Personalpronomen.
-- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ersatz
 
@@ -172,10 +186,10 @@ Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
 - Aufgabe: „Die Oma ruft den Hund. Sie ruft ___ zum Essen.“ Welches Pronomen passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ es – „es“ passt zu einem Neutrum. „Hund“ ist ein Maskulinum → ihn.
+  - ✗ es – „es“ passt zu einem Neutrum. Welches Genus hat „Hund“?
   - ✓ ihn – Richtig: den Hund (Akkusativ, Maskulinum) → ihn.
-  - ✗ ihm – „ihm“ ist Dativ. Frag: Wen ruft die Oma? Den Hund → ihn.
-  - ✗ er – „er“ ist Nominativ. „den Hund“ steht im Akkusativ → ihn.
+  - ✗ ihm – Das ist die Dativ-Form. Frag: Wen oder was ruft die Oma?
+  - ✗ er – Das ist die Form für „Wer oder was?“. Hier wird aber der Hund gerufen.
 - Lösung: ihn
 - Erklärung: Das Pronomen übernimmt Genus, Numerus und Fall: den Hund → ihn.
 - Link: [../?via=tutor#ihn](../?via=tutor#ihn)
@@ -266,5 +280,4 @@ Pronomen können ein Nomen auch begleiten. Das kommt auf der nächsten Seite.
   - Nr. 26: Ersetze „einem Lehrer“ durch ein Personalpronomen. Welches passt in die Lücke? Schwestern leihen ___ die Gitarren. → Lösung: In die Lücke passt „ihm“.
   - Nr. 27: Ersetze „das Bild“ durch ein Personalpronomen. Welches passt in die Lücke? Ein Lehrer putzt ___. → Lösung: In die Lücke passt „es“.
   - Nr. 28: Ersetze „den Kakao“ durch ein Personalpronomen. Welches passt in die Lücke? Eine Ziege isst ___. → Lösung: In die Lücke passt „ihn“.
-  - Nr. 29: Ersetze „den Rucksack“ durch ein Personalpronomen. Welches passt in die Lücke? Die Freundin putzt ___. → Lösung: In die Lücke passt „ihn“.
-- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

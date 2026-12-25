@@ -48,23 +48,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Genus eines Nomens bestimmen: Maskulinum, Femininum oder Neutrum.
 
-### Ist ein Mädchen weiblich?
+Du kennst den Artikel. Jetzt fragt dich eine neue Mitschülerin, die Deutsch lernt: „Warum heißt es **das** Mädchen? Ein Mädchen ist doch kein Ding!“ Was antwortest du?
 
-Ein Mädchen ist ein Mensch, der weiblich ist. Trotzdem sagt man „**das** Mädchen“ mit dem Artikel „das“. Die Sprache
-hat ein eigenes Geschlecht für Wörter. Es heißt **Genus**.
+### Drei am Tisch
+
+Am Tisch sitzen ein Junge, ein Mädchen und ein Kind. Du sagst: **der** Junge, **das** Mädchen, **das** Kind. Und beim Stuhl, der gar kein Mensch ist: **der** Stuhl.
 
 - Aufgabe `maedchen` (unten)
 
-### Der Artikel zeigt das Genus
+### Das Wort hat ein Geschlecht
 
-- **Genus**: Das grammatische Geschlecht eines Nomens: Maskulinum (männlich, **der**), Femininum (weiblich, **die**) oder Neutrum (sächlich, **das**).
+Jedes Nomen bringt seinen Artikel mit, egal, wen oder was es bezeichnet. Du findest ihn, wenn du das Nomen in die Grundform setzt, wie es im Wörterbuch steht: Aus „dem Pferd“ wird „das Pferd“.
 
-So findest du das Genus: Setz das Nomen in die Grundform, wie es im Wörterbuch steht. Sag „der“, „die“ oder „das“
-davor. Aus „dem Pferd“ wird „das Pferd“: Neutrum.
+- **Genus**: Das grammatische Geschlecht eines Nomens: Maskulinum (**der**), Femininum (**die**) oder Neutrum (**das**).
 
-**Merke: Merke**
+Im Plural heißt der Artikel immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus also nicht ablesen.
 
-Im Plural heißt der Artikel in der Grundform immer „die“: die Hunde, die Katzen, die Pferde. Am Plural kannst du das Genus nicht ablesen.
+**Merke: Für das Genus frag das Wort im Singular (eins).**
 
 ### Übung
 
@@ -76,18 +76,18 @@ Im Plural heißt der Artikel in der Grundform immer „die“: die Hunde, die Ka
 
 - Aufgabe `plural-genus` (unten)
 
-Als Nächstes zählst du: ein Nomen oder viele?
+Für das Genus brauchst du die Form für eins. Als Nächstes geht es um eins oder viele.
 
 ### Aufgabe maedchen
 
-- Aufgabe: Welches Genus hat „Mädchen“?
+- Aufgabe: Was erklärt „das Mädchen“ am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Maskulinum, denn es endet auf -en. – Die Endung entscheidet nicht. Sag den Artikel davor: das Mädchen.
-  - ✓ Neutrum, denn es heißt „das Mädchen“. – Richtig. Der Artikel vor der Grundform zeigt das Genus.
-  - ✗ Femininum, denn ein Mädchen ist weiblich. – Das ist das natürliche Geschlecht. Das Genus zeigt der Artikel: das Mädchen.
-- Lösung: Neutrum, denn es heißt „das Mädchen“.
-- Erklärung: Das grammatische Geschlecht muss nicht zum natürlichen passen. Es steht am Artikel.
+  - ✗ Kleine Menschen bekommen immer „das“. – Der Junge ist auch klein und heißt „der Junge“.
+  - ✓ Der Artikel gehört zum Wort, nicht zum Menschen. – Richtig: Auch der Stuhl ist „der“, obwohl er kein Mann ist.
+  - ✗ Wörter auf -en heißen immer „das“. – Es heißt auch „der Garten“ und „der Wagen“.
+- Lösung: Der Artikel gehört zum Wort, nicht zum Menschen.
+- Erklärung: Der Artikel richtet sich nach dem Wort.
 - Link: [../?via=tutor#maedchen](../?via=tutor#maedchen)
 
 ### Aufgabe genus

@@ -48,35 +48,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit der Frageprobe den Fall einer Nominalgruppe bestimmen: Nominativ, Genitiv, Dativ, Akkusativ.
 
-### Wem schenkt der Pinguin etwas?
+Du kennst Nomen und Artikel. Aber aus „der“ wird manchmal „den“ oder „dem“, und daran hängt, wer was mit wem tut. Wenn du erzählst, wer wen gefangen hat, soll niemand es verwechseln.
 
-**Erinnerung (Kapitel 1):** Ein Nomen erkennst du mit der Artikelprobe. Sein Artikel zeigt Genus und Numerus.
+### Wer beißt hier?
 
-Lies: „Der Pinguin schenkt dem Kaktus einen Schal.“ Drei Nominalgruppen, drei verschiedene Artikel: der, dem,
-einen. Warum? Jede Gruppe steht in einem anderen **Fall**. Den Fall findest du mit einer Frage an das Verb: „Wer oder
-was?“ zeigt den **Nominativ**, „Wem?“ den **Dativ**, „Wen oder was?“ den **Akkusativ**. Probier es aus.
+Zwei Sätze mit fast denselben Wörtern: „**Der** Hund beißt **den** Knochen.“ und „**Den** Hund beißt **der** Floh.“
 
-- Aufgabe `fall-einstieg` (unten)
+- Aufgabe `wer-beisst` (unten)
 
-### Vier Fälle, vier Fragen
+### Die Form zeigt, wer etwas tut
+
+„der Floh“ und „den Hund“ stehen in verschiedenen Fällen. Deshalb weißt du, wer beißt, auch wenn der Hund vorne steht. Das Wort, das sagt, was passiert (hier: „beißt“), heißt **Verb**. Sein Fach öffnet sich später. Welcher Fall es ist, findest du heraus, indem du mit dem Verb fragst: **Wer oder was** beißt? Der Floh. **Wen oder was** beißt der Floh? Den Hund.
 
 - **Nominalgruppe**: Ein Nomen mit seinen Begleitern: „der Pinguin“, „einen Schal“, „die gelbe Banane“.
 
 - **Kasus**: Der Fall einer Nominalgruppe. Es gibt vier: Nominativ, Genitiv, Dativ, Akkusativ.
 
-Die Frageprobe:
+Welche Frage gehört zu welchem Fall?:
 - Fall | Frage | Beispiel
-- Nominativ | Wer oder was? | **Der Pinguin** schenkt …
+- Nominativ | Wer oder was? | **Die Oma** schenkt …
 - Genitiv | Wessen? | die Mütze **des Opas**
-- Dativ | Wem? | … schenkt **dem Kaktus** …
+- Dativ | Wem? | … schenkt **dem Enkel** …
 - Akkusativ | Wen oder was? | … schenkt … **einen Schal**.
 
-So geht die **Frageprobe**: Nimm das Verb und frag: „Wem schenkt der Pinguin einen Schal?“ – „Dem Kaktus.“ Die Frage
-„Wem?“ zeigt den Dativ. Nach dem Genitiv fragst du mit „Wessen?“: „Wessen Mütze? – Die des Opas.“
+- **Frageprobe**: Du fragst mit dem Verb nach einer Nominalgruppe. Hängt die Gruppe an einem Nomen, fragst du mit dem Nomen: Wessen Mütze? Die Frage zeigt den Fall.
 
-- **Frageprobe**: Du fragst mit dem Verb nach einer Nominalgruppe (Wer oder was? Wem? Wen oder was?). Hängt die Gruppe an einem Nomen, fragst du mit dem Nomen: Wessen Mütze? Die Frage zeigt den Fall.
+**Merke: Frag nach der Nominalgruppe, statt auf ihre Stelle im Satz zu schauen.**
 
 ### Übung
+
+- Aufgabe `fall-einstieg` (unten)
 
 - Aufgabe `kasus` (unten)
 
@@ -86,7 +87,19 @@ So geht die **Frageprobe**: Nimm das Verb und frag: „Wem schenkt der Pinguin e
 
 - Aufgabe `fall` (unten)
 
-Auf der nächsten Seite setzt du Nominalgruppen selbst in den richtigen Fall.
+Du erkennst jetzt, in welchem Fall eine Gruppe steht. Als Nächstes setzt du sie selbst richtig.
+
+### Aufgabe wer-beisst
+
+- Aufgabe: Im zweiten Satz: Wer beißt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ der Hund, denn er steht vorne – Schau auf die Artikel: „den“ und „der“. Vorne zu stehen reicht nicht.
+  - ✓ der Floh, denn er heißt „der“ – Richtig: „der Floh“ tut es, „den Hund“ trifft es.
+  - ✗ beide, das kann man nicht wissen – Doch: Die Artikel zeigen es.
+- Lösung: der Floh, denn er heißt „der“
+- Erklärung: Die Stelle im Satz entscheidet nicht. Etwas anderes tut es.
+- Link: [../?via=tutor#wer-beisst](../?via=tutor#wer-beisst)
 
 ### Aufgabe fall-einstieg
 
@@ -136,8 +149,7 @@ Auf der nächsten Seite setzt du Nominalgruppen selbst in den richtigen Fall.
   - Nr. 36: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? Die Esel holen **das** **Klavier**. Welche Frage führt zu „das Klavier“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wen oder was? Schluss: Akkusativ. Frag: Wen oder was holen …? „das Klavier“. Das ist der Akkusativ.
   - Nr. 37: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? Die Opas geben den Mäusen **eine** **Lampe**. Welche Frage führt zu „eine Lampe“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wen oder was? Schluss: Akkusativ. Frag: Wen oder was geben …? „eine Lampe“. Das ist der Akkusativ.
   - Nr. 38: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? Ein Kind schickt **den** **Lehrern** die Bälle. Welche Frage führt zu „den Lehrern“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wem? Schluss: Dativ. Frag: Wem schickt …? „den Lehrern“. Das ist der Dativ.
-  - Nr. 39: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? **Das** **Baby** erzählt der Tante die Geheimnisse. Welche Frage führt zu „Das Baby“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wer oder was? Schluss: Nominativ. Frag: Wer oder was erzählt …? „Das Baby“. Das ist der Nominativ.
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe kasus
 
@@ -195,11 +207,11 @@ Auf der nächsten Seite setzt du Nominalgruppen selbst in den richtigen Fall.
 - Aufgabe: „Der Oma schmeckt der Kuchen.“ Tim sagt: „‚Der Oma‘ ist Nominativ, weil es vorne steht.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tim hat recht: Was vorne steht, ist immer Nominativ. – Die Stellung entscheidet nicht. Frag mit dem Verb: Wer oder was schmeckt? Der Kuchen.
-  - ✓ Tim irrt sich: Wem schmeckt der Kuchen? Der Oma. Also Dativ. – Richtig. Die Frageprobe entscheidet, nicht die Stellung im Satz.
-  - ✗ Tim irrt sich: „der Oma“ ist Genitiv, wegen „der“. – „der“ kann zu mehreren Fällen gehören. Frag mit dem Verb: Wem schmeckt der Kuchen?
-  - ✗ Tim irrt sich: „der Oma“ ist Akkusativ. – Frag: Wen oder was schmeckt …? Das passt nicht. Wem schmeckt der Kuchen? Der Oma: Dativ.
-- Lösung: Tim irrt sich: Wem schmeckt der Kuchen? Der Oma. Also Dativ.
+  - ✗ Tim hat recht: Was vorne steht, ist immer Nominativ. – Stell „der Kuchen“ nach vorne: Ändert sich dann der Fall? Frag mit dem Verb.
+  - ✓ Tim irrt sich: Die Frage „Wem?“ passt, also Dativ. – Richtig: Die Frageprobe entscheidet, nicht die Stellung im Satz.
+  - ✗ Tim irrt sich: Die Frage „Wessen?“ passt, also Genitiv. – „der“ kann zu mehreren Fällen gehören. Probier die Frage am Satz aus.
+  - ✗ Tim irrt sich: Die Frage „Wen oder was?“ passt, also Akkusativ. – Stell die Frage am Satz. Bekommst du „der Oma“ als Antwort?
+- Lösung: Tim irrt sich: Die Frage „Wem?“ passt, also Dativ.
 - Erklärung: Die Frageprobe entscheidet: Wem schmeckt der Kuchen? Der Oma, also Dativ. „Der Kuchen“ ist der Nominativ.
 - Link: [../?via=tutor#oma-vorne](../?via=tutor#oma-vorne)
 
@@ -208,9 +220,9 @@ Auf der nächsten Seite setzt du Nominalgruppen selbst in den richtigen Fall.
 - Aufgabe: „Die Oma liest dem Kind ein Buch vor.“ In welchem Fall steht „dem Kind“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Akkusativ – Frag: Wen oder was liest die Oma vor? Ein Buch. „dem Kind“ antwortet auf eine andere Frage.
+  - ✗ Akkusativ – Frag: Wen oder was liest die Oma vor? Die Antwort ist nicht „dem Kind“.
   - ✗ Nominativ – Wer oder was liest vor? Die Oma. „dem Kind“ ist nicht das, was liest.
-  - ✗ Genitiv – Wessen? passt hier nicht. Frag mit dem Verb: Wem liest die Oma vor?
+  - ✗ Genitiv – „Wessen?“ passt hier nicht. Frag mit dem Verb.
   - ✓ Dativ – Richtig: Wem liest die Oma vor? Dem Kind.
 - Lösung: Dativ
 - Erklärung: Frag mit dem Verb: Wem liest die Oma vor? – Dem Kind. Also Dativ.
@@ -265,5 +277,4 @@ Auf der nächsten Seite setzt du Nominalgruppen selbst in den richtigen Fall.
   - Nr. 37: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? **Stühle** lesen die Zeitung des Hundes. Welche Frage führt zu „Stühle“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wer oder was? Schluss: Nominativ. Frag: Wer oder was lesen …? „Stühle“. Das ist der Nominativ.
   - Nr. 38: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? Ein Kind schickt **den** **Lehrern** die Bälle. Welche Frage führt zu „den Lehrern“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wem? Schluss: Dativ. Frag: Wem schickt …? „den Lehrern“. Das ist der Dativ.
   - Nr. 39: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? **Das** **Baby** erzählt der Tante die Geheimnisse. Welche Frage führt zu „Das Baby“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wer oder was? Schluss: Nominativ. Frag: Wer oder was erzählt …? „Das Baby“. Das ist der Nominativ.
-  - Nr. 40: Frag nach der markierten Wortgruppe. In welchem Fall steht sie? **Die** **Lampe** füttert Katzen. Welche Frage führt zu „Die Lampe“? (Wer oder was? · Wessen? · Wem? · Wen oder was?) Schluss: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: Probe: Wer oder was? Schluss: Nominativ. Frag: Wer oder was füttert …? „Die Lampe“. Das ist der Nominativ.
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

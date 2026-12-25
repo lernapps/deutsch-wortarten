@@ -48,15 +48,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Komparativ und Superlativ richtig bilden, auch die unregelmäßigen, und mit „als“ vergleichen.
 
-### Größer als oder größer wie?
+Steigern kannst du. Beim Vergleichen aber hörst du oft „größer wie“. In einer Nachricht oder im Aufsatz fällt das auf.
 
-„Die Giraffe ist größer ___ der Hund.“ Welches Wort passt?
+### Wer ist größer?
+
+Lina sagt: „Ich bin größer ___ du.“ Ben misst nach und sagt: „Nein, wir sind gleich. Du bist so groß ___ ich.“
 
 - Aufgabe `als-wie` (unten)
 
-### Umlaut und unregelmäßige Formen
+### Ungleich oder gleich
 
-Steigerung mit Besonderheiten:
+Ist einer größer, nimmst du den Komparativ mit „als“: größer als du. Sind beide gleich, nimmst du den Positiv mit „so … wie“: so groß wie ich. Beim Steigern ändern viele kurze Adjektive den Vokal, und manche bekommen eine ganz neue Form.
+
+Welche Formen muss man sich merken?:
 - Positiv | Komparativ | Superlativ
 - alt | älter | am ältesten
 - kurz | kürzer | am kürzesten
@@ -64,11 +68,13 @@ Steigerung mit Besonderheiten:
 - gut | besser | am besten
 - viel | mehr | am meisten
 
-**Merke: Merke**
-
-Nach einem Komparativ steht „als“: kälter als. Gleiches vergleichst du mit „so … wie“: so kalt wie. Viele kurze Adjektive bekommen einen Umlaut: alt, älter.
+**Merke: Ungleich „als“, gleich „so … wie“.**
 
 ### Übung
+
+- Aufgabe `rad-vergleich` (unten)
+
+- Aufgabe `richtig-geschrieben` (unten)
 
 - Aufgabe `steigerung-bilden` (unten)
 
@@ -78,19 +84,44 @@ Nach einem Komparativ steht „als“: kälter als. Gleiches vergleichst du mit 
 
 - Aufgabe `so-wie` (unten)
 
-Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: das Adverb.
+Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals.
 
 ### Aufgabe als-wie
 
-- Aufgabe: Welches Wort passt in „Die Giraffe ist größer ___ der Hund.“?
+- Aufgabe: Welche Wörter passen in die beiden Lücken (im Geschriebenen)?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ als – Richtig. Nach dem Komparativ steht „als“.
-  - ✗ wie – „wie“ steht nach dem Positiv: so groß wie. Nach „größer“ steht „als“.
-  - ✗ so – „so“ steht vor dem Positiv: so groß wie. Nach „größer“ steht „als“.
-- Lösung: als
-- Erklärung: Gleich: so groß wie. Ungleich: größer als.
+  - ✗ wie … als – Nach „größer“ steht „als“, nach „so groß“ steht „wie“.
+  - ✓ als … wie – Richtig: ungleich „als“, gleich „wie“.
+  - ✗ wie … wie – „größer wie“ hört man oft, geschrieben heißt es „größer als“.
+- Lösung: als … wie
+- Erklärung: Bei einem Unterschied steht ein anderes Wort als bei Gleichheit.
 - Link: [../?via=tutor#als-wie](../?via=tutor#als-wie)
+
+### Aufgabe rad-vergleich
+
+- Aufgabe: „Mein Rad ist genauso alt ___ deins, aber schneller ___ deins.“ Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ als … wie – „genauso alt“ vergleicht Gleiches, „schneller“ einen Unterschied.
+  - ✗ wie … wie – Bei „schneller“ gibt es einen Unterschied. Welches Wort gehört dazu?
+  - ✓ wie … als – Richtig: gleich „wie“, ungleich „als“.
+- Lösung: wie … als
+- Erklärung: Frag bei jeder Lücke: gleich oder verschieden?
+- Link: [../?via=tutor#rad-vergleich](../?via=tutor#rad-vergleich)
+
+### Aufgabe richtig-geschrieben
+
+- Aufgabe: Welche Sätze sind geschrieben richtig?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Ben ist kleiner als sein Bruder.“ – Ein Unterschied mit Komparativ.
+  - ✗ „Heute ist es so warm als gestern.“ – Hier ist etwas gleich.
+  - ✓ „Der Turm ist so hoch wie das Haus.“ – Gleiches mit „so … wie“.
+  - ✗ „Ich laufe schneller wie du.“ – So hört man es oft, aber es ist ein Unterschied.
+- Lösung: „Ben ist kleiner als sein Bruder.“; „Der Turm ist so hoch wie das Haus.“
+- Erklärung: Ungleich „als“, gleich „so … wie“.
+- Link: [../?via=tutor#richtig-geschrieben](../?via=tutor#richtig-geschrieben)
 
 ### Aufgabe steigerung-bilden
 
@@ -177,9 +208,9 @@ Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ am meisten – Richtig: viel, mehr, am meisten.
   - ✓ am besten – Richtig: gut, besser, am besten.
-  - ✗ am gutesten – „gut“ wird unregelmäßig gesteigert: am besten.
+  - ✗ am gutesten – „gut“ bekommt beim Steigern eine ganz neue Form.
   - ✓ am höchsten – Richtig: hoch, höher, am höchsten.
-  - ✗ am hochsten – Bei „hoch“ kommt ein Umlaut dazu: am höchsten.
+  - ✗ am hochsten – Schau in der Tabelle, was bei „hoch“ mit dem Vokal passiert.
 - Lösung: am meisten; am besten; am höchsten
 - Erklärung: gut, viel und hoch werden unregelmäßig gesteigert.
 - Link: [../?via=tutor#superlative](../?via=tutor#superlative)
@@ -264,8 +295,8 @@ Auf der nächsten Seite öffnet sich ein Fach auf der rechten Seite des Regals: 
 
 ### Aufgabe so-wie
 
-- Aufgabe: „Die Giraffe ist so groß wie der Elefant.“ In diesem Satz steht ein Komparativ.
+- Aufgabe: „Der Turm ist so hoch wie das Haus.“ In diesem Satz steht ein Komparativ.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: „so groß wie“ vergleicht Gleiches mit dem Positiv „groß“. Der Komparativ wäre „größer als“.
+- Erklärung: „so hoch wie“ vergleicht Gleiches mit dem Positiv „hoch“. Der Komparativ wäre „höher als“.
 - Link: [../?via=tutor#so-wie](../?via=tutor#so-wie)

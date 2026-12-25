@@ -48,28 +48,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Nominalgruppe in den verlangten Fall setzen: der Kaktus, des Kaktus, dem Kaktus, den Kaktus.
 
-### Welche Form passt?
+Fälle erkennen kannst du. Beim Schreiben musst du sie selbst setzen: In einer Nachricht an deinen Trainer fällt eine falsche Form sofort auf.
 
-Im Satz fehlt eine Nominalgruppe. Welche Form passt in die Lücke? Frag mit dem Verb.
+### Eine Nachricht vom Sportplatz
 
-- Aufgabe `fall-einstieg` (unten)
+Emre schreibt an Jonas (ausgedacht): „Ich habe **dem Trainer der** Ball zurückgegeben.“
 
-### Artikel und Nomen ändern sich mit dem Fall
+- Aufgabe `nachricht-fehler` (unten)
 
-- **deklinieren**: Ein Nomen mit seinem Begleiter in einen Fall setzen. Dabei ändert sich vor allem der Artikel: der Hund, des Hundes, dem Hund, den Hund.
+### Der Artikel folgt der Frage
 
-Drei Nomen in vier Fällen (Singular und Plural):
+„Wen oder was habe ich zurückgegeben?“ Das ist die Frage nach dem Akkusativ. Deshalb heißt es „den Ball“. Meistens ändert sich nur der Artikel. Manchmal ändert sich auch das Nomen: im Genitiv (des Hundes), im Dativ Plural (den Hunden) und bei Wörtern wie „der Löwe“ (den Löwen).
+
+- **deklinieren**: Ein Nomen mit seinem Begleiter in einen Fall setzen.
+
+Wie sehen die vier Fälle aus?:
 - Fall | der Hund | die Hunde | der Löwe
 - Nominativ | der Hund | die Hunde | der Löwe
 - Genitiv | des Hundes | der Hunde | des Löwen
 - Dativ | dem Hund | den Hunden | dem Löwen
 - Akkusativ | den Hund | die Hunde | den Löwen
 
-**Merke: Merke**
+Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s endet: den Kindern, aber den Omas.
 
-Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s endet: den Hunden, den Kindern, aber den Omas. Manche Nomen wie „der Löwe“ enden außer im Nominativ Singular auf -n: den Löwen, dem Löwen.
+**Merke: Erst fragen, dann den Artikel setzen.**
 
 ### Übung
+
+- Aufgabe `fall-einstieg` (unten)
 
 - Aufgabe `fall-bilden` (unten)
 
@@ -81,7 +87,19 @@ Im Dativ Plural bekommt das Nomen ein -n, wenn es nicht schon auf -n oder -s end
 
 - Aufgabe `dativ-formen` (unten)
 
-Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein neues Fach: die Präposition.
+Die Fälle hängen nicht nur am Verb. Manche kleine Wörter bestimmen sie selbst. Die kommen als Nächstes.
+
+### Aufgabe nachricht-fehler
+
+- Aufgabe: Ein Wort passt nicht. Wie muss „der Ball“ heißen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ dem Ball – Dann hätte der Ball etwas bekommen. Frag: Wen oder was hat Emre zurückgegeben?
+  - ✓ den Ball – Richtig: Wen oder was hat Emre zurückgegeben? Den Ball.
+  - ✗ des Balls – „des“ fragt man mit „Wessen?“. Das passt hier nicht.
+- Lösung: den Ball
+- Erklärung: „der Ball“ ist die Form für „Wer oder was?“, hier aber wird der Ball zurückgegeben.
+- Link: [../?via=tutor#nachricht-fehler](../?via=tutor#nachricht-fehler)
 
 ### Aufgabe fall-einstieg
 
@@ -138,8 +156,7 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - Nr. 43: Setz „eine Zeitung“ in den passenden Fall. Welche Form passt in die Lücke? Die Tasse vergisst ___. Angebote: eine Zeitung · einer Zeitung → Lösung: In die Lücke passt „eine Zeitung“.
   - Nr. 44: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Brüder erzählen ___ einen Wunsch. Angebote: den Omas · die Omas · der Omas → Lösung: In die Lücke passt „den Omas“.
   - Nr. 45: Setz „Bälle“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa malt ___. Angebote: Bälle · Bällen → Lösung: In die Lücke passt „Bälle“.
-  - Nr. 46: Setz „der Ball“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder malen ___. Angebote: dem Ball · der Ball · des Balles · den Ball → Lösung: In die Lücke passt „den Ball“.
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fall-bilden
 
@@ -196,8 +213,7 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - Nr. 43: Setz „eine Lampe“ in den passenden Fall. Welche Form passt in die Lücke? Freunde putzen ___. Angebote: eine Lampe · einer Lampe → Lösung: In die Lücke passt „eine Lampe“.
   - Nr. 44: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Brüder erzählen ___ einen Wunsch. Angebote: den Omas · die Omas · der Omas → Lösung: In die Lücke passt „den Omas“.
   - Nr. 45: Setz „Bälle“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa malt ___. Angebote: Bälle · Bällen → Lösung: In die Lücke passt „Bälle“.
-  - Nr. 46: Setz „die Kisten“ in den passenden Fall. Welche Form passt in die Lücke? Die Schwestern leihen der Freundin ___. Angebote: der Kisten · den Kisten · die Kisten → Lösung: In die Lücke passt „die Kisten“.
-- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fall-tippen
 
@@ -255,15 +271,14 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - Nr. 44: Setz „die Omas“ in den passenden Fall. Welche Form passt in die Lücke? Brüder erzählen ___ einen Wunsch. → Lösung: In die Lücke passt „den Omas“.
   - Nr. 45: Setz „Bälle“ in den passenden Fall. Welche Form passt in die Lücke? Der Opa malt ___. → Lösung: In die Lücke passt „Bälle“.
   - Nr. 46: Setz „der Ball“ in den passenden Fall. Welche Form passt in die Lücke? Die Brüder malen ___. → Lösung: In die Lücke passt „den Ball“.
-  - Nr. 47: Setz „die Schwester“ in den passenden Fall. Welche Form passt in die Lücke? Die Freunde zeigen ___ das Kaninchen. → Lösung: In die Lücke passt „der Schwester“.
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe genitiv-affe
 
 - Aufgabe: „Das ist die Banane ___.“ (der Affe) Welche Form passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ des Affes – „Affe“ endet im Genitiv auf -n, wie „Löwe“: des Löwen, des Affen.
+  - ✗ des Affes – „Affe“ gehört zu den Nomen wie „Löwe“. Schau in der Tabelle nach dem Genitiv.
   - ✓ des Affen – Richtig: Wessen Banane? Die Banane des Affen. „Affe“ geht wie „Löwe“.
   - ✗ der Affe – „der Affe“ ist Nominativ. Frag: Wessen Banane? Dann steht der Genitiv.
   - ✗ dem Affen – „dem Affen“ ist Dativ. Frag: Wessen Banane? Dann steht der Genitiv.
@@ -327,8 +342,7 @@ Jetzt kennst du die vier Schubladen. Auf der nächsten Seite öffnet sich ein ne
   - Nr. 44: In welchem Fall steht jedes markierte Nomen? **Brüder** erzählen den **Omas** einen **Wunsch**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Brüder“: Nominativ. „Wer oder was erzählen …?“ führt zu „Brüder“. - „Omas“: Dativ. „Wem erzählen …?“ führt zu „den Omas“. - „Wunsch“: Akkusativ. „Wen oder was erzählen …?“ führt zu „einen Wunsch“.
   - Nr. 45: In welchem Fall steht jedes markierte Nomen? Der **Opa** malt **Bälle**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Opa“: Nominativ. „Wer oder was malt …?“ führt zu „Der Opa“. - „Bälle“: Akkusativ. „Wen oder was malt …?“ führt zu „Bälle“.
   - Nr. 46: In welchem Fall steht jedes markierte Nomen? Die **Brüder** malen den **Ball**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Brüder“: Nominativ. „Wer oder was malen …?“ führt zu „Die Brüder“. - „Ball“: Akkusativ. „Wen oder was malen …?“ führt zu „den Ball“.
-  - Nr. 47: In welchem Fall steht jedes markierte Nomen? Die **Freunde** zeigen der **Schwester** das **Kaninchen**. Zur Wahl: Nominativ · Genitiv · Dativ · Akkusativ → Lösung: - „Freunde“: Nominativ. „Wer oder was zeigen …?“ führt zu „Die Freunde“. - „Schwester“: Dativ. „Wem zeigen …?“ führt zu „der Schwester“. - „Kaninchen“: Akkusativ. „Wen oder was zeigen …?“ führt zu „das Kaninchen“.
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe dativ-formen
 

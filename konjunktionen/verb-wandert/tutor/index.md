@@ -48,35 +48,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Nebenordnende und unterordnende Konjunktionen an der Stellung des gebeugten Verbs unterscheiden.
 
-### denn oder weil
+**Erinnerung (Kapitel 3):** Die Personalform ist das gebeugte Verb. Wenn du deiner Trainerin schreibst, warum du später kommst, hängst du zwei Sätze aneinander. Dabei rutscht das Verb an eine andere Stelle, und wer das nicht merkt, klingt holprig.
 
-**Erinnerung (Kapitel 3):** Die Personalform ist das gebeugte Verb. Sie passt zum Subjekt.
+### Zwei Nachrichten, ein Grund
 
-Vergleiche: „Die Kuh lacht, **denn** das Sofa **tanzt**.“ – „Die Kuh lacht, **weil** das Sofa **tanzt**.“ Gleich? Erweitere die
-Sätze: „…, denn das Sofa **tanzt** im Garten.“ – „…, weil das Sofa im Garten **tanzt**.“ Nach „weil“ wandert das
-gebeugte Verb ans Ende. Konjunktionen wie „denn“, nach denen das Verb an zweiter Stelle bleibt, heißen
-**nebenordnend**. Konjunktionen wie „weil“, nach denen es ans Ende rückt, heißen **unterordnend**.
+„Ich komme später, **denn** ich habe Zahnarzt.“
+„Ich komme später, **weil** ich Zahnarzt habe.“
 
-- Aufgabe `konjart-einstieg` (unten)
+- Aufgabe `zahnarzt` (unten)
 
-### Zwei Arten von Konjunktionen
+### Wohin wandert das Verb?
 
-- **Konjunktion**: Ein Wort, das Sätze oder Satzteile verbindet: und, aber, weil, dass. Es bleibt immer gleich.
+Nach „denn“ bleibt „habe“ an zweiter Stelle, so wie in einem Satz für sich. „denn“ zählt dabei nicht mit: ich (1) habe (2). Nach „weil“ rückt es ans Ende. So kannst du jedes Verbindungswort prüfen: Wo landet das Verb?
 
-Wo steht das gebeugte Verb?:
-- Konjunktion | Beispiel | Verb
-- denn | …, denn das Sofa **schläft** jetzt. | an zweiter Stelle
-- weil | …, weil das Sofa jetzt **schläft**. | am Ende
+- **Konjunktion**: Ein Wort, das Sätze oder Satzteile verbindet: und, aber, weil, dass. Es wird nicht gebeugt.
 
-- **Hauptsatz**: Ein Satz, der allein stehen kann. Das gebeugte Verb steht an zweiter Stelle: Das Sofa schläft jetzt.
+- **Hauptsatz und Nebensatz**: Ein **Hauptsatz** kann allein stehen; als Aussage hat er das gebeugte Verb an zweiter Stelle. Ein **Nebensatz** kann nicht allein stehen, das gebeugte Verb steht am Ende.
 
-- **Nebensatz**: Ein Satz, der nicht allein stehen kann. Er hängt an einem Hauptsatz, und das gebeugte Verb steht am Ende: …, weil das Sofa jetzt schläft.
+- **nebenordnende und unterordnende Konjunktion**: **Nebenordnend** verbindet zwei Hauptsätze oder Satzteile. **Unterordnend** leitet einen Nebensatz ein.
 
-- **nebenordnende Konjunktion**: Sie verbindet zwei Hauptsätze oder zwei Satzteile (Hund und Katze). Im Hauptsatz danach bleibt das gebeugte Verb an zweiter Stelle: und, oder, aber, denn, sondern.
+Welche Wörter gehören wohin?:
+- Verb bleibt an zweiter Stelle | Verb rückt ans Ende
+- und, oder | weil, dass
+- aber, denn | wenn, ob
+- sondern | obwohl, als, nachdem
 
-- **unterordnende Konjunktion**: Sie leitet einen Nebensatz ein. Das gebeugte Verb rückt ans Ende: weil, dass, wenn, ob, obwohl, als, nachdem.
+**Merke: Verb am Ende, dann ist die Konjunktion unterordnend.**
 
 ### Übung
+
+- Aufgabe `konjart-einstieg` (unten)
 
 - Aufgabe `konj-regal` (unten)
 
@@ -86,7 +87,19 @@ Wo steht das gebeugte Verb?:
 
 - Aufgabe `aber-neben` (unten)
 
-Auf der nächsten Seite verbindest du selbst Sätze mit der passenden Konjunktion.
+Wo das Verb hin muss, weißt du jetzt. Als Nächstes geht es darum, was das Verbindungswort sagt.
+
+### Aufgabe zahnarzt
+
+- Aufgabe: Beide sind richtig. Was hat sich außer dem Verbindungswort geändert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das Verb „habe“ steht an einer anderen Stelle. – Richtig: Nach „weil“ steht es am Ende.
+  - ✗ Die Person des Verbs ist eine andere. – Beide Male ist es „ich habe“.
+  - ✗ Der Zahnarzt steht in einem anderen Fall. – Frag beide Male „Wen oder was habe ich?“: Der Fall bleibt.
+- Lösung: Das Verb „habe“ steht an einer anderen Stelle.
+- Erklärung: Vergleiche, wo „habe“ steht.
+- Link: [../?via=tutor#zahnarzt](../?via=tutor#zahnarzt)
 
 ### Aufgabe konjart-einstieg
 
@@ -129,8 +142,7 @@ Auf der nächsten Seite verbindest du selbst Sätze mit der passenden Konjunktio
   - Nr. 29: Ist die markierte Konjunktion nebenordnend oder unterordnend? Die Freundin putzt den Rucksack **und** die Schwestern kochen einen Apfel. Zur Wahl: nebenordnend · unterordnend → Lösung: - „und“: nebenordnend. „und“: Erweitere den Teilsatz danach um ein Wort wie „heute“. Bleibt das gebeugte Verb „kochen“ an zweiter Stelle, oder rückt es ans Ende?
   - Nr. 30: Ist die markierte Konjunktion nebenordnend oder unterordnend? Der Igel trägt den Rucksack, **wenn** die Schwester die Giraffe streichelt. Zur Wahl: nebenordnend · unterordnend → Lösung: - „wenn“: unterordnend. „wenn“: Erweitere den Teilsatz danach um ein Wort wie „heute“. Bleibt das gebeugte Verb „streichelt“ an zweiter Stelle, oder rückt es ans Ende?
   - Nr. 31: Ist die markierte Konjunktion nebenordnend oder unterordnend? Der Opa vergisst eine Zeitung, **weil** die Oma eine Nudel kocht. Zur Wahl: nebenordnend · unterordnend → Lösung: - „weil“: unterordnend. „weil“: Erweitere den Teilsatz danach um ein Wort wie „heute“. Bleibt das gebeugte Verb „kocht“ an zweiter Stelle, oder rückt es ans Ende?
-  - Nr. 32: Ist die markierte Konjunktion nebenordnend oder unterordnend? Die Löwen tragen das Klavier, **weil** die Katzen die Suppen kochen. Zur Wahl: nebenordnend · unterordnend → Lösung: - „weil“: unterordnend. „weil“: Erweitere den Teilsatz danach um ein Wort wie „heute“. Bleibt das gebeugte Verb „kochen“ an zweiter Stelle, oder rückt es ans Ende?
-- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe konj-regal
 
@@ -238,5 +250,5 @@ Auf der nächsten Seite verbindest du selbst Sätze mit der passenden Konjunktio
 - Aufgabe: „aber“ ist eine unterordnende Konjunktion.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber das Sofa schläft jetzt. „aber“ ist nebenordnend.
+- Erklärung: Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber der Bus kommt jetzt. „aber“ ist nebenordnend.
 - Link: [../?via=tutor#aber-neben](../?via=tutor#aber-neben)

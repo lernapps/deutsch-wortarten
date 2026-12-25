@@ -48,37 +48,55 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Präpositionen erkennen und den Fall bestimmen, den sie verlangen.
 
-### Ein kleines Wort bestimmt den Fall
+Bisher hat die Frage mit dem Verb den Fall gezeigt. Schreibst du aber „mit mein Bruder“, hilft keine Frage: Schuld ist ein kleines Wort davor, das seinen Fall mitbringt.
 
-„Der Hund läuft **durch** den Park.“ – „Der Hund spielt **mit** dem Ball.“ – „**Wegen** des Regens bleibt er drinnen.“
-Die fett gedruckten Wörter stehen vor einer Nominalgruppe. Sie heißen **Präpositionen**. Ihr Fach steht rechts im
-Regal, denn sie ändern ihre Form nie.
+### Drei Sätze von der Urlaubskarte
 
-- Aufgabe `praep-einstieg` (unten)
+Leo schreibt (ausgedacht): „Wir sind durch **den** Wald gelaufen. Ich habe mit **dem** Hund gespielt. Wegen **des** Regens blieben wir drinnen.“
 
-### Welchen Fall verlangt die Präposition?
+- Aufgabe `artikel-fund` (unten)
 
-- **Präposition**: Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, bleibt immer gleich und bestimmt ihren Fall.
+### Kleine Wörter mit festem Fall
 
-Präpositionen und ihr Fall:
+„durch“ verlangt den Akkusativ, „mit“ den Dativ, „wegen“ den Genitiv. Hier musst du nicht fragen. Lern das Wort gleich mit seinem Fall: durch den, mit dem, wegen des.
+
+- **Präposition**: Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, ändert seine Form nie und bestimmt ihren Fall.
+
+Welche Präposition verlangt welchen Fall?:
 - Fall | Präpositionen | Beispiel
 - Akkusativ | durch, für, gegen, ohne, um | für den Opa
 - Dativ | aus, bei, mit, nach, seit, von, zu | mit dem Opa
 - Genitiv | wegen, trotz, während | wegen des Regens
 
-Die Frageprobe hilft hier nicht. Die Präposition bestimmt den Fall. Den Fall lernst du mit der Präposition zusammen: „mit dem“, „für den“.
+**Merke: Lern jede Präposition mit ihrem Fall.**
 
 ### Übung
+
+- Aufgabe `praep-einstieg` (unten)
 
 - Aufgabe `regiert` (unten)
 
 - Aufgabe `praep-fall` (unten)
 
+- Aufgabe `mit-bruder` (unten)
+
 - Aufgabe `wegen` (unten)
 
 - Aufgabe `praepfall` (unten)
 
-Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst du auf der nächsten Seite.
+Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Wie du dann entscheidest, probierst du als Nächstes aus.
+
+### Aufgabe artikel-fund
+
+- Aufgabe: Wald, Hund und Regen haben dasselbe Genus. Was hat die Artikel verändert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ die Verben „laufen“, „spielen“, „bleiben“ – Ein anderes Verb an dieser Stelle ändert den Artikel nicht.
+  - ✓ die Wörter „durch“, „mit“ und „wegen“ – Richtig: Jedes bringt seinen Fall mit.
+  - ✗ die Stelle der Wörter im Satz – Stell die Gruppe an den Anfang: „Durch den Wald …“ Der Artikel bleibt.
+- Lösung: die Wörter „durch“, „mit“ und „wegen“
+- Erklärung: Vor allen drei steht ein kleines Wort.
+- Link: [../?via=tutor#artikel-fund](../?via=tutor#artikel-fund)
 
 ### Aufgabe praep-einstieg
 
@@ -132,8 +150,7 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
   - Nr. 40: Leg jede markierte Wortkarte in ihr Fach. **Der** **Affe** sucht **eine** **Giraffe** **wegen** **des** Windes. Zur Wahl: Nomen · Artikel · Präposition · Noch kein Fach → Lösung: - „Der“: Artikel. Es begleitet das Nomen „Affe“. - „Affe“: Nomen. Artikelprobe: „der Affe“. - „eine“: Artikel. Es begleitet das Nomen „Giraffe“. - „Giraffe“: Nomen. Artikelprobe: „die Giraffe“. - „wegen“: Präposition. Es steht vor „des Windes“ und ändert sich nie. - „des“: Artikel. Es begleitet das Nomen „Windes“.
   - Nr. 41: Leg jede markierte Wortkarte in ihr Fach. Ein **Baby** repariert **ein** **Regal** **von** **den** **Nachbarn**. Zur Wahl: Nomen · Artikel · Präposition · Noch kein Fach → Lösung: - „Baby“: Nomen. Artikelprobe: „das Baby“. - „ein“: Artikel. Es begleitet das Nomen „Regal“. - „Regal“: Nomen. Artikelprobe: „das Regal“. - „von“: Präposition. Es steht vor „den Nachbarn“ und ändert sich nie. - „den“: Artikel. Es begleitet das Nomen „Nachbarn“. - „Nachbarn“: Nomen. Artikelprobe: „die Nachbarn“.
   - Nr. 42: Leg jede markierte Wortkarte in ihr Fach. **Eine** **Nachbarin** liest **eine** **Zeitung** **wegen** **des** Gewitters. Zur Wahl: Nomen · Artikel · Präposition · Noch kein Fach → Lösung: - „Eine“: Artikel. Es begleitet das Nomen „Nachbarin“. - „Nachbarin“: Nomen. Artikelprobe: „die Nachbarin“. - „eine“: Artikel. Es begleitet das Nomen „Zeitung“. - „Zeitung“: Nomen. Artikelprobe: „die Zeitung“. - „wegen“: Präposition. Es steht vor „des Gewitters“ und ändert sich nie. - „des“: Artikel. Es begleitet das Nomen „Gewitters“.
-  - Nr. 43: Leg jede markierte Wortkarte in ihr Fach. **Eine** **Oma** sucht **einen** **Esel** **gegen** **die** Mützen. Zur Wahl: Nomen · Artikel · Präposition · Noch kein Fach → Lösung: - „Eine“: Artikel. Es begleitet das Nomen „Oma“. - „Oma“: Nomen. Artikelprobe: „die Oma“. - „einen“: Artikel. Es begleitet das Nomen „Esel“. - „Esel“: Nomen. Artikelprobe: „der Esel“. - „gegen“: Präposition. Es steht vor „die Mützen“ und ändert sich nie. - „die“: Artikel. Es begleitet das Nomen „Mützen“.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe regiert
 
@@ -187,9 +204,7 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
   - Nr. 40: Welchen Fall verlangt die markierte Präposition hier? Der Affe sucht eine Giraffe **wegen** des Windes. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „wegen“: Genitiv. „wegen“ verlangt hier den Fall, in dem „des Windes“ steht.
   - Nr. 41: Welchen Fall verlangt die markierte Präposition hier? Ein Baby repariert ein Regal **von** den Nachbarn. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „von“: Dativ. „von“ verlangt hier den Fall, in dem „den Nachbarn“ steht.
   - Nr. 42: Welchen Fall verlangt die markierte Präposition hier? Eine Nachbarin liest eine Zeitung **wegen** des Gewitters. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „wegen“: Genitiv. „wegen“ verlangt hier den Fall, in dem „des Gewitters“ steht.
-  - Nr. 43: Welchen Fall verlangt die markierte Präposition hier? Eine Oma sucht einen Esel **gegen** die Mützen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „gegen“: Akkusativ. „gegen“ verlangt hier den Fall, in dem „die Mützen“ steht.
-  - Nr. 44: Welchen Fall verlangt die markierte Präposition hier? Eine Lehrerin repariert eine Gitarre **für** die Ziegen. Zur Wahl: Akkusativ · Dativ · Genitiv → Lösung: - „für“: Akkusativ. „für“ verlangt hier den Fall, in dem „die Ziegen“ steht.
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe praep-fall
 
@@ -199,15 +214,27 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
 - Erklärung: für den, mit dem, wegen des: Die Präposition bestimmt den Fall.
 - Link: [../?via=tutor#praep-fall](../?via=tutor#praep-fall)
 
+### Aufgabe mit-bruder
+
+- Aufgabe: „Ich spiele mit ___ Bruder.“ Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ mein – „mein“ ist die Form für „Wer oder was?“. Welchen Fall verlangt „mit“?
+  - ✓ meinem – Richtig: „mit“ verlangt den Dativ.
+  - ✗ meinen – Das ist hier der Akkusativ. Schau in der Tabelle nach „mit“.
+- Lösung: meinem
+- Erklärung: „mit“ bringt den Dativ mit, egal welches Nomen folgt.
+- Link: [../?via=tutor#mit-bruder](../?via=tutor#mit-bruder)
+
 ### Aufgabe wegen
 
 - Aufgabe: Welche Form ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ wegen den Regen – „den Regen“ ist Akkusativ. „wegen“ verlangt den Genitiv.
-  - ✗ wegen der Regen – „der Regen“ ist Nominativ. „wegen“ verlangt den Genitiv: wegen des Regens.
+  - ✗ wegen den Regen – Das ist der Akkusativ. Welchen Fall verlangt „wegen“?
+  - ✗ wegen der Regen – Das ist der Nominativ. Welchen Fall verlangt „wegen“?
   - ✓ wegen des Regens – Richtig. „wegen“ verlangt den Genitiv.
-  - ✗ wegen dem Regen – So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens.
+  - ✗ wegen dem Regen – So spricht man oft. Geschrieben verlangt „wegen“ einen anderen Fall.
 - Lösung: wegen des Regens
 - Erklärung: Nach „wegen“, „trotz“ und „während“ steht der Genitiv.
 - Link: [../?via=tutor#wegen](../?via=tutor#wegen)
@@ -264,6 +291,4 @@ Manche Präpositionen verlangen mal den einen, mal den anderen Fall. Das klärst
   - Nr. 40: Welche Form passt hinter „um“ in die Lücke? Ein Bruder repariert einen Schuh um ___. Angebote: einem Kühlschrank · eines Kühlschrankes · einen Kühlschrank → Lösung: In die Lücke passt „einen Kühlschrank“.
   - Nr. 41: Welche Form passt hinter „von“ in die Lücke? Ein Baby repariert ein Regal von ___. Angebote: die Nachbarn · den Nachbarn · der Nachbarn → Lösung: In die Lücke passt „den Nachbarn“.
   - Nr. 42: Welche Form passt hinter „aus“ in die Lücke? Das Mädchen repariert einen Ball aus ___. Angebote: einer Badewanne · eine Badewanne → Lösung: In die Lücke passt „einer Badewanne“.
-  - Nr. 43: Welche Form passt hinter „gegen“ in die Lücke? Eine Oma sucht einen Esel gegen ___. Angebote: den Mützen · die Mützen · der Mützen → Lösung: In die Lücke passt „die Mützen“.
-  - Nr. 44: Welche Form passt hinter „für“ in die Lücke? Eine Lehrerin repariert eine Gitarre für ___. Angebote: die Ziegen · der Ziegen · den Ziegen → Lösung: In die Lücke passt „die Ziegen“.
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

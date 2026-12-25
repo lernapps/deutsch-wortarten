@@ -48,29 +48,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Person und Numerus einer Personalform bestimmen und die passende Form bilden.
 
-### Wer tut etwas?
+Verben ändern sich mit der Person. Die Endung verrät also, wer gemeint ist. Wenn ihr im Chat ein Fest plant, hängt daran, wer den Kuchen mitbringt.
 
-Die Personalform passt immer zum **Subjekt**: dem Wort oder der Wortgruppe, die sagt, wer oder was etwas tut. Wer spielt? Ich spiele, du spielst, wir spielen.
+### Wer soll backen?
 
-- **Subjekt**: Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm.
+In der Nachricht fehlen die ersten Wörter (ausgedacht): „___ back**st** den Kuchen, ___ bring**t** die Teller.“
 
-- Aufgabe `person-einstieg` (unten)
+- Aufgabe `wer-bringt` (unten)
 
-### Die Konjugationstabelle
+### Die Endung passt zum Subjekt
 
-spielen im Präsens:
+Die Endung -st gehört zu „du“. Die Personalform richtet sich nach dem, der etwas tut: nach seiner Person und danach, ob es einer ist oder viele. Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie „er spielt“, „Die Hunde spielen“ wie „sie spielen“.
+
+- **Subjekt**: Die Nominalgruppe oder ein Wort wie „ich“, „du“, „er“, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die Personalform passt zu ihm.
+
+- **Person**: Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie).
+
+Wie sieht „spielen“ für jede Person aus?:
 - Person | Singular | Plural
 - 1. Person | ich spiele | wir spielen
 - 2. Person | du spielst | ihr spielt
 - 3. Person | er, sie, es spielt | sie spielen
 
-- **Person**: Wer spricht oder wer gemeint ist: 1. Person (ich, wir), 2. Person (du, ihr), 3. Person (er, sie, es, sie).
+„sein“ ist unregelmäßig, seine Formen musst du dir merken: ich bin, du bist, er ist, wir sind, ihr seid, sie sind.
 
-Ein Nomen als Subjekt ist immer 3. Person: „Der Hund spielt“ wie „er spielt“, „Die Hunde spielen“ wie „sie spielen“.
-
-Das Verb „sein“ ist unregelmäßig. Seine Formen musst du dir merken: ich bin, du bist, er ist, wir sind, ihr seid, sie sind.
+**Merke: Such zuerst das Subjekt, dann wähl die Form.**
 
 ### Übung
+
+- Aufgabe `person-einstieg` (unten)
 
 - Aufgabe `personalform` (unten)
 
@@ -82,7 +88,19 @@ Das Verb „sein“ ist unregelmäßig. Seine Formen musst du dir merken: ich bi
 
 - Aufgabe `hunde-person` (unten)
 
-Manche Verben ändern im Präsens auch ihren Vokal. Das kommt auf der nächsten Seite.
+Manche Verben ändern auch ihren Vokal. Daran stolpern viele.
+
+### Aufgabe wer-bringt
+
+- Aufgabe: Welche Wörter passen in die Lücken?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ole … du – Die erste Endung ist -st. Die gehört nicht zu „Ole“.
+  - ✓ Du … Ole – Richtig: -st passt zu „du“, -t passt zu „Ole“ (wie „er“).
+  - ✗ Wir … ich – Zu „wir“ passt „backen“, zu „ich“ passt „bringe“.
+- Lösung: Du … Ole
+- Erklärung: Du hast die Namen nicht gesehen und weißt trotzdem, wer gemeint ist.
+- Link: [../?via=tutor#wer-bringt](../?via=tutor#wer-bringt)
 
 ### Aufgabe person-einstieg
 
@@ -270,9 +288,7 @@ Manche Verben ändern im Präsens auch ihren Vokal. Das kommt auf der nächsten 
   - Nr. 48: Welche Form von „gehen“ passt in die Lücke? Ein Pinguin ___ spielen. → Lösung: In die Lücke passt „geht“.
   - Nr. 49: Welche Form von „gehen“ passt in die Lücke? Ich ___ wandern. → Lösung: In die Lücke passt „gehe“.
   - Nr. 50: Welche Form von „kochen“ passt in die Lücke? Die Tante ___ die Suppe. → Lösung: In die Lücke passt „kocht“.
-  - Nr. 51: Welche Form von „gehen“ passt in die Lücke? Bälle ___ schwimmen. → Lösung: In die Lücke passt „gehen“.
-  - Nr. 52: Welche Form von „finden“ passt in die Lücke? Ihr ___ einen Toaster. → Lösung: In die Lücke passt „findet“.
-- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe person
 
@@ -333,9 +349,7 @@ Manche Verben ändern im Präsens auch ihren Vokal. Das kommt auf der nächsten 
   - Nr. 47: Bestimme Person und Numerus jeder markierten Personalform. Ihr **geht** tanzen. Zur Wahl: 1. Person Singular · 2. Person Singular · 3. Person Singular · 1. Person Plural · 2. Person Plural · 3. Person Plural → Lösung: - „geht“: 2. Person Plural. „geht“: Das Subjekt „Ihr“ ist schon ein Pronomen. Welche Person ist es, und ist es eine oder sind es mehrere? Die Endung von „geht“ hilft.
   - Nr. 48: Bestimme Person und Numerus jeder markierten Personalform. Ein Pinguin **geht** spielen. Zur Wahl: 1. Person Singular · 2. Person Singular · 3. Person Singular · 1. Person Plural · 2. Person Plural · 3. Person Plural → Lösung: - „geht“: 3. Person Singular. „geht“: Schau auf das Subjekt „Ein Pinguin“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.
   - Nr. 49: Bestimme Person und Numerus jeder markierten Personalform. Das Kissen **sucht** einen Löwen. Zur Wahl: 1. Person Singular · 2. Person Singular · 3. Person Singular · 1. Person Plural · 2. Person Plural · 3. Person Plural → Lösung: - „sucht“: 3. Person Singular. „sucht“: Schau auf das Subjekt „Das Kissen“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.
-  - Nr. 50: Bestimme Person und Numerus jeder markierten Personalform. Die Nachbarin **schenkt** einer Oma einen Kaktus. Zur Wahl: 1. Person Singular · 2. Person Singular · 3. Person Singular · 1. Person Plural · 2. Person Plural · 3. Person Plural → Lösung: - „schenkt“: 3. Person Singular. „schenkt“: Schau auf das Subjekt „Die Nachbarin“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.
-  - Nr. 51: Bestimme Person und Numerus jeder markierten Personalform. Bälle **gehen** schwimmen. Zur Wahl: 1. Person Singular · 2. Person Singular · 3. Person Singular · 1. Person Plural · 2. Person Plural · 3. Person Plural → Lösung: - „gehen“: 3. Person Plural. „gehen“: Schau auf das Subjekt „Bälle“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.
-- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 49 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sein
 
