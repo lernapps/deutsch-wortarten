@@ -51,7 +51,7 @@ blocks:
         caption: Welche Form passt in welchem Fall?
         header:
           - Fall
-          - Singular (m / f / n)
+          - Singular (der / die / das)
           - Plural
         rows:
           - - Nominativ
@@ -173,16 +173,16 @@ blocks:
         options:
           - text: es
             correct: false
-            info: „es“ passt zu einem Neutrum. „Hund“ ist ein Maskulinum → ihn.
+            info: „es“ passt zu einem Neutrum. Welches Genus hat „Hund“?
           - text: ihn
             correct: true
             info: "Richtig: den Hund (Akkusativ, Maskulinum) → ihn."
           - text: ihm
             correct: false
-            info: "„ihm“ ist Dativ. Frag: Wen ruft die Oma? Den Hund → ihn."
+            info: "Das ist die Dativ-Form. Frag: Wen oder was ruft die Oma?"
           - text: er
             correct: false
-            info: „er“ ist Nominativ. „den Hund“ steht im Akkusativ → ihn.
+            info: Das ist die Form für „Wer oder was?“. Hier wird aber der Hund gerufen.
         explanation: "Das Pronomen übernimmt Genus, Numerus und Fall: den Hund → ihn."
       - type: vue-component
         id: pron-regal

@@ -66,6 +66,34 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: jacke-wahl
+        text: „Ich gehe ohne Jacke, ___ es kalt ist.“ Was passt?
+        options:
+          - text: weil
+            correct: false
+            info: Ist Kälte ein Grund, die Jacke wegzulassen, oder spricht sie dagegen?
+          - text: obwohl
+            correct: true
+            info: "Richtig: Die Kälte spricht dagegen, trotzdem geht es ohne Jacke."
+          - text: wenn
+            correct: false
+            info: "Der Satz nennt keine Bedingung: Es ist jetzt kalt."
+        explanation: "Frag: Spricht das Zweite dafür oder dagegen?"
+      - type: single-choice
+        id: ruf-an
+        text: „Ruf mich an, ___ du angekommen bist.“ Was passt?
+        options:
+          - text: wenn
+            correct: true
+            info: "Richtig: Erst ankommen, dann anrufen. Das ist eine Bedingung."
+          - text: obwohl
+            correct: false
+            info: Ankommen spricht nicht gegen das Anrufen.
+          - text: bevor
+            correct: false
+            info: Dann käme der Anruf vor der Ankunft. Lies die Bitte noch einmal.
+        explanation: Überleg zuerst, wie die beiden Teile zusammenhängen.
       - type: vue-component
         id: konj-einstieg
         component: WortartenRegal
@@ -159,18 +187,17 @@ blocks:
             right: Bedingung
           - left: bevor
             right: Zeit
-        explanation: "weil: Grund; obwohl: Gegensatz, etwas geschieht trotzdem; wenn: Bedingung; bevor:
-          Zeit."
+        explanation: "weil: Grund; obwohl: Gegensatz, etwas geschieht trotzdem; wenn: Bedingung; bevor: Zeit."
       - type: single-choice
         id: dass-ob
-        text: „Die Kuh fragt, ___ das Sofa tanzt.“ Was passt?
+        text: „Oma fragt, ___ du am Samstag kommst.“ Was passt?
         options:
           - text: ob
             correct: true
             info: Richtig. Nach „fragen“ steht „ob“.
           - text: dass
             correct: false
-            info: „dass“ steht nach Verben wie „sagen“ oder „glauben“. Nach „fragen“ passt „ob“.
+            info: „dass“ leitet ein, was jemand sagt oder weiß. Hier ist noch etwas offen.
           - text: denn
             correct: false
             info: Nach „denn“ stünde das Verb an zweiter Stelle. Hier steht es am Ende.
@@ -249,31 +276,26 @@ blocks:
       - type: open-task
         id: verbinden-text
         task: >-
-          Oma hat am Samstag Geburtstag und fragt, wann du kommst. Schreib ihr eine Nachricht mit drei bis vier
-          Sätzen. Nutze deinen Zettel: Warum kommst du erst später? Was tust du, **obwohl** oder **aber** dein Knie
-          wehtut? Was machst du, **wenn** das Turnier länger dauert? Erkläre danach, warum du „weil“ oder „denn“
-          gewählt hast.
+          Oma hat am Samstag Geburtstag und fragt, wann du kommst. Schreib ihr drei bis vier Sätze nach deinem Zettel:
+          warum du später kommst, dass du trotz Knie mitspielst und was passiert, falls das Turnier länger dauert.
+          Erkläre danach an einem deiner Sätze, wo das Verb steht und warum.
         material:
           - type: text
             text: >-
-              Dein Zettel (ausgedacht): „Samstag, 10 Uhr: Fußballturnier. 15 Uhr: Omas Feier. Knie tut noch etwas
-              weh. Turnier kann länger dauern.“
+              Dein Zettel (ausgedacht): „Samstag: Fußballturnier 13 bis 16 Uhr. Omas Feier ab 15 Uhr. Knie tut noch
+              etwas weh. Turnier kann länger dauern.“
         points:
-          - text: >-
-              Der Grund fürs Späterkommen ist das Turnier. Nach „weil“ steht das Verb am Ende, nach „denn“ an zweiter
-              Stelle.
+          - text: Oma erfährt, dass ich erst nach 16 Uhr komme und dass das Turnier der Grund ist.
+            source: /konjunktionen/saetze-verbinden/#probe
+          - text: "Das Knie steht als Gegensatz da („aber“ oder „obwohl“), nicht als Grund: Ich spiele trotzdem."
+            source: /konjunktionen/saetze-verbinden/#probe
+          - text: Das längere Turnier steht als Bedingung mit „wenn“.
+            source: /konjunktionen/saetze-verbinden/#probe
+          - text: Nach „weil“, „obwohl“, „wenn“ steht das Verb am Ende, nach „denn“, „aber“ an zweiter Stelle.
             source: /konjunktionen/verb-wandert/#probe
-          - text: >-
-              Das Knie steht als Gegensatz da („aber“ oder „obwohl“), nicht als Grund („weil“): Du spielst trotzdem.
-            source: /konjunktionen/saetze-verbinden/#probe
-          - text: >-
-              Das längere Turnier steht als Bedingung mit „wenn“, das Verb am Ende: „wenn das Turnier länger dauert“.
-            source: /konjunktionen/saetze-verbinden/#probe
-          - text: Vor „weil“, „denn“, „aber“, „obwohl“ und „wenn“ steht in meinen Sätzen ein Komma.
-            kind: form
         solution: >-
-          „Liebe Oma, ich komme etwas später, weil ich beim Turnier spiele. Ich spiele mit, obwohl mein Knie noch
-          wehtut. Ich rufe dich an, wenn das Turnier länger dauert.“ „weil“ nennt den Grund, und das Verb „spiele“
-          steht am Ende. Mit „denn“ hieße es: „…, denn ich spiele beim Turnier.“
+          „Liebe Oma, ich komme erst nach 16 Uhr, weil ich beim Turnier spiele. Ich spiele mit, obwohl mein Knie
+          noch wehtut. Ich rufe dich an, wenn das Turnier länger dauert.“ Im ersten Satz steht „spiele“ am Ende,
+          weil „weil“ einen Nebensatz einleitet.
       - type: text
         text: Jetzt fehlt nur noch ein Fach im Regal.

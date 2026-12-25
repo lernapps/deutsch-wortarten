@@ -40,8 +40,9 @@ blocks:
       - type: text
         text: >-
           Für viele gibt es im Deutschen keine feste Endung. Manche Wörter bekommen -e, -n oder -s, manche wechseln
-          den Vokal, und „Brötchen“ ändert sich gar nicht. Darum hilft das Sprechen mehr als das Ansehen: Sag „ein
-          …, zwei …“. Vor vielen fällt „ein“ weg: ein Apfel, aber Äpfel.
+          den Vokal, und „Brötchen“ ändert sich gar nicht. Dann zeigt es der Rest des Satzes: „das Brötchen liegt“,
+          „die Brötchen liegen“. Wie die Form für viele heißt, hörst du, wenn du „ein …, zwei …“ sagst. Vor vielen
+          fällt „ein“ weg: ein Apfel, aber Äpfel.
       - type: definition
         term: Numerus
         explanation: "Die Zahl eines Nomens: **Singular** (Einzahl: ein Hund) oder **Plural** (Mehrzahl: zwei Hunde)."
@@ -68,7 +69,7 @@ blocks:
             - die Igel
             - gleich
       - type: text
-        text: "**Merke: Willst du wissen, wie viele es sind, sag „ein …, zwei …“.**"
+        text: "**Merke: Sieht ein Wort für eins und viele gleich aus, schau auf Artikel und Verb.**"
   - type: section
     id: uebung
     title: Übung
@@ -218,7 +219,7 @@ blocks:
             info: „ein“ steht nur im Singular. Im Plural steht kein unbestimmter Artikel.
           - text: Klaviers
             correct: false
-            info: "Den Plural von „Klavier“ bildest du mit -e: Klaviere."
+            info: Diese Endung passt nicht. Sag „ein Klavier, zwei …“.
           - text: Klaviere
             correct: true
             info: Richtig. Im Plural fällt der unbestimmte Artikel weg.
@@ -276,26 +277,27 @@ blocks:
         id: nomen-text
         task: >-
           Im Flur hängt dieser Zettel. Die Hausmeisterin will ihn richtig abschreiben und fragt dich, was groß muss.
-          Antworte ihr: Schreib alle Nomen groß auf. Erkläre an „glücksstein“, „trikots“ und „angst“, warum sie
-          Nomen sind, und nenne bei „glücksstein“ und „trikots“ Genus und Numerus.
+          Antworte ihr: Welche Wörter im Satz sind Nomen und müssen groß? Erkläre an „glücksstein“, „trikots“ und
+          „angst“, warum sie Nomen sind, und nenne bei „glücksstein“ und „trikots“ Genus und Numerus.
         material:
           - type: text
             text: >-
               Zettel (ausgedacht): „wer hat meinen turnbeutel gesehen? darin sind zwei trikots, eine flasche und
               ein glücksstein. ich habe große angst, dass er weg ist.“
         points:
+          - text: "Fünf Wörter sind Nomen: Turnbeutel, Trikots, Flasche, Glücksstein, Angst."
+            source: /nomen/nomen-finden/#probe
           - text: "„Glücksstein“: „der Glücksstein“ passt. Es ist Maskulinum und Singular (ein Stein)."
             source: /nomen/genus/#probe
           - text: "„Trikots“: Es sind zwei, also Plural. In der Einzahl heißt es „das Trikot“: Neutrum."
             source: /nomen/numerus/#probe
           - text: "„Angst“: Man kann sie nicht anfassen, aber „die Angst“ passt. Darum ist es ein Nomen."
             source: /nomen/nomen-finden/#probe
-          - text: "„große“ bleibt klein, obwohl es vor „Angst“ steht: Zu „Angst“ gehört der Artikel, nicht zu „große“."
-            source: /nomen/nomen-finden/#probe
         solution: >-
           Groß: Turnbeutel, Trikots, Flasche, Glücksstein, Angst. „Der Glücksstein“: Nomen, Maskulinum, Singular.
           „Trikots“: die Artikelprobe klappt („die Trikots“), es sind zwei, also Plural; einzeln „das Trikot“, also
-          Neutrum. „Die Angst“ passt, obwohl man Angst nicht anfassen kann. „große“ bleibt klein.
+          Neutrum. „Die Angst“ passt, obwohl man Angst nicht anfassen kann. „große“ bleibt klein: Der Artikel gehört
+          zu „Angst“.
       - type: text
         text: >-
           Geschafft: Kapitel 1 ist fertig. Im nächsten Kapitel siehst du, warum aus „der“ manchmal „dem“ oder „den“

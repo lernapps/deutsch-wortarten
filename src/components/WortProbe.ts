@@ -195,7 +195,7 @@ function probeBauen(d: Props, satz: Satz, w: Wort, schluesse: string[], seed: nu
         : undefined;
     // immer drei Versuche und „geht nicht“; die falschen Versuche sind typische Fehler
     const basis = formen ? formen.grund : w.text.toLowerCase();
-    const versuche = unsinnSteigerung(basis);
+    const versuche = unsinnSteigerung(basis, !!formen);
     if (formen) {
       const komp = haupt(formen.komp);
       const sup = haupt(formen.sup);

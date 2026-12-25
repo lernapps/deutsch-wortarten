@@ -170,7 +170,7 @@ blocks:
               seed: 1
       - type: single-choice
         id: igel-erzaehlen
-        text: "Lena erzählt: „Die Hexe ging in ein Haus. Ein Haus war alt.“ Warum klingt der zweite Satz schief?"
+        text: "Lena erzählt: „Eine Hexe ging in ein Haus. Ein Haus war alt.“ Warum klingt der zweite Satz schief?"
         options:
           - text: Weil „Haus“ beim zweiten Mal schon bekannt ist.
             correct: true
@@ -182,6 +182,20 @@ blocks:
             correct: false
             info: „Haus“ braucht hier einen Artikel. Frag, ob das Haus schon bekannt ist.
         explanation: Was schon genannt wurde, bekommt den bestimmten Artikel.
+      - type: single-choice
+        id: fuchs-luecken
+        text: Welche Artikel passen? „___ Fuchs schlich in einen Garten. Dort sah ___ Fuchs ___ Huhn.“
+        options:
+          - text: Der … ein … das
+            correct: false
+            info: "Schau bei jeder Lücke: Wurde das schon genannt?"
+          - text: Ein … der … ein
+            correct: true
+            info: "Richtig: neu, dann bekannt, dann wieder neu."
+          - text: Ein … ein … das
+            correct: false
+            info: In der zweiten Lücke geht es um denselben Fuchs wie vorher.
+        explanation: Frag bei jeder Lücke, ob schon davon die Rede war.
       - type: multiple-choice
         id: welche-artikel
         text: Welche dieser Wörter sind Artikel?

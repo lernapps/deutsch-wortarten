@@ -46,6 +46,20 @@ Jede Seite sagt, wozu sie da ist, führt vom Fund zur Erklärung, und jede offen
 - Keine neuen Kompetenzen. Bestand: Wozu fehlte auf allen Seiten; Definitionskarte, Tabelle und „Merke“ wiederholten sich; die 6 offenen Aufgaben hatten weder Adressat noch Material.
 - Keine neuen Sachfakten mit Quellenbedarf: Die Grammatik steht schon in der App; neue Texte sind ausgedacht.
 
+### Bericht des Fable-Prüfers (2026-12-25, gekürzt)
+
+Urteil: Der rote Faden trägt meist; er riss bei vergleichen, sätze-verbinden, artikel, numerus, weil die Übungen den Fund nicht übten. Offene Aufgaben zimmer, adjektiv-adverb, verbinden mit Mängeln. Dazu: Fachwörter vor ihrer Einführung, Hinweise mit Lösung, „Das ist der Genitiv“ bei formgleichem Dativ, „die Krokodilen“ in „Lösung zeigen“, „mehr Rosen“ als zweiter richtiger Steigerungsversuch.
+
+Behoben: alle hohen und mittleren Funde bis auf die unten genannten, dazu die meisten geringen.
+
+Offen:
+- Kasus mit nur durch Stellung erkennbaren Gruppen: nicht geändert, solche Nomen fragt `fallEindeutig` nicht ab.
+- „artikelart“ bleibt ein Etikett-Abfragen (in der Selbsteinschätzung); dazu neu `fuchs-luecken`.
+- Die Steigerungsaufgaben der Komponente nennen weiter die gesuchte Stufe.
+- „dem Nachbar“ wird abgelehnt (laut Prüfer seltene Nebenform, nicht nachgeschlagen). „in einer Wiese“ kann der Generator noch bauen.
+- „Wörter auf -chen sind Neutrum“ nicht ergänzt (neuer Fakt, keine Quelle geprüft).
+- `praepfall` übt weiter keine Genitiv-Präpositionen.
+
 ## Explore
 
 <!--
@@ -112,13 +126,13 @@ Jede Seite sagt, wozu sie da ist, führt vom Fund zur Erklärung, und jede offen
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch ueberarbeitung statt increment/: Auftrag des Orchestrators) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] (skipped: scope unverändert: keine neuen Seiten) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 <!-- tasks: slices: one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.

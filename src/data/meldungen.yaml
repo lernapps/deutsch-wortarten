@@ -22,7 +22,7 @@
 # Regal
 - { id: regal.name, text: Wortarten-Regal }
 - { id: regal.links, text: ändern ihre Form }
-- { id: regal.rechts, text: werden nie gebeugt }
+- { id: regal.rechts, text: passen sich keinem Nomen an }
 - { id: regal.karten, text: Wortkarten des Satzes }
 - { id: regal.zu-sortieren, text: "zu sortieren, liegt in: {fach}" }
 - { id: regal.liegt, text: "→ {fach}" }
@@ -183,7 +183,10 @@
     id: probe.genus,
     text: "„{wort}“: Setz das Nomen in die Grundform, wie es im Wörterbuch steht, und sag „der“, „die“ oder „das“ davor. Der Artikel zeigt das Genus.",
   }
-- { id: probe.numerus, text: "„{wort}“: Sag „ein …“ und „zwei …“. Welche der beiden Formen steht im Satz?" }
+- {
+    id: probe.numerus,
+    text: "„{wort}“: Sag „ein …“ und „zwei …“. Klingen beide gleich, schau auf Artikel und Verb im Satz.",
+  }
 - {
     id: probe.kasus,
     text: "„{gruppe}“: Stell die vier Fragen mit dem Verb „{verb}“: Wer oder was? Wessen? Wem? Wen oder was? Welche Frage führt zu „{gruppe}“?",
@@ -193,7 +196,10 @@
     id: probe.kasus-gen,
     text: "„{gruppe}“ hängt an einem Nomen davor. Stell die vier Fragen an dieses Nomen: Welche führt zu „{gruppe}“?",
   }
-- { id: probe.artikelart, text: "„{wort}“: „der“, „die“, „das“ sind bestimmt, „ein“, „eine“ sind unbestimmt." }
+- {
+    id: probe.artikelart,
+    text: "„{wort}“: Schau auf den Artikel selbst: Sagt er, dass du schon weißt, welches gemeint ist, oder dass es neu ist?",
+  }
 - {
     id: probe.person,
     text: "„{wort}“: Schau auf das Subjekt „{gruppe}“, das „Wer oder was?“ im Satz. Ersetze es durch „ich“, „du“, „er“, „wir“, „ihr“ oder „sie“.",

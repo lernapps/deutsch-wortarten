@@ -6,8 +6,8 @@ competencies:
 blocks:
   - type: text
     text: >-
-      Meist hängst du an den Stamm nur die Endung an. Gerade Verben, die du ständig brauchst, machen aber nicht
-      mit: lesen, essen, tragen.
+      Meist änderst du für jede Person nur die Endung. Erzählst du aber, wer was liest, isst oder trägt, reicht
+      das nicht, und jemand verbessert dich.
   - type: section
     id: einstieg
     title: Timo erzählt
@@ -18,17 +18,17 @@ blocks:
           ist „lest“ aber richtig.
       - type: single-choice
         id: liest
-        text: "„du ___ (lesen)“: Welche Form passt?"
+        text: Wie muss Timo sagen?
         options:
-          - text: lesst
+          - text: „Mama lesst vor.“
             correct: false
-            info: So gibt es das Wort nicht. Bei „du“ heißt es „liest“.
-          - text: liest
+            info: Diese Form gibt es nicht. Schau, was bei „er, sie, es“ mit dem Vokal passiert.
+          - text: „Mama liest vor.“
             correct: true
-            info: "Richtig. Bei „lesen“ wird das e zu ie: du liest, er liest."
-          - text: lest
+            info: "Richtig: Bei „sie“ (eine Person) wird aus e ein ie."
+          - text: „Mama lesen vor.“
             correct: false
-            info: „lest“ passt zu „ihr“. Bei „du“ ändert sich bei „lesen“ der Vokal.
+            info: Das ist die Grundform. „Mama“ ist eine Person.
         explanation: "Bei „lesen“ ändert sich bei „du“ und „er, sie, es“ der Vokal: du liest, er liest."
   - type: section
     id: probe
@@ -38,8 +38,7 @@ blocks:
         text: >-
           Bei manchen Verben ändert sich nicht nur die Endung, sondern auch der Vokal (a, e, i, o, u, ä, ö, ü):
           du liest, er trägt. Das passiert nur bei „du“ und bei „er, sie, es“. Bei „ihr“ bleibt er: ihr lest. Deshalb
-          ist „lest“ bei „ihr“ richtig und bei „Mama“ falsch. Verben auf -eln und -ern haben bei „ich“ zwei richtige
-          Formen: ich lächle oder ich lächele, ich wandere oder ich wandre.
+          ist „lest“ bei „ihr“ richtig und bei „Mama“ falsch.
       - type: table
         caption: Welche Formen wechseln?
         header:
@@ -66,6 +65,10 @@ blocks:
             - helft
       - type: text
         text: "**Merke: Bei „du“ und „er, sie, es“ prüfst du den Vokal.**"
+      - type: text
+        text: >-
+          Noch eine Besonderheit: Verben auf -eln und -ern haben bei „ich“ zwei richtige Formen: ich lächle oder
+          ich lächele, ich wandere oder ich wandre.
   - type: section
     id: uebung
     title: Übung
@@ -203,7 +206,7 @@ blocks:
             source: /verben/besonderheiten/#probe
         solution: >-
           „Ich lese am Samstag ein Buch. Meine Schwester isst einen Apfel. Sie fährt dann Rad.“ „lese“, weil „lesen“
-          die Grundform ist. „isst“ und „fährt“, weil bei „sie“ (eine Person) der Vokal wechselt. Antwort: „Wir
-          lesen oft zusammen. Meine Freundin Ela fährt am Sonntag Rad.“
+          die Grundform ist. „isst“ und „fährt“, weil bei „sie“ (eine Person) der Vokal wechselt. „esst“ und „fahrt“
+          gibt es, aber nur bei „ihr“. Antwort: „Wir lesen oft zusammen. Meine Freundin Ela fährt am Sonntag Rad.“
       - type: text
         text: Kapitel 3 ist geschafft. Als Nächstes brauchst du Wörter, die sagen, wie etwas ist.

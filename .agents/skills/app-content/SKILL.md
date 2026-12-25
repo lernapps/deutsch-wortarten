@@ -50,6 +50,10 @@ Voraussetzungen selbst. Der erste Absatz jedes Kapitels knüpft an Früheres an;
 - Die letzte Seite jedes Kapitels endet mit einer **offenen Aufgabe** (`open-task`): Lage mit Adressat, abgedrucktes
   `material`, sie verlangt Übertragen und Begründen. 4 Punkte zum Selbstprüfen nennen den **Inhalt an diesem
   Material** (nicht die Form), je mit `source` auf `#probe`; die Musterlösung erfüllt genau diese Punkte.
+- Erklärte Gegensätze werden auch geübt: Zu jeder Probe des Merksatzes gibt es eine feste Aufgabe an alltäglichen
+  Sätzen (z. B. `rad-vergleich`, `jacke-wahl`, `mit-bruder`), nicht nur Komponenten.
+- „Verb“ wird auf `frageprobe` kurz eingeführt, sein Fach öffnet sich in Kapitel 3. Adverbien „werden nicht
+  dekliniert, einige lassen sich aber steigern“.
 - Höchstens 350 Wörter Text je Seite, mindestens vier Übungen, nicht alle von einer Art.
 - Anker: keiner. Die Sprache ist der Gegenstand. Keine Figuren, keine Geschichte.
 
@@ -89,8 +93,7 @@ Großschreibung ein Nomen verraten würde (Orchestrator, 2026-12-13). Beispiele 
 - **Probe ausführen** (`WortProbe`, `probe`, `plaene`, `woerter`, `schluesse`; Schluss `rest` = „eine andere
   Wortart“): artikel, konjugation, steigerung, beugen, fall. Beispiel: `nomen/nomen-finden`, `probe-artikel`.
 - **Pflichtfrage** je Seite: feste Frage zur Probe oder zum typischen Fehler, jede Option mit `info`; die Art wechselt
-  (single-choice, multiple-choice, true-false, matching, ordering). Die richtige Option steht an wechselnder Stelle
-  (die Runtime mischt nicht), Ablenker sind etwa gleich lang und echte Fehler der Altersstufe.
+  (single-choice, multiple-choice, true-false, matching, ordering). Die Runtime mischt die Optionen; Ablenker sind etwa gleich lang und echte Fehler der Altersstufe.
 - **Rückmeldung**: nennt Wort und Probe, aber nie das Ergebnis oder die Lösung (Regel `quiz-feedback-explains`, K-03
   geändert am 2026-12-13). „Lösung zeigen“ zeigt die ausgeführte Probe mit Ergebnis: in WortProbe die `erklaerung`,
   im Regal je Wort `loesung.*`. Alle Texte stehen in `src/data/meldungen.yaml`.

@@ -232,36 +232,29 @@ blocks:
       - type: open-task
         id: zimmer-wo-wohin
         task: >-
-          Dein Cousin Noah soll aufräumen und fragt dich um Rat. Schreib ihm mindestens vier Sätze: Sag ihm, **wohin**
-          er den Ranzen und die Schuhe bringen soll. Sag ihm auch, **wo** beides danach ist. Er versteht nicht,
-          warum du bei den Schuhen erst den einen und dann den anderen Fall nimmst. Erkläre es ihm.
+          Dein Cousin Noah soll aufräumen. Schreib ihm zurück: Wohin soll der Ranzen? Wohin sollen die Schuhe, und
+          wo sind sie danach? Erkläre ihm, warum Mama recht hat.
         material:
           - type: text
             text: >-
-              Noahs Nachricht (ausgedacht): „Hilfe, ich soll aufräumen! Mein Ranzen liegt mitten im Flur, die Schuhe
-              stehen auf dem Sofa. Wir haben ein Regal und eine Bank neben der Tür. Wohin damit?“
+              Noahs Nachricht (ausgedacht): „Hilfe! Mein Ranzen liegt mitten im Flur, die Schuhe stehen auf dem
+              Sofa. Mama sagt: ‚Stell die Schuhe unter die Bank!‘ Später sagt sie: ‚Gut, sie stehen unter der Bank.‘
+              Mal die, mal der, was denn nun?“
         points:
-          - text: >-
-              Wo ich sage, wohin etwas soll, steht der Akkusativ (zum Beispiel „neben die Tür“, „unter die Bank“,
-              „in das Regal“).
+          - text: Der Ranzen bekommt einen Wohin-Satz mit Akkusativ, zum Beispiel „neben die Tür“.
             source: /faelle/wo-oder-wohin/#probe
           - text: >-
-              Wo ich sage, wo etwas danach ist, steht der Dativ (zum Beispiel „neben der Tür“, „unter der Bank“,
-              „in dem Regal“).
+              Die Schuhe bekommen einen Wohin-Satz und einen Wo-Satz mit derselben Präposition: „unter die Bank“,
+              „unter der Bank“.
             source: /faelle/wo-oder-wohin/#probe
-          - text: >-
-              Zu den Schuhen habe ich erklärt: Beim Stellen kommen sie an einen neuen Ort, danach bleiben sie dort.
+          - text: "Meine Erklärung: Erst kommen die Schuhe an einen neuen Ort, danach bleiben sie dort."
             source: /faelle/wo-oder-wohin/#probe
-          - text: >-
-              „auf dem Sofa“ habe ich nicht geändert, wenn ich sage, wo die Schuhe jetzt stehen: Dort bleiben sie
-              noch, also Dativ.
+          - text: "Wenn ich sage, wo die Schuhe jetzt noch stehen, bleibt es beim Dativ: „auf dem Sofa“."
             source: /faelle/wo-oder-wohin/#probe
         solution: >-
-          „Stell den Ranzen neben die Tür. Dann steht er neben der Tür. Die Schuhe stehen noch auf dem Sofa. Stell
-          sie unter die Bank, dann stehen sie unter der Bank.“ Erklärung: Beim Stellen kommen die Schuhe an einen
-          neuen Ort, ich frage „Wohin?“ und nehme den Akkusativ. Danach bleiben sie dort, ich frage „Wo?“ und nehme
-          den Dativ.
+          „Stell den Ranzen neben die Tür. Deine Schuhe stehen noch auf dem Sofa. Stell sie unter die Bank, dann
+          stehen sie unter der Bank.“ Mama hat recht: Beim Stellen kommen die Schuhe an einen neuen Ort (Wohin?
+          Akkusativ). Danach bleiben sie dort (Wo? Dativ).
       - type: text
         text: >-
-          Kapitel 2 ist geschafft. Bei allen Fragen hat ein Wort mitgespielt, das sagt, was passiert. Als Nächstes
-          bekommt es sein Fach.
+          Kapitel 2 ist geschafft. Bei allen Fragen hat das Verb mitgespielt. Als Nächstes bekommt es sein Fach.

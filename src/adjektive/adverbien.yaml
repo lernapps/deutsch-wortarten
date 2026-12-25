@@ -6,8 +6,8 @@ competencies:
 blocks:
   - type: text
     text: >-
-      Adjektive sagen, wie ein Ding ist. Wenn du ausmachst, wann und wo ihr euch trefft, brauchst du andere Wörter:
-      heute, dort, oft. Sie sehen ähnlich aus, verhalten sich aber anders.
+      Adjektive sagen, wie ein Ding ist. Wenn du ausmachst, wann und wo ihr euch trefft, brauchst du andere Wörter,
+      zum Beispiel heute oder oft. Sie sehen ähnlich aus, verhalten sich aber anders.
   - type: section
     id: einstieg
     title: Ein Umbau, der nicht klappt
@@ -35,17 +35,18 @@ blocks:
       - type: text
         text: >-
           „müde“ und „klein“ passen sich dem Nomen an und bekommen eine Endung. „dort“ kann das nicht. Solche Wörter
-          sagen, wann, wo, wie oder warum etwas geschieht. Sie stehen rechts im Regal, weil sie sich nie beugen.
+          sagen, wann, wo, wie oder warum etwas geschieht. Sie stehen rechts im Regal: Adverbien werden nicht dekliniert,
+          einige lassen sich aber steigern (oft, öfter, am öftesten; gern, lieber, am liebsten).
       - type: definition
         term: Adverb
         explanation: >-
           Ein Wort, das sagt, wann, wo, wie oder warum etwas geschieht, oder wie man es findet: heute, dort, gern,
-          deshalb, leider. Es wird nicht gebeugt.
+          deshalb, leider. Es wird nicht dekliniert.
       - type: definition
         term: Beugeprobe
         explanation: >-
-          Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung (die gelbe Katze). Geht das,
-          ist es ein Adjektiv. Geht es nicht, ist es ein Adverb.
+          Du stellst ein Wort zwischen Artikel und Nomen und gibst ihm eine Endung (die graue Katze). Geht das,
+          ist es ein Adjektiv. Geht es nicht, ist es kein Adjektiv; sagt es wann, wo oder wie, ist es ein Adverb.
       - type: table
         caption: Welches Wort besteht die Probe?
         header:
@@ -53,8 +54,8 @@ blocks:
           - Beugeprobe
           - Wortart
         rows:
-          - - gelb
-            - die gelbe Katze ✓
+          - - grau
+            - die graue Katze ✓
             - Adjektiv
           - - oft
             - die ofte Katze ✗
@@ -64,7 +65,7 @@ blocks:
             - Adverb
       - type: text
         text: |
-          Vorsicht: Auch „oft“ und „gern“ lassen sich steigern (öfter, lieber). Die Steigerungsprobe allein entscheidet darum nicht. Und „laut“ in „Sie singt laut“ bleibt ein Adjektiv, denn es heißt „das laute Lied“.
+          Vorsicht: Weil sich auch „oft“ und „gern“ steigern lassen, entscheidet die Steigerungsprobe allein nicht. Und „laut“ in „Sie singt laut“ bleibt ein Adjektiv, denn es heißt „das laute Lied“.
 
           **Merke: Was sich nicht vor ein Nomen beugen lässt, ist kein Adjektiv.**
   - type: section
@@ -268,29 +269,26 @@ blocks:
       - type: open-task
         id: adjektiv-adverb-text
         task: >-
-          Die Nachbarin sucht ihre Katze und bittet dich um einen Aushang. Schreib drei Sätze für den Aushang. Vergleiche
-          Momo mit einer anderen Katze, damit man sie erkennt. Erkläre der Nachbarin dann, warum „klein“ und „gern“
-          verschiedene Wortarten sind.
+          Die Nachbarin sucht ihre Katze. Schreib aus ihren Stichworten einen Aushang mit drei Sätzen und verbessere
+          dabei, was nicht stimmt. Erkläre ihr dann, warum „eine gern Katze“ nicht geht, „eine kleine Katze“ aber
+          schon.
         material:
           - type: text
             text: >-
-              Die Nachbarin schreibt (ausgedacht): „Momo ist weg! Sie ist klein und grau, kleiner als die Katze
-              vom Bäcker. Sie sitzt gern auf dem Fensterbrett.“
+              Stichworte der Nachbarin (ausgedacht): „Momo weg. klein, grau. Bäckerkatze ist groß, Momo nicht so.
+              sitzt gern am Fenster. Auf den Aushang: ‚Gesucht: eine gerne Katze‘?“
         points:
-          - text: „klein“ ist ein Adjektiv, weil „die kleine Katze“ geht.
-            source: /adjektive/adverbien/#probe
-          - text: >-
-              „gern“ ist ein Adverb, weil „die gerne Katze“ nicht geht. Dass man „lieber“ sagen kann, ändert daran
-              nichts.
-            source: /adjektive/adverbien/#probe
-          - text: Momo ist „kleiner als“ die andere Katze, nicht „kleiner wie“.
-            source: /adjektive/vergleichen/#probe
-          - text: "Im Aushang bekommen Adjektive vor dem Nomen eine Endung: „eine kleine graue Katze“."
+          - text: "Vor „Katze“ stehen Adjektive mit Endung: „eine kleine graue Katze“."
             source: /adjektive/steigern/#probe
+          - text: Momo ist „kleiner als“ die Bäckerkatze.
+            source: /adjektive/vergleichen/#probe
+          - text: "„gern“ steht beim Verb, nicht vor „Katze“: „Sie sitzt gern am Fenster.“"
+            source: /adjektive/adverbien/#probe
+          - text: „klein“ lässt sich vor das Nomen stellen und beugen (Adjektiv), „gern“ nicht (Adverb).
+            source: /adjektive/adverbien/#probe
         solution: >-
-          „Gesucht: Momo, eine kleine graue Katze. Sie ist kleiner als die Katze vom Bäcker. Sie sitzt gern auf
-          dem Fensterbrett.“ Für die Nachbarin: „klein“ kann ich vor „Katze“ stellen und beugen (die kleine Katze),
-          also Adjektiv. „die gerne Katze“ geht nicht, also ist „gern“ ein Adverb, auch wenn man „lieber“ sagen
-          kann.
+          „Gesucht: Momo, eine kleine graue Katze. Sie ist kleiner als die Bäckerkatze. Sie sitzt gern am Fenster.“
+          Für die Nachbarin: „klein“ lässt sich beugen (die kleine Katze), also ein Adjektiv. „die gerne Katze“
+          geht nicht, also ist „gern“ ein Adverb. Es gehört zu „sitzt“.
       - type: text
         text: Kapitel 4 ist geschafft. Bisher bestanden deine Sätze meist aus einem Teil. Jetzt verbindest du sie.

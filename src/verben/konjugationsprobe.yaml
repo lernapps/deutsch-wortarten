@@ -53,7 +53,7 @@ blocks:
         text: |
           Tückisch ist „Wir gehen schwimmen“: Beide Verben sehen aus wie der Infinitiv. Setz „ich“ ein: „Ich **gehe** schwimmen.“ Nur „gehen“ ändert sich, „schwimmen“ nicht.
 
-          **Merke: Die Form, die sich mit der Person ändert, ist die Personalform.**
+          **Merke: Was sich mit ich, du, er so verändern lässt, ist ein Verb.**
   - type: section
     id: uebung
     title: Übung
@@ -197,16 +197,16 @@ blocks:
         options:
           - text: lies
             correct: false
-            info: "„lies!“ ist eine Aufforderung. Der Infinitiv ist die Grundform: lesen."
+            info: Das ist eine Aufforderung. Gesucht ist die Form wie im Wörterbuch.
           - text: lest
             correct: false
-            info: "„lest“ passt zu „ihr“. Der Infinitiv ist die Grundform: lesen."
+            info: Das passt zu „ihr“. Gesucht ist die Form wie im Wörterbuch.
           - text: lesen
             correct: true
             info: Richtig. So steht das Verb im Wörterbuch.
           - text: liest
             correct: false
-            info: "„liest“ ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n."
+            info: "Das ist eine Personalform: er liest. Der Infinitiv endet auf -en oder -n."
         explanation: "Der Infinitiv ist die Grundform: lesen. „liest“ ist die Personalform zu „er, sie, es“."
       - type: vue-component
         id: konjugation

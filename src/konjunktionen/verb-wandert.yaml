@@ -37,35 +37,33 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Nach „denn“ bleibt „habe“ an zweiter Stelle, so wie in einem Satz für sich. Nach „weil“ rückt es ans Ende.
-          So kannst du jedes Verbindungswort prüfen: Wo landet das Verb?
+          Nach „denn“ bleibt „habe“ an zweiter Stelle, so wie in einem Satz für sich. „denn“ zählt dabei nicht mit:
+          ich (1) habe (2). Nach „weil“ rückt es ans Ende. So kannst du jedes Verbindungswort prüfen: Wo landet
+          das Verb?
       - type: definition
         term: Konjunktion
         explanation: "Ein Wort, das Sätze oder Satzteile verbindet: und, aber, weil, dass. Es wird nicht gebeugt."
       - type: definition
         term: Hauptsatz und Nebensatz
         explanation: >-
-          Ein **Hauptsatz** kann allein stehen, das gebeugte Verb steht an zweiter Stelle. Ein **Nebensatz** kann
-          nicht allein stehen, das gebeugte Verb steht am Ende.
+          Ein **Hauptsatz** kann allein stehen; als Aussage hat er das gebeugte Verb an zweiter Stelle. Ein **Nebensatz**
+          kann nicht allein stehen, das gebeugte Verb steht am Ende.
       - type: definition
         term: nebenordnende und unterordnende Konjunktion
         explanation: >-
-          **Nebenordnend** verbindet zwei Hauptsätze oder Satzteile, das Verb bleibt an zweiter Stelle: und, oder,
-          aber, denn, sondern. **Unterordnend** leitet einen Nebensatz ein, das Verb rückt ans Ende: weil, dass,
-          wenn, ob, obwohl, als, nachdem.
+          **Nebenordnend** verbindet zwei Hauptsätze oder Satzteile. **Unterordnend** leitet einen Nebensatz ein.
       - type: table
-        caption: Wo steht das gebeugte Verb?
+        caption: Welche Wörter gehören wohin?
         header:
-          - Konjunktion
-          - Beispiel
-          - Verb
+          - Verb bleibt an zweiter Stelle
+          - Verb rückt ans Ende
         rows:
-          - - denn
-            - …, denn das Sofa **ist** neu.
-            - an zweiter Stelle
-          - - weil
-            - …, weil das Sofa neu **ist**.
-            - am Ende
+          - - und, oder
+            - weil, dass
+          - - aber, denn
+            - wenn, ob
+          - - sondern
+            - obwohl, als, nachdem
       - type: text
         text: "**Merke: Verb am Ende, dann ist die Konjunktion unterordnend.**"
   - type: section
@@ -247,6 +245,6 @@ blocks:
         text: „aber“ ist eine unterordnende Konjunktion.
         answer: false
         explanation: >-
-          Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber das Sofa schläft jetzt. „aber“ ist nebenordnend.
+          Nach „aber“ bleibt das gebeugte Verb an zweiter Stelle: …, aber der Bus kommt jetzt. „aber“ ist nebenordnend.
       - type: text
         text: Wo das Verb hin muss, weißt du jetzt. Als Nächstes geht es darum, was das Verbindungswort sagt.

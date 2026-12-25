@@ -36,8 +36,10 @@ blocks:
         text: >-
           „das“ vertritt hier „das Mädchen“ und macht daraus einen Nebensatz, mit dem Verb „hat“ am Ende. Dasselbe
           „das“ kann aber auch Artikel sein oder auf etwas zeigen. Du prüfst: Folgt gleich sein Nomen? Passt „dieses“?
-          Passt „welches“? Nach einem Punkt kann „der“, „die“ oder „das“ auch allein stehen und zeigen: „Ein Bruder
-          putzt Tassen. **Die** gehören der Oma.“ Hier passt „diese“.
+          Passt „welches“? Das hilft beim Schreiben: Passt „dieses“ oder „welches“, schreibst du „das“ mit einem
+          s. Passt keins und folgt auch kein Nomen, ist es die Konjunktion „dass“. Nach einem Punkt kann „der“,
+          „die“ oder „das“ auch allein stehen und zeigen: „Dort stehen zwei Tassen. **Die** gehören Oma.“ Hier passt
+          „diese“.
       - type: definition
         term: Relativpronomen
         explanation: >-
@@ -52,7 +54,7 @@ blocks:
         rows:
           - - "**Das** Buch ist spannend."
             - Artikel
-            - Sein Nomen folgt direkt.
+            - Sein Nomen folgt, auch mit Adjektiv dazwischen.
           - - "**Das** gehört mir."
             - Demonstrativpronomen
             - „dieses“ passt.
@@ -165,7 +167,7 @@ blocks:
             info: Nach dem zweiten „das“ folgt kein Nomen. Probier „welches“.
           - text: ein Demonstrativpronomen
             correct: false
-            info: "„dieses“ passt hier nicht. „welches“ passt: Es ist ein Relativpronomen."
+            info: „dieses“ passt hier nicht. Welches andere Wort kannst du einsetzen?
           - text: ein Relativpronomen
             correct: true
             info: "Richtig: Es bezieht sich auf „Das Buch“ und leitet einen Nebensatz ein. „welches“ passt."
@@ -174,7 +176,7 @@ blocks:
         id: verb-ende
         text: Im Nebensatz mit einem Relativpronomen steht das gebeugte Verb am Ende.
         answer: true
-        explanation: "Richtig: …, die ihn jeden Morgen streichelt. Wie nach „weil“ wandert das Verb ans Ende."
+        explanation: "Richtig: „Der Junge, der nebenan wohnt.“ Wie nach „weil“ wandert das Verb ans Ende."
       - type: vue-component
         id: pronart-rel
         component: WortartenRegal

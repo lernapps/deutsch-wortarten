@@ -62,7 +62,7 @@ blocks:
           du groß."
       - type: text
         text: |
-          Einmal kann dich die Probe täuschen. In „vor dem großen Gewitter“ steht „dem“ vor „großen“. Der Artikel gehört aber zu „Gewitter“: „dem großen“ allein ist keine Wortgruppe.
+          Einmal kann dich die Probe täuschen. In „vor dem großen Gewitter“ steht „dem“ vor „großen“. Dieses Wort, ein Artikel, gehört aber zu „Gewitter“: Lass „großen“ weg, und der Satz bleibt ganz: „vor dem Gewitter“.
 
           **Merke: Entscheidend ist, ob der Artikel zum Wort selbst gehört.**
   - type: section
@@ -141,7 +141,7 @@ blocks:
             info: „die Maus“ passt. Maus ist ein Nomen.
           - text: kleine
             correct: false
-            info: „die“ gehört zu „maus“. „die kleine“ allein ist keine Wortgruppe. Es ist kein Nomen.
+            info: „die“ gehört zu „maus“. Lass „kleine“ weg, und der Satz bleibt ganz.
           - text: liest
             correct: false
             info: „das liest“ ist keine Wortgruppe. Es ist kein Nomen.

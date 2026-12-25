@@ -41,8 +41,8 @@ blocks:
       - type: definition
         term: Präposition
         explanation: >-
-          Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, wird nicht gebeugt und bestimmt
-          ihren Fall.
+          Ein Wort wie „mit“, „durch“ oder „wegen“. Es steht vor einer Nominalgruppe, ändert seine Form nie und
+          bestimmt ihren Fall.
       - type: table
         caption: Welche Präposition verlangt welchen Fall?
         header:
@@ -174,21 +174,35 @@ blocks:
         distractors:
           - Nominativ
       - type: single-choice
+        id: mit-bruder
+        text: „Ich spiele mit ___ Bruder.“ Was passt?
+        options:
+          - text: mein
+            correct: false
+            info: „mein“ ist die Form für „Wer oder was?“. Welchen Fall verlangt „mit“?
+          - text: meinem
+            correct: true
+            info: "Richtig: „mit“ verlangt den Dativ."
+          - text: meinen
+            correct: false
+            info: Das ist hier der Akkusativ. Schau in der Tabelle nach „mit“.
+        explanation: „mit“ bringt den Dativ mit, egal welches Nomen folgt.
+      - type: single-choice
         id: wegen
         text: Welche Form ist richtig?
         options:
           - text: wegen den Regen
             correct: false
-            info: „den Regen“ ist Akkusativ. „wegen“ verlangt den Genitiv.
+            info: Das ist der Akkusativ. Welchen Fall verlangt „wegen“?
           - text: wegen der Regen
             correct: false
-            info: "„der Regen“ ist Nominativ. „wegen“ verlangt den Genitiv: wegen des Regens."
+            info: Das ist der Nominativ. Welchen Fall verlangt „wegen“?
           - text: wegen des Regens
             correct: true
             info: Richtig. „wegen“ verlangt den Genitiv.
           - text: wegen dem Regen
             correct: false
-            info: "So spricht man oft. Geschrieben verlangt „wegen“ den Genitiv: wegen des Regens."
+            info: So spricht man oft. Geschrieben verlangt „wegen“ einen anderen Fall.
         explanation: Nach „wegen“, „trotz“ und „während“ steht der Genitiv.
       - type: vue-component
         id: praepfall

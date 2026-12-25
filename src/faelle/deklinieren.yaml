@@ -7,13 +7,13 @@ blocks:
   - type: text
     text: >-
       Fälle erkennen kannst du. Beim Schreiben musst du sie selbst setzen: In einer Nachricht an deinen Trainer
-      fällt „Ich habe dir der Ball gegeben“ sofort auf.
+      fällt eine falsche Form sofort auf.
   - type: section
     id: einstieg
     title: Eine Nachricht vom Sportplatz
     blocks:
       - type: text
-        text: "Emre schreibt an seinen Trainer (ausgedacht): „Ich habe **dem Trainer der** Ball zurückgegeben.“"
+        text: "Emre schreibt an Jonas (ausgedacht): „Ich habe **dem Trainer der** Ball zurückgegeben.“"
       - type: single-choice
         id: nachricht-fehler
         text: Ein Wort passt nicht. Wie muss „der Ball“ heißen?
@@ -201,7 +201,7 @@ blocks:
         options:
           - text: des Affes
             correct: false
-            info: "„Affe“ endet im Genitiv auf -n, wie „Löwe“: des Löwen, des Affen."
+            info: „Affe“ gehört zu den Nomen wie „Löwe“. Schau in der Tabelle nach dem Genitiv.
           - text: des Affen
             correct: true
             info: "Richtig: Wessen Banane? Die Banane des Affen. „Affe“ geht wie „Löwe“."

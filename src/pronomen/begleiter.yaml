@@ -24,9 +24,9 @@ blocks:
           - text: „Das ist meine Jacke.“
             correct: true
             info: "Richtig: „meine“ sagt, wem sie gehört."
-          - text: „Das ist die blaue Jacke.“
+          - text: „Das ist diese Jacke.“
             correct: false
-            info: Auch das sagt nicht, wem sie gehört.
+            info: „diese“ zeigt auf eine Jacke, sagt aber nicht, wem sie gehört.
         explanation: Nur ein Wort nennt den Besitzer.
   - type: section
     id: probe
@@ -55,14 +55,16 @@ blocks:
             - mein Hund
           - - du
             - dein Hund
-          - - er, es / sie
+          - - er, es / sie (eine)
             - sein Hund / ihr Hund
+          - - sie (viele)
+            - ihr Hund
           - - wir
             - unser Hund
           - - ihr
             - euer Hund
       - type: text
-        text: "**Merke: „mein“ fragt nach dem Besitzer, „dieser“ zeigt auf eines.**"
+        text: "**Merke: „mein“ nennt den Besitzer, „dieser“ zeigt auf eines.**"
   - type: section
     id: uebung
     title: Übung

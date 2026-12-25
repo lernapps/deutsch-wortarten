@@ -42,8 +42,8 @@ blocks:
       - type: definition
         term: Subjekt
         explanation: >-
-          Die Nominalgruppe oder das Pronomen, nach dem du mit „Wer oder was?“ fragst: **Der Hund** spielt. Die
-          Personalform passt zu ihm.
+          Die Nominalgruppe oder ein Wort wie „ich“, „du“, „er“, nach dem du mit „Wer oder was?“ fragst: **Der Hund**
+          spielt. Die Personalform passt zu ihm.
       - type: definition
         term: Person
         explanation: >-
@@ -263,4 +263,4 @@ blocks:
         answer: true
         explanation: "„Die Hunde“ kannst du durch „sie“ ersetzen: sie bellen. Das ist die 3. Person Plural."
       - type: text
-        text: Manche Verben ändern im Präsens auch ihren Vokal. Daran stolpern viele.
+        text: Manche Verben ändern auch ihren Vokal. Daran stolpern viele.
