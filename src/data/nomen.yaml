@@ -30,7 +30,16 @@
 - { id: schwester, grund: Schwester, genus: f, plural: Schwestern, genSg: Schwester, gruppe: person }
 - { id: bruder, grund: Bruder, genus: m, plural: Brüder, genSg: Bruders, gruppe: person }
 - { id: nachbarin, grund: Nachbarin, genus: f, plural: Nachbarinnen, genSg: Nachbarin, gruppe: person }
-- { id: nachbar, grund: Nachbar, genus: m, plural: Nachbarn, genSg: Nachbarn, obl: Nachbarn, gruppe: person }
+- {
+    id: nachbar,
+    grund: Nachbar,
+    genus: m,
+    plural: Nachbarn,
+    genSg: Nachbarn,
+    obl: Nachbarn,
+    oblAuch: Nachbar,
+    gruppe: person,
+  }
 - { id: lehrerin, grund: Lehrerin, genus: f, plural: Lehrerinnen, genSg: Lehrerin, gruppe: person }
 - { id: lehrer, grund: Lehrer, genus: m, plural: Lehrer, genSg: Lehrers, gruppe: person }
 - { id: kind, grund: Kind, genus: n, plural: Kinder, genSg: Kindes|Kinds, gruppe: person }

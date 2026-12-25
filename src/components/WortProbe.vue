@@ -18,7 +18,16 @@ const props = defineProps<{
   /** Den Satz klein schreiben, damit die Großschreibung das Nomen nicht verrät. */
   klein?: boolean;
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
-  nomen: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
+  nomen: {
+    id: string;
+    grund: string;
+    genus: string;
+    plural?: string;
+    genSg: string;
+    obl?: string;
+    oblAuch?: string;
+    gruppe: string;
+  }[];
   verben: {
     id: string;
     inf: string;

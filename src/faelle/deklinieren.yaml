@@ -111,7 +111,7 @@ blocks:
             - answer: dem Nachbarn
               seed: 1
           rejected:
-            - answer: dem Nachbar
+            - answer: der Nachbar
               seed: 1
       - type: vue-component
         id: fall-bilden
@@ -151,7 +151,7 @@ blocks:
             - answer: dem Nachbarn
               seed: 1
           rejected:
-            - answer: dem Nachbar
+            - answer: der Nachbar
               seed: 1
       - type: vue-component
         id: fall-tippen
@@ -193,7 +193,7 @@ blocks:
             - answer: dem Nachbarn
               seed: 1
           rejected:
-            - answer: dem Nachbar
+            - answer: der Nachbar
               seed: 1
       - type: single-choice
         id: genitiv-affe

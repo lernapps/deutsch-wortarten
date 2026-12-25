@@ -24,7 +24,16 @@ const props = defineProps<{
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
-  nomen: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
+  nomen: {
+    id: string;
+    grund: string;
+    genus: string;
+    plural?: string;
+    genSg: string;
+    obl?: string;
+    oblAuch?: string;
+    gruppe: string;
+  }[];
   verben: {
     id: string;
     inf: string;

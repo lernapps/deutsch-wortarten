@@ -54,6 +54,9 @@ Voraussetzungen selbst. Der erste Absatz jedes Kapitels knüpft an Früheres an;
   Sätzen (z. B. `rad-vergleich`, `jacke-wahl`, `mit-bruder`), nicht nur Komponenten.
 - „Verb“ wird auf `frageprobe` kurz eingeführt, sein Fach öffnet sich in Kapitel 3. Adverbien „werden nicht
   dekliniert, einige lassen sich aber steigern“.
+- Steigerung bilden: Der Auftrag nennt die Stufe nie; der Satz zeigt sie („am ___“, „___ als“). „dem/den Nachbar“
+  gilt neben „Nachbarn“ (Feld `oblAuch` in `nomen.yaml`).
+- Verkleinerungen auf -chen und -lein (Neutrum) stehen auf `genus`.
 - Höchstens 350 Wörter Text je Seite, mindestens vier Übungen, nicht alle von einer Art.
 - Anker: keiner. Die Sprache ist der Gegenstand. Keine Figuren, keine Geschichte.
 

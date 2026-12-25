@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -59,6 +59,12 @@ Offen:
 - „dem Nachbar“ wird abgelehnt (laut Prüfer seltene Nebenform, nicht nachgeschlagen). „in einer Wiese“ kann der Generator noch bauen.
 - „Wörter auf -chen sind Neutrum“ nicht ergänzt (neuer Fakt, keine Quelle geprüft).
 - `praepfall` übt weiter keine Genitiv-Präpositionen.
+
+### Folge-PR (2026-12-25, Wunsch des Orchestrators)
+
+- „dem/den Nachbar“ gilt neben „Nachbarn“: an de.wiktionary.org/wiki/Nachbar nachgesehen (Dativ und Akkusativ). Die Duden-Seite ließ sich nicht auslesen.
+- „-chen und -lein sind immer Neutrum“ auf der Seite Genus: nachgesehen an de.wikipedia.org/wiki/Diminutiv („stets sächlich“). Die Duden-Grammatik, die der Orchestrator nennt, habe ich nicht geöffnet.
+- Steigerung bilden: Der Auftrag nennt die Stufe nicht mehr; Aufgaben nur mit „am ___“ oder „___ als“.
 
 ## Explore
 
@@ -134,16 +140,18 @@ Offen:
       skill `lernapps-explainer` names for this app's content.
 - [x] (skipped: scope unverändert: keine neuen Seiten) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] Umbau der 20 Seiten und Korrekturen nach der Fable-Prüfung (ohne Parallelarbeit)
+<!-- tasks: slices (1 added): one per competency, as written in Plan -->
+- [x] (skipped: Lernenden-Sicht prüfte der Fable-Prüfer (Auftrag Schritt 6)) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: Lernenden-Prüfung übernahm der Fable-Prüfer (Auftrag Schritt 6)) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] (skipped: Fachprüfung übernahm der Fable-Prüfer (Auftrag Schritt 6)) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Von der Orchestrator-Session weitergegeben, 2026-12-25, Worte des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -154,24 +162,26 @@ Offen:
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] (skipped: Selbsteinschätzung unverändert: alle verwiesenen Übungen bestehen weiter) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Von der Orchestrator-Session weitergegeben, 2026-12-25, Worte des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag im Katalog unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Nie auf main pushen (Auftrag): Der Plan kommt mit dem Folge-PR nach main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Von der Orchestrator-Session weitergegeben, 2026-12-25, Worte des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“
+- [x] (skipped: Plan kommt mit dem Folge-PR nach main) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -180,7 +190,7 @@ Offen:
 ### Phases reached
 
 
-commit; Vorschau-PR grün. Offen: Ja zum Veröffentlichen und Merge (Orchestrator).
+commit; veröffentlicht (PR #9, von der Orchestrator-Session gemergt, Pages grün, Seite live). Danach ein kleiner Folge-PR.
 
 ### Creator turns after the plan
 

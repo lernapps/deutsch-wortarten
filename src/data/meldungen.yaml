@@ -81,7 +81,7 @@
 - { id: bilden.plural, text: "Bilde den Plural: Welche Form passt in die Lücke? ({nomen})" }
 - { id: bilden.fall, text: "Setz „{gruppe}“ in den passenden Fall. Welche Form passt in die Lücke?" }
 - { id: bilden.personalform, text: "Welche Form von „{grund}“ passt in die Lücke?" }
-- { id: bilden.steigerung, text: "Welche Form von „{grund}“ passt in die Lücke? Gesucht ist der {wert}." }
+- { id: bilden.steigerung, text: "Welche Form von „{grund}“ passt in die Lücke? Schau, was davor und dahinter steht." }
 - { id: bilden.ersatz, text: "Ersetze „{gruppe}“ durch ein Personalpronomen. Welches passt in die Lücke?" }
 - { id: bilden.konjunktion, text: "Welche Konjunktion passt in die Lücke? Gesucht: {wert}." }
 - { id: bilden.artikel, text: "Welcher Artikel gehört zu „{grund}“, wenn es in der Grundform steht wie im Wörterbuch?" }
@@ -314,7 +314,8 @@
 - { id: hinweis.steigerung.adverb, text: "Die Steigerungsprobe allein entscheidet nicht. Mach die Beugeprobe." }
 - { id: bilden.praepfall, text: "Welche Form passt hinter „{praep}“ in die Lücke?" }
 - { id: grund.praepfall, text: "Das ist der {wert}. Frag: Welchen Fall verlangt „{praep}“ hier?" }
-- { id: grund.andere-stufe, text: "Das ist der {wert}. Gesucht ist der {gesucht}." }
+- { id: grund.andere-stufe, text: "Das ist der {wert}. Passt der zu dem, was vor und hinter der Lücke steht?" }
+- { id: falsch.am, text: "„am“ steht schon vor der Lücke. Schreib nur das Wort dahinter." }
 - { id: schluss.falsch, text: Die Probe stimmt. Was folgt daraus? }
 - { id: probe.fehlt, text: Mach zuerst die Probe. }
 - { id: schluss.fehlt, text: Zieh jetzt den Schluss. }
